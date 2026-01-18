@@ -13,8 +13,8 @@
 - [Unspeakable](#unspeakable)
 - [Interitus Group](#interitus-group)
 # Infected-Silvester
-Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents the spreading of it. how can we save him from the infection.  
 [Back to Outline](#outline)  
+Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents the spreading of it. how can we save him from the infection.  
 ## 1  
 5 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie">Headcrab Zombie</a>  300HP  
 ## 2  
@@ -220,10 +220,10 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 1 <img src="hud_images/spy_x10_main.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-x10-spy-main">X10 Spy Main</a>  750000HP  
 1 <img src="hud_images/fusion_warrior.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-infected-silvester">Infected Silvester</a>  5000000HP  
 # Blitzkrieg
+[Back to Outline](#outline)  
 Lore order: (2) The machine got hacked by someone... it wants you dead.
 Originally build by Kahmlstein together with Ruina and Expidonsa...
 Do not fight him in any expidonsan areas...  
-[Back to Outline](#outline)  
 ## 1  
 7 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie">Headcrab Zombie</a>  300HP  
 10 <img src="hud_images/norm_fast_zombie.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie">Fast Zombie</a>  150HP  
@@ -525,8 +525,8 @@ Do not fight him in any expidonsan areas...
 10 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-shit-slapper">The Shit Slapper</a>  50000HP  
 1 <img src="hud_images/blitzkrieg.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blitzkrieg">Blitzkrieg</a>  4000000HP  
 # Silvester-&-Waldch
-Lore order: (3) You trying to find out what xeno is... Silvester and waldch are here to stop you from getting infected.  
 [Back to Outline](#outline)  
+Lore order: (3) You trying to find out what xeno is... Silvester and waldch are here to stop you from getting infected.  
 ## 1  
 5 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie">Xeno Headcrab Zombie</a>  400HP  
 ## 2  
@@ -790,8 +790,8 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 ## 45  
 1 <img src="hud_images/nemesis_boss.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-calmaticus">Calmaticus</a>  6000000HP  
 # God-Alaxios
-Lore order: (4) Fight him and his rapidly spawning army, kill the army first whenever they show up!  
 [Back to Outline](#outline)  
+Lore order: (4) Fight him and his rapidly spawning army, kill the army first whenever they show up!  
 ## 1  
 10 <img src="hud_images/militia.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia">Militia</a>  400HP  
 ## 2  
@@ -968,8 +968,8 @@ Lore order: (4) Fight him and his rapidly spawning army, kill the army first whe
 1 <img src="hud_images/son_of_osiris.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-son-of-osiris">Son Of Osiris</a>  1000000HP  
 1 <img src="hud_images/alaxios.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-god-alaxios">God Alaxios</a>  3000000HP  
 # Sensal
-Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, but they were unable to tell Sensal that this was a false alarm, brace yourself.  
 [Back to Outline](#outline)  
+Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, but they were unable to tell Sensal that this was a false alarm, brace yourself.  
 ## 1  
 15 <img src="hud_images/heavy_shotgun.png" alt="B" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera">Benera</a>  350HP  
 ## 2  
@@ -1166,8 +1166,8 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 1 <img src="hud_images/eisenhard.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anfuhrer-eisenhard">Anfuhrer Eisenhard</a>  750000HP  
 1 <img src="hud_images/sensal_raid.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sensal">Sensal</a>  5000000HP  
 # Stella-&-Karlas
-Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts them... however, it seems another party missunderstands this temporary alliance.  
 [Back to Outline](#outline)  
+Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts them... however, it seems another party missunderstands this temporary alliance.  
 ## 1  
 10 <img src="hud_images/ds_slider.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider">Deep Sea Slider</a>  data[0]?540:420HP  
 ## 2  
@@ -1428,8 +1428,8 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 1 <img src="hud_images/donner.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella">Stella</a>  2028000HP  
 1 <img src="./hud_images/missing.png" alt="D" width="16"/> ?????????????  7000000HP  
 # Nemal
-(10) Iberia and expidonsa offer training to help against the true final battle against the void... Although iberians seem to take it extremly seriously.  
 [Back to Outline](#outline)  
+(10) Iberia and expidonsa offer training to help against the true final battle against the void... Although iberians seem to take it extremly seriously.  
 ## 1  
 8 <img src="hud_images/mark_sniper_r1.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani">Irani</a>  600HP  
 12 <img src="hud_images/spy.png" alt="B" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cambino">Cambino</a>  750HP  
@@ -1646,8 +1646,8 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 1 <img src="hud_images/judgement_1.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inquisitor-irene">Inquisitor Irene</a>  650000HP  
 1 <img src="hud_images/nemal_1.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nemal">Nemal</a>  4400000HP  
 # Victoria
-Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently under attack by Victoria.  
 [Back to Outline](#outline)  
+Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently under attack by Victoria.  
 ## 1  
 1 <img src="hud_images/captino_agentus.png" alt="A" width="16"/> Captino Menius  2000HP  
 6 <img src="hud_images/scout_bat.png" alt="B" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-batter">Batter</a>  600HP  
@@ -1982,8 +1982,8 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 2 <img src="hud_images/victoria_tank.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tank">Victoria Tank</a>  1000000HP  
 1 <img src="hud_images/victoria_castellan_raid.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-castellan">Victoria Castellan</a>  7200000HP  
 # Laboratories
-Lore order: (10) After construction and zilius's attack, Izan sends you to an old facility, it seems to have an exact replica of some places...  
 [Back to Outline](#outline)  
+Lore order: (10) After construction and zilius's attack, Izan sends you to an old facility, it seems to have an exact replica of some places...  
 ## 1  
 15 <img src="hud_images/scout.png" alt="B" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant">Aperture Combatant</a>  500HP  
 1 <img src="./hud_images/missing.png" alt="D" width="16"/> Back  99999HP  
@@ -2258,8 +2258,8 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 1 <img src="hud_images/medic.png" alt="B" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-researcher">Aperture Researcher</a>  500000HP  
 1 <img src="hud_images/vincent_1.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vincent">Vincent</a>  9500000HP  
 # Twirl
-Lore order: (8) A certain individual has taken an interest in your group  
 [Back to Outline](#outline)  
+Lore order: (8) A certain individual has taken an interest in your group  
 ## 1  
 12 <img src="hud_images/magia.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magia">Magia</a>  400HP  
 16 <img src="hud_images/swordsman.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lanius">Lanius</a>  1000HP  
@@ -2549,8 +2549,8 @@ Lore order: (8) A certain individual has taken an interest in your group
 1 <img src="hud_images/lancelot.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lancelot">Lancelot</a>  700000HP  
 1 <img src="hud_images/twirl.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twirl">Twirl</a>  6500000HP  
 # Unspeakable
-Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a different dimension are here to take over ours. Help Kahmlstein against the void!  
 [Back to Outline](#outline)  
+Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a different dimension are here to take over ours. Help Kahmlstein against the void!  
 ## 1  
 1 <img src="hud_images/kahmlstein.png" alt="A" width="16"/> Kahmlstein  2000HP  
 8 <img src="hud_images/scout.png" alt="B" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing">Ealing</a>  550HP  
@@ -2769,8 +2769,8 @@ Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a
 1 <img src="hud_images/scout_armored_hyper.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speechless">Speechless</a>  650000HP  
 1 <img src="hud_images/raid_unspeakable.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-unspeakable">Unspeakable</a>  7000000HP  
 # Interitus-Group
-Lore order: (7) Chaos has afflicted many cities, His group is ready to serve you justics. Get ready.  
 [Back to Outline](#outline)  
+Lore order: (7) Chaos has afflicted many cities, His group is ready to serve you justics. Get ready.  
 ## 1  
 5 <img src="hud_images/scout_bat.png" alt="B" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ahim">Ahim</a>  550HP  
 11 <img src="hud_images/militia.png" alt="A" width="16"/> <a href="https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-atilla">Atilla</a>  700HP  
