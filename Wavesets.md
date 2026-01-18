@@ -788,45 +788,45 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 # God-Alaxios
 Lore order: (4) Fight him and his rapidly spawning army, kill the army first whenever they show up!
 ## 1
-10 <img src="hud_images/militia.png" alt="C" width="16"/> [Militia](npcs.md#npc_medival_militia) "400HP  
+10 <img src="hud_images/militia.png" alt="C" width="16"/> [Militia](npcs.md#npc_medival_militia) 400HP  
 ## 2
-10 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Spearman](npcs.md#npc_medival_spearmen) "400HP  
-10 <img src="hud_images/militia.png" alt="C" width="16"/> [Militia](npcs.md#npc_medival_militia) "400HP  
+10 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Spearman](npcs.md#npc_medival_spearmen) 400HP  
+10 <img src="hud_images/militia.png" alt="C" width="16"/> [Militia](npcs.md#npc_medival_militia) 400HP  
 ## 3
-10 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Spearman](npcs.md#npc_medival_spearmen) "400HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archer](npcs.md#npc_medival_archer) "400HP  
-10 <img src="hud_images/militia.png" alt="C" width="16"/> [Militia](npcs.md#npc_medival_militia) "400HP  
+10 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Spearman](npcs.md#npc_medival_spearmen) 400HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archer](npcs.md#npc_medival_archer) 400HP  
+10 <img src="hud_images/militia.png" alt="C" width="16"/> [Militia](npcs.md#npc_medival_militia) 400HP  
 ## 4
-10 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Spearman](npcs.md#npc_medival_spearmen) "400HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archer](npcs.md#npc_medival_archer) "400HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Scout](npcs.md#npc_medival_eagle_scout) "600HP  
-3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Scout](npcs.md#npc_medival_scout) "500HP  
-5 <img src="hud_images/militia.png" alt="C" width="16"/> [Militia](npcs.md#npc_medival_militia) "400HP  
+10 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Spearman](npcs.md#npc_medival_spearmen) 400HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archer](npcs.md#npc_medival_archer) 400HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Scout](npcs.md#npc_medival_eagle_scout) 600HP  
+3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Scout](npcs.md#npc_medival_scout) 500HP  
+5 <img src="hud_images/militia.png" alt="C" width="16"/> [Militia](npcs.md#npc_medival_militia) 400HP  
 ## 5
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archer](npcs.md#npc_medival_archer) "400HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Skirmisher](npcs.md#npc_medival_skirmisher) "400HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archer](npcs.md#npc_medival_archer) 400HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Skirmisher](npcs.md#npc_medival_skirmisher) 400HP  
 ## 6
-25 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Spearman](npcs.md#npc_medival_spearmen) "400HP  
-15 <img src="hud_images/militia.png" alt="C" width="16"/> [Militia](npcs.md#npc_medival_militia) "400HP  
+25 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Spearman](npcs.md#npc_medival_spearmen) 400HP  
+15 <img src="hud_images/militia.png" alt="C" width="16"/> [Militia](npcs.md#npc_medival_militia) 400HP  
 ## 7
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archer](npcs.md#npc_medival_archer) "400HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Scout](npcs.md#npc_medival_eagle_scout) "600HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Scout](npcs.md#npc_medival_scout) "500HP  
-8 <img src="hud_images/man_at_arms.png" alt="C" width="16"/> [Man-At-Arms](npcs.md#npc_medival_man_at_arms) "1250HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archer](npcs.md#npc_medival_archer) 400HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Scout](npcs.md#npc_medival_eagle_scout) 600HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Scout](npcs.md#npc_medival_scout) 500HP  
+8 <img src="hud_images/man_at_arms.png" alt="C" width="16"/> [Man-At-Arms](npcs.md#npc_medival_man_at_arms) 1250HP  
 ## 8
-15 <img src="hud_images/crossbow.png" alt="C" width="16"/> [Crossbow Man](npcs.md#npc_medival_crossbow) "900HP  
-8 <img src="hud_images/man_at_arms.png" alt="C" width="16"/> [Man-At-Arms](npcs.md#npc_medival_man_at_arms) "1250HP  
+15 <img src="hud_images/crossbow.png" alt="C" width="16"/> [Crossbow Man](npcs.md#npc_medival_crossbow) 900HP  
+8 <img src="hud_images/man_at_arms.png" alt="C" width="16"/> [Man-At-Arms](npcs.md#npc_medival_man_at_arms) 1250HP  
 ## 9
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Skirmisher](npcs.md#npc_medival_skirmisher) "400HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Scout](npcs.md#npc_medival_eagle_scout) "600HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Scout](npcs.md#npc_medival_scout) "500HP  
-10 <img src="hud_images/crossbow.png" alt="C" width="16"/> [Crossbow Man](npcs.md#npc_medival_crossbow) "900HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Skirmisher](npcs.md#npc_medival_skirmisher) 400HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Scout](npcs.md#npc_medival_eagle_scout) 600HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Scout](npcs.md#npc_medival_scout) 500HP  
+10 <img src="hud_images/crossbow.png" alt="C" width="16"/> [Crossbow Man](npcs.md#npc_medival_crossbow) 900HP  
 ## 10
-15 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Spearman](npcs.md#npc_medival_spearmen) "400HP  
-20 <img src="hud_images/crossbow.png" alt="C" width="16"/> [Crossbow Man](npcs.md#npc_medival_crossbow) "900HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Skirmisher](npcs.md#npc_medival_skirmisher) "400HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Scout](npcs.md#npc_medival_eagle_scout) "600HP  
-20 <img src="hud_images/man_at_arms.png" alt="C" width="16"/> [Man-At-Arms](npcs.md#npc_medival_man_at_arms) "1250HP  
+15 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Spearman](npcs.md#npc_medival_spearmen) 400HP  
+20 <img src="hud_images/crossbow.png" alt="C" width="16"/> [Crossbow Man](npcs.md#npc_medival_crossbow) 900HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Skirmisher](npcs.md#npc_medival_skirmisher) 400HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Scout](npcs.md#npc_medival_eagle_scout) 600HP  
+20 <img src="hud_images/man_at_arms.png" alt="C" width="16"/> [Man-At-Arms](npcs.md#npc_medival_man_at_arms) 1250HP  
 1 <img src="hud_images/construct.png" alt="C" width="16"/> [Medieval Construct](npcs.md#npc_medival_construct) 15000HP  
 1 <img src="hud_images/alaxios.png" alt="C" width="16"/> [God Alaxios](npcs.md#npc_god_alaxios) 50000HP  
 ## 11
@@ -834,58 +834,58 @@ Lore order: (4) Fight him and his rapidly spawning army, kill the army first whe
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Long Swordsman](npcs.md#npc_medival_swordsman) 1000HP  
 ## 12
 7 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Pikeman](npcs.md#npc_medival_pikeman) 750HP  
-1 <img src="hud_images/man_at_arms.png" alt="C" width="16"/> [Swordsman Giant](npcs.md#npc_medival_swordsman_giant) "25000HP  
+1 <img src="hud_images/man_at_arms.png" alt="C" width="16"/> [Swordsman Giant](npcs.md#npc_medival_swordsman_giant) 25000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Long Swordsman](npcs.md#npc_medival_swordsman) 1000HP  
 ## 13
-2 <img src="hud_images/crossbow.png" alt="C" width="16"/> [Crossbow Man](npcs.md#npc_medival_crossbow) "900HP  
+2 <img src="hud_images/crossbow.png" alt="C" width="16"/> [Crossbow Man](npcs.md#npc_medival_crossbow) 900HP  
 10 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Pikeman](npcs.md#npc_medival_pikeman) 750HP  
 ## 14
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Scout](npcs.md#npc_medival_scout) "500HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Scout](npcs.md#npc_medival_scout) 500HP  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Light Cavalry](npcs.md#npc_medival_light_cav) 1000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Knight](npcs.md#npc_medival_knight) "5000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Knight](npcs.md#npc_medival_knight) 5000HP  
 ## 15
 2 <img src="hud_images/construct.png" alt="C" width="16"/> [Medieval Construct](npcs.md#npc_medival_construct) 10000HP  
 20 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Pikeman](npcs.md#npc_medival_pikeman) 900HP  
 ## 16
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Warrior](npcs.md#npc_medival_eagle_warrior) "1200HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Warrior](npcs.md#npc_medival_eagle_warrior) 1200HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Elite Skirmisher](npcs.md#npc_medival_elite_skirmisher) 750HP  
 ## 17
-2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Samurai](npcs.md#npc_medival_samurai) "25000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Knight](npcs.md#npc_medival_knight) "5000HP  
+2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Samurai](npcs.md#npc_medival_samurai) 25000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Knight](npcs.md#npc_medival_knight) 5000HP  
 25 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Pikeman](npcs.md#npc_medival_pikeman) 900HP  
 ## 18
-3 <img src="hud_images/obuch.png" alt="C" width="16"/> [Obuch](npcs.md#npc_medival_obuch) "15000HP  
-20 <img src="hud_images/crossbow.png" alt="C" width="16"/> [Crossbow Man](npcs.md#npc_medival_crossbow) "900HP  
+3 <img src="hud_images/obuch.png" alt="C" width="16"/> [Obuch](npcs.md#npc_medival_obuch) 15000HP  
+20 <img src="hud_images/crossbow.png" alt="C" width="16"/> [Crossbow Man](npcs.md#npc_medival_crossbow) 900HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Light Cavalry](npcs.md#npc_medival_light_cav) 1000HP  
 ## 19
-2 <img src="hud_images/crossbow_big.png" alt="C" width="16"/> [Crossbow Giant](npcs.md#npc_medival_crossbow_giant) "20000HP  
-30 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Pikeman](npcs.md#npc_medival_pikeman) "2500HP  
+2 <img src="hud_images/crossbow_big.png" alt="C" width="16"/> [Crossbow Giant](npcs.md#npc_medival_crossbow_giant) 20000HP  
+30 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Pikeman](npcs.md#npc_medival_pikeman) 2500HP  
 ## 20
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Long Swordsman](npcs.md#npc_medival_swordsman) "2000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Light Cavalry](npcs.md#npc_medival_light_cav) "1500HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Warrior](npcs.md#npc_medival_eagle_warrior) "1200HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Brawler](npcs.md#npc_medival_brawler) "4500HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Long Swordsman](npcs.md#npc_medival_swordsman) 2000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Light Cavalry](npcs.md#npc_medival_light_cav) 1500HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Warrior](npcs.md#npc_medival_eagle_warrior) 1200HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Brawler](npcs.md#npc_medival_brawler) 4500HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Elite Skirmisher](npcs.md#npc_medival_elite_skirmisher) 1000HP  
-10 <img src="hud_images/crossbow.png" alt="C" width="16"/> [Crossbow Man](npcs.md#npc_medival_crossbow) "900HP  
-30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Long Swordsman](npcs.md#npc_medival_swordsman) "2000HP  
-3 <img src="hud_images/crossbow_big.png" alt="C" width="16"/> [Crossbow Giant](npcs.md#npc_medival_crossbow_giant) "20000HP  
+10 <img src="hud_images/crossbow.png" alt="C" width="16"/> [Crossbow Man](npcs.md#npc_medival_crossbow) 900HP  
+30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Long Swordsman](npcs.md#npc_medival_swordsman) 2000HP  
+3 <img src="hud_images/crossbow_big.png" alt="C" width="16"/> [Crossbow Giant](npcs.md#npc_medival_crossbow_giant) 20000HP  
 1 <img src="hud_images/monk.png" alt="C" width="16"/> [Monk](npcs.md#npc_medival_monk) 25000HP  
 1 <img src="hud_images/alaxios.png" alt="C" width="16"/> [God Alaxios](npcs.md#npc_god_alaxios) 130000HP  
 ## 21
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Long Swordsman](npcs.md#npc_medival_swordsman) "2000HP  
-15 <img src="hud_images/man_at_arms.png" alt="C" width="16"/> [Swordsman Giant](npcs.md#npc_medival_swordsman_giant) "25000HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Warrior](npcs.md#npc_medival_eagle_warrior) "1200HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Long Swordsman](npcs.md#npc_medival_swordsman) 2000HP  
+15 <img src="hud_images/man_at_arms.png" alt="C" width="16"/> [Swordsman Giant](npcs.md#npc_medival_swordsman_giant) 25000HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Warrior](npcs.md#npc_medival_eagle_warrior) 1200HP  
 ## 22
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Knight](npcs.md#npc_medival_knight) "5000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Light Cavalry](npcs.md#npc_medival_light_cav) "1500HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Knight](npcs.md#npc_medival_knight) 5000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Light Cavalry](npcs.md#npc_medival_light_cav) 1500HP  
 ## 23
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hand Cannoneer](npcs.md#npc_medival_handcannoneer) 6500HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Light Cavalry](npcs.md#npc_medival_light_cav) "1500HP  
-2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Trebuchet](npcs.md#npc_medival_trebuchet) "5000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Light Cavalry](npcs.md#npc_medival_light_cav) 1500HP  
+2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Trebuchet](npcs.md#npc_medival_trebuchet) 5000HP  
 ## 24
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hand Cannoneer](npcs.md#npc_medival_handcannoneer) 6500HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Elite Skirmisher](npcs.md#npc_medival_elite_skirmisher) "2000HP  
-15 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Pikeman](npcs.md#npc_medival_pikeman) "2500HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Elite Skirmisher](npcs.md#npc_medival_elite_skirmisher) 2000HP  
+15 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Pikeman](npcs.md#npc_medival_pikeman) 2500HP  
 ## 25
 1 <img src="hud_images/monk.png" alt="C" width="16"/> [Monk](npcs.md#npc_medival_monk) 20000HP  
 30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Long Swordsman](npcs.md#npc_medival_swordsman) 3000HP  
@@ -898,30 +898,30 @@ Lore order: (4) Fight him and his rapidly spawning army, kill the army first whe
 1 <img src="hud_images/monk.png" alt="C" width="16"/> [Monk](npcs.md#npc_medival_monk) 20000HP  
 25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Elite Skirmisher](npcs.md#npc_medival_elite_skirmisher) 1500HP  
 ## 28
-1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hussar](npcs.md#npc_medival_hussar) "75000HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Knight](npcs.md#npc_medival_knight) "5000HP  
+1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hussar](npcs.md#npc_medival_hussar) 75000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Knight](npcs.md#npc_medival_knight) 5000HP  
 ## 29
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Trebuchet](npcs.md#npc_medival_trebuchet) "5000HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Knight](npcs.md#npc_medival_knight) "5000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Longbowmen](npcs.md#npc_medival_longbowmen) "12500HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Trebuchet](npcs.md#npc_medival_trebuchet) 5000HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Knight](npcs.md#npc_medival_knight) 5000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Longbowmen](npcs.md#npc_medival_longbowmen) 12500HP  
 ## 30
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Longbowmen](npcs.md#npc_medival_longbowmen) "12500HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Knight](npcs.md#npc_medival_knight) "5000HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Elite Skirmisher](npcs.md#npc_medival_elite_skirmisher) "2000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medieval Longbowmen](npcs.md#npc_medival_longbowmen) 12500HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Knight](npcs.md#npc_medival_knight) 5000HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Elite Skirmisher](npcs.md#npc_medival_elite_skirmisher) 2000HP  
 2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hussar](npcs.md#npc_medival_hussar) 50000HP  
 10 <img src="hud_images/swordsman.png" alt="C" width="16"/> [Twohanded Swordsman](npcs.md#npc_medival_twohanded_swordsman) 7500HP  
 25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Eagle Warrior](npcs.md#npc_medival_eagle_warrior) 5000HP  
 10 <img src="hud_images/obuch.png" alt="C" width="16"/> [Obuch](npcs.md#npc_medival_obuch) 12500HP  
-15 <img src="hud_images/man_at_arms.png" alt="C" width="16"/> [Swordsman Giant](npcs.md#npc_medival_swordsman_giant) "25000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Trebuchet](npcs.md#npc_medival_trebuchet) "5000HP  
-5 <img src="hud_images/crossbow_big.png" alt="C" width="16"/> [Crossbow Giant](npcs.md#npc_medival_crossbow_giant) "20000HP  
+15 <img src="hud_images/man_at_arms.png" alt="C" width="16"/> [Swordsman Giant](npcs.md#npc_medival_swordsman_giant) 25000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Trebuchet](npcs.md#npc_medival_trebuchet) 5000HP  
+5 <img src="hud_images/crossbow_big.png" alt="C" width="16"/> [Crossbow Giant](npcs.md#npc_medival_crossbow_giant) 20000HP  
 1 <img src="hud_images/achilles.png" alt="C" width="16"/> [Achilles](npcs.md#npc_medival_achilles) 300000HP  
 1 <img src="hud_images/alaxios.png" alt="C" width="16"/> [God Alaxios](npcs.md#npc_god_alaxios) 800000HP  
 ## 31
 25 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Medieval Halberdier](npcs.md#npc_medival_halbadeer) 15000HP  
 ## 32
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Samurai](npcs.md#npc_medival_samurai) 25000HP  
-1 <img src="hud_images/ram.png" alt="C" width="16"/> [Capped Ram](npcs.md#npc_medival_ram) "30000HP  
+1 <img src="hud_images/ram.png" alt="C" width="16"/> [Capped Ram](npcs.md#npc_medival_ram) 30000HP  
 20 <img src="hud_images/crossbow.png" alt="C" width="16"/> [Medieval Arbalest](npcs.md#npc_medival_arbalest) 15000HP  
 ## 33
 15 <img src="hud_images/man_at_arms.png" alt="C" width="16"/> [Swordsman Giant](npcs.md#npc_medival_swordsman_giant) 60000HP  
@@ -929,7 +929,7 @@ Lore order: (4) Fight him and his rapidly spawning army, kill the army first whe
 15 <img src="hud_images/construct.png" alt="C" width="16"/> [Medieval Construct](npcs.md#npc_medival_construct) 60000HP  
 ## 34
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Paladin](npcs.md#npc_medival_paladin) 50000HP  
-5 <img src="hud_images/ram.png" alt="C" width="16"/> [Capped Ram](npcs.md#npc_medival_ram) "30000HP  
+5 <img src="hud_images/ram.png" alt="C" width="16"/> [Capped Ram](npcs.md#npc_medival_ram) 30000HP  
 ## 35
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hand Cannoneer](npcs.md#npc_medival_handcannoneer) 25000HP  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Champion](npcs.md#npc_medival_champion) 25000HP  
@@ -965,20 +965,20 @@ Lore order: (4) Fight him and his rapidly spawning army, kill the army first whe
 # Sensal
 Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, but they were unable to tell Sensal that this was a false alarm, brace yourself.
 ## 1
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Benera](npcs.md#npc_benera) "350HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Benera](npcs.md#npc_benera) 350HP  
 ## 2
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Pental](npcs.md#npc_pental) "500HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Pental](npcs.md#npc_pental) 500HP  
 ## 3
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Defanda](npcs.md#npc_defanda) 800HP  
-8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Pental](npcs.md#npc_pental) "500HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Benera](npcs.md#npc_benera) "350HP  
+8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Pental](npcs.md#npc_pental) 500HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Benera](npcs.md#npc_benera) 350HP  
 ## 4
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Selfam Ire](npcs.md#npc_selfam_ire) "550HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Selfam Ire](npcs.md#npc_selfam_ire) 550HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Defanda](npcs.md#npc_defanda) 800HP  
-5 <img src="hud_images/pistoleer.png" alt="C" width="16"/> [Pistoleer](npcs.md#npc_benera_pistoleer) "600HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Pental](npcs.md#npc_pental) "500HP  
+5 <img src="hud_images/pistoleer.png" alt="C" width="16"/> [Pistoleer](npcs.md#npc_benera_pistoleer) 600HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Pental](npcs.md#npc_pental) 500HP  
 ## 5
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Selfam Ire](npcs.md#npc_selfam_ire) "550HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Selfam Ire](npcs.md#npc_selfam_ire) 550HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Defanda](npcs.md#npc_defanda) 900HP  
 ## 6
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Benera](npcs.md#npc_benera) 500HP  
@@ -987,51 +987,51 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 ## 7
 13 <img src="./hud_images/missing.png" alt="C" width="16"/> [Defanda](npcs.md#npc_defanda) 1000HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) 1500HP  
-10 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Diversionistico](npcs.md#npc_diversionistico) "750HP  
+10 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Diversionistico](npcs.md#npc_diversionistico) 750HP  
 ## 8
-12 <img src="hud_images/heavy_punel.png" alt="C" width="16"/> [Heavy Punuel](npcs.md#npc_heavy_punuel) "1000HP  
-8 <img src="hud_images/pistoleer.png" alt="C" width="16"/> [Pistoleer](npcs.md#npc_benera_pistoleer) "600HP  
+12 <img src="hud_images/heavy_punel.png" alt="C" width="16"/> [Heavy Punuel](npcs.md#npc_heavy_punuel) 1000HP  
+8 <img src="hud_images/pistoleer.png" alt="C" width="16"/> [Pistoleer](npcs.md#npc_benera_pistoleer) 600HP  
 ## 9
 35 <img src="./hud_images/missing.png" alt="C" width="16"/> [Selfam Ire](npcs.md#npc_selfam_ire) 500HP  
-5 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Diversionistico](npcs.md#npc_diversionistico) "750HP  
+5 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Diversionistico](npcs.md#npc_diversionistico) 750HP  
 ## 10
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Benera](npcs.md#npc_benera) 500HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Pental](npcs.md#npc_pental) "500HP  
-4 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) "5000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Defanda](npcs.md#npc_defanda) "1250HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Selfam Ire](npcs.md#npc_selfam_ire) "550HP  
-4 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) "5000HP  
-10 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Diversionistico](npcs.md#npc_diversionistico) "750HP  
-5 <img src="hud_images/heavy_punel.png" alt="C" width="16"/> [Heavy Punuel](npcs.md#npc_heavy_punuel) "1000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Pental](npcs.md#npc_pental) 500HP  
+4 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) 5000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Defanda](npcs.md#npc_defanda) 1250HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Selfam Ire](npcs.md#npc_selfam_ire) 550HP  
+4 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) 5000HP  
+10 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Diversionistico](npcs.md#npc_diversionistico) 750HP  
+5 <img src="hud_images/heavy_punel.png" alt="C" width="16"/> [Heavy Punuel](npcs.md#npc_heavy_punuel) 1000HP  
 1 <img src="hud_images/seargent_ideal.png" alt="C" width="16"/> [Sergeant Ideal](npcs.md#npc_sergeant_ideal) 25000HP  
 1 <img src="hud_images/sensal_raid.png" alt="C" width="16"/> [Sensal](npcs.md#npc_sensal) 75000HP  
 ## 11
-10 <img src="hud_images/rifler.png" alt="C" width="16"/> [Rifal Manu](npcs.md#npc_rifal_manu) "1000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Siccerino](npcs.md#npc_siccerino) "1250HP  
+10 <img src="hud_images/rifler.png" alt="C" width="16"/> [Rifal Manu](npcs.md#npc_rifal_manu) 1000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Siccerino](npcs.md#npc_siccerino) 1250HP  
 ## 12
-30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Siccerino](npcs.md#npc_siccerino) "1250HP  
-10 <img src="hud_images/rifler.png" alt="C" width="16"/> [Rifal Manu](npcs.md#npc_rifal_manu) "1000HP  
-5 <img src="hud_images/sniponeers.png" alt="C" width="16"/> [Sniponeer](npcs.md#npc_sniponeer) "1000HP  
+30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Siccerino](npcs.md#npc_siccerino) 1250HP  
+10 <img src="hud_images/rifler.png" alt="C" width="16"/> [Rifal Manu](npcs.md#npc_rifal_manu) 1000HP  
+5 <img src="hud_images/sniponeers.png" alt="C" width="16"/> [Sniponeer](npcs.md#npc_sniponeer) 1000HP  
 ## 13
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Siccerino](npcs.md#npc_siccerino) "1250HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Siccerino](npcs.md#npc_siccerino) 1250HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) 2500HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Siccerino](npcs.md#npc_siccerino) "1250HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Siccerino](npcs.md#npc_siccerino) 1250HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) 2500HP  
 ## 14
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Siccerino](npcs.md#npc_siccerino) "1250HP  
-30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Protecta](npcs.md#npc_protecta) "2500HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enega Kapus](npcs.md#npc_enegakapus) "1500HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Siccerino](npcs.md#npc_siccerino) 1250HP  
+30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Protecta](npcs.md#npc_protecta) 2500HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enega Kapus](npcs.md#npc_enegakapus) 1500HP  
 ## 15
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enega Kapus](npcs.md#npc_enegakapus) "1500HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ega Bunar](npcs.md#npc_ega_bunar) "1500HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enega Kapus](npcs.md#npc_enegakapus) 1500HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ega Bunar](npcs.md#npc_ega_bunar) 1500HP  
 ## 16
-40 <img src="./hud_images/missing.png" alt="C" width="16"/> [Protecta](npcs.md#npc_protecta) "2500HP  
+40 <img src="./hud_images/missing.png" alt="C" width="16"/> [Protecta](npcs.md#npc_protecta) 2500HP  
 5 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Diversionistico](npcs.md#npc_diversionistico) 2000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Soldine Prototype](npcs.md#npc_soldine_prototype) "7500HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Soldine Prototype](npcs.md#npc_soldine_prototype) 7500HP  
 ## 17
-7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Soldine Prototype](npcs.md#npc_soldine_prototype) "7500HP  
+7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Soldine Prototype](npcs.md#npc_soldine_prototype) 7500HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) 5000HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Protecta](npcs.md#npc_protecta) "2500HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Protecta](npcs.md#npc_protecta) 2500HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) 5000HP  
 ## 18
 50 <img src="./hud_images/missing.png" alt="C" width="16"/> [Siccerino](npcs.md#npc_siccerino) 1750HP  
@@ -1040,14 +1040,14 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 ## 19
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Soldine Prototype](npcs.md#npc_soldine_prototype) 20000HP  
 2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) 5000HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Protecta](npcs.md#npc_protecta) "2500HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Protecta](npcs.md#npc_protecta) 2500HP  
 2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) 5000HP  
 ## 20
-30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Siccerino](npcs.md#npc_siccerino) "1250HP  
+30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Siccerino](npcs.md#npc_siccerino) 1250HP  
 2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) 5000HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Protecta](npcs.md#npc_protecta) "2500HP  
-20 <img src="hud_images/sniponeers.png" alt="C" width="16"/> [Sniponeer](npcs.md#npc_sniponeer) "1000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ega Bunar](npcs.md#npc_ega_bunar) "1500HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Protecta](npcs.md#npc_protecta) 2500HP  
+20 <img src="hud_images/sniponeers.png" alt="C" width="16"/> [Sniponeer](npcs.md#npc_sniponeer) 1000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ega Bunar](npcs.md#npc_ega_bunar) 1500HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enega Kapus](npcs.md#npc_enegakapus) 1000HP  
 2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) 5000HP  
 3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Soldine Prototype](npcs.md#npc_soldine_prototype) 10000HP  
@@ -1056,18 +1056,18 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Magica](npcs.md#npc_vaus_magica) 5000HP  
 1 <img src="hud_images/sensal_raid.png" alt="C" width="16"/> [Sensal](npcs.md#npc_sensal) 300000HP  
 ## 21
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Dual Rea](npcs.md#npc_dualrea) "3500HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Dual Rea](npcs.md#npc_dualrea) 3500HP  
 15 <img src="hud_images/rifler.png" alt="C" width="16"/> [Rifal Manu](npcs.md#npc_rifal_manu) 1750HP  
 ## 22
-30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Dual Rea](npcs.md#npc_dualrea) "3500HP  
+30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Dual Rea](npcs.md#npc_dualrea) 3500HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enega Kapus](npcs.md#npc_enegakapus) 2000HP  
 ## 23
-30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Dual Rea](npcs.md#npc_dualrea) "3500HP  
-7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Minigun Assisa](npcs.md#npc_minigun_assisa) "10000HP  
+30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Dual Rea](npcs.md#npc_dualrea) 3500HP  
+7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Minigun Assisa](npcs.md#npc_minigun_assisa) 10000HP  
 5 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Diversionistico](npcs.md#npc_diversionistico) 5000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enega Kapus](npcs.md#npc_enegakapus) 2000HP  
 ## 24
-50 <img src="./hud_images/missing.png" alt="C" width="16"/> [Dual Rea](npcs.md#npc_dualrea) "3500HP  
+50 <img src="./hud_images/missing.png" alt="C" width="16"/> [Dual Rea](npcs.md#npc_dualrea) 3500HP  
 3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Techicus](npcs.md#npc_vaus_techicus) 7500HP  
 15 <img src="hud_images/rifler.png" alt="C" width="16"/> [Rifal Manu](npcs.md#npc_rifal_manu) 1750HP  
 3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Techicus](npcs.md#npc_vaus_techicus) 7500HP  
@@ -1079,20 +1079,20 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 5 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Diversionistico](npcs.md#npc_diversionistico) 7500HP  
 50 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enega Kapus](npcs.md#npc_enegakapus) 3000HP  
 ## 27
-30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Guardus](npcs.md#npc_guardus) "20000HP  
+30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Guardus](npcs.md#npc_guardus) 20000HP  
 ## 28
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ignitus](npcs.md#npc_ignitus) "27500HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ignitus](npcs.md#npc_ignitus) 27500HP  
 15 <img src="hud_images/sniponeers.png" alt="C" width="16"/> [Sniponeer](npcs.md#npc_sniponeer) 2500HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Helena](npcs.md#npc_helena) "5500HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Helena](npcs.md#npc_helena) 5500HP  
 ## 29
-50 <img src="./hud_images/missing.png" alt="C" width="16"/> [Minigun Assisa](npcs.md#npc_minigun_assisa) "10000HP  
+50 <img src="./hud_images/missing.png" alt="C" width="16"/> [Minigun Assisa](npcs.md#npc_minigun_assisa) 10000HP  
 5 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Diversionistico](npcs.md#npc_diversionistico) 7500HP  
 ## 30
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Minigun Assisa](npcs.md#npc_minigun_assisa) "10000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Minigun Assisa](npcs.md#npc_minigun_assisa) 10000HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Techicus](npcs.md#npc_vaus_techicus) 10000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ignitus](npcs.md#npc_ignitus) "27500HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Helena](npcs.md#npc_helena) "5500HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Guardus](npcs.md#npc_guardus) "20000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ignitus](npcs.md#npc_ignitus) 27500HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Helena](npcs.md#npc_helena) 5500HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Guardus](npcs.md#npc_guardus) 20000HP  
 15 <img src="hud_images/sniponeers.png" alt="C" width="16"/> [Sniponeer](npcs.md#npc_sniponeer) 4000HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Vaus Techicus](npcs.md#npc_vaus_techicus) 10000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enega Kapus](npcs.md#npc_enegakapus) 3000HP  
@@ -1104,7 +1104,7 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 ## 32
 50 <img src="./hud_images/missing.png" alt="C" width="16"/> [Erasus](npcs.md#npc_erasus) 20000HP  
 25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Helena](npcs.md#npc_helena) 25000HP  
-5 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Adivus](npcs.md#npc_speedus_adivus) "20000HP  
+5 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Adivus](npcs.md#npc_speedus_adivus) 20000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Guardus](npcs.md#npc_guardus) 50000HP  
 ## 33
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Guardus](npcs.md#npc_guardus) 50000HP  
@@ -1162,157 +1162,157 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 # Stella-&-Karlas
 Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts them... however, it seems another party missunderstands this temporary alliance.
 ## 1
-10 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0] ? "540" : "420HP  
+10 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0]?540:420HP  
 ## 2
-10 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0] ? "450" : "350HP  
-10 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0] ? "540" : "420HP  
+10 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0]?450:350HP  
+10 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0]?540:420HP  
 ## 3
-10 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0] ? "450" : "350HP  
-10 <img src="hud_images/ds_spitter.png" alt="C" width="16"/> [Ridge Sea Spitter](npcs.md#npc_seaspitter) data[0] ? "750" : "660HP  
-10 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0] ? "540" : "420HP  
+10 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0]?450:350HP  
+10 <img src="hud_images/ds_spitter.png" alt="C" width="16"/> [Ridge Sea Spitter](npcs.md#npc_seaspitter) data[0]?750:660HP  
+10 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0]?540:420HP  
 ## 4
-30 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0] ? "540" : "420HP  
-1 <img src="hud_images/ds_reaper.png" alt="C" width="16"/> [Basin Sea Reaper](npcs.md#npc_seareaper) data[0] ? "3750" : "3000HP  
+30 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0]?540:420HP  
+1 <img src="hud_images/ds_reaper.png" alt="C" width="16"/> [Basin Sea Reaper](npcs.md#npc_seareaper) data[0]?3750:3000HP  
 ## 5
-2 <img src="hud_images/ds_reaper.png" alt="C" width="16"/> [Basin Sea Reaper](npcs.md#npc_seareaper) data[0] ? "3750" : "3000HP  
-15 <img src="hud_images/ds_spitter.png" alt="C" width="16"/> [Ridge Sea Spitter](npcs.md#npc_seaspitter) data[0] ? "750" : "660HP  
+2 <img src="hud_images/ds_reaper.png" alt="C" width="16"/> [Basin Sea Reaper](npcs.md#npc_seareaper) data[0]?3750:3000HP  
+15 <img src="hud_images/ds_spitter.png" alt="C" width="16"/> [Ridge Sea Spitter](npcs.md#npc_seaspitter) data[0]?750:660HP  
 ## 6
-20 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0] ? "450" : "350HP  
-1 <img src="hud_images/ds_crawler.png" alt="C" width="16"/> [Pocket Sea Crawler](npcs.md#npc_seacrawler) data[0] ? "5250" : "3750HP  
+20 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0]?450:350HP  
+1 <img src="hud_images/ds_crawler.png" alt="C" width="16"/> [Pocket Sea Crawler](npcs.md#npc_seacrawler) data[0]?5250:3750HP  
 ## 7
-20 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0] ? "540" : "420HP  
-3 <img src="hud_images/ds_piercer.png" alt="C" width="16"/> [Primal Sea Piercer](npcs.md#npc_seapiercer) data[0] ? "1875" : "1350HP  
+20 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0]?540:420HP  
+3 <img src="hud_images/ds_piercer.png" alt="C" width="16"/> [Primal Sea Piercer](npcs.md#npc_seapiercer) data[0]?1875:1350HP  
 ## 8
-6 <img src="hud_images/ds_piercer.png" alt="C" width="16"/> [Primal Sea Piercer](npcs.md#npc_seapiercer) data[0] ? "1875" : "1350HP  
-2 <img src="hud_images/ds_crawler.png" alt="C" width="16"/> [Pocket Sea Crawler](npcs.md#npc_seacrawler) data[0] ? "5250" : "3750HP  
-2 <img src="hud_images/ds_firsttotalk.png" alt="C" width="16"/> [The First To Talk](npcs.md#npc_firsttotalk) "5000HP  
+6 <img src="hud_images/ds_piercer.png" alt="C" width="16"/> [Primal Sea Piercer](npcs.md#npc_seapiercer) data[0]?1875:1350HP  
+2 <img src="hud_images/ds_crawler.png" alt="C" width="16"/> [Pocket Sea Crawler](npcs.md#npc_seacrawler) data[0]?5250:3750HP  
+2 <img src="hud_images/ds_firsttotalk.png" alt="C" width="16"/> [The First To Talk](npcs.md#npc_firsttotalk) 5000HP  
 ## 9
-1 <img src="hud_images/ds_crawler.png" alt="C" width="16"/> [Pocket Sea Crawler](npcs.md#npc_seacrawler) data[0] ? "5250" : "3750HP  
-15 <img src="hud_images/ds_spitter.png" alt="C" width="16"/> [Ridge Sea Spitter](npcs.md#npc_seaspitter) data[0] ? "750" : "660HP  
-5 <img src="hud_images/ds_piercer.png" alt="C" width="16"/> [Primal Sea Piercer](npcs.md#npc_seapiercer) data[0] ? "1875" : "1350HP  
-20 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0] ? "450" : "350HP  
-3 <img src="hud_images/ds_reaper.png" alt="C" width="16"/> [Basin Sea Reaper](npcs.md#npc_seareaper) data[0] ? "3750" : "3000HP  
+1 <img src="hud_images/ds_crawler.png" alt="C" width="16"/> [Pocket Sea Crawler](npcs.md#npc_seacrawler) data[0]?5250:3750HP  
+15 <img src="hud_images/ds_spitter.png" alt="C" width="16"/> [Ridge Sea Spitter](npcs.md#npc_seaspitter) data[0]?750:660HP  
+5 <img src="hud_images/ds_piercer.png" alt="C" width="16"/> [Primal Sea Piercer](npcs.md#npc_seapiercer) data[0]?1875:1350HP  
+20 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0]?450:350HP  
+3 <img src="hud_images/ds_reaper.png" alt="C" width="16"/> [Basin Sea Reaper](npcs.md#npc_seareaper) data[0]?3750:3000HP  
 ## 10
 1 <img src="hud_images/ds_quintus.png" alt="C" width="16"/> [Sal Viento Bishop Quintus](npcs.md#npc_undertides) 45000HP  
-20 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0] ? "450" : "350HP  
-20 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0] ? "540" : "420HP  
-20 <img src="hud_images/ds_spitter.png" alt="C" width="16"/> [Ridge Sea Spitter](npcs.md#npc_seaspitter) data[0] ? "750" : "660HP  
-5 <img src="hud_images/ds_reaper.png" alt="C" width="16"/> [Basin Sea Reaper](npcs.md#npc_seareaper) data[0] ? "3750" : "3000HP  
-2 <img src="hud_images/ds_crawler.png" alt="C" width="16"/> [Pocket Sea Crawler](npcs.md#npc_seacrawler) data[0] ? "5250" : "3750HP  
-10 <img src="hud_images/ds_piercer.png" alt="C" width="16"/> [Primal Sea Piercer](npcs.md#npc_seapiercer) data[0] ? "1875" : "1350HP  
+20 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0]?450:350HP  
+20 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0]?540:420HP  
+20 <img src="hud_images/ds_spitter.png" alt="C" width="16"/> [Ridge Sea Spitter](npcs.md#npc_seaspitter) data[0]?750:660HP  
+5 <img src="hud_images/ds_reaper.png" alt="C" width="16"/> [Basin Sea Reaper](npcs.md#npc_seareaper) data[0]?3750:3000HP  
+2 <img src="hud_images/ds_crawler.png" alt="C" width="16"/> [Pocket Sea Crawler](npcs.md#npc_seacrawler) data[0]?5250:3750HP  
+10 <img src="hud_images/ds_piercer.png" alt="C" width="16"/> [Primal Sea Piercer](npcs.md#npc_seapiercer) data[0]?1875:1350HP  
 1 <img src="hud_images/ds_firsttotalk.png" alt="C" width="16"/> [The First To Talk](npcs.md#npc_firsttotalk) 10000HP  
 1 <img src="hud_images/donner.png" alt="C" width="16"/> [Stella](npcs.md#npc_stella) 27300HP  
 ## 11
-20 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0] ? "540" : "420HP  
-15 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0] ? "450" : "350HP  
+20 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0]?540:420HP  
+15 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0]?450:350HP  
 ## 12
-20 <img src="hud_images/ds_spitter.png" alt="C" width="16"/> [Ridge Sea Spitter](npcs.md#npc_seaspitter) data[0] ? "750" : "660HP  
-3 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite ? "1500" : "1200HP  
+20 <img src="hud_images/ds_spitter.png" alt="C" width="16"/> [Ridge Sea Spitter](npcs.md#npc_seaspitter) data[0]?750:660HP  
+3 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite?1500:1200HP  
 ## 13
-5 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
-10 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite ? "1500" : "1200HP  
+5 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
+10 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite?1500:1200HP  
 ## 14
-25 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0] ? "450" : "350HP  
-5 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
-25 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0] ? "540" : "420HP  
-5 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
+25 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0]?450:350HP  
+5 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
+25 <img src="hud_images/ds_slider.png" alt="C" width="16"/> [Deep Sea Slider](npcs.md#npc_seaslider) data[0]?540:420HP  
+5 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
 ## 15
-1 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite ? "2700" : "2100HP  
-15 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
+1 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite?2700:2100HP  
+15 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
 ## 16
-25 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0] ? "450" : "350HP  
-2 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite ? "7200" : "5700HP  
-10 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite ? "1500" : "1200HP  
-5 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
+25 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0]?450:350HP  
+2 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite?7200:5700HP  
+10 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite?1500:1200HP  
+5 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
 ## 17
-4 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
-4 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
-5 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite ? "2700" : "2100HP  
-3 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite ? "7200" : "5700HP  
-1 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite ? "2700" : "2100HP  
-1 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite ? "7200" : "5700HP  
+4 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
+4 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
+5 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite?2700:2100HP  
+3 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite?7200:5700HP  
+1 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite?2700:2100HP  
+1 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite?7200:5700HP  
 1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_1) 5000HP  
-25 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0] ? "450" : "350HP  
-4 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
-4 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
+25 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0]?450:350HP  
+4 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
+4 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
 1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_2) ?HP  
 ## 18
-3 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) elite ? "7500" : "6000HP  
-5 <img src="hud_images/ds_swarmcaller.png" alt="C" width="16"/> [Nethersea Swarmcaller](npcs.md#npc_netherseaswarmcaller) elite ? "4200" : "3000HP  
-3 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite ? "7200" : "5700HP  
+3 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) elite?7500:6000HP  
+5 <img src="hud_images/ds_swarmcaller.png" alt="C" width="16"/> [Nethersea Swarmcaller](npcs.md#npc_netherseaswarmcaller) elite?4200:3000HP  
+3 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite?7200:5700HP  
 ## 19
-3 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) elite ? "7500" : "6000HP  
-10 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
-10 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite ? "2700" : "2100HP  
-5 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite ? "7200" : "5700HP  
+3 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) elite?7500:6000HP  
+10 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
+10 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite?2700:2100HP  
+5 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite?7200:5700HP  
 ## 20
-1 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite ? "2700" : "2100HP  
-1 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite ? "7200" : "5700HP  
-15 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite ? "2700" : "2100HP  
-5 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite ? "7200" : "5700HP  
+1 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite?2700:2100HP  
+1 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite?7200:5700HP  
+15 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite?2700:2100HP  
+5 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite?7200:5700HP  
 1 <img src="hud_images/donner.png" alt="C" width="16"/> [Stella](npcs.md#npc_stella) 200000HP  
-1 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
-1 <img src="hud_images/ds_swarmcaller.png" alt="C" width="16"/> [Nethersea Swarmcaller](npcs.md#npc_netherseaswarmcaller) elite ? "4200" : "3000HP  
-20 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
-10 <img src="hud_images/ds_swarmcaller.png" alt="C" width="16"/> [Nethersea Swarmcaller](npcs.md#npc_netherseaswarmcaller) elite ? "4200" : "3000HP  
+1 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
+1 <img src="hud_images/ds_swarmcaller.png" alt="C" width="16"/> [Nethersea Swarmcaller](npcs.md#npc_netherseaswarmcaller) elite?4200:3000HP  
+20 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
+10 <img src="hud_images/ds_swarmcaller.png" alt="C" width="16"/> [Nethersea Swarmcaller](npcs.md#npc_netherseaswarmcaller) elite?4200:3000HP  
 1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_3) ?HP  
-1 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite ? "1500" : "1200HP  
-1 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) elite ? "7500" : "6000HP  
-15 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite ? "1500" : "1200HP  
-5 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) elite ? "7500" : "6000HP  
+1 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite?1500:1200HP  
+1 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) elite?7500:6000HP  
+15 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite?1500:1200HP  
+5 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) elite?7500:6000HP  
 1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_4) ?HP  
-5 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite ? "2700" : "2100HP  
-1 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite ? "7200" : "5700HP  
-3 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
-1 <img src="hud_images/ds_swarmcaller.png" alt="C" width="16"/> [Nethersea Swarmcaller](npcs.md#npc_netherseaswarmcaller) elite ? "4200" : "3000HP  
-3 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier ? "4500" : (elite ? "5000" : "4000")HP  
-3 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite ? "1500" : "1200HP  
-1 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) elite ? "7500" : "6000HP  
+5 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite?2700:2100HP  
+1 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite?7200:5700HP  
+3 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
+1 <img src="hud_images/ds_swarmcaller.png" alt="C" width="16"/> [Nethersea Swarmcaller](npcs.md#npc_netherseaswarmcaller) elite?4200:3000HP  
+3 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
+3 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite?1500:1200HP  
+1 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) elite?7500:6000HP  
 ## 21
-15 <img src="hud_images/ds_scout.png" alt="C" width="16"/> [Seaborn Scout](npcs.md#npc_seaborn_scout) "3500HP  
-5 <img src="hud_images/ds_soldier.png" alt="C" width="16"/> [Seaborn Soldier](npcs.md#npc_seaborn_soldier) "8000HP  
+15 <img src="hud_images/ds_scout.png" alt="C" width="16"/> [Seaborn Scout](npcs.md#npc_seaborn_scout) 3500HP  
+5 <img src="hud_images/ds_soldier.png" alt="C" width="16"/> [Seaborn Soldier](npcs.md#npc_seaborn_soldier) 8000HP  
 ## 22
-15 <img src="hud_images/ds_pyro.png" alt="C" width="16"/> [Seaborn Pyro](npcs.md#npc_seaborn_pyro) "6000HP  
-10 <img src="hud_images/ds_demo.png" alt="C" width="16"/> [Seaborn Demoman](npcs.md#npc_seaborn_demo) "1500HP  
-5 <img src="hud_images/ds_soldier.png" alt="C" width="16"/> [Seaborn Soldier](npcs.md#npc_seaborn_soldier) "8000HP  
+15 <img src="hud_images/ds_pyro.png" alt="C" width="16"/> [Seaborn Pyro](npcs.md#npc_seaborn_pyro) 6000HP  
+10 <img src="hud_images/ds_demo.png" alt="C" width="16"/> [Seaborn Demoman](npcs.md#npc_seaborn_demo) 1500HP  
+5 <img src="hud_images/ds_soldier.png" alt="C" width="16"/> [Seaborn Soldier](npcs.md#npc_seaborn_soldier) 8000HP  
 ## 23
-20 <img src="hud_images/ds_scout.png" alt="C" width="16"/> [Seaborn Scout](npcs.md#npc_seaborn_scout) "3500HP  
-15 <img src="hud_images/ds_soldier.png" alt="C" width="16"/> [Seaborn Soldier](npcs.md#npc_seaborn_soldier) "8000HP  
-15 <img src="hud_images/ds_pyro.png" alt="C" width="16"/> [Seaborn Pyro](npcs.md#npc_seaborn_pyro) "6000HP  
-15 <img src="hud_images/ds_heavy.png" alt="C" width="16"/> [Seaborn Heavy](npcs.md#npc_seaborn_heavy) "15000HP  
-1 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) "6000HP  
+20 <img src="hud_images/ds_scout.png" alt="C" width="16"/> [Seaborn Scout](npcs.md#npc_seaborn_scout) 3500HP  
+15 <img src="hud_images/ds_soldier.png" alt="C" width="16"/> [Seaborn Soldier](npcs.md#npc_seaborn_soldier) 8000HP  
+15 <img src="hud_images/ds_pyro.png" alt="C" width="16"/> [Seaborn Pyro](npcs.md#npc_seaborn_pyro) 6000HP  
+15 <img src="hud_images/ds_heavy.png" alt="C" width="16"/> [Seaborn Heavy](npcs.md#npc_seaborn_heavy) 15000HP  
+1 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) 6000HP  
 ## 24
-25 <img src="hud_images/ds_heavy.png" alt="C" width="16"/> [Seaborn Heavy](npcs.md#npc_seaborn_heavy) "15000HP  
-3 <img src="hud_images/ds_engi.png" alt="C" width="16"/> [Seaborn Engineer](npcs.md#npc_seaborn_engineer) "15000HP  
-15 <img src="hud_images/ds_sniper.png" alt="C" width="16"/> [Seaborn Sniper](npcs.md#npc_seaborn_sniper) "9000HP  
+25 <img src="hud_images/ds_heavy.png" alt="C" width="16"/> [Seaborn Heavy](npcs.md#npc_seaborn_heavy) 15000HP  
+3 <img src="hud_images/ds_engi.png" alt="C" width="16"/> [Seaborn Engineer](npcs.md#npc_seaborn_engineer) 15000HP  
+15 <img src="hud_images/ds_sniper.png" alt="C" width="16"/> [Seaborn Sniper](npcs.md#npc_seaborn_sniper) 9000HP  
 ## 25
-2 <img src="hud_images/ds_spy.png" alt="C" width="16"/> [Seaborn Spy](npcs.md#npc_seaborn_spy) "5000HP  
-15 <img src="hud_images/ds_sniper.png" alt="C" width="16"/> [Seaborn Sniper](npcs.md#npc_seaborn_sniper) "9000HP  
-1 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) "6000HP  
-20 <img src="hud_images/ds_heavy.png" alt="C" width="16"/> [Seaborn Heavy](npcs.md#npc_seaborn_heavy) "15000HP  
+2 <img src="hud_images/ds_spy.png" alt="C" width="16"/> [Seaborn Spy](npcs.md#npc_seaborn_spy) 5000HP  
+15 <img src="hud_images/ds_sniper.png" alt="C" width="16"/> [Seaborn Sniper](npcs.md#npc_seaborn_sniper) 9000HP  
+1 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) 6000HP  
+20 <img src="hud_images/ds_heavy.png" alt="C" width="16"/> [Seaborn Heavy](npcs.md#npc_seaborn_heavy) 15000HP  
 ## 26
-30 <img src="hud_images/ds_demo.png" alt="C" width="16"/> [Seaborn Demoman](npcs.md#npc_seaborn_demo) "1500HP  
-2 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) "6000HP  
-3 <img src="hud_images/ds_spy.png" alt="C" width="16"/> [Seaborn Spy](npcs.md#npc_seaborn_spy) "5000HP  
-1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Citizen](npcs.md#npc_citizen_runner) "500HP  
+30 <img src="hud_images/ds_demo.png" alt="C" width="16"/> [Seaborn Demoman](npcs.md#npc_seaborn_demo) 1500HP  
+2 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) 6000HP  
+3 <img src="hud_images/ds_spy.png" alt="C" width="16"/> [Seaborn Spy](npcs.md#npc_seaborn_spy) 5000HP  
+1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Citizen](npcs.md#npc_citizen_runner) 500HP  
 ## 27
-10 <img src="hud_images/ds_soldier.png" alt="C" width="16"/> [Seaborn Soldier](npcs.md#npc_seaborn_soldier) "8000HP  
-5 <img src="hud_images/ds_knight.png" alt="C" width="16"/> [Armorless Union Knight](npcs.md#npc_seaborn_kazimersch_knight) "12000HP  
-5 <img src="hud_images/ds_assasin.png" alt="C" width="16"/> [Armorless Union Assassin](npcs.md#npc_seaborn_kazimersch_melee_assasin) "11000HP  
-1 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) "6000HP  
-1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Citizen](npcs.md#npc_citizen_runner) "500HP  
+10 <img src="hud_images/ds_soldier.png" alt="C" width="16"/> [Seaborn Soldier](npcs.md#npc_seaborn_soldier) 8000HP  
+5 <img src="hud_images/ds_knight.png" alt="C" width="16"/> [Armorless Union Knight](npcs.md#npc_seaborn_kazimersch_knight) 12000HP  
+5 <img src="hud_images/ds_assasin.png" alt="C" width="16"/> [Armorless Union Assassin](npcs.md#npc_seaborn_kazimersch_melee_assasin) 11000HP  
+1 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) 6000HP  
+1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Citizen](npcs.md#npc_citizen_runner) 500HP  
 ## 28
-20 <img src="hud_images/ds_heavy.png" alt="C" width="16"/> [Seaborn Heavy](npcs.md#npc_seaborn_heavy) "15000HP  
-1 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) "6000HP  
-5 <img src="hud_images/ds_spy.png" alt="C" width="16"/> [Seaborn Spy](npcs.md#npc_seaborn_spy) "5000HP  
-5 <img src="hud_images/ds_cleanup.png" alt="C" width="16"/> [Armorless Union Cleanup Squad](npcs.md#npc_seaborn_kazimersch_longrange) "20000HP  
-15 <img src="hud_images/ds_archer.png" alt="C" width="16"/> [Roar Knightclub Trainee](npcs.md#npc_seaborn_kazimersch_archer) "8000HP  
-1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Citizen](npcs.md#npc_citizen_runner) "500HP  
+20 <img src="hud_images/ds_heavy.png" alt="C" width="16"/> [Seaborn Heavy](npcs.md#npc_seaborn_heavy) 15000HP  
+1 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) 6000HP  
+5 <img src="hud_images/ds_spy.png" alt="C" width="16"/> [Seaborn Spy](npcs.md#npc_seaborn_spy) 5000HP  
+5 <img src="hud_images/ds_cleanup.png" alt="C" width="16"/> [Armorless Union Cleanup Squad](npcs.md#npc_seaborn_kazimersch_longrange) 20000HP  
+15 <img src="hud_images/ds_archer.png" alt="C" width="16"/> [Roar Knightclub Trainee](npcs.md#npc_seaborn_kazimersch_archer) 8000HP  
+1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Citizen](npcs.md#npc_citizen_runner) 500HP  
 ## 29
-5 <img src="hud_images/ds_berserker.png" alt="C" width="16"/> [Bloodboil Knightclub Trainee](npcs.md#npc_seaborn_kazimersch_beserker) "70000HP  
-5 <img src="hud_images/ds_engi.png" alt="C" width="16"/> [Seaborn Engineer](npcs.md#npc_seaborn_engineer) "15000HP  
-15 <img src="hud_images/ds_assasin.png" alt="C" width="16"/> [Armorless Union Assassin](npcs.md#npc_seaborn_kazimersch_melee_assasin) "11000HP  
-5 <img src="hud_images/ds_cleanup.png" alt="C" width="16"/> [Armorless Union Cleanup Squad](npcs.md#npc_seaborn_kazimersch_longrange) "20000HP  
+5 <img src="hud_images/ds_berserker.png" alt="C" width="16"/> [Bloodboil Knightclub Trainee](npcs.md#npc_seaborn_kazimersch_beserker) 70000HP  
+5 <img src="hud_images/ds_engi.png" alt="C" width="16"/> [Seaborn Engineer](npcs.md#npc_seaborn_engineer) 15000HP  
+15 <img src="hud_images/ds_assasin.png" alt="C" width="16"/> [Armorless Union Assassin](npcs.md#npc_seaborn_kazimersch_melee_assasin) 11000HP  
+5 <img src="hud_images/ds_cleanup.png" alt="C" width="16"/> [Armorless Union Cleanup Squad](npcs.md#npc_seaborn_kazimersch_longrange) 20000HP  
 ## 30
 30 <img src="hud_images/ds_scout.png" alt="C" width="16"/> [Seaborn Scout](npcs.md#npc_seaborn_scout) 10000HP  
 20 <img src="hud_images/ds_soldier.png" alt="C" width="16"/> [Seaborn Soldier](npcs.md#npc_seaborn_soldier) 12000HP  
@@ -1331,26 +1331,26 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 1 <img src="hud_images/ds_lastknight.png" alt="C" width="16"/> [The Last Knight](npcs.md#npc_lastknight) 300000HP  
 1 <img src="hud_images/donner.png" alt="C" width="16"/> [Stella](npcs.md#npc_stella) 845000HP  
 ## 31
-3 <img src="hud_images/ds_vanguard.png" alt="C" width="16"/> [Seaborn Vanguard](npcs.md#npc_seaborn_vanguard) "35000HP  
-10 <img src="hud_images/ds_guard.png" alt="C" width="16"/> [Seaborn Guard](npcs.md#npc_seaborn_guard) "40000HP  
+3 <img src="hud_images/ds_vanguard.png" alt="C" width="16"/> [Seaborn Vanguard](npcs.md#npc_seaborn_vanguard) 35000HP  
+10 <img src="hud_images/ds_guard.png" alt="C" width="16"/> [Seaborn Guard](npcs.md#npc_seaborn_guard) 40000HP  
 ## 32
-15 <img src="hud_images/ds_guard.png" alt="C" width="16"/> [Seaborn Guard](npcs.md#npc_seaborn_guard) "40000HP  
-10 <img src="hud_images/ds_defender.png" alt="C" width="16"/> [Seaborn Defender](npcs.md#npc_seaborn_defender) "100000HP  
-3 <img src="hud_images/ds_vanguard.png" alt="C" width="16"/> [Seaborn Vanguard](npcs.md#npc_seaborn_vanguard) "35000HP  
+15 <img src="hud_images/ds_guard.png" alt="C" width="16"/> [Seaborn Guard](npcs.md#npc_seaborn_guard) 40000HP  
+10 <img src="hud_images/ds_defender.png" alt="C" width="16"/> [Seaborn Defender](npcs.md#npc_seaborn_defender) 100000HP  
+3 <img src="hud_images/ds_vanguard.png" alt="C" width="16"/> [Seaborn Vanguard](npcs.md#npc_seaborn_vanguard) 35000HP  
 ## 33
-10 <img src="hud_images/ds_defender.png" alt="C" width="16"/> [Seaborn Defender](npcs.md#npc_seaborn_defender) "100000HP  
-3 <img src="hud_images/ds_supporter.png" alt="C" width="16"/> [Seaborn Supporter](npcs.md#npc_seaborn_supporter) "70000HP  
+10 <img src="hud_images/ds_defender.png" alt="C" width="16"/> [Seaborn Defender](npcs.md#npc_seaborn_defender) 100000HP  
+3 <img src="hud_images/ds_supporter.png" alt="C" width="16"/> [Seaborn Supporter](npcs.md#npc_seaborn_supporter) 70000HP  
 ## 34
-3 <img src="hud_images/ds_vanguard.png" alt="C" width="16"/> [Seaborn Vanguard](npcs.md#npc_seaborn_vanguard) "35000HP  
-8 <img src="hud_images/ds_guard.png" alt="C" width="16"/> [Seaborn Guard](npcs.md#npc_seaborn_guard) "40000HP  
-3 <img src="hud_images/ds_caster.png" alt="C" width="16"/> [Seaborn Caster](npcs.md#npc_seaborn_caster) "25000HP  
-5 <img src="hud_images/ds_defender.png" alt="C" width="16"/> [Seaborn Defender](npcs.md#npc_seaborn_defender) "100000HP  
-2 <img src="hud_images/ds_supporter.png" alt="C" width="16"/> [Seaborn Supporter](npcs.md#npc_seaborn_supporter) "70000HP  
+3 <img src="hud_images/ds_vanguard.png" alt="C" width="16"/> [Seaborn Vanguard](npcs.md#npc_seaborn_vanguard) 35000HP  
+8 <img src="hud_images/ds_guard.png" alt="C" width="16"/> [Seaborn Guard](npcs.md#npc_seaborn_guard) 40000HP  
+3 <img src="hud_images/ds_caster.png" alt="C" width="16"/> [Seaborn Caster](npcs.md#npc_seaborn_caster) 25000HP  
+5 <img src="hud_images/ds_defender.png" alt="C" width="16"/> [Seaborn Defender](npcs.md#npc_seaborn_defender) 100000HP  
+2 <img src="hud_images/ds_supporter.png" alt="C" width="16"/> [Seaborn Supporter](npcs.md#npc_seaborn_supporter) 70000HP  
 5 <img src="hud_images/ds_specialist.png" alt="C" width="16"/> [Seaborn Specialist](npcs.md#npc_seaborn_specialist) ?HP  
 ## 35
-15 <img src="hud_images/ds_archer.png" alt="C" width="16"/> [Roar Knightclub Trainee](npcs.md#npc_seaborn_kazimersch_archer) "8000HP  
-10 <img src="hud_images/ds_defender.png" alt="C" width="16"/> [Seaborn Defender](npcs.md#npc_seaborn_defender) "100000HP  
-2 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) "6000HP  
+15 <img src="hud_images/ds_archer.png" alt="C" width="16"/> [Roar Knightclub Trainee](npcs.md#npc_seaborn_kazimersch_archer) 8000HP  
+10 <img src="hud_images/ds_defender.png" alt="C" width="16"/> [Seaborn Defender](npcs.md#npc_seaborn_defender) 100000HP  
+2 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) 6000HP  
 1 <img src="hud_images/ds_saint.png" alt="C" width="16"/> [Saint Carmen](npcs.md#npc_saintcarmen) 750000HP  
 ## 36
 3 <img src="hud_images/ds_berserker.png" alt="C" width="16"/> [Bloodboil Knightclub Trainee](npcs.md#npc_seaborn_kazimersch_beserker) 100000HP  
@@ -1411,45 +1411,45 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 10 <img src="hud_images/ds_archer.png" alt="C" width="16"/> [Roar Knightclub Trainee](npcs.md#npc_seaborn_kazimersch_archer) 25000HP  
 7 <img src="hud_images/ds_cleanup.png" alt="C" width="16"/> [Armorless Union Cleanup Squad](npcs.md#npc_seaborn_kazimersch_longrange) 35000HP  
 1 <img src="hud_images/ds_lastknight.png" alt="C" width="16"/> [The Last Knight](npcs.md#npc_lastknight) 500000HP  
-10 <img src="hud_images/ds_vanguard.png" alt="C" width="16"/> [Seaborn Vanguard](npcs.md#npc_seaborn_vanguard) "35000HP  
-10 <img src="hud_images/ds_guard.png" alt="C" width="16"/> [Seaborn Guard](npcs.md#npc_seaborn_guard) "40000HP  
-10 <img src="hud_images/ds_defender.png" alt="C" width="16"/> [Seaborn Defender](npcs.md#npc_seaborn_defender) "100000HP  
-10 <img src="hud_images/ds_caster.png" alt="C" width="16"/> [Seaborn Caster](npcs.md#npc_seaborn_caster) "25000HP  
+10 <img src="hud_images/ds_vanguard.png" alt="C" width="16"/> [Seaborn Vanguard](npcs.md#npc_seaborn_vanguard) 35000HP  
+10 <img src="hud_images/ds_guard.png" alt="C" width="16"/> [Seaborn Guard](npcs.md#npc_seaborn_guard) 40000HP  
+10 <img src="hud_images/ds_defender.png" alt="C" width="16"/> [Seaborn Defender](npcs.md#npc_seaborn_defender) 100000HP  
+10 <img src="hud_images/ds_caster.png" alt="C" width="16"/> [Seaborn Caster](npcs.md#npc_seaborn_caster) 25000HP  
 10 <img src="hud_images/ds_specialist.png" alt="C" width="16"/> [Seaborn Specialist](npcs.md#npc_seaborn_specialist) ?HP  
-10 <img src="hud_images/ds_supporter.png" alt="C" width="16"/> [Seaborn Supporter](npcs.md#npc_seaborn_supporter) "70000HP  
-1 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) "6000HP  
+10 <img src="hud_images/ds_supporter.png" alt="C" width="16"/> [Seaborn Supporter](npcs.md#npc_seaborn_supporter) 70000HP  
+1 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) 6000HP  
 1 <img src="hud_images/donner.png" alt="C" width="16"/> [Stella](npcs.md#npc_stella) 2028000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [?????????????](npcs.md#npc_bob_the_first_last_savior) 7000000HP  
 # Nemal
 (10) Iberia and expidonsa offer training to help against the true final battle against the void... Although iberians seem to take it extremly seriously.
 ## 1
-8 <img src="hud_images/mark_sniper_r1.png" alt="C" width="16"/> [Irani](npcs.md#npc_irani) "600HP  
-12 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cambino](npcs.md#npc_cambino) "750HP  
+8 <img src="hud_images/mark_sniper_r1.png" alt="C" width="16"/> [Irani](npcs.md#npc_irani) 600HP  
+12 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cambino](npcs.md#npc_cambino) 750HP  
 ## 2
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cambino](npcs.md#npc_cambino) "750HP  
-9 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ginus](npcs.md#npc_ginus) "1000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cambino](npcs.md#npc_cambino) 750HP  
+9 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ginus](npcs.md#npc_ginus) 1000HP  
 ## 3
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kinat](npcs.md#npc_kinat) "1000HP  
-9 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ginus](npcs.md#npc_ginus) "1000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kinat](npcs.md#npc_kinat) 1000HP  
+9 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ginus](npcs.md#npc_ginus) 1000HP  
 ## 4
 1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) MinibossHealthScaling(100.0)HP  
-5 <img src="hud_images/mark_sniper_r1.png" alt="C" width="16"/> [Irani](npcs.md#npc_irani) "600HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ginus](npcs.md#npc_ginus) "1000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kinat](npcs.md#npc_kinat) "1000HP  
+5 <img src="hud_images/mark_sniper_r1.png" alt="C" width="16"/> [Irani](npcs.md#npc_irani) 600HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ginus](npcs.md#npc_ginus) 1000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kinat](npcs.md#npc_kinat) 1000HP  
 ## 5
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Anania](npcs.md#npc_anania) 2500HP  
 10 <img src="hud_images/mark_sniper_r1.png" alt="C" width="16"/> [Irani](npcs.md#npc_irani) 700HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Victorian](npcs.md#npc_victorian) "1500HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Victorian](npcs.md#npc_victorian) 1500HP  
 ## 6
-8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Beacon Constructor](npcs.md#npc_beacon_constructor) "600HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ginus](npcs.md#npc_ginus) "1000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cambino](npcs.md#npc_cambino) "750HP  
+8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Beacon Constructor](npcs.md#npc_beacon_constructor) 600HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ginus](npcs.md#npc_ginus) 1000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cambino](npcs.md#npc_cambino) 750HP  
 ## 7
-15 <img src="hud_images/mark_sniper_r1.png" alt="C" width="16"/> [Irani](npcs.md#npc_irani) "600HP  
-5 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Initus](npcs.md#npc_speedus_initus) "500HP  
+15 <img src="hud_images/mark_sniper_r1.png" alt="C" width="16"/> [Irani](npcs.md#npc_irani) 600HP  
+5 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Initus](npcs.md#npc_speedus_initus) 500HP  
 ## 8
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ginus](npcs.md#npc_ginus) "1000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Anania](npcs.md#npc_anania) "3500HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ginus](npcs.md#npc_ginus) 1000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Anania](npcs.md#npc_anania) 3500HP  
 ## 9
 15 <img src="hud_images/mark_sniper_r1.png" alt="C" width="16"/> [Irani](npcs.md#npc_irani) 1000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kinat](npcs.md#npc_kinat) 1100HP  
@@ -1467,82 +1467,82 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 1 <img src="hud_images/shattertide_1.png" alt="C" width="16"/> [Inquisitor IIdutas](npcs.md#npc_inqusitor_iidutas) 20000HP  
 1 <img src="hud_images/nemal_1.png" alt="C" width="16"/> [Nemal](npcs.md#npc_nemal) 90000HP  
 ## 11
-18 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) "2000HP  
-13 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kumbai](npcs.md#npc_kumbai) "2500HP  
+18 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 2000HP  
+13 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kumbai](npcs.md#npc_kumbai) 2500HP  
 ## 12
-20 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) "2000HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) "2000HP  
-3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Combastia](npcs.md#npc_combastia) "9000HP  
+20 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 2000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) 2000HP  
+3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Combastia](npcs.md#npc_combastia) 9000HP  
 ## 13
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Beacon Constructor](npcs.md#npc_beacon_constructor) 1600HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) "2000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) 2000HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kinat](npcs.md#npc_kinat) 1400HP  
-6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sea-Xploder](npcs.md#npc_sea_xploder) "3500HP  
+6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sea-Xploder](npcs.md#npc_sea_xploder) 3500HP  
 ## 14
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sea-Xploder](npcs.md#npc_sea_xploder) "3500HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Morato](npcs.md#npc_iberia_morato) "3000HP  
-15 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Instantus](npcs.md#npc_speedus_instantus) "1500HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sea-Xploder](npcs.md#npc_sea_xploder) 3500HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Morato](npcs.md#npc_iberia_morato) 3000HP  
+15 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Instantus](npcs.md#npc_speedus_instantus) 1500HP  
 ## 15
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) "2000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Morato](npcs.md#npc_iberia_morato) "3000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Combastia](npcs.md#npc_combastia) "9000HP  
-15 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) "2000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) 2000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Morato](npcs.md#npc_iberia_morato) 3000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Combastia](npcs.md#npc_combastia) 9000HP  
+15 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 2000HP  
 ## 16
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Combastia](npcs.md#npc_combastia) "9000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Combastia](npcs.md#npc_combastia) 9000HP  
 25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Beacon Constructor](npcs.md#npc_beacon_constructor) 2000HP  
 ## 17
-35 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) "2000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Morato](npcs.md#npc_iberia_morato) "3000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sea-Xploder](npcs.md#npc_sea_xploder) "3500HP  
-15 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Instantus](npcs.md#npc_speedus_instantus) "1500HP  
+35 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 2000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Morato](npcs.md#npc_iberia_morato) 3000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sea-Xploder](npcs.md#npc_sea_xploder) 3500HP  
+15 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Instantus](npcs.md#npc_speedus_instantus) 1500HP  
 ## 18
-8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Combastia](npcs.md#npc_combastia) "9000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) "2000HP  
-15 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) "2000HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kumbai](npcs.md#npc_kumbai) "2500HP  
+8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Combastia](npcs.md#npc_combastia) 9000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) 2000HP  
+15 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 2000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kumbai](npcs.md#npc_kumbai) 2500HP  
 ## 19
 1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) MinibossHealthScaling(100.0)HP  
-25 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) "2000HP  
-25 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Instantus](npcs.md#npc_speedus_instantus) "1500HP  
+25 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 2000HP  
+25 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Instantus](npcs.md#npc_speedus_instantus) 1500HP  
 ## 20
 1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) MinibossHealthScaling(100.0)HP  
 30 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 3000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sea-Xploder](npcs.md#npc_sea_xploder) 3500HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) 3000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kinat](npcs.md#npc_kinat) 2500HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Combastia](npcs.md#npc_combastia) "9000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Combastia](npcs.md#npc_combastia) 9000HP  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Morato](npcs.md#npc_iberia_morato) 2500HP  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kumbai](npcs.md#npc_kumbai) 2500HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Anti Sea Robot](npcs.md#npc_anti_sea_robot) 70000HP  
 1 <img src="hud_images/nemal_1.png" alt="C" width="16"/> [Nemal](npcs.md#npc_nemal) 230000HP  
 ## 21
-6 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Destructius](npcs.md#npc_destructius) "6000HP  
+6 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Destructius](npcs.md#npc_destructius) 6000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sentinel](npcs.md#npc_sentinel) 25000HP  
-5 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Itus](npcs.md#npc_speedus_itus) "4000HP  
+5 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Itus](npcs.md#npc_speedus_itus) 4000HP  
 ## 22
 15 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 5000HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) 4500HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Murdarato](npcs.md#npc_murdarato) "7500HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Murdarato](npcs.md#npc_murdarato) 7500HP  
 ## 23
 6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Beacon Constructor](npcs.md#npc_beacon_constructor) 4000HP  
 6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sea-Xploder](npcs.md#npc_sea_xploder) 5000HP  
-5 <img src="hud_images/seargent_ideal.png" alt="C" width="16"/> [Ranka S](npcs.md#npc_ranka_s) "15000HP  
+5 <img src="hud_images/seargent_ideal.png" alt="C" width="16"/> [Ranka S](npcs.md#npc_ranka_s) 15000HP  
 ## 24
 15 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 5000HP  
-15 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Itus](npcs.md#npc_speedus_itus) "4000HP  
-14 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ibira Kinat](npcs.md#npc_elite_kinat) "6500HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ironborus](npcs.md#npc_ironborus) "8000HP  
+15 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Itus](npcs.md#npc_speedus_itus) 4000HP  
+14 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ibira Kinat](npcs.md#npc_elite_kinat) 6500HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ironborus](npcs.md#npc_ironborus) 8000HP  
 ## 25
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sea-Xploder](npcs.md#npc_sea_xploder) 10000HP  
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kumbai](npcs.md#npc_kumbai) 6000HP  
-10 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Itus](npcs.md#npc_speedus_itus) "4000HP  
-25 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Destructius](npcs.md#npc_destructius) "6000HP  
+10 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Itus](npcs.md#npc_speedus_itus) 4000HP  
+25 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Destructius](npcs.md#npc_destructius) 6000HP  
 ## 26
 1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) MinibossHealthScaling(100.0)HP  
-9 <img src="hud_images/seargent_ideal.png" alt="C" width="16"/> [Ranka S](npcs.md#npc_ranka_s) "15000HP  
+9 <img src="hud_images/seargent_ideal.png" alt="C" width="16"/> [Ranka S](npcs.md#npc_ranka_s) 15000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) 5000HP  
 ## 27
-14 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ibira Kinat](npcs.md#npc_elite_kinat) "6500HP  
+14 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ibira Kinat](npcs.md#npc_elite_kinat) 6500HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sentinel](npcs.md#npc_sentinel) 35000HP  
 15 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 5000HP  
 ## 28
@@ -1556,7 +1556,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 2 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 7000HP  
 20 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Instantus](npcs.md#npc_speedus_instantus) 5500HP  
 2 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 7000HP  
-20 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Itus](npcs.md#npc_speedus_itus) "4000HP  
+20 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Itus](npcs.md#npc_speedus_itus) 4000HP  
 2 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 3000HP  
 1 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Elitus](npcs.md#npc_speedus_elitus) 35000HP  
 ## 30
@@ -1565,12 +1565,12 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) MinibossHealthScaling(100.0)HP  
 3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Combastia](npcs.md#npc_combastia) 12000HP  
 6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Beacon Constructor](npcs.md#npc_beacon_constructor) 9000HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Murdarato](npcs.md#npc_murdarato) "7500HP  
-5 <img src="hud_images/seargent_ideal.png" alt="C" width="16"/> [Ranka S](npcs.md#npc_ranka_s) "15000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ironborus](npcs.md#npc_ironborus) "8000HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ibira Kinat](npcs.md#npc_elite_kinat) "6500HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Murdarato](npcs.md#npc_murdarato) 7500HP  
+5 <img src="hud_images/seargent_ideal.png" alt="C" width="16"/> [Ranka S](npcs.md#npc_ranka_s) 15000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ironborus](npcs.md#npc_ironborus) 8000HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ibira Kinat](npcs.md#npc_elite_kinat) 6500HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sea-Xploder](npcs.md#npc_sea_xploder) 6000HP  
-15 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Instantus](npcs.md#npc_speedus_instantus) "1500HP  
+15 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Instantus](npcs.md#npc_speedus_instantus) 1500HP  
 10 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 8000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) 6000HP  
 1 <img src="hud_images/nemal_1.png" alt="C" width="16"/> [Nemal](npcs.md#npc_nemal) 1100000HP  
@@ -1655,44 +1655,44 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 ## 4
 5 <img src="hud_images/victoria_teslars.png" alt="C" width="16"/> [Teslar](npcs.md#npc_teslar) 800HP  
 5 <img src="hud_images/victoria_charger.png" alt="C" width="16"/> [Victoria Charger](npcs.md#npc_charger) 750HP  
-2 <img src="hud_images/victoria_igniter.png" alt="C" width="16"/> [Victorian Igniter](npcs.md#npc_igniter) "3500HP  
+2 <img src="hud_images/victoria_igniter.png" alt="C" width="16"/> [Victorian Igniter](npcs.md#npc_igniter) 3500HP  
 3 <img src="hud_images/victoria_grenadiers.png" alt="C" width="16"/> [Grenadier](npcs.md#npc_grenadier) 750HP  
 6 <img src="hud_images/victoria_ballistas.png" alt="C" width="16"/> [Ballista](npcs.md#npc_ballista) 750HP  
 ## 5
 3 <img src="hud_images/victoria_grenadiers.png" alt="C" width="16"/> [Grenadier](npcs.md#npc_grenadier) 750HP  
-3 <img src="hud_images/victoria_igniter.png" alt="C" width="16"/> [Victorian Igniter](npcs.md#npc_igniter) "3500HP  
+3 <img src="hud_images/victoria_igniter.png" alt="C" width="16"/> [Victorian Igniter](npcs.md#npc_igniter) 3500HP  
 5 <img src="hud_images/victoria_charger.png" alt="C" width="16"/> [Victoria Charger](npcs.md#npc_charger) 750HP  
-2 <img src="hud_images/victoria_suppliers.png" alt="C" width="16"/> [Supplier](npcs.md#npc_supplier) "750HP  
+2 <img src="hud_images/victoria_suppliers.png" alt="C" width="16"/> [Supplier](npcs.md#npc_supplier) 750HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Batter](npcs.md#npc_batter) 750HP  
 ## 6
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Batter](npcs.md#npc_batter) 750HP  
 6 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Victorian Vanguard](npcs.md#npc_victorian_vanguard) 750HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 3000HP  
-6 <img src="hud_images/victoria_charger.png" alt="C" width="16"/> [Victoria Charger](npcs.md#npc_charger) "1000HP  
+6 <img src="hud_images/victoria_charger.png" alt="C" width="16"/> [Victoria Charger](npcs.md#npc_charger) 1000HP  
 ## 7
 4 <img src="hud_images/victoria_teslars.png" alt="C" width="16"/> [Teslar](npcs.md#npc_teslar) 750HP  
-5 <img src="hud_images/victoria_suppliers.png" alt="C" width="16"/> [Supplier](npcs.md#npc_supplier) "750HP  
-4 <img src="hud_images/victoria_charger.png" alt="C" width="16"/> [Victoria Charger](npcs.md#npc_charger) "1000HP  
+5 <img src="hud_images/victoria_suppliers.png" alt="C" width="16"/> [Supplier](npcs.md#npc_supplier) 750HP  
+4 <img src="hud_images/victoria_charger.png" alt="C" width="16"/> [Victoria Charger](npcs.md#npc_charger) 1000HP  
 5 <img src="hud_images/victoria_ballistas.png" alt="C" width="16"/> [Ballista](npcs.md#npc_ballista) 750HP  
 3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Batter](npcs.md#npc_batter) 750HP  
 ## 8
 6 <img src="hud_images/victoria_teslars.png" alt="C" width="16"/> [Teslar](npcs.md#npc_teslar) 1000HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 3500HP  
 6 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Victorian Vanguard](npcs.md#npc_victorian_vanguard) 1000HP  
-5 <img src="hud_images/victoria_ballistas.png" alt="C" width="16"/> [Ballista](npcs.md#npc_ballista) "1000HP  
+5 <img src="hud_images/victoria_ballistas.png" alt="C" width="16"/> [Ballista](npcs.md#npc_ballista) 1000HP  
 ## 9
 2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ziberian Miner](npcs.md#npc_ziberian_miner) 500HP  
 5 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Victorian Vanguard](npcs.md#npc_victorian_vanguard) 1200HP  
 9 <img src="./hud_images/missing.png" alt="C" width="16"/> [Batter](npcs.md#npc_batter) 1000HP  
-6 <img src="hud_images/victoria_charger.png" alt="C" width="16"/> [Victoria Charger](npcs.md#npc_charger) "1000HP  
+6 <img src="hud_images/victoria_charger.png" alt="C" width="16"/> [Victoria Charger](npcs.md#npc_charger) 1000HP  
 1 <img src="hud_images/victoria_ballistas.png" alt="C" width="16"/> [Ballista](npcs.md#npc_ballista) 7500HP  
-6 <img src="hud_images/victoria_suppliers.png" alt="C" width="16"/> [Supplier](npcs.md#npc_supplier) "750HP  
+6 <img src="hud_images/victoria_suppliers.png" alt="C" width="16"/> [Supplier](npcs.md#npc_supplier) 750HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 3500HP  
-5 <img src="hud_images/victoria_igniter.png" alt="C" width="16"/> [Victorian Igniter](npcs.md#npc_igniter) "3500HP  
+5 <img src="hud_images/victoria_igniter.png" alt="C" width="16"/> [Victorian Igniter](npcs.md#npc_igniter) 3500HP  
 ## 10
 6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Batter](npcs.md#npc_batter) 2000HP  
 9 <img src="hud_images/victoria_charger.png" alt="C" width="16"/> [Victoria Charger](npcs.md#npc_charger) 2250HP  
-1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) "6000HP  
+1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 6000HP  
 9 <img src="hud_images/victoria_grenadiers.png" alt="C" width="16"/> [Grenadier](npcs.md#npc_grenadier) 1750HP  
 11 <img src="hud_images/victoria_teslars.png" alt="C" width="16"/> [Teslar](npcs.md#npc_teslar) 1250HP  
 9 <img src="hud_images/spearmen.png" alt="C" width="16"/> [Victorian Vanguard](npcs.md#npc_victorian_vanguard) 1000HP  
@@ -1702,130 +1702,130 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 1 <img src="hud_images/victoria_squadleaders.png" alt="C" width="16"/> [Victorian ScoutSquad Leader](npcs.md#npc_squadleader) 22500HP  
 1 <img src="hud_images/victoria_atomizer_raid.png" alt="C" width="16"/> [Victoria Atomizer](npcs.md#npc_atomizer) 80000HP  
 ## 11
-6 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) "1900HP  
-11 <img src="hud_images/victoria_shotgunner.png" alt="C" width="16"/> [Shotgunner](npcs.md#npc_shotgunner) "1750HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Raider](npcs.md#npc_raider) "2250HP  
+6 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) 1900HP  
+11 <img src="hud_images/victoria_shotgunner.png" alt="C" width="16"/> [Shotgunner](npcs.md#npc_shotgunner) 1750HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Raider](npcs.md#npc_raider) 2250HP  
 ## 12
-11 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) "1900HP  
-9 <img src="hud_images/victoria_shotgunner.png" alt="C" width="16"/> [Shotgunner](npcs.md#npc_shotgunner) "1750HP  
+11 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) 1900HP  
+9 <img src="hud_images/victoria_shotgunner.png" alt="C" width="16"/> [Shotgunner](npcs.md#npc_shotgunner) 1750HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Raider](npcs.md#npc_raider) 1500HP  
-6 <img src="hud_images/victoria_humbee.png" alt="C" width="16"/> [Humbee](npcs.md#npc_humbee) "9000HP  
+6 <img src="hud_images/victoria_humbee.png" alt="C" width="16"/> [Humbee](npcs.md#npc_humbee) 9000HP  
 ## 13
-9 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) "1900HP  
-9 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) "1500HP  
-6 <img src="hud_images/victoria_blocker.png" alt="C" width="16"/> [Blocker](npcs.md#npc_blocker) "3450HP  
-5 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) "7000HP  
+9 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) 1900HP  
+9 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) 1500HP  
+6 <img src="hud_images/victoria_blocker.png" alt="C" width="16"/> [Blocker](npcs.md#npc_blocker) 3450HP  
+5 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) 7000HP  
 ## 14
 1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) GetBuildingHealth()HP  
-15 <img src="hud_images/victoria_shotgunner.png" alt="C" width="16"/> [Shotgunner](npcs.md#npc_shotgunner) "1750HP  
-10 <img src="hud_images/victoria_destructor.png" alt="C" width="16"/> [Victoria Destructor](npcs.md#npc_destructor) "4000HP  
-9 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) "1500HP  
+15 <img src="hud_images/victoria_shotgunner.png" alt="C" width="16"/> [Shotgunner](npcs.md#npc_shotgunner) 1750HP  
+10 <img src="hud_images/victoria_destructor.png" alt="C" width="16"/> [Victoria Destructor](npcs.md#npc_destructor) 4000HP  
+9 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) 1500HP  
 2 <img src="hud_images/victoria_tacticalprotectors.png" alt="C" width="16"/> [Victoria Tactical Protector](npcs.md#npc_victoria_protector) 10000HP  
-6 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) "7000HP  
+6 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) 7000HP  
 ## 15
-9 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) "1900HP  
-6 <img src="hud_images/victoria_blocker.png" alt="C" width="16"/> [Blocker](npcs.md#npc_blocker) "3450HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Raider](npcs.md#npc_raider) "2250HP  
-9 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) "7000HP  
-2 <img src="hud_images/victoria_payback_v2.png" alt="C" width="16"/> [Payback](npcs.md#npc_payback) "8000HP  
+9 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) 1900HP  
+6 <img src="hud_images/victoria_blocker.png" alt="C" width="16"/> [Blocker](npcs.md#npc_blocker) 3450HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Raider](npcs.md#npc_raider) 2250HP  
+9 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) 7000HP  
+2 <img src="hud_images/victoria_payback_v2.png" alt="C" width="16"/> [Payback](npcs.md#npc_payback) 8000HP  
 ## 16
-6 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) "1900HP  
-9 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) "7000HP  
+6 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) 1900HP  
+9 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) 7000HP  
 2 <img src="hud_images/victoria_tacticalprotectors.png" alt="C" width="16"/> [Victoria Tactical Protector](npcs.md#npc_victoria_protector) 10000HP  
-6 <img src="hud_images/victoria_destructor.png" alt="C" width="16"/> [Victoria Destructor](npcs.md#npc_destructor) "4000HP  
-9 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) "1500HP  
+6 <img src="hud_images/victoria_destructor.png" alt="C" width="16"/> [Victoria Destructor](npcs.md#npc_destructor) 4000HP  
+9 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) 1500HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 8000HP  
-5 <img src="hud_images/victoria_payback_v2.png" alt="C" width="16"/> [Payback](npcs.md#npc_payback) "8000HP  
+5 <img src="hud_images/victoria_payback_v2.png" alt="C" width="16"/> [Payback](npcs.md#npc_payback) 8000HP  
 ## 17
-9 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) "1900HP  
-6 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) "1500HP  
-6 <img src="hud_images/victoria_blocker.png" alt="C" width="16"/> [Blocker](npcs.md#npc_blocker) "3450HP  
-5 <img src="hud_images/victoria_humbee.png" alt="C" width="16"/> [Humbee](npcs.md#npc_humbee) "9000HP  
-6 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) "1500HP  
+9 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) 1900HP  
+6 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) 1500HP  
+6 <img src="hud_images/victoria_blocker.png" alt="C" width="16"/> [Blocker](npcs.md#npc_blocker) 3450HP  
+5 <img src="hud_images/victoria_humbee.png" alt="C" width="16"/> [Humbee](npcs.md#npc_humbee) 9000HP  
+6 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) 1500HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 9000HP  
 ## 18
-15 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) "1900HP  
+15 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) 1900HP  
 4 <img src="hud_images/victoria_tacticalprotectors.png" alt="C" width="16"/> [Victoria Tactical Protector](npcs.md#npc_victoria_protector) 15000HP  
-17 <img src="./hud_images/missing.png" alt="C" width="16"/> [Raider](npcs.md#npc_raider) "2250HP  
-17 <img src="hud_images/victoria_shotgunner.png" alt="C" width="16"/> [Shotgunner](npcs.md#npc_shotgunner) "1750HP  
-6 <img src="hud_images/victoria_humbee.png" alt="C" width="16"/> [Humbee](npcs.md#npc_humbee) "9000HP  
+17 <img src="./hud_images/missing.png" alt="C" width="16"/> [Raider](npcs.md#npc_raider) 2250HP  
+17 <img src="hud_images/victoria_shotgunner.png" alt="C" width="16"/> [Shotgunner](npcs.md#npc_shotgunner) 1750HP  
+6 <img src="hud_images/victoria_humbee.png" alt="C" width="16"/> [Humbee](npcs.md#npc_humbee) 9000HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 9000HP  
 ## 19
 1 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Freezing Cleaner](npcs.md#npc_freezing_cleaner) 800HP  
 1 <img src="hud_images/soldier_jug_market_1.png" alt="C" width="16"/> [Airborn Explorer](npcs.md#npc_airborn_explorer) 900HP  
-17 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) "7000HP  
-6 <img src="hud_images/victoria_destructor.png" alt="C" width="16"/> [Victoria Destructor](npcs.md#npc_destructor) "4000HP  
-5 <img src="hud_images/victoria_payback_v2.png" alt="C" width="16"/> [Payback](npcs.md#npc_payback) "8000HP  
-6 <img src="hud_images/victoria_destructor.png" alt="C" width="16"/> [Victoria Destructor](npcs.md#npc_destructor) "4000HP  
-6 <img src="hud_images/victoria_blocker.png" alt="C" width="16"/> [Blocker](npcs.md#npc_blocker) "3450HP  
+17 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) 7000HP  
+6 <img src="hud_images/victoria_destructor.png" alt="C" width="16"/> [Victoria Destructor](npcs.md#npc_destructor) 4000HP  
+5 <img src="hud_images/victoria_payback_v2.png" alt="C" width="16"/> [Payback](npcs.md#npc_payback) 8000HP  
+6 <img src="hud_images/victoria_destructor.png" alt="C" width="16"/> [Victoria Destructor](npcs.md#npc_destructor) 4000HP  
+6 <img src="hud_images/victoria_blocker.png" alt="C" width="16"/> [Blocker](npcs.md#npc_blocker) 3450HP  
 ## 20
 11 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) 2500HP  
 9 <img src="hud_images/victoria_shotgunner.png" alt="C" width="16"/> [Shotgunner](npcs.md#npc_shotgunner) 3000HP  
 4 <img src="hud_images/victoria_tacticalprotectors.png" alt="C" width="16"/> [Victoria Tactical Protector](npcs.md#npc_victoria_protector) 12000HP  
 9 <img src="hud_images/victoria_blocker.png" alt="C" width="16"/> [Blocker](npcs.md#npc_blocker) 2750HP  
-6 <img src="hud_images/victoria_payback_v2.png" alt="C" width="16"/> [Payback](npcs.md#npc_payback) "8000HP  
+6 <img src="hud_images/victoria_payback_v2.png" alt="C" width="16"/> [Payback](npcs.md#npc_payback) 8000HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 12500HP  
-6 <img src="hud_images/victoria_humbee.png" alt="C" width="16"/> [Humbee](npcs.md#npc_humbee) "9000HP  
-6 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) "7000HP  
-9 <img src="hud_images/victoria_destructor.png" alt="C" width="16"/> [Victoria Destructor](npcs.md#npc_destructor) "4000HP  
+6 <img src="hud_images/victoria_humbee.png" alt="C" width="16"/> [Humbee](npcs.md#npc_humbee) 9000HP  
+6 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) 7000HP  
+9 <img src="hud_images/victoria_destructor.png" alt="C" width="16"/> [Victoria Destructor](npcs.md#npc_destructor) 4000HP  
 9 <img src="./hud_images/missing.png" alt="C" width="16"/> [Raider](npcs.md#npc_raider) 3000HP  
 1 <img src="hud_images/victoria_aviator.png" alt="C" width="16"/> [Victoria Aviator](npcs.md#npc_aviator) 60000HP  
-6 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) "1500HP  
+6 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) 1500HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 12500HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [0h No it's Not Fair](npcs.md#npc_invisible_trigger) 19721121HP  
 1 <img src="hud_images/victoria_huscarls_raid.png" alt="C" width="16"/> [Victoria Huscarls](npcs.md#npc_the_wall) 300000HP  
 ## 21
-9 <img src="hud_images/victoria_basebreaker.png" alt="C" width="16"/> [Basebreaker](npcs.md#npc_basebreaker) "4500HP  
-6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Scorcher](npcs.md#npc_scorcher) "6300HP  
+9 <img src="hud_images/victoria_basebreaker.png" alt="C" width="16"/> [Basebreaker](npcs.md#npc_basebreaker) 4500HP  
+6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Scorcher](npcs.md#npc_scorcher) 6300HP  
 4 <img src="hud_images/victoria_artillerist.png" alt="C" width="16"/> [Victorian Mortar](npcs.md#npc_mortar) 6500HP  
 ## 22
-6 <img src="hud_images/victoria_basebreaker.png" alt="C" width="16"/> [Basebreaker](npcs.md#npc_basebreaker) "4500HP  
-3 <img src="hud_images/victoria_mowdown.png" alt="C" width="16"/> [Mowdown](npcs.md#npc_mowdown) "26000HP  
-6 <img src="hud_images/victoria_booster.png" alt="C" width="16"/> [Booster](npcs.md#npc_booster) "4000HP  
-9 <img src="hud_images/victoria_assaulter.png" alt="C" width="16"/> [Assaulter](npcs.md#npc_assaulter) "6000HP  
-6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Scorcher](npcs.md#npc_scorcher) "6300HP  
+6 <img src="hud_images/victoria_basebreaker.png" alt="C" width="16"/> [Basebreaker](npcs.md#npc_basebreaker) 4500HP  
+3 <img src="hud_images/victoria_mowdown.png" alt="C" width="16"/> [Mowdown](npcs.md#npc_mowdown) 26000HP  
+6 <img src="hud_images/victoria_booster.png" alt="C" width="16"/> [Booster](npcs.md#npc_booster) 4000HP  
+9 <img src="hud_images/victoria_assaulter.png" alt="C" width="16"/> [Assaulter](npcs.md#npc_assaulter) 6000HP  
+6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Scorcher](npcs.md#npc_scorcher) 6300HP  
 ## 23
 1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) GetBuildingHealth()HP  
-7 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) "9000HP  
-6 <img src="hud_images/victoria_booster.png" alt="C" width="16"/> [Booster](npcs.md#npc_booster) "4000HP  
+7 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) 9000HP  
+6 <img src="hud_images/victoria_booster.png" alt="C" width="16"/> [Booster](npcs.md#npc_booster) 4000HP  
 2 <img src="hud_images/victoria_tacticalprotectors.png" alt="C" width="16"/> [Victoria Tactical Protector](npcs.md#npc_victoria_protector) 15000HP  
 5 <img src="hud_images/victoria_artillerist.png" alt="C" width="16"/> [Victorian Mortar](npcs.md#npc_mortar) 7000HP  
-5 <img src="hud_images/victoria_antiarmor_infantry.png" alt="C" width="16"/> [Anti-Armor Infantry](npcs.md#npc_antiarmor_infantry) "9000HP  
+5 <img src="hud_images/victoria_antiarmor_infantry.png" alt="C" width="16"/> [Anti-Armor Infantry](npcs.md#npc_antiarmor_infantry) 9000HP  
 ## 24
-5 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) "9000HP  
-8 <img src="hud_images/victoria_basebreaker.png" alt="C" width="16"/> [Basebreaker](npcs.md#npc_basebreaker) "4500HP  
-6 <img src="hud_images/victoria_booster.png" alt="C" width="16"/> [Booster](npcs.md#npc_booster) "4000HP  
-7 <img src="hud_images/victoria_antiarmor_infantry.png" alt="C" width="16"/> [Anti-Armor Infantry](npcs.md#npc_antiarmor_infantry) "9000HP  
-5 <img src="hud_images/victoria_mowdown.png" alt="C" width="16"/> [Mowdown](npcs.md#npc_mowdown) "26000HP  
+5 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) 9000HP  
+8 <img src="hud_images/victoria_basebreaker.png" alt="C" width="16"/> [Basebreaker](npcs.md#npc_basebreaker) 4500HP  
+6 <img src="hud_images/victoria_booster.png" alt="C" width="16"/> [Booster](npcs.md#npc_booster) 4000HP  
+7 <img src="hud_images/victoria_antiarmor_infantry.png" alt="C" width="16"/> [Anti-Armor Infantry](npcs.md#npc_antiarmor_infantry) 9000HP  
+5 <img src="hud_images/victoria_mowdown.png" alt="C" width="16"/> [Mowdown](npcs.md#npc_mowdown) 26000HP  
 ## 25
 2 <img src="hud_images/victoria_tacticalprotectors.png" alt="C" width="16"/> [Victoria Tactical Protector](npcs.md#npc_victoria_protector) 15000HP  
-4 <img src="hud_images/victoria_basebreaker.png" alt="C" width="16"/> [Basebreaker](npcs.md#npc_basebreaker) "4500HP  
+4 <img src="hud_images/victoria_basebreaker.png" alt="C" width="16"/> [Basebreaker](npcs.md#npc_basebreaker) 4500HP  
 5 <img src="hud_images/victoria_antiarmor_infantry.png" alt="C" width="16"/> [Anti-Armor Infantry](npcs.md#npc_antiarmor_infantry) 10000HP  
-6 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) "9000HP  
+6 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) 9000HP  
 3 <img src="hud_images/victoria_artillerist.png" alt="C" width="16"/> [Victorian Mortar](npcs.md#npc_mortar) 7500HP  
-9 <img src="hud_images/victoria_bombcart.png" alt="C" width="16"/> [Bomb Cart](npcs.md#npc_bombcart) "750HP  
+9 <img src="hud_images/victoria_bombcart.png" alt="C" width="16"/> [Bomb Cart](npcs.md#npc_bombcart) 750HP  
 4 <img src="hud_images/victoria_mortar.png" alt="C" width="16"/> [Victorian Artillerist](npcs.md#npc_victorian_artillerist) 5000HP  
 ## 26
 1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) GetBuildingHealth()HP  
-5 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) "9000HP  
-6 <img src="hud_images/victoria_tacticalunits.png" alt="C" width="16"/> [Victoria Tacticalunit](npcs.md#npc_victoria_tacticalunit) "7500HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Scorcher](npcs.md#npc_scorcher) "6300HP  
+5 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) 9000HP  
+6 <img src="hud_images/victoria_tacticalunits.png" alt="C" width="16"/> [Victoria Tacticalunit](npcs.md#npc_victoria_tacticalunit) 7500HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Scorcher](npcs.md#npc_scorcher) 6300HP  
 6 <img src="hud_images/victoria_artillerist.png" alt="C" width="16"/> [Victorian Mortar](npcs.md#npc_mortar) 7500HP  
-5 <img src="hud_images/victoria_breachcart.png" alt="C" width="16"/> [Breachcart](npcs.md#npc_breachcart) "50000HP  
+5 <img src="hud_images/victoria_breachcart.png" alt="C" width="16"/> [Breachcart](npcs.md#npc_breachcart) 50000HP  
 2 <img src="hud_images/victoria_mortar.png" alt="C" width="16"/> [Victorian Artillerist](npcs.md#npc_victorian_artillerist) 4000HP  
 ## 27
-6 <img src="hud_images/victoria_mowdown.png" alt="C" width="16"/> [Mowdown](npcs.md#npc_mowdown) "26000HP  
-6 <img src="hud_images/victoria_breachcart.png" alt="C" width="16"/> [Breachcart](npcs.md#npc_breachcart) "50000HP  
+6 <img src="hud_images/victoria_mowdown.png" alt="C" width="16"/> [Mowdown](npcs.md#npc_mowdown) 26000HP  
+6 <img src="hud_images/victoria_breachcart.png" alt="C" width="16"/> [Breachcart](npcs.md#npc_breachcart) 50000HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 15500HP  
 10 <img src="hud_images/victoria_mortar.png" alt="C" width="16"/> [Victorian Artillerist](npcs.md#npc_victorian_artillerist) 7500HP  
 ## 28
-4 <img src="hud_images/victoria_basebreaker.png" alt="C" width="16"/> [Basebreaker](npcs.md#npc_basebreaker) "4500HP  
-4 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) "9000HP  
+4 <img src="hud_images/victoria_basebreaker.png" alt="C" width="16"/> [Basebreaker](npcs.md#npc_basebreaker) 4500HP  
+4 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) 9000HP  
 2 <img src="hud_images/victoria_tacticalprotectors.png" alt="C" width="16"/> [Victoria Tactical Protector](npcs.md#npc_victoria_protector) 15000HP  
-6 <img src="hud_images/victoria_breachcart.png" alt="C" width="16"/> [Breachcart](npcs.md#npc_breachcart) "50000HP  
-8 <img src="hud_images/victoria_antiarmor_infantry.png" alt="C" width="16"/> [Anti-Armor Infantry](npcs.md#npc_antiarmor_infantry) "9000HP  
-8 <img src="hud_images/victoria_booster.png" alt="C" width="16"/> [Booster](npcs.md#npc_booster) "4000HP  
-5 <img src="hud_images/victoria_tacticalunits.png" alt="C" width="16"/> [Victoria Tacticalunit](npcs.md#npc_victoria_tacticalunit) "7500HP  
+6 <img src="hud_images/victoria_breachcart.png" alt="C" width="16"/> [Breachcart](npcs.md#npc_breachcart) 50000HP  
+8 <img src="hud_images/victoria_antiarmor_infantry.png" alt="C" width="16"/> [Anti-Armor Infantry](npcs.md#npc_antiarmor_infantry) 9000HP  
+8 <img src="hud_images/victoria_booster.png" alt="C" width="16"/> [Booster](npcs.md#npc_booster) 4000HP  
+5 <img src="hud_images/victoria_tacticalunits.png" alt="C" width="16"/> [Victoria Tacticalunit](npcs.md#npc_victoria_tacticalunit) 7500HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 30000HP  
 ## 29
 1 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Freezing Cleaner](npcs.md#npc_freezing_cleaner) 1000HP  
@@ -1839,63 +1839,63 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 10 <img src="hud_images/victoria_basebreaker.png" alt="C" width="16"/> [Basebreaker](npcs.md#npc_basebreaker) 7500HP  
 17 <img src="hud_images/victoria_assaulter.png" alt="C" width="16"/> [Assaulter](npcs.md#npc_assaulter) 6000HP  
 3 <img src="hud_images/victoria_mowdown.png" alt="C" width="16"/> [Mowdown](npcs.md#npc_mowdown) 45000HP  
-10 <img src="hud_images/victoria_tacticalunits.png" alt="C" width="16"/> [Victoria Tacticalunit](npcs.md#npc_victoria_tacticalunit) "7500HP  
+10 <img src="hud_images/victoria_tacticalunits.png" alt="C" width="16"/> [Victoria Tacticalunit](npcs.md#npc_victoria_tacticalunit) 7500HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [0h No it's Not Fair](npcs.md#npc_invisible_trigger) 19721121HP  
 1 <img src="hud_images/knight.png" alt="C" width="16"/> [Harbringer](npcs.md#npc_harbringer) 100000HP  
 6 <img src="hud_images/victoria_mortar.png" alt="C" width="16"/> [Victorian Artillerist](npcs.md#npc_victorian_artillerist) 5000HP  
-10 <img src="hud_images/victoria_antiarmor_infantry.png" alt="C" width="16"/> [Anti-Armor Infantry](npcs.md#npc_antiarmor_infantry) "9000HP  
+10 <img src="hud_images/victoria_antiarmor_infantry.png" alt="C" width="16"/> [Anti-Armor Infantry](npcs.md#npc_antiarmor_infantry) 9000HP  
 2 <img src="hud_images/victoria_tacticalprotectors.png" alt="C" width="16"/> [Victoria Tactical Protector](npcs.md#npc_victoria_protector) 50000HP  
-9 <img src="./hud_images/missing.png" alt="C" width="16"/> [Scorcher](npcs.md#npc_scorcher) "6300HP  
-4 <img src="hud_images/victoria_breachcart.png" alt="C" width="16"/> [Breachcart](npcs.md#npc_breachcart) "50000HP  
-13 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) "9000HP  
+9 <img src="./hud_images/missing.png" alt="C" width="16"/> [Scorcher](npcs.md#npc_scorcher) 6300HP  
+4 <img src="hud_images/victoria_breachcart.png" alt="C" width="16"/> [Breachcart](npcs.md#npc_breachcart) 50000HP  
+13 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) 9000HP  
 10 <img src="hud_images/victoria_artillerist.png" alt="C" width="16"/> [Victorian Mortar](npcs.md#npc_mortar) 7500HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 45000HP  
-5 <img src="hud_images/victoria_basebreaker.png" alt="C" width="16"/> [Basebreaker](npcs.md#npc_basebreaker) "4500HP  
+5 <img src="hud_images/victoria_basebreaker.png" alt="C" width="16"/> [Basebreaker](npcs.md#npc_basebreaker) 4500HP  
 6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Scorcher](npcs.md#npc_scorcher) 8000HP  
 1 <img src="hud_images/victoria_harrison_raid.png" alt="C" width="16"/> [Victoria Harrison](npcs.md#npc_harrison) 1900000HP  
 ## 31
-9 <img src="hud_images/victoria_ambusher.png" alt="C" width="16"/> [Brassbunker Ambusher](npcs.md#npc_ambusher) "12000HP  
-8 <img src="hud_images/victoria_welder.png" alt="C" width="16"/> [Welder](npcs.md#npc_welder) "25000HP  
-8 <img src="hud_images/victoria_caffeinator.png" alt="C" width="16"/> [Caffeinator](npcs.md#npc_caffeinator) "30000HP  
-10 <img src="hud_images/victoria_tanker.png" alt="C" width="16"/> [Tanker](npcs.md#npc_tanker) "22000HP  
-8 <img src="hud_images/victoria_taser.png" alt="C" width="16"/> [Victoria Taser](npcs.md#npc_taser) "25000HP  
+9 <img src="hud_images/victoria_ambusher.png" alt="C" width="16"/> [Brassbunker Ambusher](npcs.md#npc_ambusher) 12000HP  
+8 <img src="hud_images/victoria_welder.png" alt="C" width="16"/> [Welder](npcs.md#npc_welder) 25000HP  
+8 <img src="hud_images/victoria_caffeinator.png" alt="C" width="16"/> [Caffeinator](npcs.md#npc_caffeinator) 30000HP  
+10 <img src="hud_images/victoria_tanker.png" alt="C" width="16"/> [Tanker](npcs.md#npc_tanker) 22000HP  
+8 <img src="hud_images/victoria_taser.png" alt="C" width="16"/> [Victoria Taser](npcs.md#npc_taser) 25000HP  
 ## 32
 1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) GetBuildingHealth()HP  
-8 <img src="hud_images/victoria_welder.png" alt="C" width="16"/> [Welder](npcs.md#npc_welder) "25000HP  
+8 <img src="hud_images/victoria_welder.png" alt="C" width="16"/> [Welder](npcs.md#npc_welder) 25000HP  
 2 <img src="hud_images/victoria_assault_vehicle.png" alt="C" width="16"/> [Victorian Assault Vehicle](npcs.md#npc_victorian_assault_vehicle) 100000HP  
-2 <img src="hud_images/victoria_mechanist.png" alt="C" width="16"/> [Mechanist](npcs.md#npc_mechanist) "35000HP  
+2 <img src="hud_images/victoria_mechanist.png" alt="C" width="16"/> [Mechanist](npcs.md#npc_mechanist) 35000HP  
 3 <img src="hud_images/victoria_tacticalprotectors.png" alt="C" width="16"/> [Victoria Tactical Protector](npcs.md#npc_victoria_protector) 75000HP  
-15 <img src="hud_images/victoria_pulverizer.png" alt="C" width="16"/> [Pulverizer](npcs.md#npc_pulverizer) "27000HP  
-1 <img src="hud_images/victoria_tank.png" alt="C" width="16"/> [Victoria Tank](npcs.md#npc_victorian_tank) "300000HP  
+15 <img src="hud_images/victoria_pulverizer.png" alt="C" width="16"/> [Pulverizer](npcs.md#npc_pulverizer) 27000HP  
+1 <img src="hud_images/victoria_tank.png" alt="C" width="16"/> [Victoria Tank](npcs.md#npc_victorian_tank) 300000HP  
 ## 33
-9 <img src="hud_images/victoria_pulverizer.png" alt="C" width="16"/> [Pulverizer](npcs.md#npc_pulverizer) "27000HP  
+9 <img src="hud_images/victoria_pulverizer.png" alt="C" width="16"/> [Pulverizer](npcs.md#npc_pulverizer) 27000HP  
 4 <img src="hud_images/victoria_tacticalunits.png" alt="C" width="16"/> [Victoria Tacticalunit](npcs.md#npc_victoria_tacticalunit) 9000HP  
 2 <img src="hud_images/victoria_assault_vehicle.png" alt="C" width="16"/> [Victorian Assault Vehicle](npcs.md#npc_victorian_assault_vehicle) 100000HP  
-9 <img src="hud_images/victoria_welder.png" alt="C" width="16"/> [Welder](npcs.md#npc_welder) "25000HP  
-9 <img src="hud_images/victoria_tanker.png" alt="C" width="16"/> [Tanker](npcs.md#npc_tanker) "22000HP  
-5 <img src="hud_images/victoria_taser.png" alt="C" width="16"/> [Victoria Taser](npcs.md#npc_taser) "25000HP  
+9 <img src="hud_images/victoria_welder.png" alt="C" width="16"/> [Welder](npcs.md#npc_welder) 25000HP  
+9 <img src="hud_images/victoria_tanker.png" alt="C" width="16"/> [Tanker](npcs.md#npc_tanker) 22000HP  
+5 <img src="hud_images/victoria_taser.png" alt="C" width="16"/> [Victoria Taser](npcs.md#npc_taser) 25000HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 50000HP  
 ## 34
-10 <img src="hud_images/victoria_tanker.png" alt="C" width="16"/> [Tanker](npcs.md#npc_tanker) "22000HP  
-2 <img src="hud_images/victoria_tank.png" alt="C" width="16"/> [Victoria Tank](npcs.md#npc_victorian_tank) "300000HP  
+10 <img src="hud_images/victoria_tanker.png" alt="C" width="16"/> [Tanker](npcs.md#npc_tanker) 22000HP  
+2 <img src="hud_images/victoria_tank.png" alt="C" width="16"/> [Victoria Tank](npcs.md#npc_victorian_tank) 300000HP  
 2 <img src="hud_images/victoria_assault_vehicle.png" alt="C" width="16"/> [Victorian Assault Vehicle](npcs.md#npc_victorian_assault_vehicle) 150000HP  
-8 <img src="hud_images/victoria_pulverizer.png" alt="C" width="16"/> [Pulverizer](npcs.md#npc_pulverizer) "27000HP  
-3 <img src="hud_images/victoria_mechanist.png" alt="C" width="16"/> [Mechanist](npcs.md#npc_mechanist) "35000HP  
-14 <img src="hud_images/victoria_ambusher.png" alt="C" width="16"/> [Brassbunker Ambusher](npcs.md#npc_ambusher) "12000HP  
+8 <img src="hud_images/victoria_pulverizer.png" alt="C" width="16"/> [Pulverizer](npcs.md#npc_pulverizer) 27000HP  
+3 <img src="hud_images/victoria_mechanist.png" alt="C" width="16"/> [Mechanist](npcs.md#npc_mechanist) 35000HP  
+14 <img src="hud_images/victoria_ambusher.png" alt="C" width="16"/> [Brassbunker Ambusher](npcs.md#npc_ambusher) 12000HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 50000HP  
 ## 35
 1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) GetBuildingHealth()HP  
-6 <img src="hud_images/victoria_tanker.png" alt="C" width="16"/> [Tanker](npcs.md#npc_tanker) "22000HP  
+6 <img src="hud_images/victoria_tanker.png" alt="C" width="16"/> [Tanker](npcs.md#npc_tanker) 22000HP  
 4 <img src="hud_images/victoria_tacticalunits.png" alt="C" width="16"/> [Victoria Tacticalunit](npcs.md#npc_victoria_tacticalunit) 12500HP  
 1 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Freezing Cleaner](npcs.md#npc_freezing_cleaner) 1100HP  
 1 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Skin Hunter](npcs.md#npc_skin_hunter) 1250HP  
 2 <img src="hud_images/victoria_tacticalprotectors.png" alt="C" width="16"/> [Victoria Tactical Protector](npcs.md#npc_victoria_protector) 75000HP  
-4 <img src="hud_images/victoria_taser.png" alt="C" width="16"/> [Victoria Taser](npcs.md#npc_taser) "25000HP  
+4 <img src="hud_images/victoria_taser.png" alt="C" width="16"/> [Victoria Taser](npcs.md#npc_taser) 25000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Frost Hunter](npcs.md#npc_frost_hunter) 1000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Winter Sniper](npcs.md#npc_winter_sniper) 750HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 50000HP  
-6 <img src="hud_images/victoria_ambusher.png" alt="C" width="16"/> [Brassbunker Ambusher](npcs.md#npc_ambusher) "12000HP  
-12 <img src="hud_images/victoria_caffeinator.png" alt="C" width="16"/> [Caffeinator](npcs.md#npc_caffeinator) "30000HP  
+6 <img src="hud_images/victoria_ambusher.png" alt="C" width="16"/> [Brassbunker Ambusher](npcs.md#npc_ambusher) 12000HP  
+12 <img src="hud_images/victoria_caffeinator.png" alt="C" width="16"/> [Caffeinator](npcs.md#npc_caffeinator) 30000HP  
 ## 36
 1 <img src="hud_images/victoria_tank.png" alt="C" width="16"/> [Victoria Tank](npcs.md#npc_victorian_tank) 305000HP  
 5 <img src="hud_images/victoria_caffeinator.png" alt="C" width="16"/> [Caffeinator](npcs.md#npc_caffeinator) 15000HP  
@@ -1942,7 +1942,7 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Raider](npcs.md#npc_raider) 65000HP  
 4 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) 170000HP  
 7 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) 45000HP  
-5 <img src="hud_images/victoria_destructor.png" alt="C" width="16"/> [Victoria Destructor](npcs.md#npc_destructor) "4000HP  
+5 <img src="hud_images/victoria_destructor.png" alt="C" width="16"/> [Victoria Destructor](npcs.md#npc_destructor) 4000HP  
 6 <img src="hud_images/victoria_zapper.png" alt="C" width="16"/> [Zapper](npcs.md#npc_zapper) 65000HP  
 2 <img src="hud_images/victoria_tacticalprotectors.png" alt="C" width="16"/> [Victoria Tactical Protector](npcs.md#npc_victoria_protector) 150000HP  
 5 <img src="hud_images/victoria_payback_v2.png" alt="C" width="16"/> [Payback](npcs.md#npc_payback) 200000HP  
@@ -1983,7 +1983,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Combatant](npcs.md#npc_aperture_combatant) 500HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Shotgunner](npcs.md#npc_aperture_shotgunner) 600HP  
 ## 4
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 12 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Combatant](npcs.md#npc_aperture_combatant) 500HP  
 3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Halter](npcs.md#npc_aperture_halter) 2500HP  
 12 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Shotgunner](npcs.md#npc_aperture_shotgunner) 600HP  
@@ -2000,7 +2000,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Halter](npcs.md#npc_aperture_halter) 2500HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Specialist](npcs.md#npc_aperture_specialist) 800HP  
 ## 7
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Specialist](npcs.md#npc_aperture_specialist) 800HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Jumper](npcs.md#npc_aperture_jumper) 800HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Shotgunner](npcs.md#npc_aperture_shotgunner) 600HP  
@@ -2014,7 +2014,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Combatant](npcs.md#npc_aperture_combatant) 500HP  
 ## 10
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Back](npcs.md#npc_talker) 99999HP  
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 12 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Combatant](npcs.md#npc_aperture_combatant) 500HP  
 12 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Shotgunner](npcs.md#npc_aperture_shotgunner) 600HP  
 12 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Huntsman](npcs.md#npc_aperture_huntsman) 800HP  
@@ -2030,7 +2030,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Devastator](npcs.md#npc_aperture_devastator) 1000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Combatant V2](npcs.md#npc_aperture_combatant_v2) 1500HP  
 ## 12
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Sniper V2](npcs.md#npc_aperture_sniper_v2) 2000HP  
 6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Halter](npcs.md#npc_aperture_halter) 7000HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Devastator](npcs.md#npc_aperture_devastator) 1000HP  
@@ -2056,7 +2056,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 3 <img src="hud_images/heavy_punel.png" alt="C" width="16"/> [Aperture Suppressor](npcs.md#npc_aperture_suppressor) 6000HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Demolisher](npcs.md#npc_aperture_demolisher) 2000HP  
 ## 17
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Demolisher](npcs.md#npc_aperture_demolisher) 2000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Specialist V2](npcs.md#npc_aperture_specialist_v2) 1500HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Devastator](npcs.md#npc_aperture_devastator) 1500HP  
@@ -2071,7 +2071,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Repulsor](npcs.md#npc_aperture_repulsor) 1200HP  
 ## 20
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Back](npcs.md#npc_talker) 99999HP  
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Builder](npcs.md#npc_aperture_builder) 10000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Demolisher](npcs.md#npc_aperture_demolisher) 2000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Minigunner](npcs.md#npc_aperture_minigunner) 2000HP  
@@ -2096,7 +2096,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Minigunner V2](npcs.md#npc_aperture_minigunner_v2) 7000HP  
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Jumper](npcs.md#npc_aperture_jumper_perfected) 7000HP  
 ## 23
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Shotgunner](npcs.md#npc_aperture_shotgunner_perfected) 5000HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Specialist](npcs.md#npc_aperture_specialist_perfected) 5000HP  
 3 <img src="hud_images/victoria_igniter.png" alt="C" width="16"/> [Aperture Fueler](npcs.md#npc_aperture_fueler) 15000HP  
@@ -2132,13 +2132,13 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Combatant](npcs.md#npc_aperture_combatant_perfected) 3000HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Demolisher V2](npcs.md#npc_aperture_demolisher_v2) 5500HP  
 ## 29
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Minigunner V2](npcs.md#npc_aperture_minigunner_v2) 50000HP  
 25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Supporter V2](npcs.md#npc_aperture_supporter_v2) 5000HP  
 ## 30
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Back](npcs.md#npc_talker) 99999HP  
 3 <img src="hud_images/heavy_punel.png" alt="C" width="16"/> [Aperture Suppressor](npcs.md#npc_aperture_suppressor) 20000HP  
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Container](npcs.md#npc_aperture_container) 10000HP  
 3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Halter](npcs.md#npc_aperture_halter) 20000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Builder](npcs.md#npc_aperture_builder) 20000HP  
@@ -2160,7 +2160,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Repulsor](npcs.md#npc_aperture_repulsor_perfected) 25000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Combatant](npcs.md#npc_aperture_combatant_perfected) 20000HP  
 ## 32
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Demolisher](npcs.md#npc_aperture_demolisher_perfected) 30000HP  
 3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Collector](npcs.md#npc_aperture_collector) 100000HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Supporter](npcs.md#npc_aperture_supporter_perfected) 30000HP  
@@ -2175,7 +2175,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Minigunner](npcs.md#npc_aperture_minigunner_perfected) 50000HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Huntsman](npcs.md#npc_aperture_huntsman_perfected) 30000HP  
 ## 34
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Shotgunner](npcs.md#npc_aperture_shotgunner_perfected) 40000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Repulsor](npcs.md#npc_aperture_repulsor_perfected) 40000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Specialist](npcs.md#npc_aperture_specialist_perfected) 40000HP  
@@ -2199,14 +2199,14 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perfected Aperture Huntsman](npcs.md#npc_aperture_huntsman_perfected) 30000HP  
 ## 37
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Back](npcs.md#npc_talker) 99999HP  
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 15 <img src="hud_images/grigori.png" alt="C" width="16"/> [Perfected Father Grigori](npcs.md#npc_last_survivor_science) 60000HP _(scaled)_  
 ## 38
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Back](npcs.md#npc_talker) 99999HP  
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 8 <img src="hud_images/demo_robot_nys.png" alt="C" width="16"/> [Aperture Exterminator](npcs.md#npc_aperture_exterminator) 100000HP _(scaled)_  
 ## 39
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 8 <img src="hud_images/grigori.png" alt="C" width="16"/> [Perfected Father Grigori](npcs.md#npc_last_survivor_science) 100000HP _(scaled)_  
 10 <img src="hud_images/demo_robot_nys.png" alt="C" width="16"/> [Aperture Exterminator](npcs.md#npc_aperture_exterminator) 200000HP _(scaled)_  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Spokesman](npcs.md#npc_aperture_spokesman) 250000HP  
@@ -2223,7 +2223,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Phaser](npcs.md#npc_aperture_phaser) 70000HP  
 12 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Supporter](npcs.md#npc_aperture_supporter) 100000HP  
 1 <img src="hud_images/grigori.png" alt="C" width="16"/> [Perfected Father Grigori](npcs.md#npc_last_survivor_science) 250000HP  
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) "100000000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Portal Gate](npcs.md#npc_portal_gate) 100000000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Demolisher V2](npcs.md#npc_aperture_demolisher_v2) 65000HP  
 5 <img src="hud_images/victoria_igniter.png" alt="C" width="16"/> [Aperture Fueler](npcs.md#npc_aperture_fueler) 250000HP  
 12 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aperture Repulsor V2](npcs.md#npc_aperture_repulsor_v2) 80000HP  
@@ -2541,41 +2541,41 @@ Lore order: (8) A certain individual has taken an interest in your group
 Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a different dimension are here to take over ours. Help Kahmlstein against the void!
 ## 1
 1 <img src="hud_images/kahmlstein.png" alt="C" width="16"/> [Kahmlstein](npcs.md#npc_kahmlstein_follower) 2000HP  
-8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ealing](npcs.md#npc_ealing) "550HP  
+8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ealing](npcs.md#npc_ealing) 550HP  
 ## 2
-12 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ealing](npcs.md#npc_ealing) "550HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Framing Voider](npcs.md#npc_framing_voider) "1000HP  
+12 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ealing](npcs.md#npc_ealing) 550HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Framing Voider](npcs.md#npc_framing_voider) 1000HP  
 ## 3
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Infestor](npcs.md#npc_void_infestor) "700HP  
-11 <img src="./hud_images/missing.png" alt="C" width="16"/> [Framing Voider](npcs.md#npc_framing_voider) "1000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Infestor](npcs.md#npc_void_infestor) 700HP  
+11 <img src="./hud_images/missing.png" alt="C" width="16"/> [Framing Voider](npcs.md#npc_framing_voider) 1000HP  
 ## 4
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mutating Blob](npcs.md#npc_mutating_blob) "700HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Infestor](npcs.md#npc_void_infestor) "700HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mutating Blob](npcs.md#npc_mutating_blob) 700HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Infestor](npcs.md#npc_void_infestor) 700HP  
 ## 5
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) "700HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Infestor](npcs.md#npc_void_infestor) "700HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ealing](npcs.md#npc_ealing) "550HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Spreader](npcs.md#npc_void_spreader) "1000HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) 700HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Infestor](npcs.md#npc_void_infestor) 700HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ealing](npcs.md#npc_ealing) 550HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Spreader](npcs.md#npc_void_spreader) 1000HP  
 ## 6
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Carrier](npcs.md#npc_void_carrier) 2500HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Hard Crust](npcs.md#npc_void_crust) 1000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Spreader](npcs.md#npc_void_spreader) "1000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Spreader](npcs.md#npc_void_spreader) 1000HP  
 ## 7
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mutating Blob](npcs.md#npc_mutating_blob) "700HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Infestor](npcs.md#npc_void_infestor) "700HP  
-6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Growing Exat](npcs.md#npc_growing_exat) "2000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mutating Blob](npcs.md#npc_mutating_blob) 700HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Infestor](npcs.md#npc_void_infestor) 700HP  
+6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Growing Exat](npcs.md#npc_growing_exat) 2000HP  
 ## 8
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) "700HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) 700HP  
 25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ealing](npcs.md#npc_ealing) 1000HP  
 ## 9
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Framing Voider](npcs.md#npc_framing_voider) "1000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ealing](npcs.md#npc_ealing) "550HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Framing Voider](npcs.md#npc_framing_voider) 1000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ealing](npcs.md#npc_ealing) 550HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Hard Crust](npcs.md#npc_void_crust) 50HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Spreader](npcs.md#npc_void_spreader) "1000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Spreader](npcs.md#npc_void_spreader) 1000HP  
 ## 10
-2 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) "700HP  
+2 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) 700HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Growing Exat](npcs.md#npc_growing_exat) 3000HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Carrier](npcs.md#npc_void_carrier) "2000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Carrier](npcs.md#npc_void_carrier) 2000HP  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Infestor](npcs.md#npc_void_infestor) 1500HP  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Hard Crust](npcs.md#npc_void_crust) 1250HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ealing](npcs.md#npc_ealing) 1500HP  
@@ -2585,119 +2585,119 @@ Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a
 1 <img src="hud_images/heavy_psychic.png" alt="C" width="16"/> [Void Ixufan](npcs.md#npc_void_ixufan) 30000HP  
 1 <img src="hud_images/raid_unspeakable.png" alt="C" width="16"/> [Unspeakable](npcs.md#npc_void_unspeakable) 100000HP  
 ## 11
-20 <img src="hud_images/militia.png" alt="C" width="16"/> [Blood Pollutor](npcs.md#npc_blood_pollutor) "1350HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enframed Voider](npcs.md#npc_enframed_voider) "1500HP  
+20 <img src="hud_images/militia.png" alt="C" width="16"/> [Blood Pollutor](npcs.md#npc_blood_pollutor) 1350HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enframed Voider](npcs.md#npc_enframed_voider) 1500HP  
 ## 12
-20 <img src="hud_images/militia.png" alt="C" width="16"/> [Blood Pollutor](npcs.md#npc_blood_pollutor) "1350HP  
+20 <img src="hud_images/militia.png" alt="C" width="16"/> [Blood Pollutor](npcs.md#npc_blood_pollutor) 1350HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Carrier](npcs.md#npc_void_carrier) 3500HP  
 ## 13
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](npcs.md#npc_voided_diversionistico) 2000HP  
-20 <img src="hud_images/militia.png" alt="C" width="16"/> [Blood Pollutor](npcs.md#npc_blood_pollutor) "1350HP  
-6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Blobbing Monster](npcs.md#npc_blobbing_monster) "8000HP  
+20 <img src="hud_images/militia.png" alt="C" width="16"/> [Blood Pollutor](npcs.md#npc_blood_pollutor) 1350HP  
+6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Blobbing Monster](npcs.md#npc_blobbing_monster) 8000HP  
 ## 14
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hosting Blob](npcs.md#npc_hosting_blob) "2200HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Particle](npcs.md#npc_void_particle) "2000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enframed Voider](npcs.md#npc_enframed_voider) "1500HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hosting Blob](npcs.md#npc_hosting_blob) 2200HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Particle](npcs.md#npc_void_particle) 2000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enframed Voider](npcs.md#npc_enframed_voider) 1500HP  
 2 <img src="hud_images/heavy_psychic.png" alt="C" width="16"/> [Void Ixufan](npcs.md#npc_void_ixufan) 7000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Sprayer](npcs.md#npc_void_sprayer) "1500HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Sprayer](npcs.md#npc_void_sprayer) 1500HP  
 ## 15
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) "700HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) 700HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Carrier](npcs.md#npc_void_carrier) 3500HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Blobbing Monster](npcs.md#npc_blobbing_monster) "8000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Blobbing Monster](npcs.md#npc_blobbing_monster) 8000HP  
 ## 16
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Particle](npcs.md#npc_void_particle) "2000HP  
-13 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enframed Voider](npcs.md#npc_enframed_voider) "1500HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Particle](npcs.md#npc_void_particle) 2000HP  
+13 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enframed Voider](npcs.md#npc_enframed_voider) 1500HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Fortifier](npcs.md#npc_voided_expidonsan_fortifier) 3500HP  
 ## 17
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) "700HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) 700HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Carrier](npcs.md#npc_void_carrier) 4000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Blobbing Monster](npcs.md#npc_blobbing_monster) "8000HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hosting Blob](npcs.md#npc_hosting_blob) "2200HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Particle](npcs.md#npc_void_particle) "2000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Blobbing Monster](npcs.md#npc_blobbing_monster) 8000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hosting Blob](npcs.md#npc_hosting_blob) 2200HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Particle](npcs.md#npc_void_particle) 2000HP  
 ## 18
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Carrier](npcs.md#npc_void_carrier) 4000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Particle](npcs.md#npc_void_particle) "2000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Sprayer](npcs.md#npc_void_sprayer) "1500HP  
-5 <img src="hud_images/militia.png" alt="C" width="16"/> [Blood Pollutor](npcs.md#npc_blood_pollutor) "1350HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Particle](npcs.md#npc_void_particle) 2000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Sprayer](npcs.md#npc_void_sprayer) 1500HP  
+5 <img src="hud_images/militia.png" alt="C" width="16"/> [Blood Pollutor](npcs.md#npc_blood_pollutor) 1350HP  
 ## 19
 40 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Fortifier](npcs.md#npc_voided_expidonsan_fortifier) 50HP  
 ## 20
-2 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) "700HP  
+2 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) 700HP  
 25 <img src="hud_images/militia.png" alt="C" width="16"/> [Blood Pollutor](npcs.md#npc_blood_pollutor) 2500HP  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hosting Blob](npcs.md#npc_hosting_blob) 3000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Carrier](npcs.md#npc_void_carrier) 7000HP  
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](npcs.md#npc_voided_diversionistico) 2500HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enframed Voider](npcs.md#npc_enframed_voider) 2000HP  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Particle](npcs.md#npc_void_particle) 2000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Sprayer](npcs.md#npc_void_sprayer) "1500HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Fortifier](npcs.md#npc_voided_expidonsan_fortifier) "3000HP  
-6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Blobbing Monster](npcs.md#npc_blobbing_monster) "8000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Sprayer](npcs.md#npc_void_sprayer) 1500HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Fortifier](npcs.md#npc_voided_expidonsan_fortifier) 3000HP  
+6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Blobbing Monster](npcs.md#npc_blobbing_monster) 8000HP  
 1 <img src="hud_images/swordsman.png" alt="C" width="16"/> [Void Encasualtor](npcs.md#npc_void_encasulator) 100000HP  
 1 <img src="hud_images/raid_unspeakable.png" alt="C" width="16"/> [Unspeakable](npcs.md#npc_void_unspeakable) 400000HP  
 ## 21
-16 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Container](npcs.md#npc_void_expidonsan_container) "3500HP  
+16 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Container](npcs.md#npc_void_expidonsan_container) 3500HP  
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Carrier](npcs.md#npc_void_carrier) 8000HP  
 ## 22
-19 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voiding Bedrock](npcs.md#npc_voiding_bedrock) "6500HP  
-17 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Mini-Gatekeeper](npcs.md#npc_void_minigate_keeper) "2500HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Blobbing Monster](npcs.md#npc_blobbing_monster) "8000HP  
+19 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voiding Bedrock](npcs.md#npc_voiding_bedrock) 6500HP  
+17 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Mini-Gatekeeper](npcs.md#npc_void_minigate_keeper) 2500HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Blobbing Monster](npcs.md#npc_blobbing_monster) 8000HP  
 ## 23
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Container](npcs.md#npc_void_expidonsan_container) "3500HP  
-15 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Voided Expidonsan Cleaner](npcs.md#npc_void_expidonsan_cleaner) "6000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Container](npcs.md#npc_void_expidonsan_container) 3500HP  
+15 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Voided Expidonsan Cleaner](npcs.md#npc_void_expidonsan_cleaner) 6000HP  
 6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](npcs.md#npc_voided_diversionistico) 5000HP  
 ## 24
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) "700HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sacraficer](npcs.md#npc_void_sacraficer) "4000HP  
-14 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Mini-Gatekeeper](npcs.md#npc_void_minigate_keeper) "2500HP  
-3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Heavy Perisher](npcs.md#npc_heavy_perisher) "15000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sacraficer](npcs.md#npc_void_sacraficer) "4000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voiding Bedrock](npcs.md#npc_voiding_bedrock) "6500HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) 700HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sacraficer](npcs.md#npc_void_sacraficer) 4000HP  
+14 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Mini-Gatekeeper](npcs.md#npc_void_minigate_keeper) 2500HP  
+3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Heavy Perisher](npcs.md#npc_heavy_perisher) 15000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sacraficer](npcs.md#npc_void_sacraficer) 4000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voiding Bedrock](npcs.md#npc_voiding_bedrock) 6500HP  
 ## 25
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Particle](npcs.md#npc_void_particle) 7000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voiding Bedrock](npcs.md#npc_voiding_bedrock) "6500HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voiding Bedrock](npcs.md#npc_voiding_bedrock) 6500HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Rejuvinator](npcs.md#npc_void_rejuvinator) 15000HP  
 ## 26
 2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Guardus](npcs.md#npc_guardus) 1500HP  
-9 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sacraficer](npcs.md#npc_void_sacraficer) "4000HP  
+9 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sacraficer](npcs.md#npc_void_sacraficer) 4000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voiding Bedrock](npcs.md#npc_voiding_bedrock) 3000HP  
-14 <img src="./hud_images/missing.png" alt="C" width="16"/> [Heavy Perisher](npcs.md#npc_heavy_perisher) "15000HP  
+14 <img src="./hud_images/missing.png" alt="C" width="16"/> [Heavy Perisher](npcs.md#npc_heavy_perisher) 15000HP  
 ## 27
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) "700HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) 700HP  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Particle](npcs.md#npc_void_particle) 7000HP  
 31 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sacraficer](npcs.md#npc_void_sacraficer) 8000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Enframed Voider](npcs.md#npc_enframed_voider) 8000HP  
-31 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Container](npcs.md#npc_void_expidonsan_container) "3500HP  
+31 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Container](npcs.md#npc_void_expidonsan_container) 3500HP  
 ## 28
-24 <img src="hud_images/heavy_psychic.png" alt="C" width="16"/> [Void Ixufan](npcs.md#npc_void_ixufan) "15000HP  
+24 <img src="hud_images/heavy_psychic.png" alt="C" width="16"/> [Void Ixufan](npcs.md#npc_void_ixufan) 15000HP  
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Carrier](npcs.md#npc_void_carrier) 8000HP  
 ## 29
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Growing Exat](npcs.md#npc_growing_exat) 20000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Blobbing Monster](npcs.md#npc_blobbing_monster) 20000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Heavy Perisher](npcs.md#npc_heavy_perisher) 20000HP  
 ## 30
-2 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) "700HP  
+2 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) 700HP  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Particle](npcs.md#npc_void_particle) 5000HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Mini-Gatekeeper](npcs.md#npc_void_minigate_keeper) "2500HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sacraficer](npcs.md#npc_void_sacraficer) "4000HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Mini-Gatekeeper](npcs.md#npc_void_minigate_keeper) 2500HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sacraficer](npcs.md#npc_void_sacraficer) 4000HP  
 25 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Voided Expidonsan Cleaner](npcs.md#npc_void_expidonsan_cleaner) 7000HP  
 25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Container](npcs.md#npc_void_expidonsan_container) 4000HP  
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Carrier](npcs.md#npc_void_carrier) 10000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Heavy Perisher](npcs.md#npc_heavy_perisher) 20000HP  
 6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](npcs.md#npc_voided_diversionistico) 7000HP  
-16 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voiding Bedrock](npcs.md#npc_voiding_bedrock) "6500HP  
+16 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voiding Bedrock](npcs.md#npc_voiding_bedrock) 6500HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Brooding Petra](npcs.md#npc_void_brooding_petra) 350000HP  
 1 <img src="hud_images/raid_unspeakable.png" alt="C" width="16"/> [Unspeakable](npcs.md#npc_void_unspeakable) 1600000HP  
 ## 31
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kunul](npcs.md#npc_void_kunul) 20000HP  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Erasus](npcs.md#npc_void_erasus) 25000HP  
 ## 32
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) "700HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) 700HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Particle](npcs.md#npc_void_particle) 15000HP  
 25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Erasus](npcs.md#npc_void_erasus) 25000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Rejuvinator](npcs.md#npc_void_rejuvinator) 30000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void's Offspring](npcs.md#npc_voids_offspring) 20000HP  
 ## 33
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) "700HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) 700HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void's Offspring](npcs.md#npc_voids_offspring) 20000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Erasus](npcs.md#npc_void_erasus) 25000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kunul](npcs.md#npc_void_kunul) 20000HP  
@@ -2723,7 +2723,7 @@ Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a
 ## 39
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Brooding Petra](npcs.md#npc_void_brooding_petra) 200000HP _(scaled)_  
 ## 40
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) "700HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) 700HP  
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ealing](npcs.md#npc_ealing) 70000HP  
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Framing Voider](npcs.md#npc_framing_voider) 70000HP  
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mutating Blob](npcs.md#npc_mutating_blob) 70000HP  
@@ -2733,7 +2733,7 @@ Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Void Spreader](npcs.md#npc_void_spreader) 70000HP  
 1 <img src="hud_images/heavy_psychic.png" alt="C" width="16"/> [Void Ixufan](npcs.md#npc_void_ixufan) 200000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Expidonsan Rejuvinator](npcs.md#npc_void_rejuvinator) 150000HP  
-1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) "700HP  
+1 <img src="hud_images/void_gate.png" alt="C" width="16"/> [Void Portal](npcs.md#npc_void_portal) 700HP  
 7 <img src="hud_images/militia.png" alt="C" width="16"/> [Blood Pollutor](npcs.md#npc_blood_pollutor) 70000HP  
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Blobbing Monster](npcs.md#npc_blobbing_monster) 250000HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hosting Blob](npcs.md#npc_hosting_blob) 70000HP  
@@ -2759,174 +2759,174 @@ Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a
 # Interitus-Group
 Lore order: (7) Chaos has afflicted many cities, His group is ready to serve you justics. Get ready.
 ## 1
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ahim](npcs.md#npc_ahim) "550HP  
-11 <img src="hud_images/militia.png" alt="C" width="16"/> [Atilla](npcs.md#npc_atilla) "700HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ahim](npcs.md#npc_ahim) 550HP  
+11 <img src="hud_images/militia.png" alt="C" width="16"/> [Atilla](npcs.md#npc_atilla) 700HP  
 ## 2
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Inabdil](npcs.md#npc_inabdil) 900HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ahim](npcs.md#npc_ahim) "550HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ahim](npcs.md#npc_ahim) "550HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ahim](npcs.md#npc_ahim) 550HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ahim](npcs.md#npc_ahim) 550HP  
 ## 3
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Khazaan](npcs.md#npc_khazaan) 750HP  
 3 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Rajul](npcs.md#npc_rajul) 2500HP  
 ## 4
-8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sakratan](npcs.md#npc_sakratan) "550HP  
+8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sakratan](npcs.md#npc_sakratan) 550HP  
 3 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Yadeam](npcs.md#npc_yadeam) 1500HP  
 7 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Rajul](npcs.md#npc_rajul) 2500HP  
 ## 5
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ahim](npcs.md#npc_ahim) "550HP  
-3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Qanaas](npcs.md#npc_qanaas) "550HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ahim](npcs.md#npc_ahim) 550HP  
+3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Qanaas](npcs.md#npc_qanaas) 550HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Inabdil](npcs.md#npc_inabdil) 1000HP  
 ## 6
 5 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Rajul](npcs.md#npc_rajul) 2700HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Qanaas](npcs.md#npc_qanaas) "550HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Qanaas](npcs.md#npc_qanaas) 550HP  
 3 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Yadeam](npcs.md#npc_yadeam) 1500HP  
-2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sakratan](npcs.md#npc_sakratan) "550HP  
+2 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sakratan](npcs.md#npc_sakratan) 550HP  
 ## 7
 25 <img src="hud_images/militia.png" alt="C" width="16"/> [Atilla](npcs.md#npc_atilla) 1000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Khazaan](npcs.md#npc_khazaan) "900HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Khazaan](npcs.md#npc_khazaan) 900HP  
 5 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Rajul](npcs.md#npc_rajul) 4000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sakratan](npcs.md#npc_sakratan) "550HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sakratan](npcs.md#npc_sakratan) 550HP  
 ## 8
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Qanaas](npcs.md#npc_qanaas) "550HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Khazaan](npcs.md#npc_khazaan) "900HP  
-3 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Yadeam](npcs.md#npc_yadeam) "2000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Qanaas](npcs.md#npc_qanaas) 550HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Khazaan](npcs.md#npc_khazaan) 900HP  
+3 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Yadeam](npcs.md#npc_yadeam) 2000HP  
 ## 9
-15 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Rajul](npcs.md#npc_rajul) "3000HP  
-5 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Yadeam](npcs.md#npc_yadeam) "2000HP  
+15 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Rajul](npcs.md#npc_rajul) 3000HP  
+5 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Yadeam](npcs.md#npc_yadeam) 2000HP  
 ## 10
 10 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Rajul](npcs.md#npc_rajul) 4000HP  
-30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ahim](npcs.md#npc_ahim) "550HP  
-20 <img src="hud_images/militia.png" alt="C" width="16"/> [Atilla](npcs.md#npc_atilla) "700HP  
-7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Qanaas](npcs.md#npc_qanaas) "550HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Inabdil](npcs.md#npc_inabdil) "1250HP  
-7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Khazaan](npcs.md#npc_khazaan) "900HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sakratan](npcs.md#npc_sakratan) "550HP  
+30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ahim](npcs.md#npc_ahim) 550HP  
+20 <img src="hud_images/militia.png" alt="C" width="16"/> [Atilla](npcs.md#npc_atilla) 700HP  
+7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Qanaas](npcs.md#npc_qanaas) 550HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Inabdil](npcs.md#npc_inabdil) 1250HP  
+7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Khazaan](npcs.md#npc_khazaan) 900HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sakratan](npcs.md#npc_sakratan) 550HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ancient Demon](npcs.md#npc_ancient_demon) 20000HP  
 1 <img src="hud_images/messenger.png" alt="C" width="16"/> [The Messenger](npcs.md#npc_the_messenger) 85000HP  
 ## 11
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Frost Hunter](npcs.md#npc_frost_hunter) "1000HP  
-5 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Freezing Cleaner](npcs.md#npc_freezing_cleaner) "3000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Frost Hunter](npcs.md#npc_frost_hunter) 1000HP  
+5 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Freezing Cleaner](npcs.md#npc_freezing_cleaner) 3000HP  
 ## 12
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Frost Hunter](npcs.md#npc_frost_hunter) "1000HP  
-15 <img src="hud_images/soldier_jug_market_1.png" alt="C" width="16"/> [Airborn Explorer](npcs.md#npc_airborn_explorer) "2500HP  
-3 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Skin Hunter](npcs.md#npc_skin_hunter) "7000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Frost Hunter](npcs.md#npc_frost_hunter) 1000HP  
+15 <img src="hud_images/soldier_jug_market_1.png" alt="C" width="16"/> [Airborn Explorer](npcs.md#npc_airborn_explorer) 2500HP  
+3 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Skin Hunter](npcs.md#npc_skin_hunter) 7000HP  
 ## 13
-8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Winter Sniper](npcs.md#npc_winter_sniper) "1500HP  
-3 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Skin Hunter](npcs.md#npc_skin_hunter) "7000HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ziberian Miner](npcs.md#npc_ziberian_miner) "2000HP  
+8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Winter Sniper](npcs.md#npc_winter_sniper) 1500HP  
+3 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Skin Hunter](npcs.md#npc_skin_hunter) 7000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ziberian Miner](npcs.md#npc_ziberian_miner) 2000HP  
 ## 14
-20 <img src="hud_images/soldier_jug_market_1.png" alt="C" width="16"/> [Airborn Explorer](npcs.md#npc_airborn_explorer) "2500HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Snowey Gunner](npcs.md#npc_snowey_gunner) "2000HP  
-3 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Arctic Mage](npcs.md#npc_arctic_mage) "15000HP  
+20 <img src="hud_images/soldier_jug_market_1.png" alt="C" width="16"/> [Airborn Explorer](npcs.md#npc_airborn_explorer) 2500HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Snowey Gunner](npcs.md#npc_snowey_gunner) 2000HP  
+3 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Arctic Mage](npcs.md#npc_arctic_mage) 15000HP  
 ## 15
-15 <img src="hud_images/soldier_jug_market_1.png" alt="C" width="16"/> [Airborn Explorer](npcs.md#npc_airborn_explorer) "2500HP  
-5 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Freezing Cleaner](npcs.md#npc_freezing_cleaner) "3000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ziberian Miner](npcs.md#npc_ziberian_miner) "2000HP  
+15 <img src="hud_images/soldier_jug_market_1.png" alt="C" width="16"/> [Airborn Explorer](npcs.md#npc_airborn_explorer) 2500HP  
+5 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Freezing Cleaner](npcs.md#npc_freezing_cleaner) 3000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ziberian Miner](npcs.md#npc_ziberian_miner) 2000HP  
 ## 16
 10 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Freezing Cleaner](npcs.md#npc_freezing_cleaner) 3000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Snowey Gunner](npcs.md#npc_snowey_gunner) "2000HP  
-4 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Arctic Mage](npcs.md#npc_arctic_mage) "15000HP  
-15 <img src="hud_images/soldier_jug_market_1.png" alt="C" width="16"/> [Airborn Explorer](npcs.md#npc_airborn_explorer) "2500HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Snowey Gunner](npcs.md#npc_snowey_gunner) 2000HP  
+4 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Arctic Mage](npcs.md#npc_arctic_mage) 15000HP  
+15 <img src="hud_images/soldier_jug_market_1.png" alt="C" width="16"/> [Airborn Explorer](npcs.md#npc_airborn_explorer) 2500HP  
 ## 17
-20 <img src="hud_images/soldier_jug_market_1.png" alt="C" width="16"/> [Airborn Explorer](npcs.md#npc_airborn_explorer) "2500HP  
-5 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Freezing Cleaner](npcs.md#npc_freezing_cleaner) "3000HP  
-5 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Arctic Mage](npcs.md#npc_arctic_mage) "15000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Winter Sniper](npcs.md#npc_winter_sniper) "1500HP  
+20 <img src="hud_images/soldier_jug_market_1.png" alt="C" width="16"/> [Airborn Explorer](npcs.md#npc_airborn_explorer) 2500HP  
+5 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Freezing Cleaner](npcs.md#npc_freezing_cleaner) 3000HP  
+5 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Arctic Mage](npcs.md#npc_arctic_mage) 15000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Winter Sniper](npcs.md#npc_winter_sniper) 1500HP  
 ## 18
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Snowey Gunner](npcs.md#npc_snowey_gunner) 2500HP  
-10 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Arctic Mage](npcs.md#npc_arctic_mage) "15000HP  
-15 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Skin Hunter](npcs.md#npc_skin_hunter) "7000HP  
+10 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Arctic Mage](npcs.md#npc_arctic_mage) 15000HP  
+15 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Skin Hunter](npcs.md#npc_skin_hunter) 7000HP  
 ## 19
 30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Winter Sniper](npcs.md#npc_winter_sniper) 5000HP  
 ## 20
 25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Frost Hunter](npcs.md#npc_frost_hunter) 2500HP  
 20 <img src="hud_images/soldier_jug_market_1.png" alt="C" width="16"/> [Airborn Explorer](npcs.md#npc_airborn_explorer) 3000HP  
-10 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Arctic Mage](npcs.md#npc_arctic_mage) "15000HP  
-10 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Skin Hunter](npcs.md#npc_skin_hunter) "7000HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Snowey Gunner](npcs.md#npc_snowey_gunner) "2000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Winter Sniper](npcs.md#npc_winter_sniper) "1500HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ziberian Miner](npcs.md#npc_ziberian_miner) "2000HP  
+10 <img src="hud_images/heavy_heal_intertius_1.png" alt="C" width="16"/> [Arctic Mage](npcs.md#npc_arctic_mage) 15000HP  
+10 <img src="hud_images/sniper_camper_1.png" alt="C" width="16"/> [Skin Hunter](npcs.md#npc_skin_hunter) 7000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Snowey Gunner](npcs.md#npc_snowey_gunner) 2000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Winter Sniper](npcs.md#npc_winter_sniper) 1500HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ziberian Miner](npcs.md#npc_ziberian_miner) 2000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Irritated Person](npcs.md#npc_irritated_person) 75000HP  
 1 <img src="hud_images/messenger.png" alt="C" width="16"/> [The Messenger](npcs.md#npc_the_messenger) 430000HP  
 ## 21
-23 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) "5000HP  
-14 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hitman](npcs.md#npc_hitman) "3000HP  
-3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Anarchist Enforcer](npcs.md#npc_enforcer) "4000HP  
+23 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) 5000HP  
+14 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hitman](npcs.md#npc_hitman) 3000HP  
+3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Anarchist Enforcer](npcs.md#npc_enforcer) 4000HP  
 ## 22
-22 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) "5000HP  
-6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Runover](npcs.md#npc_runover) "17500HP  
+22 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) 5000HP  
+6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Runover](npcs.md#npc_runover) 17500HP  
 ## 23
-4 <img src="./hud_images/missing.png" alt="C" width="16"/> [Behemoth](npcs.md#npc_behemoth) "60000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Runover](npcs.md#npc_runover) "17500HP  
-21 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) "5000HP  
+4 <img src="./hud_images/missing.png" alt="C" width="16"/> [Behemoth](npcs.md#npc_behemoth) 60000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Runover](npcs.md#npc_runover) 17500HP  
+21 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) 5000HP  
 ## 24
-14 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) "5000HP  
-3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Anarchist Enforcer](npcs.md#npc_enforcer) "4000HP  
-7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Braindead](npcs.md#npc_braindead) "7000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Behemoth](npcs.md#npc_behemoth) "60000HP  
+14 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) 5000HP  
+3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Anarchist Enforcer](npcs.md#npc_enforcer) 4000HP  
+7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Braindead](npcs.md#npc_braindead) 7000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Behemoth](npcs.md#npc_behemoth) 60000HP  
 ## 25
-3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) "12000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Braindead](npcs.md#npc_braindead) "7000HP  
-3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) "12000HP  
+3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) 12000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Braindead](npcs.md#npc_braindead) 7000HP  
+3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) 12000HP  
 ## 26
-11 <img src="./hud_images/missing.png" alt="C" width="16"/> [Absolute Incinirator](npcs.md#npc_absolute_incinirator) "7000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Runover](npcs.md#npc_runover) "17500HP  
-4 <img src="./hud_images/missing.png" alt="C" width="16"/> [Anarchist Enforcer](npcs.md#npc_enforcer) "4000HP  
+11 <img src="./hud_images/missing.png" alt="C" width="16"/> [Absolute Incinirator](npcs.md#npc_absolute_incinirator) 7000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Runover](npcs.md#npc_runover) 17500HP  
+4 <img src="./hud_images/missing.png" alt="C" width="16"/> [Anarchist Enforcer](npcs.md#npc_enforcer) 4000HP  
 ## 27
-3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) "12000HP  
-13 <img src="./hud_images/missing.png" alt="C" width="16"/> [Behemoth](npcs.md#npc_behemoth) "60000HP  
-4 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) "12000HP  
-19 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) "5000HP  
+3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) 12000HP  
+13 <img src="./hud_images/missing.png" alt="C" width="16"/> [Behemoth](npcs.md#npc_behemoth) 60000HP  
+4 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) 12000HP  
+19 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) 5000HP  
 ## 28
-3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) "12000HP  
-31 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hitman](npcs.md#npc_hitman) "3000HP  
-3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) "12000HP  
-17 <img src="./hud_images/missing.png" alt="C" width="16"/> [Absolute Incinirator](npcs.md#npc_absolute_incinirator) "7000HP  
+3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) 12000HP  
+31 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hitman](npcs.md#npc_hitman) 3000HP  
+3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) 12000HP  
+17 <img src="./hud_images/missing.png" alt="C" width="16"/> [Absolute Incinirator](npcs.md#npc_absolute_incinirator) 7000HP  
 ## 29
-31 <img src="./hud_images/missing.png" alt="C" width="16"/> [Braindead](npcs.md#npc_braindead) "7000HP  
-8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Behemoth](npcs.md#npc_behemoth) "60000HP  
-29 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) "5000HP  
+31 <img src="./hud_images/missing.png" alt="C" width="16"/> [Braindead](npcs.md#npc_braindead) 7000HP  
+8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Behemoth](npcs.md#npc_behemoth) 60000HP  
+29 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) 5000HP  
 ## 30
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) "5000HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hitman](npcs.md#npc_hitman) "3000HP  
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Anarchist Enforcer](npcs.md#npc_enforcer) "4000HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Runover](npcs.md#npc_runover) "17500HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Behemoth](npcs.md#npc_behemoth) "60000HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Braindead](npcs.md#npc_braindead) "7000HP  
-25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) "12000HP  
-16 <img src="./hud_images/missing.png" alt="C" width="16"/> [Absolute Incinirator](npcs.md#npc_absolute_incinirator) "7000HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ransacker](npcs.md#npc_ransacker) 5000HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Hitman](npcs.md#npc_hitman) 3000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Anarchist Enforcer](npcs.md#npc_enforcer) 4000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Runover](npcs.md#npc_runover) 17500HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Behemoth](npcs.md#npc_behemoth) 60000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Braindead](npcs.md#npc_braindead) 7000HP  
+25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Mad Doctor](npcs.md#npc_mad_doctor) 12000HP  
+16 <img src="./hud_images/missing.png" alt="C" width="16"/> [Absolute Incinirator](npcs.md#npc_absolute_incinirator) 7000HP  
 1 <img src="hud_images/pyro_armored2_1.png" alt="C" width="16"/> [Abomination](npcs.md#npc_abomination) 250000HP  
 1 <img src="hud_images/the_purge.png" alt="C" width="16"/> [The Purge](npcs.md#npc_the_purge) 3100000HP  
 ## 31
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perro](npcs.md#npc_perro) "70000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cautus](npcs.md#npc_cautus) "20000HP  
-6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archosauria](npcs.md#npc_archosauria) "20000HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aegir](npcs.md#npc_aegir) "35000HP  
+5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perro](npcs.md#npc_perro) 70000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cautus](npcs.md#npc_cautus) 20000HP  
+6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archosauria](npcs.md#npc_archosauria) 20000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aegir](npcs.md#npc_aegir) 35000HP  
 ## 32
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ursus](npcs.md#npc_ursus) "80000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ursus](npcs.md#npc_ursus) 80000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Liberi](npcs.md#npc_liberi) 100000HP  
 ## 33
-30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aslan](npcs.md#npc_aslan) "25000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cautus](npcs.md#npc_cautus) "20000HP  
+30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aslan](npcs.md#npc_aslan) 25000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cautus](npcs.md#npc_cautus) 20000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Caprinae](npcs.md#npc_caprinae) 66000HP  
-6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archosauria](npcs.md#npc_archosauria) "20000HP  
+6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archosauria](npcs.md#npc_archosauria) 20000HP  
 ## 34
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aegir](npcs.md#npc_aegir) "35000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aegir](npcs.md#npc_aegir) 35000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Liberi](npcs.md#npc_liberi) 125000HP  
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perro](npcs.md#npc_perro) "70000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perro](npcs.md#npc_perro) 70000HP  
 ## 35
-18 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ursus](npcs.md#npc_ursus) "80000HP  
-11 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perro](npcs.md#npc_perro) "70000HP  
-6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cautus](npcs.md#npc_cautus) "20000HP  
+18 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ursus](npcs.md#npc_ursus) 80000HP  
+11 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perro](npcs.md#npc_perro) 70000HP  
+6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cautus](npcs.md#npc_cautus) 20000HP  
 ## 36
-15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aegir](npcs.md#npc_aegir) "35000HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perro](npcs.md#npc_perro) "70000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ursus](npcs.md#npc_ursus) "80000HP  
+15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aegir](npcs.md#npc_aegir) 35000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Perro](npcs.md#npc_perro) 70000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ursus](npcs.md#npc_ursus) 80000HP  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Liberi](npcs.md#npc_liberi) 175000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cautus](npcs.md#npc_cautus) "20000HP  
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archosauria](npcs.md#npc_archosauria) "20000HP  
-20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aslan](npcs.md#npc_aslan) "25000HP  
-3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Caprinae](npcs.md#npc_caprinae) "175000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cautus](npcs.md#npc_cautus) 20000HP  
+10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Archosauria](npcs.md#npc_archosauria) 20000HP  
+20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Aslan](npcs.md#npc_aslan) 25000HP  
+3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Caprinae](npcs.md#npc_caprinae) 175000HP  
 ## 37
 30 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ancient Demon](npcs.md#npc_ancient_demon) 40000HP _(scaled)_  
 ## 38
