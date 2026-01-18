@@ -14,14 +14,14 @@
 # Infected-Silvester
 Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents the spreading of it. how can we save him from the infection.
 ## 1
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Headcrabzombie](npcs.md#npc_headcrabzombie) 300HP  
+5 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Headcrab Zombie](npcs.md#npc_headcrabzombie) 300HP  
 ## 2
-10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Headcrabzombie](npcs.md#npc_headcrabzombie) 300HP  
+10 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Headcrab Zombie](npcs.md#npc_headcrabzombie) 300HP  
 ## 3
 1 <img src="hud_images/norm_poison_zombie.png" alt="C" width="16"/> [Poison Zombie](npcs.md#npc_poisonzombie) 700HP  
 5 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Torsoless Headcrab Zombie](npcs.md#npc_torsoless_headcrabzombie) 250HP  
 ## 4
-12 <img src="./hud_images/missing.png" alt="C" width="16"/> [Headcrabzombie](npcs.md#npc_headcrabzombie) 300HP  
+12 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Headcrab Zombie](npcs.md#npc_headcrabzombie) 300HP  
 8 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Torsoless Headcrab Zombie](npcs.md#npc_torsoless_headcrabzombie) 250HP  
 3 <img src="hud_images/norm_poison_zombie.png" alt="C" width="16"/> [Poison Zombie](npcs.md#npc_poisonzombie) 700HP  
 ## 5
@@ -186,7 +186,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 4 <img src="./hud_images/missing.png" alt="C" width="16"/> [Soldier Giant Summoner](npcs.md#npc_zombie_soldier_giant_grave) 150000HP _(scaled)_  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Medic Supporter](npcs.md#npc_medic_healer) 80000HP  
 ## 40
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Headcrabzombie](npcs.md#npc_headcrabzombie) 25000HP  
+5 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Headcrab Zombie](npcs.md#npc_headcrabzombie) 25000HP  
 5 <img src="hud_images/norm_poison_zombie.png" alt="C" width="16"/> [Poison Zombie](npcs.md#npc_poisonzombie) 50000HP  
 5 <img src="hud_images/norm_fast_zombie.png" alt="C" width="16"/> [Fast Zombie](npcs.md#npc_fastzombie) 15000HP  
 5 <img src="hud_images/norm_poison_zombie_forti.png" alt="C" width="16"/> [Fortified Giant Poison Zombie](npcs.md#npc_poisonzombie_fortified_giant) 150000HP  
@@ -222,14 +222,14 @@ Lore order: (2) The machine got hacked by someone... it wants you dead.
 Originally build by Kahmlstein together with Ruina and Expidonsa...
 Do not fight him in any expidonsan areas...
 ## 1
-7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Headcrabzombie](npcs.md#npc_headcrabzombie) 300HP  
+7 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Headcrab Zombie](npcs.md#npc_headcrabzombie) 300HP  
 10 <img src="hud_images/norm_fast_zombie.png" alt="C" width="16"/> [Fast Zombie](npcs.md#npc_fastzombie) 150HP  
 ## 2
-7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Headcrabzombie](npcs.md#npc_headcrabzombie) 350HP  
+7 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Headcrab Zombie](npcs.md#npc_headcrabzombie) 350HP  
 4 <img src="hud_images/norm_fast_zombie.png" alt="C" width="16"/> [Fast Zombie](npcs.md#npc_fastzombie) 1HP  
 7 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Torsoless Headcrab Zombie](npcs.md#npc_torsoless_headcrabzombie) 250HP  
 ## 3
-7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Headcrabzombie](npcs.md#npc_headcrabzombie) 300HP  
+7 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Headcrab Zombie](npcs.md#npc_headcrabzombie) 300HP  
 5 <img src="hud_images/norm_fast_zombie_forti.png" alt="C" width="16"/> [Fortified Fast Zombie](npcs.md#npc_fastzombie_fortified) 300HP  
 3 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Torsoless Headcrab Zombie](npcs.md#npc_torsoless_headcrabzombie) 250HP  
 ## 4
@@ -240,7 +240,7 @@ Do not fight him in any expidonsan areas...
 3 <img src="hud_images/norm_poison_zombie.png" alt="C" width="16"/> [Poison Zombie](npcs.md#npc_poisonzombie) 700HP  
 1 <img src="hud_images/norm_poison_zombie_forti.png" alt="C" width="16"/> [Fortified Poison Zombie](npcs.md#npc_poisonzombie_fortified) 2000HP  
 ## 6
-5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Headcrabzombie](npcs.md#npc_headcrabzombie) 450HP  
+5 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Headcrab Zombie](npcs.md#npc_headcrabzombie) 450HP  
 6 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Torsoless Headcrab Zombie](npcs.md#npc_torsoless_headcrabzombie) 250HP  
 5 <img src="hud_images/norm_poison_zombie.png" alt="C" width="16"/> [Poison Zombie](npcs.md#npc_poisonzombie) 700HP  
 1 <img src="hud_images/norm_fast_zombie.png" alt="C" width="16"/> [Fast Zombie](npcs.md#npc_fastzombie) 1HP  
@@ -465,7 +465,7 @@ Do not fight him in any expidonsan areas...
 ## 37
 10 <img src="hud_images/grigori.png" alt="C" width="16"/> [Father Grigori](npcs.md#npc_last_survivor) 60000HP _(scaled)_  
 1 <img src="hud_images/norm_fast_zombie.png" alt="C" width="16"/> [Fast Zombie](npcs.md#npc_fastzombie) 50000HP  
-1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Headcrabzombie](npcs.md#npc_headcrabzombie) 50000HP  
+1 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Headcrab Zombie](npcs.md#npc_headcrabzombie) 50000HP  
 1 <img src="hud_images/norm_headcrab_zombie.png" alt="C" width="16"/> [Torsoless Headcrab Zombie](npcs.md#npc_torsoless_headcrabzombie) 50000HP  
 1 <img src="hud_images/norm_poison_zombie.png" alt="C" width="16"/> [Poison Zombie](npcs.md#npc_poisonzombie) 50000HP  
 1 <img src="hud_images/norm_fast_zombie.png" alt="C" width="16"/> [Fast Zombie](npcs.md#npc_fastzombie) 50000HP  
