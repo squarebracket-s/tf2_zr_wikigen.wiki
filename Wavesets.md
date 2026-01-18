@@ -1235,7 +1235,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 25 <img src="hud_images/ds_runner.png" alt="C" width="16"/> [Shell Sea Runner](npcs.md#npc_searunner) data[0]?450:350HP  
 4 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
 4 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
-1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_2) ?HP  
+1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_2) [dynamic]  
 ## 18
 3 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) elite?7500:6000HP  
 5 <img src="hud_images/ds_swarmcaller.png" alt="C" width="16"/> [Nethersea Swarmcaller](npcs.md#npc_netherseaswarmcaller) elite?4200:3000HP  
@@ -1255,12 +1255,12 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 1 <img src="hud_images/ds_swarmcaller.png" alt="C" width="16"/> [Nethersea Swarmcaller](npcs.md#npc_netherseaswarmcaller) elite?4200:3000HP  
 20 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
 10 <img src="hud_images/ds_swarmcaller.png" alt="C" width="16"/> [Nethersea Swarmcaller](npcs.md#npc_netherseaswarmcaller) elite?4200:3000HP  
-1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_3) ?HP  
+1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_3) [dynamic]  
 1 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite?1500:1200HP  
 1 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) elite?7500:6000HP  
 15 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) elite?1500:1200HP  
 5 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) elite?7500:6000HP  
-1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_4) ?HP  
+1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_4) [dynamic]  
 5 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) elite?2700:2100HP  
 1 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) elite?7200:5700HP  
 3 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) carrier?4500:(elite?5000:4000)HP  
@@ -1346,7 +1346,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 3 <img src="hud_images/ds_caster.png" alt="C" width="16"/> [Seaborn Caster](npcs.md#npc_seaborn_caster) 25000HP  
 5 <img src="hud_images/ds_defender.png" alt="C" width="16"/> [Seaborn Defender](npcs.md#npc_seaborn_defender) 100000HP  
 2 <img src="hud_images/ds_supporter.png" alt="C" width="16"/> [Seaborn Supporter](npcs.md#npc_seaborn_supporter) 70000HP  
-5 <img src="hud_images/ds_specialist.png" alt="C" width="16"/> [Seaborn Specialist](npcs.md#npc_seaborn_specialist) ?HP  
+5 <img src="hud_images/ds_specialist.png" alt="C" width="16"/> [Seaborn Specialist](npcs.md#npc_seaborn_specialist) ?  
 ## 35
 15 <img src="hud_images/ds_archer.png" alt="C" width="16"/> [Roar Knightclub Trainee](npcs.md#npc_seaborn_kazimersch_archer) 8000HP  
 10 <img src="hud_images/ds_defender.png" alt="C" width="16"/> [Seaborn Defender](npcs.md#npc_seaborn_defender) 100000HP  
@@ -1371,11 +1371,11 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 1 <img src="hud_images/ds_founder.png" alt="C" width="16"/> [Nethersea Founder](npcs.md#npc_netherseafounder) 7000HP  
 1 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) 15000HP  
 1 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) 19000HP  
-1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_2) ?HP  
+1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_2) [dynamic]  
 1 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) 15000HP  
 1 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) 19000HP  
 1 <img src="hud_images/ds_swarmcaller.png" alt="C" width="16"/> [Nethersea Swarmcaller](npcs.md#npc_netherseaswarmcaller) 10000HP  
-1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_3) ?HP  
+1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_3) [dynamic]  
 1 <img src="hud_images/ds_predator.png" alt="C" width="16"/> [Nethersea Predator](npcs.md#npc_netherseapredator) 15000HP  
 1 <img src="hud_images/ds_spewer.png" alt="C" width="16"/> [Nethersea Spewer](npcs.md#npc_netherseaspewer) 5000HP  
 1 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) 20000HP  
@@ -1394,7 +1394,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 5 <img src="hud_images/ds_brandguide.png" alt="C" width="16"/> [Nethersea Brandguider](npcs.md#npc_netherseabrandguider) 35000HP  
 5 <img src="hud_images/ds_reefbreaker.png" alt="C" width="16"/> [Nethersea Reefbreaker](npcs.md#npc_netherseareefbreaker) 35000HP  
 5 <img src="hud_images/ds_swarmcaller.png" alt="C" width="16"/> [Nethersea Swarmcaller](npcs.md#npc_netherseaswarmcaller) 25000HP  
-1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_4) ?HP  
+1 <img src="hud_images/ds_endspeaker.png" alt="C" width="16"/> [The Endspeaker, Will of We Many](npcs.md#npc_endspeaker_4) [dynamic]  
 20 <img src="hud_images/ds_scout.png" alt="C" width="16"/> [Seaborn Scout](npcs.md#npc_seaborn_scout) 30000HP  
 20 <img src="hud_images/ds_soldier.png" alt="C" width="16"/> [Seaborn Soldier](npcs.md#npc_seaborn_soldier) 35000HP  
 20 <img src="hud_images/ds_pyro.png" alt="C" width="16"/> [Seaborn Pyro](npcs.md#npc_seaborn_pyro) 25000HP  
@@ -1415,7 +1415,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 10 <img src="hud_images/ds_guard.png" alt="C" width="16"/> [Seaborn Guard](npcs.md#npc_seaborn_guard) 40000HP  
 10 <img src="hud_images/ds_defender.png" alt="C" width="16"/> [Seaborn Defender](npcs.md#npc_seaborn_defender) 100000HP  
 10 <img src="hud_images/ds_caster.png" alt="C" width="16"/> [Seaborn Caster](npcs.md#npc_seaborn_caster) 25000HP  
-10 <img src="hud_images/ds_specialist.png" alt="C" width="16"/> [Seaborn Specialist](npcs.md#npc_seaborn_specialist) ?HP  
+10 <img src="hud_images/ds_specialist.png" alt="C" width="16"/> [Seaborn Specialist](npcs.md#npc_seaborn_specialist) ?  
 10 <img src="hud_images/ds_supporter.png" alt="C" width="16"/> [Seaborn Supporter](npcs.md#npc_seaborn_supporter) 70000HP  
 1 <img src="hud_images/ds_medic.png" alt="C" width="16"/> [Seaborn Medic](npcs.md#npc_seaborn_medic) 6000HP  
 1 <img src="hud_images/donner.png" alt="C" width="16"/> [Stella](npcs.md#npc_stella) 2028000HP  
@@ -1432,7 +1432,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kinat](npcs.md#npc_kinat) 1000HP  
 9 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ginus](npcs.md#npc_ginus) 1000HP  
 ## 4
-1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) MinibossHealthScaling(100.0)HP  
+1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) dynamically scaled (Base 100.0HP)  
 5 <img src="hud_images/mark_sniper_r1.png" alt="C" width="16"/> [Irani](npcs.md#npc_irani) 600HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ginus](npcs.md#npc_ginus) 1000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kinat](npcs.md#npc_kinat) 1000HP  
@@ -1458,7 +1458,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 ## 10
 8 <img src="./hud_images/missing.png" alt="C" width="16"/> [Anania](npcs.md#npc_anania) 3500HP  
 20 <img src="hud_images/mark_sniper_r1.png" alt="C" width="16"/> [Irani](npcs.md#npc_irani) 1100HP  
-1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) MinibossHealthScaling(100.0)HP  
+1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) dynamically scaled (Base 100.0HP)  
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Beacon Constructor](npcs.md#npc_beacon_constructor) 1500HP  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ginus](npcs.md#npc_ginus) 1250HP  
 15 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Initus](npcs.md#npc_speedus_initus) 900HP  
@@ -1501,11 +1501,11 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 15 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 2000HP  
 20 <img src="./hud_images/missing.png" alt="C" width="16"/> [Kumbai](npcs.md#npc_kumbai) 2500HP  
 ## 19
-1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) MinibossHealthScaling(100.0)HP  
+1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) dynamically scaled (Base 100.0HP)  
 25 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 2000HP  
 25 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Instantus](npcs.md#npc_speedus_instantus) 1500HP  
 ## 20
-1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) MinibossHealthScaling(100.0)HP  
+1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) dynamically scaled (Base 100.0HP)  
 30 <img src="hud_images/mark_sniper_r2.png" alt="C" width="16"/> [Vivintu](npcs.md#npc_vivintu) 3000HP  
 10 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sea-Xploder](npcs.md#npc_sea_xploder) 3500HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) 3000HP  
@@ -1538,7 +1538,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 10 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Itus](npcs.md#npc_speedus_itus) 4000HP  
 25 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Destructius](npcs.md#npc_destructius) 6000HP  
 ## 26
-1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) MinibossHealthScaling(100.0)HP  
+1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) dynamically scaled (Base 100.0HP)  
 9 <img src="hud_images/seargent_ideal.png" alt="C" width="16"/> [Ranka S](npcs.md#npc_ranka_s) 15000HP  
 15 <img src="./hud_images/missing.png" alt="C" width="16"/> [Cenula](npcs.md#npc_cenula) 5000HP  
 ## 27
@@ -1562,7 +1562,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 ## 30
 1 <img src="hud_images/seaborn_annihilator.png" alt="C" width="16"/> [Iberia-Expidonsan Seaborn Eradicator](npcs.md#npc_seaborn_eradicator) 12500000HP  
 35 <img src="hud_images/diversionistico.png" alt="C" width="16"/> [Destructius](npcs.md#npc_destructius) 7500HP  
-1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) MinibossHealthScaling(100.0)HP  
+1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) dynamically scaled (Base 100.0HP)  
 3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Combastia](npcs.md#npc_combastia) 12000HP  
 6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Beacon Constructor](npcs.md#npc_beacon_constructor) 9000HP  
 25 <img src="./hud_images/missing.png" alt="C" width="16"/> [Murdarato](npcs.md#npc_murdarato) 7500HP  
@@ -1587,7 +1587,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 15 <img src="hud_images/mark_sniper_r3.png" alt="C" width="16"/> [Death Marker](npcs.md#npc_death_marker) 22000HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ironborus](npcs.md#npc_ironborus) 70000HP  
 ## 34
-1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) MinibossHealthScaling(100.0)HP  
+1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) dynamically scaled (Base 100.0HP)  
 6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Beacon Constructor](npcs.md#npc_beacon_constructor) 20000HP  
 50 <img src="hud_images/speedy_adivus.png" alt="C" width="16"/> [Speedus Elitus](npcs.md#npc_speedus_elitus) 17000HP  
 ## 35
@@ -1629,7 +1629,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Ibira Kinat](npcs.md#npc_elite_kinat) 65000HP  
 7 <img src="./hud_images/missing.png" alt="C" width="16"/> [Murdarato](npcs.md#npc_murdarato) 65000HP  
 1 <img src="hud_images/seaborn_annihilator.png" alt="C" width="16"/> [Iberia-Expidonsan Seaborn Eradicator](npcs.md#npc_seaborn_eradicator) 55000000HP  
-1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) MinibossHealthScaling(100.0)HP  
+1 <img src="hud_images/lighthouse_1.png" alt="C" width="16"/> [Iberia Lighthouse](npcs.md#npc_iberia_lighthouse) dynamically scaled (Base 100.0HP)  
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Sentinel](npcs.md#npc_sentinel) 50000HP  
 10 <img src="hud_images/mark_sniper_r3.png" alt="C" width="16"/> [Death Marker](npcs.md#npc_death_marker) 65000HP  
 5 <img src="hud_images/seargent_ideal.png" alt="C" width="16"/> [Runaka](npcs.md#npc_runaka) 250000HP  
@@ -1716,7 +1716,7 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 6 <img src="hud_images/victoria_blocker.png" alt="C" width="16"/> [Blocker](npcs.md#npc_blocker) 3450HP  
 5 <img src="hud_images/victoria_bulldozer.png" alt="C" width="16"/> [Bulldozer](npcs.md#npc_bulldozer) 7000HP  
 ## 14
-1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) GetBuildingHealth()HP  
+1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) [dynamic] HP  
 15 <img src="hud_images/victoria_shotgunner.png" alt="C" width="16"/> [Shotgunner](npcs.md#npc_shotgunner) 1750HP  
 10 <img src="hud_images/victoria_destructor.png" alt="C" width="16"/> [Victoria Destructor](npcs.md#npc_destructor) 4000HP  
 9 <img src="hud_images/victoria_hardener.png" alt="C" width="16"/> [Hardender](npcs.md#npc_hardener) 1500HP  
@@ -1785,7 +1785,7 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 9 <img src="hud_images/victoria_assaulter.png" alt="C" width="16"/> [Assaulter](npcs.md#npc_assaulter) 6000HP  
 6 <img src="./hud_images/missing.png" alt="C" width="16"/> [Scorcher](npcs.md#npc_scorcher) 6300HP  
 ## 23
-1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) GetBuildingHealth()HP  
+1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) [dynamic] HP  
 7 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) 9000HP  
 6 <img src="hud_images/victoria_booster.png" alt="C" width="16"/> [Booster](npcs.md#npc_booster) 4000HP  
 2 <img src="hud_images/victoria_tacticalprotectors.png" alt="C" width="16"/> [Victoria Tactical Protector](npcs.md#npc_victoria_protector) 15000HP  
@@ -1806,7 +1806,7 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 9 <img src="hud_images/victoria_bombcart.png" alt="C" width="16"/> [Bomb Cart](npcs.md#npc_bombcart) 750HP  
 4 <img src="hud_images/victoria_mortar.png" alt="C" width="16"/> [Victorian Artillerist](npcs.md#npc_victorian_artillerist) 5000HP  
 ## 26
-1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) GetBuildingHealth()HP  
+1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) [dynamic] HP  
 5 <img src="hud_images/victoria_mechafist.png" alt="C" width="16"/> [Mechafist](npcs.md#npc_mechafist) 9000HP  
 6 <img src="hud_images/victoria_tacticalunits.png" alt="C" width="16"/> [Victoria Tacticalunit](npcs.md#npc_victoria_tacticalunit) 7500HP  
 5 <img src="./hud_images/missing.png" alt="C" width="16"/> [Scorcher](npcs.md#npc_scorcher) 6300HP  
@@ -1860,7 +1860,7 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 10 <img src="hud_images/victoria_tanker.png" alt="C" width="16"/> [Tanker](npcs.md#npc_tanker) 22000HP  
 8 <img src="hud_images/victoria_taser.png" alt="C" width="16"/> [Victoria Taser](npcs.md#npc_taser) 25000HP  
 ## 32
-1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) GetBuildingHealth()HP  
+1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) [dynamic] HP  
 8 <img src="hud_images/victoria_welder.png" alt="C" width="16"/> [Welder](npcs.md#npc_welder) 25000HP  
 2 <img src="hud_images/victoria_assault_vehicle.png" alt="C" width="16"/> [Victorian Assault Vehicle](npcs.md#npc_victorian_assault_vehicle) 100000HP  
 2 <img src="hud_images/victoria_mechanist.png" alt="C" width="16"/> [Mechanist](npcs.md#npc_mechanist) 35000HP  
@@ -1884,7 +1884,7 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 14 <img src="hud_images/victoria_ambusher.png" alt="C" width="16"/> [Brassbunker Ambusher](npcs.md#npc_ambusher) 12000HP  
 1 <img src="hud_images/victoria_signaller.png" alt="C" width="16"/> [Signaller](npcs.md#npc_signaller) 50000HP  
 ## 35
-1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) GetBuildingHealth()HP  
+1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) [dynamic] HP  
 6 <img src="hud_images/victoria_tanker.png" alt="C" width="16"/> [Tanker](npcs.md#npc_tanker) 22000HP  
 4 <img src="hud_images/victoria_tacticalunits.png" alt="C" width="16"/> [Victoria Tacticalunit](npcs.md#npc_victoria_tacticalunit) 12500HP  
 1 <img src="hud_images/pyro_freeze_1.png" alt="C" width="16"/> [Freezing Cleaner](npcs.md#npc_freezing_cleaner) 1100HP  
@@ -1911,7 +1911,7 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 1 <img src="hud_images/victoria_assault_vehicle.png" alt="C" width="16"/> [Victorian Assault Vehicle](npcs.md#npc_victorian_assault_vehicle) 225000HP  
 10 <img src="hud_images/victoria_charger.png" alt="C" width="16"/> [Victoria Charger](npcs.md#npc_charger) 10000HP  
 ## 38
-1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) GetBuildingHealth()HP  
+1 <img src="hud_images/victoria_factory.png" alt="C" width="16"/> [Victoria Factory](npcs.md#npc_victoria_factory) [dynamic] HP  
 3 <img src="./hud_images/missing.png" alt="C" width="16"/> [Raider](npcs.md#npc_raider) 50000HP  
 3 <img src="hud_images/victoria_ballistas.png" alt="C" width="16"/> [Ballista](npcs.md#npc_ballista) 50000HP  
 2 <img src="hud_images/victoria_ironshield.png" alt="C" width="16"/> [IronShield](npcs.md#npc_ironshield) 60000HP _(scaled)_  
