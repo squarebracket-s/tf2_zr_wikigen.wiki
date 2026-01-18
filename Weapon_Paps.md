@@ -1,5 +1,5 @@
 # Grenade  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Grenade)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#grenade)  
 ##  _Path 1_  
 ###  Grenade \[d55b110f\]  
   
@@ -30,7 +30,7 @@ $3000
 -During raids it has 3x the cooldown  
 -cooldown reverted back to normal.  
 # Syringe Gun  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Syringe Gun)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#syringe-gun)  
 ###  Cleanse Gun \[56c195d5\]  
   
 $2000  
@@ -50,7 +50,7 @@ $12000
 -Increased damage  
 -Increased attackspeed  
 # Flaregun  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Flaregun)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#flaregun)  
 ###  Flaregun \[0eb55f76\]  
   
 $1200  
@@ -72,7 +72,7 @@ $12000
 -Increased damage  
 -Increased attackspeed  
 # USP  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#USP)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#usp)  
 ###  Modified Pistol \[9b7bb4d8\]  
   
 $800  
@@ -102,7 +102,7 @@ $12000
 -Reduced damage falloff  
 -Ability lasts longer.  
 # The Righteous Bison  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Righteous Bison)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-righteous-bison)  
 ###  Pomson 7000 \[98f4a552\]  
   
 $2750  
@@ -138,7 +138,7 @@ $10000
 -Increased Clip size  
 -Increased attackspeed  
 # Sniper Rifle  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Sniper Rifle)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#sniper-rifle)  
 ###  Slug Rifle \[aff8fb20\]  
   
 $2500  
@@ -156,7 +156,7 @@ $10000
 -Massively Increased damage  
 -Increased attackspeed  
 # Shotgun  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Shotgun)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#shotgun)  
 ##  _Path 1_  
 ###  MH Shotgun \[5fe96f64\]  
   
@@ -211,7 +211,7 @@ $10000
 -Increased Clip size  
 -Increased attackspeed  
 # SMG  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#SMG)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#smg)  
 ###  SMG \[679cd182\]  
   
 $800  
@@ -257,7 +257,7 @@ $12000
 -Standing still increases accuracy  
 -Croching boosts reloadspeed  
 # Huntsman  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Huntsman)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#huntsman)  
 ##  _Path 1_  
 ###  Crossbow \[f7261fe1\]  
   
@@ -301,7 +301,7 @@ $10000
 -Increased damage  
 -Increased attackspeed  
 # Deagle  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Deagle)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#deagle)  
 ##  _Path 1_  
 ###  Zombie-Drill \[a468a92b\]  
   
@@ -369,7 +369,7 @@ $12000
 ##     _Path 1_  
 ##     _Path 2_  
 # Casino  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Casino)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#casino)  
 ###  Casino - Walmart \[95296361\]  
   
 $4000  
@@ -393,7 +393,7 @@ $10777
 -You gain more dollars.  
 -Roll the slots: buffs have been improved  
 # Leone 12 Gauge Super  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Leone 12 Gauge Super)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#leone-12-gauge-super)  
 ###  Leone 12 Gauge Super \[96650237\]  
   
 $3000  
@@ -417,7 +417,7 @@ $12000
 -Increases damage.  
 -Increased ability knockback, massively  
 # Flamethrower  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Flamethrower)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#flamethrower)  
 ###  Flamethrower \[bdefe2f2\]  
   
 $3500  
@@ -438,7 +438,7 @@ $12000
 -Increased Resistances  
 -Gain additional 10％ Extra Range  
 # Grenade Launcher  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Grenade Launcher)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#grenade-launcher)  
 ###  Grenade Launcher \[0a069a91\]  
   
 $2500  
@@ -487,7 +487,7 @@ $12000
 -Increased reloadspeed  
 -Increased clipsize  
 # Tommygun  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Tommygun)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#tommygun)  
 ###  Tommygun \[dd6f2408\]  
   
 $5000  
@@ -504,7 +504,7 @@ $12000
 -Increased damage  
 -Increased attackspeed  
 # Stickybomb Launcher  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Stickybomb Launcher)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#stickybomb-launcher)  
 ###  Stickybomb Launcher \[90f90a7b\]  
   
 $4500  
@@ -524,7 +524,7 @@ $12000
 -Increased attackspeed  
 -More stickies out at once  
 # Tornado-Blitz  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Tornado-Blitz)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#tornado-blitz)  
 ###  Tornado-Blitz \[fccc9254\]  
   
 $5000  
@@ -543,7 +543,7 @@ $12000
 -Increased damage  
 -Increased attackspeed  
 # Double Barrel Shotgun  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Double Barrel Shotgun)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#double-barrel-shotgun)  
 ###  Double Barrel Shotgun \[39cb84dd\]  
   
 $3500  
@@ -564,7 +564,7 @@ $10000
 -Increased attackspeed  
 -Increased reloadspeed  
 # Rusty Rifle  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Rusty Rifle)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#rusty-rifle)  
 ###  Bold Action Rifle \[7323cc81\]  
   
 $6000  
@@ -580,7 +580,7 @@ $12000
 -BIG SHOT: Penetrates more zombies and deals more damage.  
 -BRAIN BLAST: If Big Shot headshots at least one zombie, trigger an explosion on the last zombie hit.  
 # RPG  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#RPG)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#rpg)  
 ###  RPG \[964b2976\]  
   
 $7000  
@@ -603,7 +603,7 @@ $12500
 -Has better enemy pierce  
 -Guiding missile becomes slower, and a much bigger cooldown, and charges slower, but deals immensive damage  
 # Boomerang  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Boomerang)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#boomerang)  
 ##  _Path 1_  
 ###  Whirling Glaive \[d4228fef\]  
   
@@ -642,7 +642,7 @@ $12000
 -Fires 3 projectiles.  
 -M2 summons many fast firing boomerangs.  
 # The Trash Cannon  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Trash Cannon)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-trash-cannon)  
 ###  Greater Garbage \[2dc32c08\]  
   
 $6000  
@@ -663,7 +663,7 @@ $12000
 ##    _Path 2_  
 ##   _Path 2_  
 # P15t0l  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#P15t0l)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#p15t0l)  
 ###  P15t0l \[1af9f51e\]  
   
 $6000  
@@ -674,7 +674,7 @@ $12000
 -Weapon shoots more randomly  
 -Increased damage.  
 # IEM Launcher  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#IEM Launcher)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#iem-launcher)  
 ##  _Path 1_  
 ###  IEM Launcher \[c4d2d9a5\]  
   
@@ -700,7 +700,7 @@ $8000
 -2nd firing mode:  
 Fires a laser cutter which can either grow in size, or stay the same size.  
 # Victorian Launcher  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Victorian Launcher)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#victorian-launcher)  
 ###  Victorian Launcher \[ff0135af\]  
   
 $6750  
@@ -719,7 +719,7 @@ The Glorious Spear of Victoria.
 -New ability - Barrage: For 30 seconds, your attack speed will be shortened immensively and after 15 seconds, the damage will be increased too.  
 -Warning! Your health will start to drain after 15 seconds  
 # Explosault Rifle  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Explosault Rifle)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#explosault-rifle)  
 ##  _Path 1_  
 ###  Enhancement: Heat Sink Discharge \[e68b83c0\]  
   
@@ -748,7 +748,7 @@ A small blue military laser beacon. How did a civilian get his hands on this?
 Use M2 to load special rounds. Fire it to locate the bombardment area  
 bombardment will begin when you reload  
 # Elite Sniper  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Elite Sniper)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#elite-sniper)  
 ##  _Path 1_  
 ###  Maim MOAB \[b15cfd8a\]  
   
@@ -775,7 +775,7 @@ $11500
 -Decreased cooldown on supply drops, increased attack speed, and bouncing  
 -bullets for all players is now smart and will target high health targets.  
 # Riot Gun  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Riot Gun)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#riot-gun)  
 ##  _Path 1_  
 ###  Riot Gun \[16980022\]  
   
@@ -794,7 +794,7 @@ $10000
 - R -> M2  
 -M2 Pushes enemies.  
 # Outlaw's Railcannon  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Outlaw's Railcannon)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#outlaw's-railcannon)  
 ###  Experimental TAU Unit \[b81b1825\]  
   
 $7500  
@@ -810,7 +810,7 @@ $12000
 -Increased attackspeed.  
 -Percentage of truedamage is now 15％  
 # Boomstick  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Boomstick)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#boomstick)  
 ###  Boomstick \[3c03c2c1\]  
   
 $6000  
@@ -833,7 +833,7 @@ $10000
 -loads up to 8 shells  
 -Louder  
 # Heavy Particle Rifle  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Heavy Particle Rifle)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#heavy-particle-rifle)  
 ###  Heavy Particle Rifle \[57fad619\]  
   
 $7500  
@@ -847,7 +847,7 @@ $10000
 -Increased Clip size  
 -Increased attackspeed  
 # Star Shooter  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Star Shooter)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#star-shooter)  
 ###  Super Star Shooter \[9ad29db5\]  
   
 $10000  
@@ -855,7 +855,7 @@ $10000
 -reduced overheat gained each shot and gains an ability.  
 -Ability gives increased attack speed and removes overheat gain from shooting for 7.5 seconds.  
 # Knife  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Knife)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#knife)  
 ###  Knife \[a6e63a8e\]  
   
 $2000  
@@ -908,7 +908,7 @@ $10000
   
 -Gain more random buffs on attack.  
 # Hammer  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Hammer)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#hammer)  
 ###  Hammer \[8dc5bab9\]  
   
 $2500  
@@ -936,7 +936,7 @@ $11000
 -Attackspeed buffed on each hit upto a limit  
 -Attackspeed buff fades if not hitting.  
 # Sensal's Scythe  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Sensal's Scythe)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#sensal's-scythe)  
 ###  Sensal's Scythe \[9ed48515\]  
 #medieval  
 $2500  
@@ -958,7 +958,7 @@ $12500
 -Gain the ability to summon after images which fire lasers onto targets.  
 -Attacks targets you look at, if they arent valid, then its any close enemy.  
 # Steel Dagger  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Steel Dagger)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#steel-dagger)  
 ###  Blemishines Dagger \[421babd2\]  
   
 $2500  
@@ -985,7 +985,7 @@ $6500
 -Increased resistances  
 -Increased damage.  
 # Expidonsan Energy Blade  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Expidonsan Energy Blade)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#expidonsan-energy-blade)  
 ##  _Path 1_  
 ###  Complete Blade \[5af8c0e3\]  
   
@@ -1042,7 +1042,7 @@ $12000
 -You now gain regeneration while having the void buff.  
 -Gain 10％ Melee resistance.  
 # Old Wooden Board  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Old Wooden Board)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#old-wooden-board)  
 ##  _Path 1_  
 ###  Spike Shield \[5bf958e2\]  
   
@@ -1088,7 +1088,7 @@ A shield that was designed to hurt the soul.
 -Increased damage  
 Gain 20％ resistance while holding  
 # Fire Axe  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Fire Axe)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#fire-axe)  
 ###  Fire Axe \[5b3c3704\]  
   
 $2500  
@@ -1166,7 +1166,7 @@ $5000
 -You do more dmg, and take less damage during ability.  
 -Damage Increased  
 # Flaming Tail Knight  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Flaming Tail Knight)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#flaming-tail-knight)  
 ###  Flaming Tail Knight \[cdad0e27\]  
   
 $2500  
@@ -1191,7 +1191,7 @@ $9000
 -Decreased ability cooldown.  
 -Ability instead grants 80％ (x0.5 vs Raids) chance to dodge any attack.  
 # Broken Rapier  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Broken Rapier)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#broken-rapier)  
 ###  Bent Rapier \[9556ab48\]  
   
 $3500  
@@ -1221,7 +1221,7 @@ $6250
 -Increased Damage.  
 -Duel!: Reward is improved.  
 # Survivalist Blade  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Survivalist Blade)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#survivalist-blade)  
 ###  Professional's Blade \[2c26894c\]  
   
 $3500  
@@ -1242,7 +1242,7 @@ $12000
 -R Buffs you with more damage and resistancebut sacrafices 20％ of your maxhealth(cant kill you)  
 -During buff Ability, have infinite knives.  
 # Castle Breaker  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Castle Breaker)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#castle-breaker)  
 ###  Castle Breaker \[f2db0d72\]  
   
 $5500  
@@ -1266,7 +1266,7 @@ A giant spear used by Giant Victorian Elite robots. They are both powerful and h
 -Unlocks new ability(M2)  
 -Attack 2 targets at once and attack twice.  
 # Angelica Shotgonnus  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Angelica Shotgonnus)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#angelica-shotgonnus)  
 ##  _Path 1_  
 ###  Полумесяц \[bf9b85c2\]  
   
@@ -1315,7 +1315,7 @@ $12000
 -Overheal is increased.  
 -Crit Chance Increases.  
 # Vampire Knives  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Vampire Knives)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#vampire-knives)  
 ##  _Path 1_  
 ###  The Swift Slicer \[d77b8fc4\]  
   
@@ -1356,7 +1356,7 @@ $10000
 -Increased damage  
 -Throws more cleavers on M2.  
 # Fractured Ark  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Fractured Ark)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#fractured-ark)  
 ###  Repaired Ark \[0bcae695\]  
   
 $5400  
@@ -1447,7 +1447,7 @@ $2500
 -Increased damage  
 -More pullforce.  
 # Wrathful Blade  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Wrathful Blade)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#wrathful-blade)  
 ###  Fuming Knight's Blade \[4479f720\]  
   
 $8000  
@@ -1461,7 +1461,7 @@ $12000
 -WRATH STRIKE: Infernal Fury now charges up a very powerful melee  
 -attack, which is activated when Infernal Fury ends.  
 # Preaching Sword  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Preaching Sword)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#preaching-sword)  
 ###  Preaching Sword \[37c20afc\]  
   
 $4000  
@@ -1492,7 +1492,7 @@ $10000
 You receive 50％ Healing.  
 Charge with M2 gain heavy resistances during charge.  
 # Longsword  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Longsword)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#longsword)  
 ###  Longsword \[3b528221\]  
   
 $5000  
@@ -1521,7 +1521,7 @@ $10000
 ##    _Path 3_  
 ##    _Path 4_  
 # Fantasy Blade  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Fantasy Blade)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#fantasy-blade)  
 ###  Fantasy Blade \[43ebd12a\]  
   
 $9000  
@@ -1533,7 +1533,7 @@ $11250
 -By Crouching And pressing Mouse 2 you can teleport to a npc, Costs 3 shards to use  
 -Note: This ability WILL only work if you are looking at an enemy  
 # Mlynar's Newspaper  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Mlynar's Newspaper)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#mlynar's-newspaper)  
 ###  Newest Article \[a83089ee\]  
 #medieval  
 $10000  
@@ -1544,7 +1544,7 @@ $10000
 -Gain increased Resistance, damage, parry damage, and less penalty after hurting a raid or killing enemies.  
 -You charge faster and have less cooldown.  
 # Chainsaw  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Chainsaw)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#chainsaw)  
 ###  Sawrunner's Chainsaw \[0e40cbfd\]  
   
 $8000  
@@ -1560,7 +1560,7 @@ $10000
 -Increased resistance  
 -bleed enemies very briefly.  
 # Speed Fists Of Speed  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Speed Fists Of Speed)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#speed-fists-of-speed)  
 ###  Speed Fists Of Speed \[418cc024\]  
   
 $9000  
@@ -1572,7 +1572,7 @@ $11000
 -Increased damage  
 -Increased attackspeed  
 # Medusa Teslar Stick  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Medusa Teslar Stick)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#medusa-teslar-stick)  
 ###  Teslar Saber \[c48ed8e1\]  
   
 $8000  
@@ -1587,7 +1587,7 @@ $12000
 -bleed lasts longer  
 -More melee resistance.  
 # Abyssal Greatsword  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Abyssal Greatsword)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#abyssal-greatsword)  
 ###  Abyssal Greatsword - The Corrupted \[5dd00dc5\]  
   
 $10000  
@@ -1596,20 +1596,20 @@ She always wished to keep her teams safe and strong. Now, her dream is fulfilled
 -Increased resistances  
 -Unlock new ability: When used, gain 10％ damage buff every hit that adds up(Max x2.0 dmg) and gain slight resistance  
 # Fists Of Kahmlstein  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Fists Of Kahmlstein)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#fists-of-kahmlstein)  
 # Judgement Of Iberia  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Judgement Of Iberia)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#judgement-of-iberia)  
 # Vows of the Sea  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Vows of the Sea)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#vows-of-the-sea)  
 ###  Vows of the Sea \[4f41e42d\]  
   
 $15000  
 Hits three targets at once, increases healing and health.  
 All Seaborn faction weapons gain massive health and damage increase.  
 # Infinity Blade  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Infinity Blade)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#infinity-blade)  
 # Basic Wand  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Basic Wand)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#basic-wand)  
 ###  Particle Wand \[9f2fae8c\]  
   
 $2500  
@@ -1627,7 +1627,7 @@ $12000
 -Increased damage  
 -Increased attackspeed  
 # Quincy's Bow  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Quincy's Bow)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#quincy's-bow)  
 ###  Quincy's Bow \[3421c950\]  
   
 $3500  
@@ -1657,7 +1657,7 @@ $10250
 -Increased Damage  
 -After hitting enough enemy combatants, you gain the ability to fire a DEVESTATING hyper arrow.  
 # Gravaton Spell  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Gravaton Spell)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#gravaton-spell)  
 ###  Gravaton Spell \[f9f2897d\]  
   
 $2000  
@@ -1679,7 +1679,7 @@ $10100
 -Increased Damage  
 -Reduced attackspeed.  
 # Cryo Staff  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Cryo Staff)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#cryo-staff)  
 ###  Cryo Staff \[631890c5\]  
   
 $1500  
@@ -1698,7 +1698,7 @@ $11000
 -Increased attackspeed  
 -Debuff is stronger  
 # Bubble Wand  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Bubble Wand)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#bubble-wand)  
 ###  Bubble Wand \[8e1f2838\]  
   
 $2500  
@@ -1727,7 +1727,7 @@ Greatly increases damage and very slightly increases swing speed.
 Increases the damage boost based on lifetime.  
 -Slightly strengthens Bubble Frenzy's debuff penalty, and increases its duration a bit.  
 # Reiuji Wand  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Reiuji Wand)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#reiuji-wand)  
 ###  Reiuji Wand \[af3b866a\]  
   
 $1500  
@@ -1788,7 +1788,7 @@ More:
 -Multi Shot  
 -Barrage Size  
 # Fire Wand  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Fire Wand)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#fire-wand)  
 ###  Fire Wand \[2a09a80e\]  
   
 $4000  
@@ -1809,7 +1809,7 @@ $12000
 -Fires 5 fireballs in quick succession, subsequent fireballs deal less damage.  
 -Your basic attacks deal much more damage.  
 # Crystal Shard  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Crystal Shard)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#crystal-shard)  
 ###  Insanity Sigil \[d89cbb66\]  
   
 $7000  
@@ -1832,7 +1832,7 @@ $12000
 -Sigil cd reduction buffed a bit.  
 -You can return to your crystal while charging  
 # Raigeki  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Raigeki)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#raigeki)  
 ###  Direct Current \[76f9ea75\]  
   
 $4000  
@@ -1866,7 +1866,7 @@ $10000
 $999999  
 TEMP BLOCKED  
 # Lightning Staff  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Lightning Staff)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#lightning-staff)  
 ###  Lightning Staff \[1ca21934\]  
   
 $8000  
@@ -1892,7 +1892,7 @@ Ability changes:
 -When no enemies nearby, gain !!, 10％ more dmg and faster ability charge.  
 -Projectile speed/Range affect manacost.  
 # Staff of the Skull Servants  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Staff of the Skull Servants)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#staff-of-the-skull-servants)  
 ###  Wightmare \[4fbd2e31\]  
   
 $8000  
@@ -1906,7 +1906,7 @@ $12000
 -Enables you to have up to four skulls active at once.  
 ##   _Path 2_  
 # Junker Staff  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Junker Staff)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#junker-staff)  
 ##  _Path 1_  
 ###  Ruilus Blade \[ebbb14ad\]  
   
@@ -1950,7 +1950,7 @@ Increase Damage
 When R is active:  
 Press M2 To drain your hp, but drains enemies around you aswell to heal you.  
 # Prismatic Wand  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Prismatic Wand)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#prismatic-wand)  
 ###  Prismatic Wand \[a68b4d5a\]  
   
 $3250  
@@ -1988,7 +1988,7 @@ Neuvellete Pulse
 $5250  
 Neuvellete Feedback  
 # Psychokinesis  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Psychokinesis)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#psychokinesis)  
 ##  _Path 1_  
 ###  Increased Dosage \[ea087d5b\]  
   
@@ -2019,7 +2019,7 @@ It is ridiculously heavy now. Have fun carrying it around everywhere!''
 -Increases Damage  
 -Increased attackspeed.  
 # Beam Wand  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Beam Wand)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#beam-wand)  
 ##  _Path 1_  
 ###  Beam Wand \[51ae9fc2\]  
   
@@ -2041,7 +2041,7 @@ Beam Wand pap Alt 2
 ##    _Path 1_  
 ##    _Path 2_  
 # Impact Lance  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Impact Lance)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#impact-lance)  
 ##  _Path 1_  
 ###  Heavy Lance \[d784b697\]  
   
@@ -2083,7 +2083,7 @@ $10000
 The Impact Lance, a true work of Magical engineering, Fast, agile, and deadly!  
 It can almost scratch the heavens  
 # Alchemist Potion  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Alchemist Potion)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#alchemist-potion)  
 ##  _Path 1_  
 ###  Berserker Brew \[9a72d8f2\]  
   
@@ -2137,7 +2137,7 @@ $10000
 -M2 now is able to weaken enemy skin, causing a permanent debuff and slow and making them deal less damage.  
 -Bosses will instead remove this debuff after a few seconds, raids even faster.  
 # Lantean Staff  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Lantean Staff)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#lantean-staff)  
 ###  Lantean Staff \[0698da1e\]  
   
 $7500  
@@ -2154,7 +2154,7 @@ $7500
 -Less damage loss on penetration  
 -Lower damage penalty on overcharge too  
 # Homing Staff  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Homing Staff)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#homing-staff)  
 ###  Snowey Attraction Staff \[b29af6e1\]  
   
 $10000  
@@ -2162,7 +2162,7 @@ $10000
 -Increased attackspeed  
 -M2 has little to no cooldown.  
 # The Standchen  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Standchen)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-standchen)  
 ##  _Path 1_  
 ###  The Standchen Pap \[db781605\]  
   
@@ -2181,14 +2181,14 @@ $3500
 -Increased Damage  
 -Deals an additional 30％ damage if an enemy is under an elemental effect.  
 # Wand of Osmosis  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Wand of Osmosis)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#wand-of-osmosis)  
 ###  Wand of Siphoning \[ce455976\]  
   
 $10000  
 -Increased damage  
 -Increased attackspeed  
 # The Ritualist  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Ritualist)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-ritualist)  
 ##  _Path 1_  
 ###  Necrosis Ritualist \[7260367d\]  
   
@@ -2216,24 +2216,24 @@ $8000
 -splash damage can now hit up to 6 enemies.  
 -Ability spawns a summon that on death will explode, inflicting bleeding and Nervous Impairment.  
 # Wind Staff  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Wind Staff)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#wind-staff)  
 # Elemental Staff  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Elemental Staff)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#elemental-staff)  
 # Whistle Stop  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Whistle Stop)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#whistle-stop)  
 # Medikit  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Medikit)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#medikit)  
 # Super-Uber-Saw  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Super-Uber-Saw)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#super-uber-saw)  
 ###  Superer Uberer Sawer \[7e3d2a01\]  
   
 $1000  
 -Increased damage  
 -Gives 25％ more range.  
 # Magic Potion  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Magic Potion)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#magic-potion)  
 # Medigun  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Medigun)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#medigun)  
 ##  _Path 1_  
 ###  Adaptive Medigun \[3249aca6\]  
   
@@ -2254,7 +2254,7 @@ $2000
 -Uber grants attackspeed, damage, and mana as a buff  
 -Reduces uberduration by 1 second.  
 # The Health Hose  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Health Hose)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-health-hose)  
 ##  _Path 1_  
 ###  Health Hose Mk.II \[e534de6c\]  
   
@@ -2276,7 +2276,7 @@ $1000
 $1000  
 -Unlocks a special type of übercharge which temporarily triples your healing.  
 # Crusader's Crossbow  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Crusader's Crossbow)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#crusader's-crossbow)  
 ###  Super Bolt Crusader \[81d3d1ba\]  
   
 $1500  
@@ -2287,7 +2287,7 @@ $1500
 -They require a windup of 2 seconds.  
 -You can place upto 2 per usage.  
 # Song Of The Ocean  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Song Of The Ocean)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#song-of-the-ocean)  
 ###  Protecta's Peace \[d80af6ab\]  
   
 $2000  
@@ -2295,63 +2295,63 @@ $2000
 -heals 25％ more.  
 -Gain 10％ ranged resistance and an extra 5％ melee resistance.  
 # The Battalion's Backup  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Battalion's Backup)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-battalion's-backup)  
 # Ancient Banner  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Ancient Banner)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#ancient-banner)  
 # Buff Banner  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Buff Banner)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#buff-banner)  
 ###  Buff Banner \[c33a17cc\]  
   
 $7500  
 -Buff becomes permanent.  
 # The Tinker  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Tinker)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-tinker)  
 # The Merchant  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Merchant)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-merchant)  
 # The Dragon of Dojima  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Dragon of Dojima)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-dragon-of-dojima)  
 # Plasmic Surprise  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Plasmic Surprise)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#plasmic-surprise)  
 # Seaborn Infection  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Seaborn Infection)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#seaborn-infection)  
 # The Zealot  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Zealot)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-zealot)  
 # King's Broken Blade  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#King's Broken Blade)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#king's-broken-blade)  
 # The Flagellant  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Flagellant)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-flagellant)  
 # Magia Fractal  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Magia Fractal)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#magia-fractal)  
 # Expidonsa's Prototype  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Expidonsa's Prototype)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#expidonsa's-prototype)  
 # Therapy  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Therapy)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#therapy)  
 # The Blitzkrieg  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Blitzkrieg)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-blitzkrieg)  
 # Mechanized Terror  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Mechanized Terror)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#mechanized-terror)  
 # The Arsenal  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Arsenal)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-arsenal)  
 # Morphine  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Morphine)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#morphine)  
 # Throwable Armor Grenade  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Throwable Armor Grenade)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#throwable-armor-grenade)  
 # Reconstructive Teleporter  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Reconstructive Teleporter)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#reconstructive-teleporter)  
 # Throwable Survival Grenade  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Throwable Survival Grenade)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#throwable-survival-grenade)  
 # Experimental Burst Pack  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Experimental Burst Pack)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#experimental-burst-pack)  
 # Reinforce  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Reinforce)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#reinforce)  
 # Throwable Repair Kit  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Throwable Repair Kit)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#throwable-repair-kit)  
 # Deployable Quantum Suit  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Deployable Quantum Suit)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#deployable-quantum-suit)  
 # Wrench  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Wrench)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#wrench)  
 # Nail Gun  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Nail Gun)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#nail-gun)  
 ##  _Path 1_  
 ###  Barricader's SMG \[486c0d50\]  
   
@@ -2363,9 +2363,9 @@ $1500
 $1500  
 -High firerate, low damage dealing SMG.  
 # Builders Axe  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Builders Axe)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#builders-axe)  
 # Ranged Spike Layer  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Ranged Spike Layer)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#ranged-spike-layer)  
 ###  Ranged Lego Layer \[7e882800\]  
   
 $2000  
@@ -2373,176 +2373,176 @@ $2000
 -Spike limit increases  
 -damage increases slightly.  
 # Worn Expidonsan Repair Device  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Worn Expidonsan Repair Device)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#worn-expidonsan-repair-device)  
 ###  Pristine Expidonsan Repair Device \[01f7a1d1\]  
   
 $1500  
 -75％ more range.  
 -Repairs 25％ faster.  
 # Aresenal's Tripmine Layer  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Aresenal's Tripmine Layer)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#aresenal's-tripmine-layer)  
 # Chemical Spewer  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Chemical Spewer)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#chemical-spewer)  
 ###  Chemical Spewer \[fc6b8365\]  
   
 $5000  
 -Base damage is increased  
 -Consumes less ammo.  
 # Ancestor Launcher  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Ancestor Launcher)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#ancestor-launcher)  
 # Accurate Marksman  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Accurate Marksman)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#accurate-marksman)  
 # Ammo Coat  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Ammo Coat)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#ammo-coat)  
 # Compacted Rounds  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Compacted Rounds)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#compacted-rounds)  
 # Ammo Coat Elite  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Ammo Coat Elite)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#ammo-coat-elite)  
 # Antidote Coated Bullets  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Antidote Coated Bullets)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#antidote-coated-bullets)  
 # Anti-Matter Bullets  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Anti-Matter Bullets)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#anti-matter-bullets)  
 # Expidonsan's Black hole Storage Unit  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Expidonsan's Black hole Storage Unit)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#expidonsan's-black-hole-storage-unit)  
 # Cannibalism  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Cannibalism)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#cannibalism)  
 # Copium  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Copium)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#copium)  
 # Cocain  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Cocain)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#cocain)  
 # Steroids  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Steroids)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#steroids)  
 # LSD  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#LSD)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#lsd)  
 # Crystal Meth  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Crystal Meth)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#crystal-meth)  
 # God's Might  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#God's Might)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#god's-might)  
 # Bob's Enhancer  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Bob's Enhancer)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#bob's-enhancer)  
 # Void's Glimpse  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Void's Glimpse)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#void's-glimpse)  
 # Magical Haste  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Magical Haste)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#magical-haste)  
 # Magical Book  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Magical Book)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#magical-book)  
 # Hastening Potion  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Hastening Potion)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#hastening-potion)  
 # The Lost Pages of Mazeat  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#The Lost Pages of Mazeat)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#the-lost-pages-of-mazeat)  
 # Betweenlands Potion  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Betweenlands Potion)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#betweenlands-potion)  
 # Master Sorcerer  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Master Sorcerer)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#master-sorcerer)  
 # Bob's Magic  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Bob's Magic)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#bob's-magic)  
 # Ruina's Sacret Magic Ways  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Ruina's Sacret Magic Ways)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#ruina's-sacret-magic-ways)  
 # Doctor Certificate  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Doctor Certificate)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#doctor-certificate)  
 # Professor Certificate  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Professor Certificate)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#professor-certificate)  
 # Death Certificate  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Death Certificate)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#death-certificate)  
 # Reaper's Certificate  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Reaper's Certificate)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#reaper's-certificate)  
 # Hell's Certificate  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Hell's Certificate)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#hell's-certificate)  
 # Medic's Lost Medical Lisence  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Medic's Lost Medical Lisence)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#medic's-lost-medical-lisence)  
 # Helena's Elite Medicine  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Helena's Elite Medicine)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#helena's-elite-medicine)  
 # Construction Novice  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Construction Novice)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#construction-novice)  
 # Construction Apprentice  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Construction Apprentice)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#construction-apprentice)  
 # Engineering Repair Handling book  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Engineering Repair Handling book)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#engineering-repair-handling-book)  
 # Construction Worker  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Construction Worker)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#construction-worker)  
 # Alien Repair Handling book  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Alien Repair Handling book)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#alien-repair-handling-book)  
 # Construction Expert  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Construction Expert)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#construction-expert)  
 # Cosmic Repair Handling book  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Cosmic Repair Handling book)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#cosmic-repair-handling-book)  
 # Construction Master  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Construction Master)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#construction-master)  
 # Construction Killer  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Construction Killer)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#construction-killer)  
 # Wildingen's Elite Building Components  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Wildingen's Elite Building Components)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#wildingen's-elite-building-components)  
 # Body armor  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Body armor)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#body-armor)  
 # Kevlar  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Kevlar)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#kevlar)  
 # Heavy Vest  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Heavy Vest)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#heavy-vest)  
 # Grigori's Blessing  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Grigori's Blessing)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#grigori's-blessing)  
 # Adrenaline  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Adrenaline)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#adrenaline)  
 # Sigmar's Curage  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Sigmar's Curage)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#sigmar's-curage)  
 # Full Riot Gear Set  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Full Riot Gear Set)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#full-riot-gear-set)  
 # Grigori's Special Antidote  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Grigori's Special Antidote)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#grigori's-special-antidote)  
 # Healthy Apple from Bob  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Healthy Apple from Bob)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#healthy-apple-from-bob)  
 # Spookmaster's Strong Bone Amplifier  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Spookmaster's Strong Bone Amplifier)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#spookmaster's-strong-bone-amplifier)  
 # Bob's Server Cleaner Polisher  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Bob's Server Cleaner Polisher)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#bob's-server-cleaner-polisher)  
 # Panic Attack  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Panic Attack)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#panic-attack)  
 # Mechanic  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Mechanic)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#mechanic)  
 # Wrenchy Hands  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Wrenchy Hands)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#wrenchy-hands)  
 # Sniper Sentry  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Sniper Sentry)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#sniper-sentry)  
 # Minigun Sentry  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Minigun Sentry)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#minigun-sentry)  
 # Glass Cannon Blueprints  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Glass Cannon Blueprints)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#glass-cannon-blueprints)  
 # Expert Trapper  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Expert Trapper)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#expert-trapper)  
 # Heavy Caliber  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Heavy Caliber)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#heavy-caliber)  
 # Army Belt  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Army Belt)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#army-belt)  
 # Headshot Affinity  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Headshot Affinity)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#headshot-affinity)  
 # Proximity Ammunition  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Proximity Ammunition)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#proximity-ammunition)  
 # Mage Fragility  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Mage Fragility)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#mage-fragility)  
 # Mystical Overcharge  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Mystical Overcharge)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#mystical-overcharge)  
 # Concentrated Agelitus  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Concentrated Agelitus)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#concentrated-agelitus)  
 # Heavy Fat  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Heavy Fat)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#heavy-fat)  
 # Android  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Android)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#android)  
 # Soft Shoes  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Soft Shoes)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#soft-shoes)  
 # Living Armor  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Living Armor)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#living-armor)  
 # Sticky Support Grenades  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Sticky Support Grenades)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#sticky-support-grenades)  
 # Armor Visualiser  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Armor Visualiser)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#armor-visualiser)  
 # Building Health Forcer  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Building Health Forcer)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#building-health-forcer)  
 # Rapturing Zombies  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Rapturing Zombies)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#rapturing-zombies)  
 # Iberia and Expidonsan's Help  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Iberia and Expidonsan's Help)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#iberia-and-expidonsan's-help)  
 # Iberia's Last Hope  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Iberia's Last Hope)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#iberia's-last-hope)  
 # Blitzkrieg's Army  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Blitzkrieg's Army)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#blitzkrieg's-army)  
 # Guln's Companions  
-[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Guln's Companions)  
+[Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#guln's-companions)  
