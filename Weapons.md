@@ -10,14 +10,14 @@ High damage Grenade
 -Cooldown can also be reduced with reload speed.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Grenade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grenade-d55b110f)  
-[Grenade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grenade-7c095ad4)  
-[Grenade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grenade-1ee8af18)  
-[Grenade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grenade-fcffcd84)  
-_Path 2_  
+ㅤ[Grenade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grenade-7c095ad4)  
+ㅤㅤ[Grenade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grenade-1ee8af18)  
+ㅤㅤㅤ[Grenade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grenade-fcffcd84)  
+ _Path 2_  
 [Flash Grenade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flash-grenade-ec12726d)  
-[Flashier Grenade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flashier-grenade-2c40cda5)  
+ㅤ[Flashier Grenade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flashier-grenade-2c40cda5)  
   #### Syringe Gun
 #DPS #DoT  
 Author: Artvin  
@@ -25,12 +25,21 @@ $400
 Low Damage but very high bleed duration
 -Deals 15％ less damage against raids.
   
+**Paps**  
+[Cleanse Gun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#cleanse-gun-56c195d5)  
+ㅤ[Purifying Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#purifying-cleaner-dda3cd83)  
+ㅤㅤ[Anti Chaos Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#anti-chaos-container-49651b5f)  
   #### Flaregun
 #DPS #DoT  
 Author: Artvin  
 $400  
 -Applies burn damage
   
+**Paps**  
+[Flaregun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flaregun-0eb55f76)  
+ㅤ[Flaregun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flaregun-a2017bc2)  
+ㅤㅤ[Flaregun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flaregun-14ebe93e)  
+ㅤㅤㅤ[Flaregun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flaregun-777cfbb5)  
   #### USP
 #DPS  
 Author: Artvin  
@@ -38,6 +47,11 @@ $400
 Basic pistol.
 -Deals 20％ Extra headshot damage.
   
+**Paps**  
+[Modified Pistol](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#modified-pistol-9b7bb4d8)  
+ㅤ[Super USP with healing Stims](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#super-usp-with-healing-stims-27d675b4)  
+ㅤㅤ[Wizuh Pistol](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#wizuh-pistol-4e6a31b4)  
+ㅤㅤㅤ[Whiteflower's Sidearm](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#whiteflower's-sidearm-fa986724)  
   #### The Righteous Bison
 #DPS #AoE #Burst  
 Author: Artvin  
@@ -45,11 +59,23 @@ $500
 -Pierces enemies with falloff
 -Hitscan laser weapon
   
+**Paps**  
+[Pomson 7000](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#pomson-7000-98f4a552)  
+ㅤ[Pomson 7000 Mk2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#pomson-7000-mk2-1d4ce123)  
+ㅤㅤ[Cow Mangler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#cow-mangler-bc3537f8)  
+ㅤㅤㅤ _Path 1_  
+ㅤㅤㅤ[Neutronstar Burst Cannon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#neutronstar-burst-cannon-b3e5a44b)  
+ㅤㅤㅤ _Path 2_  
+ㅤㅤㅤ[Cow Mangler 6000 Mk2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#cow-mangler-6000-mk2-59a3e888)  
   #### Sniper Rifle
 #DPS #Burst  
 Author: Artvin  
 $600  
   
+**Paps**  
+[Slug Rifle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#slug-rifle-aff8fb20)  
+ㅤ[Uranium Rifle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#uranium-rifle-d635c720)  
+ㅤㅤ[Anti Material Rifle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#anti-material-rifle-d1d99474)  
   #### Shotgun
 #DPS #Burst  
 Author: Artvin  
@@ -57,21 +83,31 @@ $600
 -Provides an extra 10％ Resistance to all sources while active.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [MH Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#mh-shotgun-5fe96f64)  
-[Exquisite Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#exquisite-shotgun-ef8bb51b)  
-[Outstanding Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#outstanding-shotgun-f92b9e29)  
-[Grigori's Personal Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grigori's-personal-shotgun-2a44ae93)  
-_Path 2_  
+ㅤ[Exquisite Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#exquisite-shotgun-ef8bb51b)  
+ㅤㅤ[Outstanding Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#outstanding-shotgun-f92b9e29)  
+ㅤㅤㅤ[Grigori's Personal Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grigori's-personal-shotgun-2a44ae93)  
+ _Path 2_  
 [Automatic Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#automatic-shotgun-49490cb8)  
-[Automatic Shotgun Mk 1](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#automatic-shotgun-mk-1-64db71e1)  
-[Automatic Shotgun Mk 2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#automatic-shotgun-mk-2-dd8c26f0)  
-[Full Auto Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#full-auto-shotgun-3b0127a5)  
+ㅤ[Automatic Shotgun Mk 1](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#automatic-shotgun-mk-1-64db71e1)  
+ㅤㅤ[Automatic Shotgun Mk 2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#automatic-shotgun-mk-2-dd8c26f0)  
+ㅤㅤㅤ[Full Auto Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#full-auto-shotgun-3b0127a5)  
   #### SMG
 #DPS  
 Author: Artvin, MadeInQuick, BlackKnight  
 $600  
   
+**Paps**  
+[SMG](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#smg-679cd182)  
+ㅤ[SMG](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#smg-32dc0b56)  
+ㅤㅤ[M4A1-Carbine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#m4a1-carbine-0a718ff1)  
+ㅤㅤㅤ _Path 1_  
+ㅤㅤㅤ[Mini Semi Gun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#mini-semi-gun-94132b52)  
+ㅤㅤㅤ _Path 2_  
+ㅤㅤㅤ[H&K G36 Carbine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#h&k-g36-carbine-7ff087ce)  
+ㅤㅤㅤ _Path 3_  
+ㅤㅤㅤ[Maschinengewehr 42](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#maschinengewehr-42-16e0b36e)  
   #### Huntsman
 #DPS  
 Author: Artvin  
@@ -80,14 +116,14 @@ Can headshot.
 -Press M2 To fire a barrage
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Crossbow](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#crossbow-f7261fe1)  
-[Automatic Crossbow](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#automatic-crossbow-337756af)  
-[High-Tech Crossbow](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#high-tech-crossbow-b6d4984f)  
-_Path 2_  
+ㅤ[Automatic Crossbow](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#automatic-crossbow-337756af)  
+ㅤㅤ[High-Tech Crossbow](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#high-tech-crossbow-b6d4984f)  
+ _Path 2_  
 [Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#huntsman-a4b258fd)  
-[Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#huntsman-dce4fb68)  
-[Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#huntsman-bc26cdba)  
+ㅤ[Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#huntsman-dce4fb68)  
+ㅤㅤ[Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#huntsman-bc26cdba)  
   #### Deagle
 #DPS #Burst  
 Author: Artvin, Beep_G  
@@ -98,17 +134,21 @@ Deagle that throws objects with m2, shoot them to deal even more damage.
 -Has less damage falloff.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Zombie-Drill](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#zombie-drill-a468a92b)  
-[Heaven Deagle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#heaven-deagle-f7e20fa1)  
-[Brain Annihilator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#brain-annihilator-fbe75ff2)  
-[Wild West Revolver](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#wild-west-revolver-7d21a35a)  
-[Wild West Revolver](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#wild-west-revolver-ee3bb16d)  
-[Wild West Revolver](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#wild-west-revolver-cc73c947)  
-_Path 2_  
+ㅤ _Path 1_  
+ㅤ[Heaven Deagle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#heaven-deagle-f7e20fa1)  
+ㅤㅤ[Brain Annihilator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#brain-annihilator-fbe75ff2)  
+ㅤ _Path 2_  
+ㅤ[Wild West Revolver](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#wild-west-revolver-7d21a35a)  
+ㅤㅤ[Wild West Revolver](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#wild-west-revolver-ee3bb16d)  
+ㅤㅤㅤ[Wild West Revolver](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#wild-west-revolver-cc73c947)  
+ _Path 2_  
 [Sheriff's Revolver](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#sheriff's-revolver-22e671f0)  
-[Merc's Revolver](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#merc's-revolver-8600b313)  
-[Wanted's Revolver](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#wanted's-revolver-66ab82ba)  
+ㅤ[Merc's Revolver](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#merc's-revolver-8600b313)  
+ㅤㅤ[Wanted's Revolver](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#wanted's-revolver-66ab82ba)  
+ㅤㅤㅤ _Path 1_  
+ㅤㅤㅤ _Path 2_  
   #### Casino
 #DPS #RNG  
 Author: Mened, Artvin  
@@ -118,6 +158,11 @@ $1000
 -Rolling the slots: Chance to gain a special effect/buff
 -Less ammo usage.
   
+**Paps**  
+[Casino - Walmart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#casino---walmart-95296361)  
+ㅤ[Casino - Flush](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#casino---flush-8395bea9)  
+ㅤㅤ[Casino - Straight Flush](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#casino---straight-flush-337b653d)  
+ㅤㅤㅤ[Casino - Royal Flush](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#casino---royal-flush-cade05d7)  
   #### Leone 12 Gauge Super
 #DPS #Knockback  
 Author: Artvin, Batfoxkid  
@@ -126,6 +171,11 @@ Semi automatic shotgun, you cannot hold down to shoot.
 -More powerful but harder to use since its single fire nature and poor accuracy
 -Provides an extra 10％ Resistance to all sources while active.
   
+**Paps**  
+[Leone 12 Gauge Super](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#leone-12-gauge-super-96650237)  
+ㅤ[The Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-enforcer-9bf3da10)  
+ㅤㅤ[The Enforcing Hell](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-enforcing-hell-c7566a1c)  
+ㅤㅤㅤ[The Enforcer To the Wall](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-enforcer-to-the-wall-dd6a3fdd)  
   #### Flamethrower
 #AoE #DoT  
 Author: Artvin  
@@ -136,25 +186,34 @@ $1400
 -Burns enemies on hit
 -Gain armor per enemy hit upto half of your armor.
   
+**Paps**  
+[Flamethrower](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flamethrower-bdefe2f2)  
+ㅤ[Flamethrower](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flamethrower-bdb1d90e)  
+ㅤㅤ[Flamethrower](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flamethrower-1ffdfd6a)  
   #### Grenade Launcher
 #DPS #AoE  
 Author: Artvin, Beep_g  
 $1800  
   
 **Paps**  
-_Path 1_  
 [Grenade Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grenade-launcher-0a069a91)  
-[Messenger's Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#messenger's-launcher-f656f59e)  
-[Angered Messenger's Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#angered-messenger's-launcher-763dddda)  
-[Messenger's Potential](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#messenger's-potential-b4a48021)  
-[Grenade Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grenade-launcher-8db08b0f)  
-[Grenade Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grenade-launcher-26f3adba)  
+ㅤ _Path 1_  
+ㅤ[Messenger's Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#messenger's-launcher-f656f59e)  
+ㅤㅤ[Angered Messenger's Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#angered-messenger's-launcher-763dddda)  
+ㅤㅤㅤ[Messenger's Potential](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#messenger's-potential-b4a48021)  
+ㅤ _Path 2_  
+ㅤ[Grenade Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grenade-launcher-8db08b0f)  
+ㅤㅤ[Grenade Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#grenade-launcher-26f3adba)  
   #### Tommygun
 #DPS  
 Author: Artvin  
 $1800  
 -While equipped and in your hand, take 20％ less ranged damage.
   
+**Paps**  
+[Tommygun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#tommygun-dd6f2408)  
+ㅤ[Tommygun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#tommygun-d61227be)  
+ㅤㅤ[Tommygun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#tommygun-beb2d9dc)  
   #### Stickybomb Launcher
 #Burst #AoE  
 Author: Artvin  
@@ -163,6 +222,10 @@ $1800
 -Stickies pierce upto 4 targets only
 -Stickies stick to enemies and allies
   
+**Paps**  
+[Stickybomb Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#stickybomb-launcher-90f90a7b)  
+ㅤ[Stickybomb Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#stickybomb-launcher-3300decf)  
+ㅤㅤ[Stickybomb Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#stickybomb-launcher-38d1a79f)  
   #### Tornado-Blitz
 #Burst #DPS  
 Author: jDeivid, Artvin  
@@ -170,12 +233,20 @@ $2000
 -Infinite Fire
 -Projectile hit weapon.
   
+**Paps**  
+[Tornado-Blitz](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#tornado-blitz-fccc9254)  
+ㅤ[Tornado-Blitz](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#tornado-blitz-0b7c0cd5)  
+ㅤㅤ[Tornado-Blitz](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#tornado-blitz-afcfd1eb)  
   #### Double Barrel Shotgun
 #DPS  
 Author: Artvin  
 $2000  
 -Provides an extra 10％ Resistance to all sources while active.
   
+**Paps**  
+[Double Barrel Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#double-barrel-shotgun-39cb84dd)  
+ㅤ[Double Barrel Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#double-barrel-shotgun-89b37254)  
+ㅤㅤ[Double Barrel Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#double-barrel-shotgun-1f2c780c)  
   #### Rusty Rifle
 #DPS #Burst  
 Author: Spookmaster  
@@ -184,6 +255,9 @@ The scope has been damaged beyond repair...
 The rest of the gun works fine enough, though.
 -Weapon is a close ranged sniper rifle with high damage.
   
+**Paps**  
+[Bold Action Rifle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#bold-action-rifle-7323cc81)  
+ㅤ[The Manic Marksman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-manic-marksman-5e5e37ce)  
   #### RPG
 #AoE  
 Author: Artvin  
@@ -191,6 +265,12 @@ $3000
 -M2 fires a Guided missile, the more it flies the more damage it does, upto a limit.
 Does not deal bonus explosive dmg to raids.
   
+**Paps**  
+[RPG](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#rpg-964b2976)  
+ㅤ _Path 1_  
+ㅤ[RPG](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#rpg-418a111b)  
+ㅤ _Path 2_  
+ㅤ[Nuke Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#nuke-launcher-a7a94b2e)  
   #### Boomerang
 #DPS #Crowd-Control  
 Author: Lucella, Artvin  
@@ -200,15 +280,15 @@ $3000
 -High single target dps.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Whirling Glaive](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#whirling-glaive-d4228fef)  
-[Glaive Lord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#glaive-lord-b22e8f60)  
-_Path 2_  
+ㅤ[Glaive Lord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#glaive-lord-b22e8f60)  
+ _Path 2_  
 [Kylie Boomerang](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#kylie-boomerang-f931e915)  
-[Nightmare](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#nightmare-7d130f84)  
-_Path 3_  
+ㅤ[Nightmare](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#nightmare-7d130f84)  
+ _Path 3_  
 [Whirlwind Rang](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#whirlwind-rang-04fed9fa)  
-[Sunswallower](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#sunswallower-a56d0c0e)  
+ㅤ[Sunswallower](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#sunswallower-a56d0c0e)  
   #### The Trash Cannon
 #AoE #RNG #Burst  
 Author: Spookmaster Bones  
@@ -217,12 +297,22 @@ $3000
 Fires a variety of random projectiles with different effects.
 Most projectiles travel in an arc and explode on contact.
   
+**Paps**  
+[Greater Garbage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#greater-garbage-2dc32c08)  
+ㅤ _Path 1_  
+ㅤ[Trash Metal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#trash-metal-7cb30b76)  
+ㅤㅤ _Path 1_  
+ㅤㅤ _Path 2_  
+ㅤ _Path 2_  
   #### P15t0l
 #DPS #RNG  
 Author: LeAlex14  
 $3000  
 -Weapon shoots randomly
   
+**Paps**  
+[P15t0l](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#p15t0l-1af9f51e)  
+ㅤ[P15t0l](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#p15t0l-14f12dba)  
   #### IEM Launcher
 #AOE  
 Author: LeAlex14  
@@ -234,12 +324,12 @@ Engi says to not touch his stuff, but you don't care
 -2x dmg vs raids.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [IEM Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#iem-launcher-c4d2d9a5)  
-[The Laser Cure](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-laser-cure-1e494777)  
-_Path 2_  
+ㅤ[The Laser Cure](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-laser-cure-1e494777)  
+ _Path 2_  
 [Charged Laser Cutter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#charged-laser-cutter-24ff52dc)  
-[Charged Laser Cutter Mk2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#charged-laser-cutter-mk2-9e0aab07)  
+ㅤ[Charged Laser Cutter Mk2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#charged-laser-cutter-mk2-9e0aab07)  
   #### Victorian Launcher
 #AOE #Burst #Melee  
 Author: Beep_G, Baka  
@@ -248,6 +338,9 @@ The pride of Victoria.
 Mortar that deals more damage the longer it travels, upto 1 second. 
 -Slow attack speed and grants heavy ranged resistance.
   
+**Paps**  
+[Victorian Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#victorian-launcher-ff0135af)  
+ㅤ[Victorian Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#victorian-launcher-564ff6d3)  
   #### Explosault Rifle
 #AOE #Burst #DPS  
 Author: Beep_G, Baka  
@@ -257,12 +350,12 @@ Fire fast projectiles that plant bomb on its target and detonate on reload
 Firing this weapon constantly will build up overheat which will result in damage loss
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Enhancement: Heat Sink Discharge](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#enhancement:-heat-sink-discharge-e68b83c0)  
-[Enhancement: Overheating Protection Removed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#enhancement:-overheating-protection-removed-6eb4235b)  
-_Path 2_  
+ㅤ[Enhancement: Overheating Protection Removed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#enhancement:-overheating-protection-removed-6eb4235b)  
+ _Path 2_  
 [Enhancement: Airstrike Beacon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#enhancement:-airstrike-beacon-805bb6b6)  
-[Enhancement: Airstrike Beacon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#enhancement:-airstrike-beacon-8a65725e)  
+ㅤ[Enhancement: Airstrike Beacon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#enhancement:-airstrike-beacon-8a65725e)  
   #### Elite Sniper
 #Cash-Recovery #Debuff #Survival  
 Author: Batfoxkid  
@@ -272,12 +365,12 @@ Bullets filled with... something.
 -Deals 1.5x dmg during raids.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Maim MOAB](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#maim-moab-b15cfd8a)  
-[Cripple MOAB](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#cripple-moab-7ac009e0)  
-_Path 2_  
+ㅤ[Cripple MOAB](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#cripple-moab-7ac009e0)  
+ _Path 2_  
 [Supply Drop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#supply-drop-c65e920a)  
-[Elite Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#elite-sniper-b0e869b7)  
+ㅤ[Elite Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#elite-sniper-b0e869b7)  
   #### Riot Gun
 #Defense #Crowd-Control  
 Author: Artvin, Batfoxkid  
@@ -288,9 +381,9 @@ $7000
 -Be slower with shield on, When shield breaks, gain speed with a cooldown (sound)
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Riot Gun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#riot-gun-16980022)  
-_Path 2_  
+ _Path 2_  
 [Energized Riot Gun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#energized-riot-gun-e4225eeb)  
   #### Outlaw's Railcannon
 #DPS  
@@ -300,6 +393,9 @@ $7000
 -Zoom with m2.
 -Has poor pierce and low damage falloff, but a very thin laser.
   
+**Paps**  
+[Experimental TAU Unit](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#experimental-tau-unit-b81b1825)  
+ㅤ[Completed TAU Unit](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#completed-tau-unit-eb0a474a)  
   #### Boomstick
 #DPS #AoE #Mobility  
 Author: Artvin  
@@ -307,6 +403,12 @@ $7500
 -Load 4 bullets and shoot all at once.
 -Provides an extra 10％ Resistance to all sources while active.
   
+**Paps**  
+[Boomstick](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#boomstick-3c03c2c1)  
+ㅤ _Path 1_  
+ㅤ[Lasering Beamstick](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#lasering-beamstick-8688e0f8)  
+ㅤ _Path 2_  
+ㅤ[Nukestick](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#nukestick-21c40ff5)  
   #### Heavy Particle Rifle
 #DPS  
 Author: jDeivid  
@@ -314,6 +416,9 @@ $10000
 -Projectile Weapon
 -The longer you hold down fire, the more damage your weapon deals
   
+**Paps**  
+[Heavy Particle Rifle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#heavy-particle-rifle-57fad619)  
+ㅤ[Heavy Particle Rifle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#heavy-particle-rifle-9b51c2dd)  
   #### Star Shooter
 #AoE #Burst  
 Author: Artvin, Lucella  
@@ -323,6 +428,8 @@ Your M1 CD will show you how long untill it will cool off again.
 -High power, very ammo inefficient.
 -Shots pierces enemies.
   
+**Paps**  
+[Super Star Shooter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#super-star-shooter-9ad29db5)  
   ### Melee Weapons
 #### Knife
 #DPS #Burst #DoT  
@@ -333,6 +440,18 @@ $400
 -If enemy attacks you, and you backstab them, you deal 2x damage
 -Raids take 2x backstab damage.
   
+**Paps**  
+[Knife](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#knife-a6e63a8e)  
+ㅤ _Path 1_  
+ㅤ[Kunai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#kunai-5016bf77)  
+ㅤㅤ[Backstabbers Favorite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#backstabbers-favorite-69b58632)  
+ㅤㅤㅤ _Path 1_  
+ㅤㅤㅤ[x10 Spy Main's Personal ''Knife''](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#x10-spy-main's-personal-''knife''-96486a6f)  
+ㅤㅤㅤ _Path 2_  
+ㅤㅤㅤ[Ruina Drone's Knife](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#ruina-drone's-knife-120e4ad6)  
+ㅤ _Path 2_  
+ㅤ[Knife](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#knife-7d4f4801)  
+ㅤㅤ[Knife](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#knife-7b1425ff)  
   #### Hammer
 #DPS #AoE  
 Author: Artvin, Beep_G  
@@ -343,6 +462,13 @@ $600
 -Cleave hits upto 2 targets
 This cleave deals 0.5x damage with each enemy aftewards
   
+**Paps**  
+[Hammer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#hammer-8dc5bab9)  
+ㅤ[Mega Masher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#mega-masher-77e7dc30)  
+ㅤㅤ _Path 1_  
+ㅤㅤ[Omega Mega Masher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#omega-mega-masher-228b0eca)  
+ㅤㅤ _Path 2_  
+ㅤㅤ[Obuch's Hammer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#obuch's-hammer-0a198d68)  
   #### Sensal's Scythe
 #DPS #Crowd-Control #Knockback  
 Author: Artvin  
@@ -353,6 +479,10 @@ $700
 -they will focus the target you look at when using this ability
 -Charges with melee hits
   
+**Paps**  
+[Sensal's Scythe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#sensal's-scythe-9ed48515)  
+ㅤ[Sensal's Scythe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#sensal's-scythe-ce6d4cfb)  
+ㅤㅤ[Sensal's Scythe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#sensal's-scythe-12715075)  
   #### Steel Dagger
 #Fast-Recovery #Survival #Crowd-Control #Healing  
 Author: Artvin  
@@ -361,6 +491,11 @@ $700
 -provides overall resistances.
 -M2 ability Heals allies over time with 'heal on kill' stat
   
+**Paps**  
+[Blemishines Dagger](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#blemishines-dagger-421babd2)  
+ㅤ[Blemishines Light](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#blemishines-light-2b59697e)  
+ㅤㅤ[Blemishines Bright Light and Wings](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#blemishines-bright-light-and-wings-824e36a9)  
+ㅤㅤㅤ[Extra Light](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#extra-light-3007aa88)  
   #### Expidonsan Energy Blade
 #DPS #Summon #Crowd-Control  
 Author: Artvin  
@@ -372,16 +507,18 @@ Create an aura that buffs allies and yourself with damage and resistance.
 Stacks once with eachother.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Complete Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#complete-blade-5af8c0e3)  
-[Expidonsan Energy Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#expidonsan-energy-blade-3c22c34c)  
-[Nearl Silvester Spear](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#nearl-silvester-spear-75c8936e)  
-[Siccerino's Siccors](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#siccerino's-siccors-1c7b4107)  
-[Siccors of siccors](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#siccors-of-siccors-4d2dffd1)  
-_Path 2_  
+ㅤ _Path 1_  
+ㅤ[Expidonsan Energy Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#expidonsan-energy-blade-3c22c34c)  
+ㅤㅤ[Nearl Silvester Spear](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#nearl-silvester-spear-75c8936e)  
+ㅤ _Path 2_  
+ㅤ[Siccerino's Siccors](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#siccerino's-siccors-1c7b4107)  
+ㅤㅤ[Siccors of siccors](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#siccors-of-siccors-4d2dffd1)  
+ _Path 2_  
 [Expidonsan Explorer's Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#expidonsan-explorer's-blade-9c1e2af6)  
-[Void assigned Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#void-assigned-blade-d92f37d0)  
-[Contained Void Power](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#contained-void-power-e06064fa)  
+ㅤ[Void assigned Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#void-assigned-blade-d92f37d0)  
+ㅤㅤ[Contained Void Power](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#contained-void-power-e06064fa)  
   #### Old Wooden Board
 #Fast-Recovery #Defense #Crowd-Control  
 Author: Mened  
@@ -392,14 +529,14 @@ A ''shield'' that let's you absorb damage and parry enemies for damage.
 -Parrying 3 attacks or 1 raid attack gives it an extra cooldown.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Spike Shield](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#spike-shield-5bf958e2)  
-[Punishment](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#punishment-71e99ff6)  
-[Purgatory](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#purgatory-d4158bc4)  
-_Path 2_  
+ㅤ[Punishment](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#punishment-71e99ff6)  
+ㅤㅤ[Purgatory](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#purgatory-d4158bc4)  
+ _Path 2_  
 [Rookie Shield](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#rookie-shield-1a606036)  
-[Cudgel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#cudgel-ebdfc4ad)  
-[Limbo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#limbo-921c5366)  
+ㅤ[Cudgel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#cudgel-ebdfc4ad)  
+ㅤㅤ[Limbo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#limbo-921c5366)  
   #### Fire Axe
 #DPS #Survival #Fast-Recovery #Debuff  
 Author: Artvin, Batfoxkid  
@@ -407,6 +544,23 @@ $1000
 -Deals 30％ more damage to burning enemies.
 -M2 ignites 5 enemies around you
   
+**Paps**  
+[Fire Axe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#fire-axe-5b3c3704)  
+ㅤ _Path 1_  
+ㅤ[The Anti-Xtinquishing Axe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-anti-xtinquishing-axe-d155d8c5)  
+ㅤㅤ[Combustion-Deletion Axe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#combustion-deletion-axe-4bba26d6)  
+ㅤ _Path 2_  
+ㅤ[Specter's Saw Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#specter's-saw-blade-d27d766f)  
+ㅤㅤ _Path 1_  
+ㅤㅤ[Specter E2 S4](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#specter-e2-s4-7386afd0)  
+ㅤㅤㅤ[Specter E2 S7](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#specter-e2-s7-1c8e8af4)  
+ㅤㅤㅤㅤ[Specter the Unchained E1](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#specter-the-unchained-e1-1757ab9d)  
+ㅤㅤㅤㅤㅤ[Specter the Unchained E2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#specter-the-unchained-e2-a2e76fd2)  
+ㅤㅤ _Path 2_  
+ㅤㅤ[Specter E1 S7](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#specter-e1-s7-b1bcf4f7)  
+ㅤㅤㅤ[Specter E2 S7](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#specter-e2-s7-1c8e8af4)  
+ㅤㅤㅤㅤ[Specter the Unchained E1](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#specter-the-unchained-e1-1757ab9d)  
+ㅤㅤㅤㅤㅤ[Specter the Unchained E2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#specter-the-unchained-e2-a2e76fd2)  
   #### Flaming Tail Knight
 #Burst #Cash-Recovery #RNG #Survival  
 Author: Batfoxkid  
@@ -415,6 +569,11 @@ Fast attacking Melee with low damage.
 -M2 ability, when used allows you to dodge one melee hit (does not stack).
 -Generates money on ability use.
   
+**Paps**  
+[Flaming Tail Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flaming-tail-knight-cdad0e27)  
+ㅤ[Flaming Tail Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flaming-tail-knight-3590cd9d)  
+ㅤㅤ[Flaming Tail Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flaming-tail-knight-5319a37b)  
+ㅤㅤㅤ[Flaming Tail Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#flaming-tail-knight-8ce18b8f)  
   #### Broken Rapier
 #DPS #Mobility  
 Author: Mened , Artvin  
@@ -424,6 +583,12 @@ A rapier that has been degraded to a state of hopelessness.
 -Hitting speed you up
 -You have no backwards walking penalty.
   
+**Paps**  
+[Bent Rapier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#bent-rapier-9556ab48)  
+ㅤ[Shoddy Rapier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#shoddy-rapier-f9d6f9c2)  
+ㅤㅤ[Restored Rapier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#restored-rapier-267a3273)  
+ㅤㅤㅤ[Improved Rapier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#improved-rapier-e2c76eae)  
+ㅤㅤㅤㅤ[Espada Ropera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#espada-ropera-1e9dfe54)  
   #### Survivalist Blade
 #DPS  
 Author: LeAlex14  
@@ -431,6 +596,10 @@ $1500
 -Throws knives that deal your damage on m2
 -Knives regenerate overtime
   
+**Paps**  
+[Professional's Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#professional's-blade-2c26894c)  
+ㅤ[Expert's Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#expert's-blade-abe8cfd9)  
+ㅤㅤ[CBS's Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#cbs's-blade-9c74bd87)  
   #### Castle Breaker
 #DPS  
 Author: Beep_G  
@@ -440,6 +609,10 @@ A Spear that Victoria's trained vanguards use.
 -Can gain cost per kill
 -Deals extra damage to building enemies
   
+**Paps**  
+[Castle Breaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#castle-breaker-f2db0d72)  
+ㅤ[Castle Breaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#castle-breaker-8ec2d68d)  
+ㅤㅤ[Steam Knight's Spear](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#steam-knight's-spear-ac4920d8)  
   #### Angelica Shotgonnus
 #AoE #Survival  
 Author: Artvin  
@@ -452,14 +625,14 @@ A shotgun from Expidonsa.
 -Ability allows double hits and more dmg.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Полумесяц](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#полумесяц-bf9b85c2)  
-[Полнолуние](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#полнолуние-8803b340)  
-[Затмение](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#затмение-544c1b03)  
-_Path 2_  
+ㅤ[Полнолуние](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#полнолуние-8803b340)  
+ㅤㅤ[Затмение](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#затмение-544c1b03)  
+ _Path 2_  
 [The Law's Order](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-law's-order-ac488e4c)  
-[Telum Pro Lege](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#telum-pro-lege-9de7d176)  
-[Exactio Legis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#exactio-legis-cb255dfa)  
+ㅤ[Telum Pro Lege](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#telum-pro-lege-9de7d176)  
+ㅤㅤ[Exactio Legis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#exactio-legis-cb255dfa)  
   #### Vampire Knives
 #DPS #AoE #Survival  
 Author: Spookmaster Bones  
@@ -471,14 +644,14 @@ Rapid attacking melee, low damage melee hits.
 M-2 throws two knives in a tight fan pattern, twice in a row.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [The Swift Slicer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-swift-slicer-d77b8fc4)  
-[The Superior Slasher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-superior-slasher-6d59714f)  
-[The World Over Heaven](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-world-over-heaven-b40db574)  
-_Path 2_  
+ㅤ[The Superior Slasher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-superior-slasher-6d59714f)  
+ㅤㅤ[The World Over Heaven](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-world-over-heaven-b40db574)  
+ _Path 2_  
 [The Gore Gourmand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-gore-gourmand-7b5b92e1)  
-[The Champ's Chopper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-champ's-chopper-4bfde146)  
-[The Bloody Butcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-bloody-butcher-82709590)  
+ㅤ[The Champ's Chopper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-champ's-chopper-4bfde146)  
+ㅤㅤ[The Bloody Butcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-bloody-butcher-82709590)  
   #### Fractured Ark
 #Debuff #Defense #Support  
 Author: Artvin, Lucella, Batfoxkid  
@@ -488,6 +661,22 @@ $2400
 -Parry gives charge
 -Charge allows ranged attacks.
   
+**Paps**  
+[Repaired Ark](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#repaired-ark-0bcae695)  
+ㅤ _Path 1_  
+ㅤ[Ark of the Ancients](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#ark-of-the-ancients-572ac871)  
+ㅤㅤ[Ark of the Elements](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#ark-of-the-elements-5f1e49c2)  
+ㅤ _Path 2_  
+ㅤ[Lapplands Sword](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#lapplands-sword-9dce4849)  
+ㅤㅤ[Quibai's Elegance](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#quibai's-elegance-a6bef610)  
+ㅤ _Path 3_  
+ㅤ[Waterless Sword](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#waterless-sword-030a3dbb)  
+ㅤㅤ[Waterless Sword E1 S7](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#waterless-sword-e1-s7-30613ad1)  
+ㅤㅤㅤ[Waterless Sword E2 S8](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#waterless-sword-e2-s8-ee4333de)  
+ㅤㅤㅤㅤ[Waterless Sword E2 S10](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#waterless-sword-e2-s10-77ece89e)  
+ㅤㅤㅤㅤㅤ[Waterless Sword E2 S10 HOK-X](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#waterless-sword-e2-s10-hok-x-6a01f9e8)  
+ㅤㅤㅤㅤㅤㅤ[Waterless Sword E2 S20 HOK-X](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#waterless-sword-e2-s20-hok-x-6a01f9e8)  
+ㅤㅤㅤㅤㅤㅤㅤ[Waterless Sword E2 S30 HOK-X](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#waterless-sword-e2-s30-hok-x-6a01f9e8)  
   #### Wrathful Blade
 #DPS #AoE  
 Author: Spookmaster  
@@ -498,9 +687,8 @@ $2400
 -CD is based on use time. Kills while not active reduce CD.
   
 **Paps**  
-_Path 1_  
 [Fuming Knight's Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#fuming-knight's-blade-4479f720)  
-[Harbinger of Hatred](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#harbinger-of-hatred-ce52f71b)  
+ㅤ[Harbinger of Hatred](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#harbinger-of-hatred-ce52f71b)  
   #### Preaching Sword
 #Cash-Recovery #Crowd-Control #Support #Mobility #Defense #DPS  
 Author: Batfoxkid, Beep_G  
@@ -510,12 +698,28 @@ A quick attacking sword.
 -Applying Critically Wounded gives you heal on kill.
 -Killed Critically Wounded enemies provide one second cooldown recharge.
   
+**Paps**  
+[Preaching Sword](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#preaching-sword-37c20afc)  
+ㅤ[Preaching Sword](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#preaching-sword-b4bf2707)  
+ㅤㅤ _Path 1_  
+ㅤㅤ[Preaching Sword](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#preaching-sword-2cfbf969)  
+ㅤㅤ _Path 2_  
+ㅤㅤ[Guln's Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#guln's-blade-1902e8ce)  
   #### Longsword
 #DPS  
 Author: Artvin  
 $3000  
 -5％ extra melee resistance
   
+**Paps**  
+[Longsword](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#longsword-3b528221)  
+ㅤ[Longsword](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#longsword-dc83269b)  
+ㅤㅤ _Path 1_  
+ㅤㅤ[HHH's Juniors Mini Axe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#hhh's-juniors-mini-axe-6388b838)  
+ㅤㅤ _Path 2_  
+ㅤㅤ[Yamato](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#yamato-9156afbe)  
+ㅤㅤ _Path 3_  
+ㅤㅤ _Path 4_  
   #### Fantasy Blade
 #AOE #Mobility  
 Author: jDeivid  
@@ -524,6 +728,9 @@ A blade of those who dare to Fantasize and dream...
 -Hold mouse 2 to fire a Fantasmal wave forward.
 -This costs ''Shards'', you gain them by hitting stuff
   
+**Paps**  
+[Fantasy Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#fantasy-blade-43ebd12a)  
+ㅤ[Fantasy Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#fantasy-blade-44eaef7f)  
   #### Mlynar's Newspaper
 #Defense #Burst  
 Author: Artvin  
@@ -535,6 +742,9 @@ $5500
 -You charge damage by standing around, standing near enemies & being hurt.
 -Enemies are more likely to target you.
   
+**Paps**  
+[Newest Article](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#newest-article-a83089ee)  
+ㅤ[Ziberian Political News](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#ziberian-political-news-68ad1288)  
   #### Chainsaw
 #DPS #AoE  
 Author: Artvin  
@@ -543,6 +753,9 @@ Deals extreme melee damage, but costs alot of ammo.
 -Always gibs, but you heal only 33％ from eating gibs.
 -Gain overall resistance.
   
+**Paps**  
+[Sawrunner's Chainsaw](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#sawrunner's-chainsaw-0e40cbfd)  
+ㅤ[Sawrunner's Chainsaw](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#sawrunner's-chainsaw-f889052e)  
   #### Speed Fists Of Speed
 #DPS #Mobility  
 Author: Artvin  
@@ -552,6 +765,9 @@ $6500
 -Keep attacking to keep this buff
 Deals 10％ Extra dmg against raids.
   
+**Paps**  
+[Speed Fists Of Speed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#speed-fists-of-speed-418cc024)  
+ㅤ[Speed Fists Of Speed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#speed-fists-of-speed-2fe8c9d2)  
   #### Medusa Teslar Stick
 #Debuff #DoT #DPS #Crowd-Control  
 Author: Artvin  
@@ -561,6 +777,9 @@ $8500
 -5％ extra melee resistance
 -Debuffs enemies on hit.
   
+**Paps**  
+[Teslar Saber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#teslar-saber-c48ed8e1)  
+ㅤ[Elite Teslar Saber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#elite-teslar-saber-a77d8a82)  
   #### Abyssal Greatsword
 #DPS #Survival  
 Author: Beep_G  
@@ -568,6 +787,8 @@ $15000
 Verys slow attacking weapon, has resistances and high damage.
 All ''Seaborn'' faction weapons will receive 10％ damage bonus
   
+**Paps**  
+[Abyssal Greatsword - The Corrupted](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#abyssal-greatsword---the-corrupted-5dd00dc5)  
   #### Fists Of Kahmlstein
 #DPS  
 Author: Artvin  
@@ -576,6 +797,7 @@ $25000
 -R Ability summons a clone that attacks what you look at
 -During ability, you throw projectiles on attack instead.
   
+**Paps**  
   #### Judgement Of Iberia
 #DPS #Burst #Crowd-Control  
 Author: Artvin  
@@ -586,6 +808,7 @@ $25000
 -deal more damage to airborn targets with your gun
 -If ''Seaborn'' exist, gain gain 15％ bonus attackspeed.
   
+**Paps**  
   #### Vows of the Sea
 #DPS #Survival  
 Author: Batfoxkid  
@@ -593,11 +816,14 @@ $35000
 Hits two targets at once, grants massive amount of health, and heal on taking damage.
 Iberia will fall, but let it shine for others, The Profound Silence.
   
+**Paps**  
+[Vows of the Sea](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#vows-of-the-sea-4f41e42d)  
   #### Infinity Blade
 #DPS #AOE  
 Author: Artvin  
 $50000  
 ....  
+**Paps**  
   ### Mage Weapons
 #### Basic Wand
 #DPS  
@@ -605,6 +831,10 @@ Author: Artvin
 $800  
 -M2 Ability gives attackspeed for a short time.
   
+**Paps**  
+[Particle Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#particle-wand-9f2fae8c)  
+ㅤ[Completionist Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#completionist-wand-006808a2)  
+ㅤㅤ[A Little Bit Of A Fast Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#a-little-bit-of-a-fast-wand-b258c8eb)  
   #### Quincy's Bow
 #Burst  
 Author: jDeivid  
@@ -613,6 +843,14 @@ A bow made of pure energy
 -Hold mouse1 to charge it
 -Damage dealt depends on how much mana you pump into it
   
+**Paps**  
+[Quincy's Bow](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#quincy's-bow-3421c950)  
+ㅤ[Quincy's Bow](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#quincy's-bow-09e86679)  
+ㅤㅤ[Quincy's Bow](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#quincy's-bow-ab9b4c27)  
+ㅤㅤㅤ _Path 1_  
+ㅤㅤㅤ[Quincy's Bow](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#quincy's-bow-f2e11daa)  
+ㅤㅤㅤ _Path 2_  
+ㅤㅤㅤ[Quincy's Bow](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#quincy's-bow-31f10012)  
   #### Gravaton Spell
 #Burst #DPS #AoE  
 Author: jDeivid  
@@ -621,6 +859,11 @@ A powerfull AOE Spell, M1 summons a timed explosion.
 -Slow casting speed.
 -Casting a spell too close to the same position heavily weakens the spell.
   
+**Paps**  
+[Gravaton Spell](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#gravaton-spell-f9f2897d)  
+ㅤ[Gravaton Spell](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#gravaton-spell-0458258a)  
+ㅤㅤ[Gravaton Spell](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#gravaton-spell-a35bb3d3)  
+ㅤㅤㅤ[Gravaton Accelerator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#gravaton-accelerator-7f86c56b)  
   #### Cryo Staff
 #AoE #Debuff #Crowd-Control  
 Author: Spookmaster Bones  
@@ -632,6 +875,10 @@ $900
 -Frozen enemies take much more damage from this ability.
 -Debuff on hit
   
+**Paps**  
+[Cryo Staff](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#cryo-staff-631890c5)  
+ㅤ[Cryo Staff](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#cryo-staff-2dae6fa4)  
+ㅤㅤ[Cryo Staff](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#cryo-staff-1cb9e031)  
   #### Bubble Wand
 #AoE #Crowd-Control #Debuff  
 Author: Samuu, the Cheesy Slime  
@@ -639,6 +886,11 @@ $1000
 Throws a bubble, which slows down and powers up as it travels.
 -This bubble automatically pops if its speed reaches 0.
   
+**Paps**  
+[Bubble Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#bubble-wand-8e1f2838)  
+ㅤ[Bubble Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#bubble-wand-39e56fd0)  
+ㅤㅤ[Bubble Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#bubble-wand-dc8e7735)  
+ㅤㅤㅤ[Bubble Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#bubble-wand-3424736d)  
   #### Reiuji Wand
 #DPS #AoE #Burst  
 Author: jDeivid  
@@ -646,6 +898,17 @@ $1000
 Your wand uses ammo. While ammo is above 0 you gain a sizeable firerate bonus.
 -Press R to toggle it on and off to recharge it.
   
+**Paps**  
+[Reiuji Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#reiuji-wand-af3b866a)  
+ㅤ[Reiuji Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#reiuji-wand-0f3e7a33)  
+ㅤㅤ _Path 1_  
+ㅤㅤ[Reiuji Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#reiuji-wand-c4725866)  
+ㅤㅤㅤ[Reiuji Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#reiuji-wand-de12b8de)  
+ㅤㅤㅤㅤ[Reiuji Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#reiuji-wand-ec8dd1a9)  
+ㅤㅤ _Path 2_  
+ㅤㅤ[Fractal Reiuji](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#fractal-reiuji-60e9efd0)  
+ㅤㅤㅤ[Fractal Reiuji](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#fractal-reiuji-0b70f8f2)  
+ㅤㅤㅤㅤ[Fractal Reiuji](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#fractal-reiuji-23af0730)  
   #### Fire Wand
 #DPS #AoE  
 Author: Artvin  
@@ -653,6 +916,10 @@ $1300
 -Ingites on hit
 -M2 shoots a fireball
   
+**Paps**  
+[Fire Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#fire-wand-2a09a80e)  
+ㅤ[Fire Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#fire-wand-96d31d8c)  
+ㅤㅤ[Fire Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#fire-wand-427267b3)  
   #### Crystal Shard
 #DPS,Brusts,AoE,Mobility  
 Author: Owlbine,e̶,Unknown(Fish)  
@@ -664,6 +931,9 @@ Some crystal shard from Ruina.
 -Applies paralize for a short time
 -Applies silence for a medium time
   
+**Paps**  
+[Insanity Sigil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#insanity-sigil-d89cbb66)  
+ㅤ[Sanity Sigil Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#sanity-sigil-blade-1407f9ac)  
   #### Raigeki
 #AoE #Crowd-Control #Defense #Burst  
 Author: Spookmaster  
@@ -672,12 +942,27 @@ $3000
 -Holding M2 drains mana to charge a huge lightning bolt (Raigeki), which strikes your position when released.
 -Charging grants resistance and damages nearby enemies with Static Electricity.
   
+**Paps**  
+[Direct Current](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#direct-current-76f9ea75)  
+ㅤ[Circuit Breaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#circuit-breaker-1b10aada)  
+ㅤㅤ _Path 1_  
+ㅤㅤ[Megawatt Massacre](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#megawatt-massacre-ac646bb2)  
+ㅤㅤ _Path 2_  
+ㅤㅤ[Crisis Conductor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#crisis-conductor-177deffa)  
+ㅤㅤ _Path 3_  
+ㅤㅤ[TEMP BLOCKED](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#temp-blocked-42b911b5)  
   #### Lightning Staff
 #DPS #AoE #Crowd-Control #Debuff  
 Author: Artvin, Spookmaster Bones  
 $3500  
 -M2 Summons a very powerful lighting strike at where you aim.
   
+**Paps**  
+[Lightning Staff](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#lightning-staff-1ca21934)  
+ㅤ _Path 1_  
+ㅤ[Lightning Staff](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#lightning-staff-e2e3aab1)  
+ㅤ _Path 2_  
+ㅤ[Passanger's Device](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#passanger's-device-dd828e81)  
   #### Staff of the Skull Servants
 #DPS #Survival #Summon  
 Author: Spookmaster Bones  
@@ -688,21 +973,26 @@ $4000
 -Summoning another one will launch the oldest skull.
 -Skulls will automatically launch themselves after some time.
   
+**Paps**  
+[Wightmare](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#wightmare-4fbd2e31)  
+ㅤ _Path 1_  
+ㅤ[King of the Skull Servants](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#king-of-the-skull-servants-ef038050)  
+ㅤ _Path 2_  
   #### Junker Staff
 #DPS #AoE  
 Author: LeAlex14, Deivid, Artvin  
 $4000  
 Fire a wave of projectile.\nM2 to change if you attack vertically or horrizontally  
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Ruilus Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#ruilus-blade-ebbb14ad)  
-[Ruina Elite Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#ruina-elite-blade-c7290fcc)  
-_Path 2_  
+ㅤ[Ruina Elite Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#ruina-elite-blade-c7290fcc)  
+ _Path 2_  
 [Scrapped Engineer Staff](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#scrapped-engineer-staff-30081e26)  
-[Dr DAM Staff](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#dr-dam-staff-425c4385)  
-_Path 3_  
+ㅤ[Dr DAM Staff](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#dr-dam-staff-425c4385)  
+ _Path 3_  
 [Hel's Hoe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#hel's-hoe-022e40dc)  
-[Nightmare's Hoe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#nightmare's-hoe-1a9be824)  
+ㅤ[Nightmare's Hoe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#nightmare's-hoe-1a9be824)  
   #### Prismatic Wand
 #AOE  
 Author: jDeivid  
@@ -712,6 +1002,17 @@ $4750
 -hard to controll laser beam.
 -Access skill menu with R.
   
+**Paps**  
+[Prismatic Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#prismatic-wand-a68b4d5a)  
+ㅤ[Prismatic Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#prismatic-wand-6298c2d9)  
+ㅤㅤ[Prismatic Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#prismatic-wand-4a52c7bc)  
+ㅤㅤㅤ[Prismatic Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#prismatic-wand-9bd24601)  
+ㅤㅤㅤㅤ _Path 1_  
+ㅤㅤㅤㅤ[Nightmare Cannon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#nightmare-cannon-0147cd97)  
+ㅤㅤㅤㅤ _Path 2_  
+ㅤㅤㅤㅤ[Pulse Cannon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#pulse-cannon-43da5222)  
+ㅤㅤㅤㅤ _Path 3_  
+ㅤㅤㅤㅤ[Feedback Loop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#feedback-loop-0147cd97)  
   #### Psychokinesis
 #DPS #Survival #AOE  
 Author: Spookmaster  
@@ -721,24 +1022,26 @@ Fires a shotgun blast of projectiles, which home in on the target you were aimin
 -M2: Grab and hold a zombie, rapidly draining your mana.\-nPress M2 again to throw the zombie.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Increased Dosage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#increased-dosage-ea087d5b)  
-[Lifetime Supply](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#lifetime-supply-b62764d1)  
-_Path 2_  
+ㅤ[Lifetime Supply](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#lifetime-supply-b62764d1)  
+ _Path 2_  
 [Magnesis Staff](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#magnesis-staff-d6049676)  
-[Neodymium Nightmare](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#neodymium-nightmare-753e6287)  
+ㅤ[Neodymium Nightmare](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#neodymium-nightmare-753e6287)  
   #### Beam Wand
 #AoE  
 Author: jDeivid  
 $999999  
 Beam Wand Desc  
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Beam Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#beam-wand-51ae9fc2)  
-[Beam Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#beam-wand-de98c528)  
-_Path 2_  
+ㅤ[Beam Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#beam-wand-de98c528)  
+ _Path 2_  
 [Beam Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#beam-wand-44bca057)  
-[Beam Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#beam-wand-72d99c3a)  
+ㅤ[Beam Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#beam-wand-72d99c3a)  
+ㅤㅤ _Path 1_  
+ㅤㅤ _Path 2_  
   #### Impact Lance
 #DPS #Burst  
 Author: jDeivid  
@@ -750,14 +1053,14 @@ If you don't have enough mana, it just doesn't deal damage
 -Projectile speed/Range affect manacost.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Heavy Lance](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#heavy-lance-d784b697)  
-[Impact Lance](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#impact-lance-f44dcffe)  
-[Impact Lance](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#impact-lance-eefc777e)  
-_Path 2_  
+ㅤ[Impact Lance](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#impact-lance-f44dcffe)  
+ㅤㅤ[Impact Lance](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#impact-lance-eefc777e)  
+ _Path 2_  
 [Light Lance](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#light-lance-c84f0274)  
-[Impact Lance](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#impact-lance-289e1380)  
-[Impact Lance](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#impact-lance-3fc70a94)  
+ㅤ[Impact Lance](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#impact-lance-289e1380)  
+ㅤㅤ[Impact Lance](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#impact-lance-3fc70a94)  
   #### Alchemist Potion
 #Crowd-Control #Support #Debuff  
 Author: Batfoxkid, Artvin  
@@ -768,18 +1071,18 @@ $10000
 -M2 throws a secondary potion with it's own attack delay.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Berserker Brew](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#berserker-brew-9a72d8f2)  
-[Stronger Stimulant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#stronger-stimulant-aa2ee5be)  
-[Permanent Brew](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#permanent-brew-059bd72b)  
-_Path 2_  
+ㅤ[Stronger Stimulant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#stronger-stimulant-aa2ee5be)  
+ㅤㅤ[Permanent Brew](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#permanent-brew-059bd72b)  
+ _Path 2_  
 [Unstable Concoction](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#unstable-concoction-079a08fc)  
-[Transforming Tonic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#transforming-tonic-aa2ee5be)  
-[Transforming Tonic Pap](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#transforming-tonic-pap-9e978036)  
-_Path 3_  
+ㅤ[Transforming Tonic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#transforming-tonic-aa2ee5be)  
+ㅤㅤ[Transforming Tonic Pap](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#transforming-tonic-pap-9e978036)  
+ _Path 3_  
 [Lead to Australium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#lead-to-australium-d2ea66b6)  
-[Skin to Australium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#skin-to-australium-5047d0e6)  
-[Skin Master Alchemist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#skin-master-alchemist-2ffecf18)  
+ㅤ[Skin to Australium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#skin-to-australium-5047d0e6)  
+ㅤㅤ[Skin Master Alchemist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#skin-master-alchemist-2ffecf18)  
   #### Lantean Staff
 #AOE  
 Author: jDeivid  
@@ -789,6 +1092,9 @@ $10000
 -M2: Fire several drones at once
 -R: Your drones noclip for 2.5 seconds
   
+**Paps**  
+[Lantean Staff](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#lantean-staff-0698da1e)  
+ㅤ[Lantean Staff](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#lantean-staff-38c7b087)  
   #### Homing Staff
 #DPS #Survival  
 Author: Artvin  
@@ -796,6 +1102,8 @@ $14000
 -M2 Summons a shotgun of shots
 -Projectiles home onto enemies if you look at them while shooting.
   
+**Paps**  
+[Snowey Attraction Staff](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#snowey-attraction-staff-b29af6e1)  
   #### The Standchen
 #Burst #Debuff #DPS  
 Author: Batfoxkid  
@@ -806,11 +1114,11 @@ $15000
 -ability can be canceled with m2.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [The Standchen Pap](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-standchen-pap-db781605)  
-_Path 2_  
+ _Path 2_  
 [The Standchen AltPap](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-standchen-altpap-cbbf97c0)  
-[The Standchen AltPap 2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-standchen-altpap-2-f6061ba2)  
+ㅤ[The Standchen AltPap 2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-standchen-altpap-2-f6061ba2)  
   #### Wand of Osmosis
 #DPS  
 Author: Lucella, Artvin  
@@ -818,6 +1126,8 @@ $15000
 Fires a slow homing projectile, ability increases all stats & adds another projectile
 build up OS fully to reduce allies ability CD on hit on an afflicted enemy.
   
+**Paps**  
+[Wand of Siphoning](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#wand-of-siphoning-ce455976)  
   #### The Ritualist
 #Crowd-Control #Debuff #AOE #Summon #Support  
 Author: Batfoxkid  
@@ -826,18 +1136,19 @@ A simple mage weapon that can be upgraded to inflict elemental damage.
 Once enough elemental damage is applied to a target, an effect happens with a cooldown.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Necrosis Ritualist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#necrosis-ritualist-7260367d)  
-[Necrosis Ritualist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#necrosis-ritualist-c478fe64)  
-_Path 2_  
+ㅤ[Necrosis Ritualist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#necrosis-ritualist-c478fe64)  
+ _Path 2_  
 [Impairment Ritualist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#impairment-ritualist-8d23ea97)  
-[Impairment Ritualist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#impairment-ritualist-c9734a99)  
+ㅤ[Impairment Ritualist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#impairment-ritualist-c9734a99)  
   #### Wind Staff
 #AoE  
 Author: LeAlex14  
 $25000  
 -Causes Aoe Wind Storms that damage over time.
   
+**Paps**  
   #### Elemental Staff
 #DPS #Burst  
 Author: Artvin  
@@ -847,6 +1158,7 @@ $25000
 Boosts bleed damage by 15％, burn by 20％, elemental damage applied by 30％
 -Earthquake deals 2x damage to enemies with this debuff.
   
+**Paps**  
   #### Whistle Stop
 #DPS  
 Author: Batfoxkid  
@@ -855,6 +1167,7 @@ Attacks deal Necrosis elemental damage.
 Has a chance to fire an additional projectile that slows on hit and deals Ranged Damage to enemies under an Elemental effect.
 Ability executes nearby low-health enemies and has unlimited duration.
   
+**Paps**  
   ### Support Weapons
 #### Medikit
 #Survival #Healing  
@@ -863,6 +1176,7 @@ $300
 -M1 heals allies
 -M2 heals yourself
   
+**Paps**  
   #### Super-Uber-Saw
 #DPS #Summon #Crowd-Control  
 Author: Artvin  
@@ -872,6 +1186,8 @@ Healing allies, reviving teammates, and hurting with the battle medigun charges 
 -When charged,deals 2.5x dmg vs raids.
 -Scales with medigun upgrades
   
+**Paps**  
+[Superer Uberer Sawer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#superer-uberer-sawer-7e3d2a01)  
   #### Magic Potion
 #Survival  
 Author: Artvin  
@@ -879,6 +1195,7 @@ $400
 -Cooldown based item.
 -On Use: Restore mana to max
   
+**Paps**  
   #### Medigun
 #Survival #Healing #Fast-Recovery #Support  
 Author: Artvin  
@@ -890,11 +1207,11 @@ $1000
 -DAMAGE MODE: Change via CTRL/Crouch + RELOAD (or Spray key).
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Adaptive Medigun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#adaptive-medigun-3249aca6)  
-_Path 2_  
+ _Path 2_  
 [Armor Medigun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#armor-medigun-489c7a20)  
-_Path 3_  
+ _Path 3_  
 [Overclocking Devices](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#overclocking-devices-4379f0ea)  
   #### The Health Hose
 #Healing  
@@ -906,12 +1223,12 @@ Fires a stream of rapid healing which pierces allies
 -Allies touched by it get the medigun buff for 2 seconds.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Health Hose Mk.II](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#health-hose-mk.ii-e534de6c)  
-[The Savior's Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-savior's-sprayer-e534de6c)  
-_Path 2_  
+ㅤ[The Savior's Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-savior's-sprayer-e534de6c)  
+ _Path 2_  
 [Health Blaster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#health-blaster-fb338706)  
-[The Savior's Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-savior's-shotgun-fb338706)  
+ㅤ[The Savior's Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#the-savior's-shotgun-fb338706)  
   #### Crusader's Crossbow
 #Healing #Support  
 Author: Artvin  
@@ -919,6 +1236,8 @@ $1000
 -Heals an ally for a bit and gives them the medigun buff for 15 seconds and yourself for 5 seconds.
 -Buff works on full HP targets.
   
+**Paps**  
+[Super Bolt Crusader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#super-bolt-crusader-81d3d1ba)  
   #### Song Of The Ocean
 #Healing #Support  
 Author: Artvin, Lucella  
@@ -928,6 +1247,8 @@ $1500
 -M1 Casts an extra heal onto allies.
 -M2 Applies a stronger 25％ dmg buff to all allies for 15 sec.
   
+**Paps**  
+[Protecta's Peace](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#protecta's-peace-d80af6ab)  
   #### The Battalion's Backup
 #Survival #Support  
 Author: Artvin  
@@ -935,18 +1256,22 @@ $4500
 -Grant resistance buff (15％) upon use when dealing enough damage/healing to charge it
 -Grants 50+ hp
   
+**Paps**  
   #### Ancient Banner
 #Support  
 Author: Artvin  
 $5500  
 -Give everyone 20％ more attackspeed, reloadspeed and healspeed during the duration of the banner.
   
+**Paps**  
   #### Buff Banner
 #Support  
 Author: Artvin  
 $8000  
 -Grant damage (25％)buff upon use when dealing enough damage/healing to charge it
   
+**Paps**  
+[Buff Banner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#buff-banner-c33a17cc)  
   ### Weapon Kits
 Info: Kits will override all other non-extra weapons and upgrades
 Info: (Wrenches and Survival upgrades are Excluded)
@@ -959,6 +1284,7 @@ A Blacksmith builder, can only make an anvil as a unique building.
 -Primary: Heals buildings, hurts enemies, infinite range building pickup.
 -Secondary: Generates metal.
   
+**Paps**  
   #### The Merchant
 #Burst #Crowd-Control #Defense #Debuff #Fast-Recovery #Healing #RNG #Survival  
 Author: Batfoxkid  
@@ -967,6 +1293,7 @@ Provides a builder's wrench but doesn't allow barricades or sentries.
 Allows the construction of the brewing stand.
 Your secondary gets an ability selection upon its first pap.
   
+**Paps**  
   #### The Dragon of Dojima
 #Burst #Defense #DPS #Knockback  
 Author: Artvin, Batfoxkid  
@@ -975,6 +1302,7 @@ After 10 years in the joint youre back, you lost all your fighting abilities, re
 -A single melee weapon that does hits multiple times.
 -Has a R ability to change fighting styles.
   
+**Paps**  
   #### Plasmic Surprise
 #Healing #Support #Fast-Recovery #AoE  
 Author: Samuu, the Cheesy Slime  
@@ -983,6 +1311,7 @@ A gift made by Koshi, as a reward for all the training in the Simulations.
 [PLASMIC ELEMENTAL]: When triggered, heals nearby allies around the affected, buildup slows down on the victim.
 You revive allies 30％ faster!
   
+**Paps**  
   #### Seaborn Infection
 #DPS #Survival #Healing #Summon #Mobility  
 Author: Batfoxkid  
@@ -990,6 +1319,7 @@ $1000
 Becoming a seaborn, yet resisting We Many.
 Provides an AOE long-range melee, an high-damage crossbow, and a stronger Medi-Kit.
   
+**Paps**  
   #### The Zealot
 #DPS #Survival #Healing #Mobility  
 Author: Artvin, Dorian  
@@ -1002,6 +1332,7 @@ Hitting reduces cooldowns (headshots more).
 Less backwalk penalty (0.9)
 Slow immunity.
   
+**Paps**  
   #### King's Broken Blade
 #Defense #Survival #Fast-Recovery #Knockback  
 Author: Artvin  
@@ -1009,6 +1340,7 @@ $1000
 Gain overall resistance and the ability to cleave upto 5 enemies (R)
 During animations, take 25％ less damage
   
+**Paps**  
   #### The Flagellant
 #Survival #AoE #Healing #Fast-Recovery #Support  
 Author: Batfoxkid, Artvin  
@@ -1017,6 +1349,7 @@ Zealotry—an undying blight upon the soul.
 Provides extra health with the ability to heal but inflicts self-damage.
 You are immune to all bleed effects.
   
+**Paps**  
   #### Magia Fractal
 #DPS #AOE  
 Author: jDeivid  
@@ -1039,6 +1372,7 @@ M1:
 -Costs Crystals.
 -On hit gain crystals
   
+**Paps**  
   #### Expidonsa's Prototype
 #DPS #Mobility #Burst #AoE #Healing  
 Author: Baka, Artvin  
@@ -1046,6 +1380,7 @@ $1000
 This is an experimental weapon set.
 You cannot use the ability because you do not have system permission.
   
+**Paps**  
   #### Therapy
 #Survival #Melee #Debuff #Support #Knockback  
 Author: eno, Unknown(fish), artvin  
@@ -1055,6 +1390,7 @@ Your pistol cannot reload.
 Debuff the enemy with your M2, a melee attack.
 On melee hit, gain ammo.
   
+**Paps**  
   #### The Blitzkrieg
 #DPS #AOE  
 Author: jDeivid  
@@ -1072,6 +1408,7 @@ Melee: Base state is weak. When primary is reloading its buffed:
 -AOE Melee
 -Knockback on non raids
   
+**Paps**  
   #### Mechanized Terror
 #DPS #AoE #Burst  
 Author: Pandora,e̶ ,Owlbine,Unknown(Fish), Artvin  
@@ -1085,6 +1422,7 @@ Become the Ziberian greatest invention... A monster.
 -Also gain special buffs if other weapon is overheated
 -Gain 40％ more energy from hitting enemies up close.
   
+**Paps**  
   #### The Arsenal
 #DPS #Burst #debuff  
 Author: Owlbine,e̶, Artvin  
@@ -1095,6 +1433,7 @@ One of Mazeat's Troops.
 -With M2 equip a weapon, needs 100％ energy.
 -When not taking damage for a while, regen 2.5％ max health every second.
   
+**Paps**  
   ### Extra Gear
 Info: Only one allowed at a time [Use with M3]
 #### Morphine
@@ -1105,6 +1444,7 @@ $650
 -Turns you intangible for 3 seconds and regenerates 15％ of your max health up to a cap of 50％.
 -Useable twice a wave/Raid.
   
+**Paps**  
   #### Throwable Armor Grenade
 #Healing  
 Author: Artvin  
@@ -1112,6 +1452,7 @@ $1000
 -Throwable grenade which restores armor on each pulse to all allies
 -Scales with allies armor.
   
+**Paps**  
   #### Reconstructive Teleporter
 #Survival #Defense #Healing #Mobility  
 Author: Baka\n{darkgrey}Original: {community}FTL: Faster Than Light  
@@ -1120,6 +1461,7 @@ Teleports barrack units to you
 -Teleport Heals barracks units
 -Gives resistance on use to units for 1 second
   
+**Paps**  
   #### Throwable Survival Grenade
 #Healing  
 Author: Artvin  
@@ -1129,6 +1471,7 @@ $1000
 -Grenade cannot complete the revive by itself
 -Scales with Healing Rate Upgrades.
   
+**Paps**  
   #### Experimental Burst Pack
 #Mobility  
 Author: Artvin  
@@ -1136,6 +1479,7 @@ $1500
 -A weak dash, twice a round/Raid battle
 -While downed, you can dash again for a much higher seperate cooldown.
   
+**Paps**  
   #### Reinforce
 #Survival #Fast-Recovery  
 Author: Baka\n{darkgrey}Idea by: {community}Artvin{darkgrey}\n{darkgrey}Original: {community}Helldivers 2  
@@ -1143,6 +1487,7 @@ $1500
 A device that revives a random dead teammate, recharging through healing.
 The maximum charge increases with the amount of healing rate
   
+**Paps**  
   #### Throwable Repair Kit
 #Healing  
 Author: Artvin  
@@ -1152,6 +1497,7 @@ $2000
 -Builder upgrades affect it-
 -Scales with allies armor.
   
+**Paps**  
   #### Deployable Quantum Suit
 #Survival #Defense #Burst  
 Author: Artvin, Lucella  
@@ -1160,6 +1506,7 @@ $4000
 -Gain a sepearte suit of armor, power scales with money spend
 -When reaching 0 health, or timer is over, return back to normal.
   
+**Paps**  
   ## Builder Gear
 Info: All Items here are affected by Building Upgrades.
 Info: Buy Wrench to access buildings with R and place with M2.
@@ -1171,6 +1518,7 @@ $0
 -Allows you to repair buildings and to mount yours.
 -(Press CTRL/Crouch + RIGHT CLICK while looking at one)
   
+**Paps**  
   ### Builder Weapons
 #### Nail Gun
 #DPS  
@@ -1180,9 +1528,9 @@ $200
 -Scales with builder upgrades.
   
 **Paps**  
-_Path 1_  
+ _Path 1_  
 [Barricader's SMG](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#barricader's-smg-486c0d50)  
-_Path 2_  
+ _Path 2_  
 [Camper's Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#camper's-shotgun-0763b040)  
   #### Builders Axe
 #Burst #Mobility  
@@ -1192,6 +1540,7 @@ $400
 -M2 to Lunge (must look at enemy) and for the next attack to deal 12x the damage.
 You need to have enough builder upgrades for this to work.
   
+**Paps**  
   #### Ranged Spike Layer
 #Burst  
 Author: Artvin  
@@ -1201,12 +1550,16 @@ $1000
 -Press M2 Twice while looking up to pick up all spikes
 -Press m2 on a spike to pick that one up.
   
+**Paps**  
+[Ranged Lego Layer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#ranged-lego-layer-7e882800)  
   #### Worn Expidonsan Repair Device
 #Healing #Support  
 Author: Artvin  
 $1500  
 -Repair buildings from far away.
   
+**Paps**  
+[Pristine Expidonsan Repair Device](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#pristine-expidonsan-repair-device-01f7a1d1)  
   #### Aresenal's Tripmine Layer
 #AoE  
 Author: Artvin, Spookmaster Bones  
@@ -1217,6 +1570,7 @@ $2000
 -Press M2 Twice while looking up to pick up all spikes
 -Press m2 on a spike to pick that one up.
   
+**Paps**  
   #### Chemical Spewer
 #AoE #Crowd-Control #DoT  
 Author: Batfoxkid  
@@ -1225,6 +1579,8 @@ A flamethrower that scales with building upgrades.
 -Inflicts Nervous Impairment elemental damage alongside damage dealt.
 -Applies afterburn that deals Magic damage.
   
+**Paps**  
+[Chemical Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#chemical-spewer-fc6b8365)  
   #### Ancestor Launcher
 #DPS  
 Author: Batfoxkid  
@@ -1233,6 +1589,7 @@ Attacks deal extra damage and mark the main target.
 Has a chance to explode and stun when hitting marked targets.
 Ability grants sentry buildings and a limited-ammo rocket launcher.
   
+**Paps**  
   Info: Press your Inspect Key (f) to access an extra menu!
 ## Upgrades
 Info: Upgrades stack with eachother!
@@ -1244,12 +1601,14 @@ $1000
 -Gain 10％ more accuracy
 -Gain 20％ faster projectile speed
   
+**Paps**  
   #### Ammo Coat
 #DPS  
 Author: Artvin  
 $4000  
 -Gain 50％ increased Weapon Damage
   
+**Paps**  
   #### Compacted Rounds
 #DPS  
 Author: Artvin  
@@ -1257,24 +1616,28 @@ $4500
 -Gain 15％ faster attackspeed and reload speed
 -Gain 25％ more max clip.
   
+**Paps**  
   #### Ammo Coat Elite
 #DPS  
 Author: Artvin  
 $9000  
 -Gain 60％ increased Weapon Damage
   
+**Paps**  
   #### Antidote Coated Bullets
 #DPS  
 Author: Artvin  
 $15000  
 -Gain 60％ increased Weapon Damage
   
+**Paps**  
   #### Anti-Matter Bullets
 #DPS  
 Author: Artvin  
 $25000  
 -Gain 65％ increased Weapon Damage
   
+**Paps**  
   #### Expidonsan's Black hole Storage Unit
 #DPS  
 Author: Artvin  
@@ -1284,6 +1647,7 @@ $50000
 -Gain 15％ faster reload
 -Gain 25％ more clipsize.
   
+**Paps**  
   ### Melee Upgrades
 #### Cannibalism
 #Survival #Fast-Recovery  
@@ -1295,6 +1659,7 @@ $300
 -Killing bosses or raids grants 4x heal on kill.
 -Killing giants grants 2x heal on kill.
   
+**Paps**  
   #### Copium
 #Survival  
 Author: Artvin  
@@ -1303,6 +1668,7 @@ $300
 -Gain 5％ ranged resistance
 -Gain 10％ extra damage with melee equipped
   
+**Paps**  
   #### Cocain
 #DPS  
 Author: Artvin  
@@ -1310,6 +1676,7 @@ $500
 
 -Gain 15％ more melee attack speed
   
+**Paps**  
   #### Steroids
 #DPS #Survival  
 Author: Artvin  
@@ -1320,6 +1687,7 @@ $1000
 -Gain +100 HP
 -Gain +5％ melee resistance with melee equipped
   
+**Paps**  
   #### LSD
 #DPS #Survival  
 Author: Artvin  
@@ -1330,6 +1698,7 @@ $3200
 -Gain +150 HP
 -Gain +3％ melee resistance with melee equipped
   
+**Paps**  
   #### Crystal Meth
 #DPS #Survival  
 Author: Artvin  
@@ -1340,6 +1709,7 @@ $6500
 -Gain +150 HP
 -Gain +3％ melee resistance with melee equipped
   
+**Paps**  
   #### God's Might
 #DPS #Survival  
 Author: Artvin  
@@ -1350,6 +1720,7 @@ $9500
 -Gain +250 HP
 -Gain +5％ melee resistance with melee equipped
   
+**Paps**  
   #### Bob's Enhancer
 #DPS #Survival  
 Author: Artvin  
@@ -1360,6 +1731,7 @@ $27000
 -Gain +600 HP
 -Gain +6％ melee resistance with melee equipped
   
+**Paps**  
   #### Void's Glimpse
 #DPS #Survival  
 Author: Artvin  
@@ -1370,6 +1742,7 @@ $40000
 -Gain +600 HP
 -Gain +6％ melee resistance with melee equipped
   
+**Paps**  
   ### Mage Upgrades
 #### Magical Haste
 #DPS  
@@ -1379,12 +1752,14 @@ $500
 -Gain 50％ Mana Regen and Max Mana
 -Gain 7％ more mage damage.
   
+**Paps**  
   #### Magical Book
 #DPS  
 Author: Artvin  
 $1000  
 -Gain 50％ More Mage Damage
   
+**Paps**  
   #### Hastening Potion
 #DPS #Survival  
 Author: Artvin  
@@ -1395,12 +1770,14 @@ $3000
 -Gain 50+ HP
 -Gain 5％ melee resistance while magic weapon is active
   
+**Paps**  
   #### The Lost Pages of Mazeat
 #DPS  
 Author: Artvin  
 $7000  
 -Gain 60％ More Mage Damage
   
+**Paps**  
   #### Betweenlands Potion
 #DPS #Survival  
 Author: Artvin  
@@ -1411,18 +1788,21 @@ $10000
 -Gain 100+ HP
 -Gain 5％ melee resistance while magic weapon is active
   
+**Paps**  
   #### Master Sorcerer
 #DPS  
 Author: Artvin  
 $15000  
 -Gain 65％ More Mage Damage
   
+**Paps**  
   #### Bob's Magic
 #DPS  
 Author: Artvin  
 $30000  
 -Gain 70％ More Mage Damage
   
+**Paps**  
   #### Ruina's Sacret Magic Ways
 #DPS  
 Author: Artvin  
@@ -1431,6 +1811,7 @@ $50000
 -Gain 2x max mana
 -Gain 15％ faster attackspeed for mage weapons.
   
+**Paps**  
   ### Support Upgrades
 #### Doctor Certificate
 #DPS #Healing #Fast-Recovery  
@@ -1439,6 +1820,7 @@ $1500
 -Gain 1.5x Medigun Heal rate
 -Gain 5％ melee resistance with Healing Support Weapons out
   
+**Paps**  
   #### Professor Certificate
 #DPS #Healing #Fast-Recovery  
 Author: Artvin  
@@ -1446,6 +1828,7 @@ $2500
 -Gain 1.5x Medigun Heal rate
 -Gain 5％ melee resistance with Healing Support Weapons out
   
+**Paps**  
   #### Death Certificate
 #DPS #Healing #Fast-Recovery #Support  
 Author: Artvin  
@@ -1455,6 +1838,7 @@ $4000
 -Gain 2 extra seconds of uber.
 -Gain 5％ melee resistance with Healing Support Weapons out
   
+**Paps**  
   #### Reaper's Certificate
 #DPS #Healing #Fast-Recovery #Support  
 Author: Artvin  
@@ -1464,6 +1848,7 @@ $8000
 -Gain 1 extra seconds of uber.
 -Gain 5％ melee resistance with Healing Support Weapons out
   
+**Paps**  
   #### Hell's Certificate
 #DPS #Healing #Fast-Recovery #Support  
 Author: Artvin  
@@ -1473,6 +1858,7 @@ $15000
 -Gain 1 extra seconds of uber.
 -Gain 5％ melee resistance with Healing Support Weapons out
   
+**Paps**  
   #### Medic's Lost Medical Lisence
 #DPS #Healing #Fast-Recovery  
 Author: Artvin  
@@ -1481,6 +1867,7 @@ $30000
 -Gain 20％ extra support weapon damage
 -Gain 5％ melee resistance with Healing Support Weapons out
   
+**Paps**  
   #### Helena's Elite Medicine
 #DPS #Healing #Fast-Recovery  
 Author: Artvin  
@@ -1488,6 +1875,7 @@ $50000
 -Gain 1.6x Medigun Heal rate
 -Gain 5％ melee resistance with Healing Support Weapons out
   
+**Paps**  
   ### Building Upgrades
 #### Construction Novice
 #DPS #Defense  
@@ -1498,6 +1886,7 @@ $500
 -Gain 1 more support building added
 -Gain 50％ more repair Rate
   
+**Paps**  
   #### Construction Apprentice
 #DPS #Defense  
 Author: Artvin, Dorian  
@@ -1507,6 +1896,7 @@ $1800
 -Gain 2 more support building added
 -Gain 50％ more repair Rate
   
+**Paps**  
   #### Engineering Repair Handling book
 #Defense  
 Author: Artvin, Dorian  
@@ -1515,6 +1905,7 @@ $2000
 -Building damage increased by 1.15x (Not barracks)
 -Reduces cost of metal usage by 25％ (Cant go below 1)
   
+**Paps**  
   #### Construction Worker
 #DPS #Defense  
 Author: Artvin, Dorian  
@@ -1524,6 +1915,7 @@ $3500
 -Gain 1.4x sentry attackspeed
 -Gain 3 more support building added
   
+**Paps**  
   #### Alien Repair Handling book
 #Defense  
 Author: Artvin, Dorian  
@@ -1532,6 +1924,7 @@ $6000
 -Building damage increased by 1.15x (Not barracks)
 -Reduces cost of metal usage by 20％ (Cant go below 1)
   
+**Paps**  
   #### Construction Expert
 #DPS #Defense  
 Author: Artvin, Dorian  
@@ -1541,6 +1934,7 @@ $7000
 -Gain 1.2x sentry attackspeed
 -Gain 4 more support building added
   
+**Paps**  
   #### Cosmic Repair Handling book
 #Defense  
 Author: Artvin, Dorian  
@@ -1549,6 +1943,7 @@ $9000
 -Building damage increased by 1.15x (Not barracks)
 -Reduces cost of metal usage by 20％ (Cant go below 1)
   
+**Paps**  
   #### Construction Master
 #DPS #Defense  
 Author: Artvin, Dorian  
@@ -1557,12 +1952,14 @@ $13500
 -Gain 2.6x sentry damage
 -Gain 5 more support building added
   
+**Paps**  
   #### Construction Killer
 #DPS  
 Author: Artvin, Dorian  
 $30000  
 -Gain 2.5x sentry damage
   
+**Paps**  
   #### Wildingen's Elite Building Components
 #DPS #Defense  
 Author: Artvin  
@@ -1570,6 +1967,7 @@ $50000
 -Gain 70％ More building damage
 -Gain 70％ More building HP.
   
+**Paps**  
   ### Survival Upgrades
 #### Body armor
 #Survival  
@@ -1579,6 +1977,7 @@ $400
 -Gain +50HP
 -Extra Passive resistances if no armor is active.
   
+**Paps**  
   #### Kevlar
 #Survival  
 Author: Artvin  
@@ -1587,6 +1986,7 @@ $1500
 -Gain +100HP
 -Extra Passive resistances if no armor is active.
   
+**Paps**  
   #### Heavy Vest
 #Survival  
 Author: Artvin  
@@ -1595,6 +1995,7 @@ $2500
 -Gain +150HP
 -Extra Passive resistances if no armor is active.
   
+**Paps**  
   #### Grigori's Blessing
 #Survival #Fast-Recovery  
 Author: Artvin  
@@ -1604,16 +2005,19 @@ $3000
 -During bleedout, you also will survive for longer.
 -Out of battle, heals extra with more melee upgrades.
   
+**Paps**  
   #### Adrenaline
 #DPS #Survival  
 Author: Artvin  
 $3200  
 50% more movementspeed and 300 health  
+**Paps**  
   #### Sigmar's Curage
 #DPS #Survival  
 Author: Artvin  
 $3200  
 HOLY SIGMARRR!!!!!!!!! \n 100 hp regen a second  
+**Paps**  
   #### Full Riot Gear Set
 #Survival  
 Author: Artvin  
@@ -1622,17 +2026,20 @@ $4000
 -Gain +150HP
 -Extra Passive resistances if no armor is active.
   
+**Paps**  
   #### Grigori's Special Antidote
 #Survival #Fast-Recovery  
 Author: Artvin  
 $3100  
 You get an extra 350+ HP, and get 4% dmg resistance to all sources.  
+**Paps**  
   #### Healthy Apple from Bob
 #Survival  
 Author: Artvin  
 $25000  
 -Gain +1500 HP
   
+**Paps**  
   #### Spookmaster's Strong Bone Amplifier
 #Survival  
 Author: Artvin  
@@ -1640,6 +2047,7 @@ $50000
 -Gain 1500 more hp
 -Gain 15％ overall damage resistance.
   
+**Paps**  
   #### Bob's Server Cleaner Polisher
   
 Author: Artvin  
@@ -1648,6 +2056,7 @@ $0
 -Gain +50HP
 -Extra Passive resistances if no armor is active.
   
+**Paps**  
   ## Misc Items
 ### Trophies
 Trophy: Magia Wings [???]
@@ -1714,6 +2123,7 @@ $0
 -You attack 15％ slower but the lower your health is, the faster you attack, up to 25％ faster
 -Doesn't work with last man alive.
   
+**Paps**  
   #### Building Perks
 ##### Mechanic
   
@@ -1723,6 +2133,7 @@ $0
 -15 flat less health
 -5％ less movement speed
   
+**Paps**  
   ##### Wrenchy Hands
   
   
@@ -1730,6 +2141,7 @@ $0
 -35％ less melee and secondary damage (doesn't include builder weapons)
 -Gain 25％ Faster Repair for both melee and secondary
   
+**Paps**  
   ##### Sniper Sentry
   
   
@@ -1738,6 +2150,7 @@ $0
 -2.3x slower builder attackspeed
 -Gain 2x range for sentry guns and alike
   
+**Paps**  
   ##### Minigun Sentry
   
   
@@ -1746,6 +2159,7 @@ $0
 -Gain 1.4x Attack speed
 -0.5x range for sentry guns and alike
   
+**Paps**  
   ##### Glass Cannon Blueprints
   
   
@@ -1755,6 +2169,7 @@ $0
 -only have 1 support buidling/cant build more/claim more.
 -Also works with Barraks, gives units 15％ more damage.
   
+**Paps**  
   ##### Expert Trapper
   
   
@@ -1762,6 +2177,7 @@ $0
 -Building weapons deal 75％ less damage except for trap weapons
 -Your traps deal 50％ more damage in total.
   
+**Paps**  
   #### Ranged Perks
 ##### Heavy Caliber
   
@@ -1770,6 +2186,7 @@ $0
 -Gain 15％ more Weapon damage
 -15％ less firerate
   
+**Paps**  
   ##### Army Belt
   
   
@@ -1777,6 +2194,7 @@ $0
 -Gain 10％ Faster reload
 -1.45x Slower weapon switch speed.
   
+**Paps**  
   ##### Headshot Affinity
   
   
@@ -1785,6 +2203,7 @@ $0
 -deal 35％ less bodyshot damage
 -Falloff, if you headshot, is reduced by 30％.
   
+**Paps**  
   ##### Proximity Ammunition
   
   
@@ -1794,6 +2213,7 @@ $0
 -Most hitscan weapons work with this
 -if the weapon has no damage falloff, then this does nothing.
   
+**Paps**  
   #### Mage Perks
 ##### Mage Fragility
   
@@ -1802,6 +2222,7 @@ $0
 -Gain 25％ more max mana and mana regen
 -Lose -100 HP
   
+**Paps**  
   ##### Mystical Overcharge
   
   
@@ -1809,6 +2230,7 @@ $0
 -Magic Weapons deal 20％ more damage
 -35％ less max mana and mana regen.
   
+**Paps**  
   ##### Concentrated Agelitus
   
   
@@ -1817,6 +2239,7 @@ $0
 -10％ less max mana and mana regen
 -Magic projectiles are 25％ faster.
   
+**Paps**  
   #### Passive Perks
 ##### Heavy Fat
   
@@ -1825,6 +2248,7 @@ $0
 -10％ slower movementspeed
 -Gain +200 health
   
+**Paps**  
   ##### Android
   
   
@@ -1832,60 +2256,71 @@ $0
 -take 5％ less damage overall
 -100 health.
   
+**Paps**  
   ##### Soft Shoes
   
   
 $0  
 -Take 10％ less fall damage
   
+**Paps**  
   ##### Living Armor
   
   
 $0  
 Living Armor Desc  
+**Paps**  
   ##### Sticky Support Grenades
   
   
 $0  
 -Your extra equipment grenades will now instantly stick on where they land instead of rolling.
   
+**Paps**  
   ##### Armor Visualiser
   
   
 $0  
 You can now see the armor of fellow allies via their shield.
   
+**Paps**  
   ##### Building Health Forcer
   
   
 $0  
 This makes you always see building HP, No matter what weapon you have.
   
+**Paps**  
   ##### Rapturing Zombies
   
   
 $0  
 Rarely do enemies feel the tendency to ascend to heaven.
   
+**Paps**  
   ### Barracks Civilization
 #### Iberia and Expidonsan's Help
   
   
 $0  
 Iberians Offer their assistance!\nThorns might join up if you help his cause...  
+**Paps**  
   #### Iberia's Last Hope
   
   
 $0  
 Replaces Monk and Hussar with Thorns\nMaybe Iberia's Training might help...\nActivate if you only want thorsn with normal barracks.  
+**Paps**  
   #### Blitzkrieg's Army
   
   
 $0  
 With Blitzkrieg being defeated, his army is at your disposal...  
+**Paps**  
   #### Guln's Companions
   
   
 $0  
 Retain chaos with guln's army!  
+**Paps**  
   
