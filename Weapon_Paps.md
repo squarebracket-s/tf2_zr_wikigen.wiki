@@ -5,15 +5,15 @@
   
 $1000  
 -Massively increased damage  
-ㅤ### Grenade \[7c095ad4\]  
+ ### Grenade \[7c095ad4\]  
   
 $2000  
 -Massively increased damage  
-ㅤㅤ### Grenade \[1ee8af18\]  
+  ### Grenade \[1ee8af18\]  
   
 $3500  
 -Massively increased damage  
-ㅤㅤㅤ### Grenade \[fcffcd84\]  
+   ### Grenade \[fcffcd84\]  
   
 $5000  
 -Massively increased damage  
@@ -23,7 +23,7 @@ $5000
 $800  
 -Massively decreased damage but silences enemies for 4 seconds.  
 -Massively reduced cooldown  
-ㅤ### Flashier Grenade \[2c40cda5\]  
+ ### Flashier Grenade \[2c40cda5\]  
   
 $3000  
 -Now also briefly stuns enemies.  
@@ -36,7 +36,7 @@ $3000
 $2000  
 -Increased damage  
 -Increased attackspeed  
-ㅤ### Purifying Cleaner \[dda3cd83\]  
+ ### Purifying Cleaner \[dda3cd83\]  
   
 $7500  
 -Increased damage  
@@ -44,7 +44,7 @@ $7500
 -Your syringes land instantly where you shoot (hitscan)  
 -cannot headshot  
 -Less ammo usage.  
-ㅤㅤ### Anti Chaos Container \[49651b5f\]  
+  ### Anti Chaos Container \[49651b5f\]  
   
 $12000  
 -Increased damage  
@@ -56,17 +56,17 @@ $12000
 $1200  
 -Increased damage  
 -Increased attackspeed  
-ㅤ### Flaregun \[a2017bc2\]  
+ ### Flaregun \[a2017bc2\]  
   
 $3500  
 -Increased damage  
 -Increased attackspeed  
-ㅤㅤ### Flaregun \[14ebe93e\]  
+  ### Flaregun \[14ebe93e\]  
   
 $7500  
 -Increased damage  
 -Increased attackspeed  
-ㅤㅤㅤ### Flaregun \[777cfbb5\]  
+   ### Flaregun \[777cfbb5\]  
   
 $12000  
 -Increased damage  
@@ -79,7 +79,7 @@ $800
 -Increased Damage  
 -Increased Clip size  
 -Increased attackspeed  
-ㅤ### Super USP with healing Stims \[27d675b4\]  
+ ### Super USP with healing Stims \[27d675b4\]  
   
 $3000  
 -Increased Damage  
@@ -87,13 +87,13 @@ $3000
 -Increased attackspeed  
 -With your pistol you now revive allies 50％ Faster.  
 -M2 Activates Trigger finger.  
-ㅤㅤ### Wizuh Pistol \[4e6a31b4\]  
+  ### Wizuh Pistol \[4e6a31b4\]  
   
 $8000  
 -Increased Damage  
 -Increased Clip size  
 -Increased attackspeed  
-ㅤㅤㅤ### Whiteflower's Sidearm \[fa986724\]  
+   ### Whiteflower's Sidearm \[fa986724\]  
   
 $12000  
 -Increased Damage  
@@ -110,28 +110,28 @@ $2750
 -slower reload  
 -Increased attackspeed  
 -Increased damage  
-ㅤ### Pomson 7000 Mk2 \[1d4ce123\]  
+ ### Pomson 7000 Mk2 \[1d4ce123\]  
   
 $4500  
 -Increased damage  
 -Increased attackspeed  
-ㅤㅤ### Cow Mangler \[bc3537f8\]  
+  ### Cow Mangler \[bc3537f8\]  
   
 $5000  
 Changes weapon:  
 -Slower attackspeed, reloads singularly  
 -Massive damage boost  
 -M2 fires a shot that consumes all shots, scales with damage and attackspeed.  
-## ㅤㅤㅤ _Path 1_  
-ㅤㅤㅤ### Neutronstar Burst Cannon \[b3e5a44b\]  
+##     _Path 1_  
+   ### Neutronstar Burst Cannon \[b3e5a44b\]  
   
 $12000  
 Weapon changes:  
 -increaced very heavily massively more damage (high damage), better pierce  
 -No clip, cannot charge its shots  
 -The further away you are, the more damage it does.  
-## ㅤㅤㅤ _Path 2_  
-ㅤㅤㅤ### Cow Mangler 6000 Mk2 \[59a3e888\]  
+##     _Path 2_  
+   ### Cow Mangler 6000 Mk2 \[59a3e888\]  
   
 $10000  
 -Increased Damage  
@@ -145,12 +145,12 @@ $2500
 -Increased damage  
 -Increased attackspeed  
 -consumes 2 bullets per shot.  
-ㅤ### Uranium Rifle \[d635c720\]  
+ ### Uranium Rifle \[d635c720\]  
   
 $7500  
 -Massively Increased damage  
 -Deals extreme damage to any enemy not hit by your rifle within 40 seconds!  
-ㅤㅤ### Anti Material Rifle \[d1d99474\]  
+  ### Anti Material Rifle \[d1d99474\]  
   
 $10000  
 -Massively Increased damage  
@@ -165,20 +165,20 @@ $1300
 -Increased attackspeed  
 -Extra Clip size  
 -Increased reload Speed  
-ㅤ### Exquisite Shotgun \[ef8bb51b\]  
+ ### Exquisite Shotgun \[ef8bb51b\]  
   
 $4000  
 -Increased damage  
 -Increased attackspeed  
 -Increased reload Speed  
-ㅤㅤ### Outstanding Shotgun \[f92b9e29\]  
+  ### Outstanding Shotgun \[f92b9e29\]  
   
 $8000  
 -Increased damage  
 -Increased attackspeed  
 -Extra Clip size  
 -Increased reload Speed  
-ㅤㅤㅤ### Grigori's Personal Shotgun \[2a44ae93\]  
+   ### Grigori's Personal Shotgun \[2a44ae93\]  
   
 $10000  
 -Increased damage  
@@ -192,19 +192,19 @@ $1300
 -Your weapon now fully reloads its clip at once and shoots way faster  
 -Reduced damage.  
 -Every second shot doesnt consume ammo.  
-ㅤ### Automatic Shotgun Mk 1 \[64db71e1\]  
+ ### Automatic Shotgun Mk 1 \[64db71e1\]  
   
 $4000  
 -Increased Damage  
 -Increased Clip size  
 -Increased attackspeed  
-ㅤㅤ### Automatic Shotgun Mk 2 \[dd8c26f0\]  
+  ### Automatic Shotgun Mk 2 \[dd8c26f0\]  
   
 $8000  
 -Increased Damage  
 -Increased Clip size  
 -Increased attackspeed  
-ㅤㅤㅤ### Full Auto Shotgun \[3b0127a5\]  
+   ### Full Auto Shotgun \[3b0127a5\]  
   
 $10000  
 -Increased Damage  
@@ -218,35 +218,35 @@ $800
 -Increased damage  
 -Increased attackspeed  
 -Lower Clipsize  
-ㅤ### SMG \[32dc0b56\]  
+ ### SMG \[32dc0b56\]  
   
 $3000  
 -Increased damage  
 -Increased attackspeed  
 -Increased Clipsize  
-ㅤㅤ### M4A1-Carbine \[0a718ff1\]  
+  ### M4A1-Carbine \[0a718ff1\]  
   
 $8000  
 -Increased damage  
 -Increased attackspeed  
 -Increased Clipsize  
-## ㅤㅤㅤ _Path 1_  
-ㅤㅤㅤ### Mini Semi Gun \[94132b52\]  
+##     _Path 1_  
+   ### Mini Semi Gun \[94132b52\]  
   
 $12000  
 -Increased damage  
 -Increased attackspeed  
 -Infinite Clipsize  
-## ㅤㅤㅤ _Path 2_  
-ㅤㅤㅤ### H&K G36 Carbine \[7ff087ce\]  
+##     _Path 2_  
+   ### H&K G36 Carbine \[7ff087ce\]  
   
 $12000  
 -Increased damage  
 -Increased attackspeed  
 -Increased Clipsize  
 -Slower reload  
-## ㅤㅤㅤ _Path 3_  
-ㅤㅤㅤ### Maschinengewehr 42 \[16e0b36e\]  
+##     _Path 3_  
+   ### Maschinengewehr 42 \[16e0b36e\]  
   
 $12000  
 -Increased damage  
@@ -267,14 +267,14 @@ Weapon changes into a crossbow
 -Massively increased attackspeed.  
 -Your m2 shoots a huge balista shot, this always headshots.  
 -Ammo consumption is reduced.  
-ㅤ### Automatic Crossbow \[337756af\]  
+ ### Automatic Crossbow \[337756af\]  
   
 $8000  
 -Increased Damage  
 -Increased Clip size  
 -Increased attackspeed  
 -Balista deals more damage and has less cooldown.  
-ㅤㅤ### High-Tech Crossbow \[b6d4984f\]  
+  ### High-Tech Crossbow \[b6d4984f\]  
   
 $10000  
 -Increased Damage  
@@ -288,14 +288,14 @@ $2500
 -Increased damage  
 -Increased attackspeed  
 M2 ability is stronger  
-ㅤ### Huntsman \[dce4fb68\]  
+ ### Huntsman \[dce4fb68\]  
   
 $8000  
 -Increased damage  
 -Increased attackspeed  
 M2 ability is stronger  
 -Base attack shoots 3 arrows.  
-ㅤㅤ### Huntsman \[bc26cdba\]  
+  ### Huntsman \[bc26cdba\]  
   
 $10000  
 -Increased damage  
@@ -309,21 +309,21 @@ $2500
 -Increased damage  
 -m2 ability buffed gains one extra throwable.  
 -You will now always gib.  
-## ㅤ _Path 1_  
-ㅤ### Heaven Deagle \[f7e20fa1\]  
+##   _Path 1_  
+ ### Heaven Deagle \[f7e20fa1\]  
   
 $7000  
 -Increased damage  
 -m2 ability buffed gains one extra throwable.  
 -2 bullets per shot consumed.  
-ㅤㅤ### Brain Annihilator \[fbe75ff2\]  
+  ### Brain Annihilator \[fbe75ff2\]  
   
 $12000  
 -Increased damage  
 -m2 ability buffed gains one extra throwable.  
 -2 bullets per shot consumed.  
-## ㅤ _Path 2_  
-ㅤ### Wild West Revolver \[7d21a35a\]  
+##   _Path 2_  
+ ### Wild West Revolver \[7d21a35a\]  
   
 $3500  
 A weapon from Wild West.  
@@ -332,13 +332,13 @@ A weapon from Wild West.
 -You gain damage resistance but the weapon's dmg falloff is increased  
 -New ability: M2 for rapid fire.  
 -You loose guranteed gibs.  
-ㅤㅤ### Wild West Revolver \[ee3bb16d\]  
+  ### Wild West Revolver \[ee3bb16d\]  
   
 $7000  
 -Increased damage  
 -M2 ability will make you jump backwards on usage  
 -New ability: M3 Your aim will be fixed to nearby enemy and damage and firerate will Increased dramatically.  
-ㅤㅤㅤ### Wild West Revolver \[cc73c947\]  
+   ### Wild West Revolver \[cc73c947\]  
   
 $10000  
 -Increased Damage  
@@ -352,12 +352,12 @@ $2500
 -Weapon changes:  
 M2 now marks upto 5 enemies near you, hitting them deals 3x damage once.  
 Your revolver turns into a burst 6 shot weapon.  
-ㅤ### Merc's Revolver \[8600b313\]  
+ ### Merc's Revolver \[8600b313\]  
   
 $7000  
 -Increased Damage  
 -M2 has a shorter cooldown.  
-ㅤㅤ### Wanted's Revolver \[66ab82ba\]  
+  ### Wanted's Revolver \[66ab82ba\]  
   
 $12000  
 -Increased Damage  
@@ -366,8 +366,8 @@ $12000
 -Semifire is much faster then holding m1.  
 -It deals explosive damage.  
 -Hitting marked targets with your revolver reduces R Cooldown.  
-## ㅤㅤㅤ _Path 1_  
-## ㅤㅤㅤ _Path 2_  
+##     _Path 1_  
+##     _Path 2_  
 # Casino  
 [Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Casino)  
 ### Casino - Walmart \[95296361\]  
@@ -375,18 +375,18 @@ $12000
 $4000  
 Jackpot has upgraded the base abilities of the weapon, granting it most qualities of the next Pack-A-Punch upgrade.  
 Unfortunately, you'll still need to spend money to unlock it's full potential.  
-ㅤ### Casino - Flush \[8395bea9\]  
+ ### Casino - Flush \[8395bea9\]  
   
 $4000  
 -Increased damage, attackspeed, and clipsize  
 -you gain more dollars.  
 -Roll the slots: buffs have been improved.  
-ㅤㅤ### Casino - Straight Flush \[337b653d\]  
+  ### Casino - Straight Flush \[337b653d\]  
   
 $6500  
 -Increased damage, attackspeed, and clipsize  
 -Roll the slots: buffs have been improved.  
-ㅤㅤㅤ### Casino - Royal Flush \[cade05d7\]  
+   ### Casino - Royal Flush \[cade05d7\]  
   
 $10777  
 -Increased damage, attackspeed, and clipsize  
@@ -400,18 +400,18 @@ $3000
 -Increased damage  
 -Increased attackspeed  
 -much tighter spread.  
-ㅤ### The Enforcer \[9bf3da10\]  
+ ### The Enforcer \[9bf3da10\]  
   
 $2500  
 -Increases damage.  
 -Doubles damage falloff  
 -Grants an ability that stuns and knockbacks 10 targets, consumes one clip per target hit.  
-ㅤㅤ### The Enforcing Hell \[c7566a1c\]  
+  ### The Enforcing Hell \[c7566a1c\]  
   
 $9000  
 -Increases damage.  
 -Increased ability knockback, massively  
-ㅤㅤㅤ### The Enforcer To the Wall \[dd6a3fdd\]  
+   ### The Enforcer To the Wall \[dd6a3fdd\]  
   
 $12000  
 -Increases damage.  
@@ -424,14 +424,14 @@ $3500
 -Increased damage  
 -Increased Resistances  
 -Gain additional 10％ Extra Range  
-ㅤ### Flamethrower \[bdb1d90e\]  
+ ### Flamethrower \[bdb1d90e\]  
   
 $7500  
 -Increased damage  
 -Increased Resistances  
 -M2 ability gives minicrits and uber for a short time  
 -Gain additional 10％ Extra Range  
-ㅤㅤ### Flamethrower \[1ffdfd6a\]  
+  ### Flamethrower \[1ffdfd6a\]  
   
 $12000  
 -Increased damage  
@@ -444,8 +444,8 @@ $12000
 $2500  
 -Increased damage  
 -Increased attackspeed  
-## ㅤ _Path 1_  
-ㅤ### Messenger's Launcher \[f656f59e\]  
+##   _Path 1_  
+ ### Messenger's Launcher \[f656f59e\]  
   
 $6000  
 -You lose the ability to deal aoe  
@@ -453,7 +453,7 @@ $6000
 -Fire Blaster: Ignites   
 -Chaos Blaster: short cryo debuff   
 -Chaos deals more damage on hit.  
-ㅤㅤ### Angered Messenger's Launcher \[763dddda\]  
+  ### Angered Messenger's Launcher \[763dddda\]  
   
 $6000  
 -Increased Damage  
@@ -461,7 +461,7 @@ $6000
 -Increased attackspeed  
 -more cryo applied on Chaos mode  
 -more afterburn damage on fire mode.  
-ㅤㅤㅤ### Messenger's Potential \[b4a48021\]  
+   ### Messenger's Potential \[b4a48021\]  
   
 $6000  
 The level which Messenger might have reached if he was alive  
@@ -469,8 +469,8 @@ The level which Messenger might have reached if he was alive
 -Increased attackspeed& reloadspeed  
 -more cryo applied on Chaos mode  
 -more afterburn damage on fire mode.  
-## ㅤ _Path 2_  
-ㅤ### Grenade Launcher \[8db08b0f\]  
+##   _Path 2_  
+ ### Grenade Launcher \[8db08b0f\]  
   
 $6000  
 -Massively Increased attackspeed  
@@ -479,7 +479,7 @@ $6000
 -Slightly increased damage  
 -Now deals 2x dmg against raids.  
 -Explodes on contact now.  
-ㅤㅤ### Grenade Launcher \[26f3adba\]  
+  ### Grenade Launcher \[26f3adba\]  
   
 $12000  
 -Increased damage  
@@ -493,12 +493,12 @@ $12000
 $5000  
 -Increased damage  
 -Increased attackspeed  
-ㅤ### Tommygun \[d61227be\]  
+ ### Tommygun \[d61227be\]  
   
 $7000  
 -Increased damage  
 -Increased attackspeed  
-ㅤㅤ### Tommygun \[beb2d9dc\]  
+  ### Tommygun \[beb2d9dc\]  
   
 $12000  
 -Increased damage  
@@ -511,13 +511,13 @@ $4500
 -Increased damage  
 -Increased attackspeed  
 -allows 6 more stickies.  
-ㅤ### Stickybomb Launcher \[3300decf\]  
+ ### Stickybomb Launcher \[3300decf\]  
   
 $10000  
 -Increased damage  
 -Increased attackspeed  
 -More stickies out at once  
-ㅤㅤ### Stickybomb Launcher \[38d1a79f\]  
+  ### Stickybomb Launcher \[38d1a79f\]  
   
 $12000  
 -Increased damage  
@@ -530,14 +530,14 @@ $12000
 $5000  
 -Increased damage  
 -Increased attackspeed  
-ㅤ### Tornado-Blitz \[0b7c0cd5\]  
+ ### Tornado-Blitz \[0b7c0cd5\]  
   
 $10000  
 -Increased damage  
 -Increased attackspeed  
 -M2 Triggers barrage on m1 attacks  
 -Barrage charges with m1 shots.  
-ㅤㅤ### Tornado-Blitz \[afcfd1eb\]  
+  ### Tornado-Blitz \[afcfd1eb\]  
   
 $12000  
 -Increased damage  
@@ -550,14 +550,14 @@ $3500
 -Increased damage  
 -Increased attackspeed  
 -Increased reloadspeed  
-ㅤ### Double Barrel Shotgun \[89b37254\]  
+ ### Double Barrel Shotgun \[89b37254\]  
   
 $6500  
 -Increased damage  
 -Increased attackspeed  
 -Increased reloadspeed  
 -Gets 2 clip size  
-ㅤㅤ### Double Barrel Shotgun \[1f2c780c\]  
+  ### Double Barrel Shotgun \[1f2c780c\]  
   
 $10000  
 -Increased damage  
@@ -572,7 +572,7 @@ Now restored to its former glory.
 -Damage is increased  
 -falloff and reload time are decreased.  
 -M2 - BIG SHOT: Load a powerful penetrating shot which increases in damage for every zombie it headshots.  
-ㅤ### The Manic Marksman \[5e5e37ce\]  
+ ### The Manic Marksman \[5e5e37ce\]  
   
 $12000  
 -Increased attackspeed  
@@ -586,16 +586,16 @@ $12000
 $7000  
 -Increased damage  
 -Increased reloadspeed  
-## ㅤ _Path 1_  
-ㅤ### RPG \[418a111b\]  
+##   _Path 1_  
+ ### RPG \[418a111b\]  
   
 $12500  
 -Increased damage  
 -gain 3 extra clipsize  
 -Increased reload speed  
 -Only hits 4 enemies now instead of 10  
-## ㅤ _Path 2_  
-ㅤ### Nuke Launcher \[a7a94b2e\]  
+##   _Path 2_  
+ ### Nuke Launcher \[a7a94b2e\]  
   
 $12500  
 -Massively Increased damage  
@@ -611,7 +611,7 @@ $8000
 -Projectile now bounces between targets.  
 -Minimum damage on falloff.  
 -Deals 25％ extra damage to raids  
-ㅤ### Glaive Lord \[b22e8f60\]  
+ ### Glaive Lord \[b22e8f60\]  
   
 $12000  
 -More bounces per shot.  
@@ -624,7 +624,7 @@ $12000
 $8000  
 -Gains bonus pierce and damage.  
 -Slower attack speed.  
-ㅤ### Nightmare \[7d130f84\]  
+ ### Nightmare \[7d130f84\]  
   
 $12000  
 -More pierce and damage.  
@@ -636,7 +636,7 @@ $8000
 -Fires 2 projectiles.  
 -Faster fire rate.  
 -Gains 25％ Melee resistance while active.  
-ㅤ### Sunswallower \[a56d0c0e\]  
+ ### Sunswallower \[a56d0c0e\]  
   
 $12000  
 -Fires 3 projectiles.  
@@ -650,8 +650,8 @@ $6000
 -Unlocks new projectiles  
 -Increased damage  
 -Increased reloadspeed.  
-## ㅤ _Path 1_  
-ㅤ### Trash Metal \[7cb30b76\]  
+##   _Path 1_  
+ ### Trash Metal \[7cb30b76\]  
   
 $12000  
 ''Carbon foot on the pedal, I AM TRASH METAL!''  
@@ -659,16 +659,16 @@ $12000
 -Increased damage  
 -Increased reloadspeed.  
 -An object of unspeakable danger lurks in this trash can...  
-## ㅤㅤ _Path 1_  
-## ㅤㅤ _Path 2_  
-## ㅤ _Path 2_  
+##    _Path 1_  
+##    _Path 2_  
+##   _Path 2_  
 # P15t0l  
 [Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#P15t0l)  
 ### P15t0l \[1af9f51e\]  
   
 $6000  
 -Increased damage.  
-ㅤ### P15t0l \[14f12dba\]  
+ ### P15t0l \[14f12dba\]  
   
 $12000  
 -Weapon shoots more randomly  
@@ -682,7 +682,7 @@ $8000
 -Increased damage  
 -Increased range  
 -Less falloff  
-ㅤ### The Laser Cure \[1e494777\]  
+ ### The Laser Cure \[1e494777\]  
   
 $13000  
 -Increased damage  
@@ -693,7 +693,7 @@ $13000
 $7000  
 -Increased damage  
 -Trade aoe dmg for a laser line, dealing more dmg  
-ㅤ### Charged Laser Cutter Mk2 \[9e0aab07\]  
+ ### Charged Laser Cutter Mk2 \[9e0aab07\]  
   
 $8000  
 -Increased damage  
@@ -710,7 +710,7 @@ $6750
 -New ability - Charged Shot: Press M2 to load up 10 powerful shells.   
 -When reaching 5, you will be able to fire all remaining shells.  
 -Warning! You will lose health and your weapon will be overheated and cannot shoot rocket for short period  
-ㅤ### Victorian Launcher \[564ff6d3\]  
+ ### Victorian Launcher \[564ff6d3\]  
   
 $9500  
 The Glorious Spear of Victoria.  
@@ -728,7 +728,7 @@ Who would have thought using overheated heat sink as weapon would be a great Ide
 Increased damage  
  Use M2 to fire a special projectile that scales with your current overheat.  
 Projectile knockback enemies and applies burn when it explodes  
-ㅤ### Enhancement: Overheating Protection Removed \[6eb4235b\]  
+ ### Enhancement: Overheating Protection Removed \[6eb4235b\]  
   
 $9525  
 All overheating protections conveniently removed  
@@ -741,7 +741,7 @@ $7150
 A small blue military laser beacon. How did a civilian get his hands on this?  
 Use M2 to load special rounds. Fire it to locate the bombardment area  
 bombardment will begin when you reload  
-ㅤ### Enhancement: Airstrike Beacon \[8a65725e\]  
+ ### Enhancement: Airstrike Beacon \[8a65725e\]  
   
 $12000  
 A small blue military laser beacon. How did a civilian get his hands on this?  
@@ -756,7 +756,7 @@ $8000
 -Increased damage  
 -applies apply debuff on hit  
 -half charge within scope at minimum to apply debuff.  
-ㅤ### Cripple MOAB \[7ac009e0\]  
+ ### Cripple MOAB \[7ac009e0\]  
   
 $10333  
 -Increased damage  
@@ -768,7 +768,7 @@ $6200
 -Increased damage  
 -Calls in supply drops that gives extra ammo to  
 all players and weapon consumes much less ammo.  
-ㅤ### Elite Sniper \[b0e869b7\]  
+ ### Elite Sniper \[b0e869b7\]  
   
 $11500  
 -Increased damage  
@@ -802,7 +802,7 @@ $7500
 -Increased Clip size  
 -Increased attackspeed.  
 -Percentage of truedamage is now 12％  
-ㅤ### Completed TAU Unit \[eb0a474a\]  
+ ### Completed TAU Unit \[eb0a474a\]  
   
 $12000  
 -Increased Damage  
@@ -817,15 +817,15 @@ $6000
 -Increased damage  
 -Increased reloadspeed  
 -loads up to 6 shells  
-## ㅤ _Path 1_  
-ㅤ### Lasering Beamstick \[8688e0f8\]  
+##   _Path 1_  
+ ### Lasering Beamstick \[8688e0f8\]  
   
 $10000  
 -Increased damage  
 -Bullets turn into piercing lasers with damage falloff.  
 -Damage stays the same on full hits but it is easier to hit as you dont have to headshot.  
-## ㅤ _Path 2_  
-ㅤ### Nukestick \[21c40ff5\]  
+##   _Path 2_  
+ ### Nukestick \[21c40ff5\]  
   
 $10000  
 -Massively Increased damage  
@@ -840,7 +840,7 @@ $7500
 -Increased Damage  
 -Increased Clip size  
 -Increased attackspeed  
-ㅤ### Heavy Particle Rifle \[9b51c2dd\]  
+ ### Heavy Particle Rifle \[9b51c2dd\]  
   
 $10000  
 -Increased Damage  
@@ -862,22 +862,22 @@ $2000
 -Increased damage  
 -Incrassed bleed time  
 -Increased attack speed.  
-## ㅤ _Path 1_  
-ㅤ### Kunai \[5016bf77\]  
+##   _Path 1_  
+ ### Kunai \[5016bf77\]  
   
 $10  
 -Reduced damage  
 -Backstabs grant health  
 -Kills grant more health on backstab  
 -Raids give 2x health on backstab  
-ㅤㅤ### Backstabbers Favorite \[69b58632\]  
+  ### Backstabbers Favorite \[69b58632\]  
   
 $7000  
 -Increased damage  
 -Increased attackspeed  
 -Heals more on backstab.  
-## ㅤㅤㅤ _Path 1_  
-ㅤㅤㅤ### x10 Spy Main's Personal ''Knife'' \[96486a6f\]  
+##     _Path 1_  
+   ### x10 Spy Main's Personal ''Knife'' \[96486a6f\]  
   
 $13000  
 -Increased damage  
@@ -885,23 +885,23 @@ $13000
 -Heals more on backstab.  
 -Backstabs have no cooldown.  
 -Easier to hit backstabs  
-## ㅤㅤㅤ _Path 2_  
-ㅤㅤㅤ### Ruina Drone's Knife \[120e4ad6\]  
+##     _Path 2_  
+   ### Ruina Drone's Knife \[120e4ad6\]  
   
 $13000  
 -Slower backstab attackspeed  
 -Massively increased backstab damage  
 -Massively increased heal on backstab  
 -On backstab, cause a nuke on enemy  
-## ㅤ _Path 2_  
-ㅤ### Knife \[7d4f4801\]  
+##   _Path 2_  
+ ### Knife \[7d4f4801\]  
   
 $5000  
 -No Backstabs  
 -Incrassed damage  
 -Increased attack speed.  
 -Gain random buff on attack.  
-ㅤㅤ### Knife \[7b1425ff\]  
+  ### Knife \[7b1425ff\]  
   
 $10000  
 -Incrassed damage  
@@ -915,20 +915,20 @@ $2500
 -Increased damage  
 -Increased attackspeed  
 -Cleave Hits 1 more target  
-ㅤ### Mega Masher \[77e7dc30\]  
+ ### Mega Masher \[77e7dc30\]  
   
 $8000  
 -Increased damage  
 -slower attackspeed  
 -Explodes on melee hit  
 -Deals 1.15x dmg against bosses, 2x against raids.  
-## ㅤㅤ _Path 1_  
-ㅤㅤ### Omega Mega Masher \[228b0eca\]  
+##    _Path 1_  
+  ### Omega Mega Masher \[228b0eca\]  
   
 $12000  
 -Massively Increased damage  
-## ㅤㅤ _Path 2_  
-ㅤㅤ### Obuch's Hammer \[0a198d68\]  
+##    _Path 2_  
+  ### Obuch's Hammer \[0a198d68\]  
   
 $11000  
 -Increased Attackspeed  
@@ -942,7 +942,7 @@ $11000
 $2500  
 -Increased damage  
 -Ability Improved, shoots 1 more scythe.  
-ㅤ### Sensal's Scythe \[ce6d4cfb\]  
+ ### Sensal's Scythe \[ce6d4cfb\]  
 #medieval  
 $7500  
 -Increased damage  
@@ -950,7 +950,7 @@ $7500
 -gain 1 more scythe with your ability.  
 -Your ability charges faster aswell  
 -gain 2x the charge battery.  
-ㅤㅤ### Sensal's Scythe \[12715075\]  
+  ### Sensal's Scythe \[12715075\]  
 #medieval  
 $12500  
 -Increased damage  
@@ -967,19 +967,19 @@ $2500
 -stun enemies around you on ability use.  
 -You gain resistances and damage during ability usage  
 Deal 35％ more damage against stunned enemies.  
-ㅤ### Blemishines Light \[2b59697e\]  
+ ### Blemishines Light \[2b59697e\]  
   
 $7500  
 -Increased resistances  
 -Increased damage.  
-ㅤㅤ### Blemishines Bright Light and Wings \[824e36a9\]  
+  ### Blemishines Bright Light and Wings \[824e36a9\]  
   
 $10000  
 -Increased resistances  
 -Increased damage.  
 m2 ability gains extra damage and stun duration  
 -Provides extra heal on hit for all your surrounding allies during ability usage.  
-ㅤㅤㅤ### Extra Light \[3007aa88\]  
+   ### Extra Light \[3007aa88\]  
   
 $6500  
 -Increased resistances  
@@ -992,13 +992,13 @@ $6500
 $2500  
 -Increased Damage  
 -Ability has more range and lasts much longer, but has a slight Increased in cooldown.  
-## ㅤ _Path 1_  
-ㅤ### Expidonsan Energy Blade \[3c22c34c\]  
+##   _Path 1_  
+ ### Expidonsan Energy Blade \[3c22c34c\]  
   
 $8000  
 More damage and 5％ melee resistance.  
 You take 10％ less damage from frontal attacks.  
-ㅤㅤ### Nearl Silvester Spear \[75c8936e\]  
+  ### Nearl Silvester Spear \[75c8936e\]  
   
 $12000  
 -M2 ability changes:  
@@ -1008,13 +1008,13 @@ Get Major buffs.
 -Hurting enemies focusing the sword gives you 2x dmg.  
 -Faction ''Kazimierz'' is added.  
 -Gain 10％ Melee resistance.  
-## ㅤ _Path 2_  
-ㅤ### Siccerino's Siccors \[1c7b4107\]  
+##   _Path 2_  
+ ### Siccerino's Siccors \[1c7b4107\]  
   
 $8000  
 -Your attacks will debuff the enemy so you deal 5％ more damage with each hit you do upto a cap.  
 -M2 ability changes into a rapidly fast attacking melee.  
-ㅤㅤ### Siccors of siccors \[4d2dffd1\]  
+  ### Siccors of siccors \[4d2dffd1\]  
   
 $12000  
 -Increased Damage  
@@ -1028,14 +1028,14 @@ $2500
 -inflicts the void elemental debuff onto enemies, void entities cannot void eachother  
 ->ou are immune to void and so are they to yours  
 -Check void Encyclopedia for more info.  
-ㅤ### Void assigned Blade \[d92f37d0\]  
+ ### Void assigned Blade \[d92f37d0\]  
   
 $8000  
 -Increased Damage  
 -You now gain shield on hits.  
 -Stronger enemies give more shield.  
 -M2 ability: Makes you doublestrike for 10 seconds.  
-ㅤㅤ### Contained Void Power \[e06064fa\]  
+  ### Contained Void Power \[e06064fa\]  
   
 $12000  
 -Increased Damage  
@@ -1050,14 +1050,14 @@ $2850
 A weapon pretending to be a shield  
 -Increased damage  
 -Parrying Deals more damage  
-ㅤ### Punishment \[71e99ff6\]  
+ ### Punishment \[71e99ff6\]  
   
 $8250  
 A weapon and a shield, given form  
 -Parrying becomes AOE.  
 -Increased damage  
 Gain 15％ resistance while holding  
-ㅤㅤ### Purgatory \[d4158bc4\]  
+  ### Purgatory \[d4158bc4\]  
   
 $12500  
 A shield that was designed to hurt the body.  
@@ -1073,14 +1073,14 @@ A regular shield
 -Faster weapon switching.  
 -Increased damage  
 Gain 15％ resistance while holding  
-ㅤ### Cudgel \[ebdfc4ad\]  
+ ### Cudgel \[ebdfc4ad\]  
   
 $5000  
 A standard issue shield, given purpose   
 -Parrying debuffs the enemy.  
 -Increased damage  
 Gain 20％ resistance while holding  
-ㅤㅤ### Limbo \[921c5366\]  
+  ### Limbo \[921c5366\]  
   
 $3000  
 A shield that was designed to hurt the soul.  
@@ -1095,22 +1095,22 @@ $2500
 -Increased damage  
 -Increased attackspeed  
 -Ability has less cooldown  
-## ㅤ _Path 1_  
-ㅤ### The Anti-Xtinquishing Axe \[d155d8c5\]  
+##   _Path 1_  
+ ### The Anti-Xtinquishing Axe \[d155d8c5\]  
   
 $7500  
 -Increased damage  
 -Increased attackspeed  
 -Abbility deals more damage  
 -Burn damage bonus reduced to 20％  
-ㅤㅤ### Combustion-Deletion Axe \[4bba26d6\]  
+  ### Combustion-Deletion Axe \[4bba26d6\]  
   
 $12500  
 -Increased damage  
 -Increased attackspeed  
 -M2 shoots a fireball aswell  
-## ㅤ _Path 2_  
-ㅤ### Specter's Saw Blade \[d27d766f\]  
+##   _Path 2_  
+ ### Specter's Saw Blade \[d27d766f\]  
   
 $6000  
 -Reduced Attackspeed  
@@ -1118,22 +1118,22 @@ $6000
 -Damage Increased.  
 -Faction changed to ''Seaborn''.  
 -Ability is removed in exchange for multi target.  
-## ㅤㅤ _Path 1_  
-ㅤㅤ### Specter E2 S4 \[7386afd0\]  
+##    _Path 1_  
+  ### Specter E2 S4 \[7386afd0\]  
   
 $2500  
 -Attacks a third target  
 -Damage Increased  
-ㅤㅤㅤ### Specter E2 S7 \[1c8e8af4\]  
+   ### Specter E2 S7 \[1c8e8af4\]  
   
 $2500  
 -Grants the effect of the previous unbought upgrade  
-ㅤㅤㅤㅤ### Specter the Unchained E1 \[1757ab9d\]  
+    ### Specter the Unchained E1 \[1757ab9d\]  
   
 $6000  
 -Increased damage and gains the ability to self revive if enough damage is dealt  
 -All ''Seaborn'' faction weapons gain +200 max health.  
-ㅤㅤㅤㅤㅤ### Specter the Unchained E2 \[a2e76fd2\]  
+     ### Specter the Unchained E2 \[a2e76fd2\]  
   
 $5000  
 -Replaces ability.  
@@ -1141,23 +1141,23 @@ $5000
 -Deal bonus damage if the enemy has enough lower ％ hp then you otherwise deal bonus damage during ability  
 -You do more dmg, and take less damage during ability.  
 -Damage Increased  
-## ㅤㅤ _Path 2_  
-ㅤㅤ### Specter E1 S7 \[b1bcf4f7\]  
+##    _Path 2_  
+  ### Specter E1 S7 \[b1bcf4f7\]  
   
 $2500  
 -Gains the ability to go Invulnerable but lose all health and become stunned afterwards.  
 -During raids, you instead gain 65％ resistance and your health doesnt drain.  
 -Damage Increased  
-ㅤㅤㅤ### Specter E2 S7 \[1c8e8af4\]  
+   ### Specter E2 S7 \[1c8e8af4\]  
   
 $2500  
 -Grants the effect of the previous unbought upgrade  
-ㅤㅤㅤㅤ### Specter the Unchained E1 \[1757ab9d\]  
+    ### Specter the Unchained E1 \[1757ab9d\]  
   
 $6000  
 -Increased damage and gains the ability to self revive if enough damage is dealt  
 -All ''Seaborn'' faction weapons gain +200 max health.  
-ㅤㅤㅤㅤㅤ### Specter the Unchained E2 \[a2e76fd2\]  
+     ### Specter the Unchained E2 \[a2e76fd2\]  
   
 $5000  
 -Replaces ability.  
@@ -1173,18 +1173,18 @@ $2500
 Increased damage.  
 Ability now also grants 4 seconds of a 40％ (x0.5 vs Raids) chance to dodge melee attacks.  
 Dodging an attack makes the next melee hit deal double damage.  
-ㅤ### Flaming Tail Knight \[3590cd9d\]  
+ ### Flaming Tail Knight \[3590cd9d\]  
   
 $6000  
 -Increased damage.  
 -Allied Kazimierz weapons gain a 11％ (x0.5 vs Raids) (x2.0 for Yourself) chance to dodge melee attacks while youre alive.  
 -Ability instead grants 60％ (x0.5 vs Raids) chance to dodge any attack.  
 -Dodging an attack makes the next melee hit deal AOE damage.  
-ㅤㅤ### Flaming Tail Knight \[5319a37b\]  
+  ### Flaming Tail Knight \[5319a37b\]  
   
 $7000  
 -Increased damage.  
-ㅤㅤㅤ### Flaming Tail Knight \[8ce18b8f\]  
+   ### Flaming Tail Knight \[8ce18b8f\]  
   
 $9000  
 -Increased damage  
@@ -1197,12 +1197,12 @@ $9000
 $3500  
 -Increased Damage.  
 -Headshots now inflict bleed and always speed you up.  
-ㅤ### Shoddy Rapier \[f9d6f9c2\]  
+ ### Shoddy Rapier \[f9d6f9c2\]  
   
 $4000  
 -Increased Damage.  
 -Buff lasts for a while longer.  
-ㅤㅤ### Restored Rapier \[267a3273\]  
+  ### Restored Rapier \[267a3273\]  
   
 $7000  
 -Increased Damage.  
@@ -1210,12 +1210,12 @@ $7000
 -Duel!: Only usable when facing an enemy. When used, dashes you back and   
 -marks both you and the target.  
 -Marked entities take more damage from each other.  
-ㅤㅤㅤ### Improved Rapier \[e2c76eae\]  
+   ### Improved Rapier \[e2c76eae\]  
   
 $4850  
 -Increased Damage.  
 -Duel!: You gain a reward for winning duels. (Cash and HP)  
-ㅤㅤㅤㅤ### Espada Ropera \[1e9dfe54\]  
+    ### Espada Ropera \[1e9dfe54\]  
   
 $6250  
 -Increased Damage.  
@@ -1228,13 +1228,13 @@ $3500
 -Increased damage  
 -Increased attackspeed  
 -Knives regenerate faster  
-ㅤ### Expert's Blade \[abe8cfd9\]  
+ ### Expert's Blade \[abe8cfd9\]  
   
 $7000  
 -Increased damage  
 -Increased attackspeed  
 -Knives regenerate faster  
-ㅤㅤ### CBS's Blade \[9c74bd87\]  
+  ### CBS's Blade \[9c74bd87\]  
   
 $12000  
 -Increased damage  
@@ -1251,12 +1251,12 @@ Increased attackspeed
 -Added new R ability that will allow you to switch weapon's playstyle.  
 -You will do 50％ less damage but will create a small explosion when it hits the enemy.  
 -Attack speed is Reduced and Attack costs ammo.  
-ㅤ### Castle Breaker \[8ec2d68d\]  
+ ### Castle Breaker \[8ec2d68d\]  
   
 $8000  
 -Increased damage  
 Increased attackspeed  
-ㅤㅤ### Steam Knight's Spear \[ac4920d8\]  
+  ### Steam Knight's Spear \[ac4920d8\]  
   
 $10000  
   
@@ -1277,13 +1277,13 @@ Weapon changes:
 -Heal on hit, Lower hp = faster atk.  
 -You cant gain armor.  
 -Armor -> Hp.  
-ㅤ### Полнолуние \[8803b340\]  
+ ### Полнолуние \[8803b340\]  
   
 $9000  
 -Increased Damage  
 -Increases heal on hit  
 -If below 30％ HP, you gain 25％ resistance, if you stand near no enemy, you heal.  
-ㅤㅤ### Затмение \[544c1b03\]  
+  ### Затмение \[544c1b03\]  
   
 $12000  
 -Increased Damage  
@@ -1298,7 +1298,7 @@ $4500
 -You hit more enemies at once.  
 -Overheal is increased.  
 -Crit Chance Increases.  
-ㅤ### Telum Pro Lege \[9de7d176\]  
+ ### Telum Pro Lege \[9de7d176\]  
   
 $9000  
 -Increased Damage  
@@ -1306,7 +1306,7 @@ $9000
 -your range increases  
 -Ability holds more charge.  
 Crit Chance Increases.  
-ㅤㅤ### Exactio Legis \[cb255dfa\]  
+  ### Exactio Legis \[cb255dfa\]  
   
 $12000  
 -Increased Damage  
@@ -1324,7 +1324,7 @@ $6000
 -Increased attackspeed  
 -Increased bleed duration  
 -Ability throws more knives.  
-ㅤ### The Superior Slasher \[6d59714f\]  
+ ### The Superior Slasher \[6d59714f\]  
   
 $10000  
 -Increased damage  
@@ -1333,7 +1333,7 @@ $10000
 -Ability throws more knives.  
 -Heals much less from most sources  
 -Heals much more from bleed.  
-ㅤㅤ### The World Over Heaven \[b40db574\]  
+  ### The World Over Heaven \[b40db574\]  
   
 $10000  
 -Increased damage  
@@ -1345,12 +1345,12 @@ $10000
 $6000  
 Transforms into an enormous meat cleaver, which swings slowly but inflicts massive damage.  
 -M2 throws two giant cleavers, which are not stopped by enemies unless the enemy survives.  
-ㅤ### The Champ's Chopper \[4bfde146\]  
+ ### The Champ's Chopper \[4bfde146\]  
   
 $10000  
 -Increased damage  
 -Throws more cleavers on M2.  
-ㅤㅤ### The Bloody Butcher \[82709590\]  
+  ### The Bloody Butcher \[82709590\]  
   
 $10000  
 -Increased damage  
@@ -1364,14 +1364,14 @@ $5400
 -Increased attackspeed  
 -M2 gives more energy  
 -Parry deals more damage.  
-## ㅤ _Path 1_  
-ㅤ### Ark of the Ancients \[572ac871\]  
+##   _Path 1_  
+ ### Ark of the Ancients \[572ac871\]  
   
 $8000  
 -Increased damage  
 -Increased attackspeed  
 -projectiles now also fire homing projectilesa with lower damage.  
-ㅤㅤ### Ark of the Elements \[5f1e49c2\]  
+  ### Ark of the Elements \[5f1e49c2\]  
   
 $10000  
 -Increased damage  
@@ -1379,8 +1379,8 @@ $10000
 -Parry deals more damage  
 -First parry deals much more damage  
 -New ability creates a zone that buffs you.  
-## ㅤ _Path 2_  
-ㅤ### Lapplands Sword \[9dce4849\]  
+##   _Path 2_  
+ ### Lapplands Sword \[9dce4849\]  
   
 $7500  
 -Increased damage  
@@ -1390,7 +1390,7 @@ $7500
 -abiltiy charges on hit, melee charges 2x faster  
 -Ability deals 2x dmg and aoe silences  
 -Projectiles deal ranged damage and deal less.  
-ㅤㅤ### Quibai's Elegance \[a6bef610\]  
+  ### Quibai's Elegance \[a6bef610\]  
   
 $12000  
 -Increased damage  
@@ -1399,8 +1399,8 @@ Increased attackspeed
 -Ability rakes longer to charge  
 -During ability, attack faster with each hit upto a limit  
 -Silence lasts longer.  
-## ㅤ _Path 3_  
-ㅤ### Waterless Sword \[030a3dbb\]  
+##   _Path 3_  
+ ### Waterless Sword \[030a3dbb\]  
   
 $3000  
 -Increased damage  
@@ -1410,38 +1410,38 @@ $3000
 -abilties change:  
 -M2 pulls enemies to you with damage  
 -Faction changes to ''seaborn''  
-ㅤㅤ### Waterless Sword E1 S7 \[30613ad1\]  
+  ### Waterless Sword E1 S7 \[30613ad1\]  
   
 $6000  
 -Increased damage  
 -all ''Seaborn'' faction weapons gain 7.5％ damage resistance from Seaborn enemies and gain 1.5％ max health per second  
 -Abiltiy charges faster and deals more damage.  
 -More projectile range.  
-ㅤㅤㅤ### Waterless Sword E2 S8 \[ee4333de\]  
+   ### Waterless Sword E2 S8 \[ee4333de\]  
   
 $6500  
 -Increased damage  
 -all ''Seaborn'' faction weapons gain 12.5％ damage resistance from Seaborn enemies and gain 2.5％ max health per second  
 -Abiltiy charges faster and holds 3 charges and deals more damage.  
 -bonus damage to light enemies with pull.  
-ㅤㅤㅤㅤ### Waterless Sword E2 S10 \[77ece89e\]  
+    ### Waterless Sword E2 S10 \[77ece89e\]  
   
 $5000  
 -Increased damage  
 -Ability charges faster and deals more damage  
 -More pullforce.  
-ㅤㅤㅤㅤㅤ### Waterless Sword E2 S10 HOK-X \[6a01f9e8\]  
+     ### Waterless Sword E2 S10 HOK-X \[6a01f9e8\]  
   
 $8000  
 -Increased damage  
 -all ''Seaborn'' faction weapons gain 15.0％ damage resistance from Seaborn enemies and gain 3.5％ max health per second  
 -Ability deals more damage the further the enemy is pulled.  
-ㅤㅤㅤㅤㅤㅤ### Waterless Sword E2 S20 HOK-X \[6a01f9e8\]  
+      ### Waterless Sword E2 S20 HOK-X \[6a01f9e8\]  
   
 $2500  
 -Increased damage  
 -More pullforce.  
-ㅤㅤㅤㅤㅤㅤㅤ### Waterless Sword E2 S30 HOK-X \[6a01f9e8\]  
+       ### Waterless Sword E2 S30 HOK-X \[6a01f9e8\]  
   
 $2500  
 -Increased damage  
@@ -1453,7 +1453,7 @@ $2500
 $8000  
 -Increased damage  
 -Increased attackspeed.  
-ㅤ### Harbinger of Hatred \[ce52f71b\]  
+ ### Harbinger of Hatred \[ce52f71b\]  
   
 $12000  
 -Increased damage  
@@ -1469,21 +1469,21 @@ $4000
 -Increased resistance  
 -Gains an ability that deals 320％ of damage to 6 nearby enemies and all enemies with Critically Wounded.  
 -Critically Wounded debuff now provides two seconds cooldown recharge.  
-ㅤ### Preaching Sword \[b4bf2707\]  
+ ### Preaching Sword \[b4bf2707\]  
   
 $5250  
 -Increased Damage  
 -Increased resistance  
 -Ability gains a third charge, decreased recharge time, and deals 400％ damage.  
 Provides 10 health regeneration while not taking damage.  
-## ㅤㅤ _Path 1_  
-ㅤㅤ### Preaching Sword \[2cfbf969\]  
+##    _Path 1_  
+  ### Preaching Sword \[2cfbf969\]  
   
 $10000  
 -Increased Damage  
 -Increased resistance  
-## ㅤㅤ _Path 2_  
-ㅤㅤ### Guln's Blade \[1902e8ce\]  
+##    _Path 2_  
+  ### Guln's Blade \[1902e8ce\]  
   
 $10000  
 -Entirely changes weapon.  
@@ -1498,28 +1498,28 @@ Charge with M2 gain heavy resistances during charge.
 $5000  
 -Increased damage  
 -Increased attackspeed  
-ㅤ### Longsword \[dc83269b\]  
+ ### Longsword \[dc83269b\]  
   
 $8000  
 -Increased damage  
 -Increased attackspeed  
-## ㅤㅤ _Path 1_  
-ㅤㅤ### HHH's Juniors Mini Axe \[6388b838\]  
+##    _Path 1_  
+  ### HHH's Juniors Mini Axe \[6388b838\]  
   
 $10000  
 -Massively increased damage  
 -Increased attackspeed  
 -Move move 5％ slower  
-## ㅤㅤ _Path 2_  
-ㅤㅤ### Yamato \[9156afbe\]  
+##    _Path 2_  
+  ### Yamato \[9156afbe\]  
 #medieval  
 $10000  
 -Each time you deal damage you gain ''Motivation''  
 -R: Switch Between ''Summoned Swords'' and ''Spiral Swords''  
 -Hold Mouse 2 to fire your summoned swords at your enemies!  
 -You do lose the 10％ melee dmg resist  
-## ㅤㅤ _Path 3_  
-## ㅤㅤ _Path 4_  
+##    _Path 3_  
+##    _Path 4_  
 # Fantasy Blade  
 [Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Fantasy Blade)  
 ### Fantasy Blade \[43ebd12a\]  
@@ -1527,7 +1527,7 @@ $10000
 $9000  
 -You can now hold R+Mouse 2 to fire a long ranged Fantasmal wave  
 -Gain a Fantasmal Halo (Visual)  
-ㅤ### Fantasy Blade \[44eaef7f\]  
+ ### Fantasy Blade \[44eaef7f\]  
   
 $11250  
 -By Crouching And pressing Mouse 2 you can teleport to a npc, Costs 3 shards to use  
@@ -1538,7 +1538,7 @@ $11250
 #medieval  
 $10000  
 -Gain increased Resistance, damage, parry damage, and less penalty after hurting a raid or killing enemies.  
-ㅤ### Ziberian Political News \[68ad1288\]  
+ ### Ziberian Political News \[68ad1288\]  
 #medieval  
 $10000  
 -Gain increased Resistance, damage, parry damage, and less penalty after hurting a raid or killing enemies.  
@@ -1552,7 +1552,7 @@ $8000
 -Increased attackspeed  
 -Increased resistance  
 -bleed enemies very briefly.  
-ㅤ### Sawrunner's Chainsaw \[f889052e\]  
+ ### Sawrunner's Chainsaw \[f889052e\]  
   
 $10000  
 -Increased damage  
@@ -1566,7 +1566,7 @@ $10000
 $9000  
 -Increased damage  
 -Increased attackspeed  
-ㅤ### Speed Fists Of Speed \[2fe8c9d2\]  
+ ### Speed Fists Of Speed \[2fe8c9d2\]  
   
 $11000  
 -Increased damage  
@@ -1579,7 +1579,7 @@ $8000
 -Increased damage  
 -Increased attackspeed  
 -Stronger debuff applied on hit.  
-ㅤ### Elite Teslar Saber \[a77d8a82\]  
+ ### Elite Teslar Saber \[a77d8a82\]  
   
 $12000  
 -Increased damage  
@@ -1615,13 +1615,13 @@ All Seaborn faction weapons gain massive health and damage increase.
 $2500  
 -Increased damage  
 -Increased attackspeed  
-ㅤ### Completionist Wand \[006808a2\]  
+ ### Completionist Wand \[006808a2\]  
   
 $7000  
 -Increased damage  
 -Increased attackspeed  
 -Projectile is blue (Visual only)  
-ㅤㅤ### A Little Bit Of A Fast Wand \[b258c8eb\]  
+  ### A Little Bit Of A Fast Wand \[b258c8eb\]  
   
 $12000  
 -Increased damage  
@@ -1634,24 +1634,24 @@ $3500
 -Increased Damage  
 -Your arrows gain the ability to home onto targets, if you can see one  
 -Homing power is dependant on how raishi ％ charge  
-ㅤ### Quincy's Bow \[09e86679\]  
+ ### Quincy's Bow \[09e86679\]  
   
 $6500  
 -Increased Damage  
 -Once you charge you weapon enough you gain the ability to shoot more arrows at once!  
-ㅤㅤ### Quincy's Bow \[ab9b4c27\]  
+  ### Quincy's Bow \[ab9b4c27\]  
   
 $6500  
 -Increased Damage  
 -Extra Arrows on Multi Shot.  
-## ㅤㅤㅤ _Path 1_  
-ㅤㅤㅤ### Quincy's Bow \[f2e11daa\]  
+##     _Path 1_  
+   ### Quincy's Bow \[f2e11daa\]  
   
 $10250  
 -Increased Damage  
 -You can now fire a constant stream of magic arrows!  
-## ㅤㅤㅤ _Path 2_  
-ㅤㅤㅤ### Quincy's Bow \[31f10012\]  
+##     _Path 2_  
+   ### Quincy's Bow \[31f10012\]  
   
 $10250  
 -Increased Damage  
@@ -1663,17 +1663,17 @@ $10250
 $2000  
 -You can now cast a powerfull Gravaton Shower with M2!  
 -Requires enough mana and charges.  
-ㅤ### Gravaton Spell \[0458258a\]  
+ ### Gravaton Spell \[0458258a\]  
   
 $5000  
 -Increased Damage  
 -Reduced attackspeed.  
-ㅤㅤ### Gravaton Spell \[a35bb3d3\]  
+  ### Gravaton Spell \[a35bb3d3\]  
   
 $7000  
 -Increased Damage  
 -Reduced attackspeed.  
-ㅤㅤㅤ### Gravaton Accelerator \[7f86c56b\]  
+   ### Gravaton Accelerator \[7f86c56b\]  
   
 $10100  
 -Increased Damage  
@@ -1685,13 +1685,13 @@ $10100
 $1500  
 -Increased damage  
 -Increased attackspeed  
-ㅤ### Cryo Staff \[2dae6fa4\]  
+ ### Cryo Staff \[2dae6fa4\]  
   
 $4000  
 -Increased damage  
 -Increased attackspeed  
 -Debuff is stronger  
-ㅤㅤ### Cryo Staff \[1cb9e031\]  
+  ### Cryo Staff \[1cb9e031\]  
   
 $11000  
 -Increased damage  
@@ -1705,7 +1705,7 @@ $2500
 -Increased damage  
 -Increased attackspeed.  
 -Increased the damage boost based on lifetime.  
-ㅤ### Bubble Wand \[39e56fd0\]  
+ ### Bubble Wand \[39e56fd0\]  
   
 $6000  
 -Increased damage  
@@ -1714,13 +1714,13 @@ $6000
 -Bubble Frenzy:  
 Press M2 to double your attackspeed and debuff enemies  
 Applies debuffs on raids always, but for 1/4 of its duration.  
-ㅤㅤ### Bubble Wand \[dc8e7735\]  
+  ### Bubble Wand \[dc8e7735\]  
   
 $8000  
 Increases damage and very slightly increases swing speed.  
 Increases the damage boost based on lifetime.  
 Slightly increases Bubble Frenzy's debuff duration.  
-ㅤㅤㅤ### Bubble Wand \[3424736d\]  
+   ### Bubble Wand \[3424736d\]  
   
 $11000  
 Greatly increases damage and very slightly increases swing speed.  
@@ -1734,31 +1734,31 @@ $1500
 -Increased Damage  
 -You gain ammo faster when above 50％ mana  
 -if youzr mana is at 90％, your ammo gain is even faster!  
-ㅤ### Reiuji Wand \[0f3e7a33\]  
+ ### Reiuji Wand \[0f3e7a33\]  
   
 $2500  
 -Increased Damage  
 Increased attackspeed  
 -You can now cast a barrage with mouse 2, costs battery, alongside a heafty mana cost.  
-## ㅤㅤ _Path 1_  
-ㅤㅤ### Reiuji Wand \[c4725866\]  
+##    _Path 1_  
+  ### Reiuji Wand \[c4725866\]  
   
 $5000  
 -Increased Damage  
 Increased attackspeed  
 -When barrage is at 50％ or more charge, your m1 magic projectiles gain homing  
-ㅤㅤㅤ### Reiuji Wand \[de12b8de\]  
+   ### Reiuji Wand \[de12b8de\]  
   
 $6000  
 -Increased Damage  
 Increased attackspeed  
-ㅤㅤㅤㅤ### Reiuji Wand \[ec8dd1a9\]  
+    ### Reiuji Wand \[ec8dd1a9\]  
   
 $10000  
 -Increased Damage  
 Increased attackspeed  
-## ㅤㅤ _Path 2_  
-ㅤㅤ### Fractal Reiuji \[60e9efd0\]  
+##    _Path 2_  
+  ### Fractal Reiuji \[60e9efd0\]  
   
 $5000  
 -Increased Damage  
@@ -1769,7 +1769,7 @@ Uppon redirect, their damage and speed are moderately increased
 Their Particle also changes  
 Barrage is also altered, instead of chosing targets infront of you in an angle  
 It choses targets in a 360 angle around you, 1 target per sector.  
-ㅤㅤㅤ### Fractal Reiuji \[0b70f8f2\]  
+   ### Fractal Reiuji \[0b70f8f2\]  
   
 $6000  
 -Increased Damage  
@@ -1778,7 +1778,7 @@ More:
 -Ammo Regen  
 -Multi Shot  
 -Barrage Size  
-ㅤㅤㅤㅤ### Fractal Reiuji \[23af0730\]  
+    ### Fractal Reiuji \[23af0730\]  
   
 $10000  
 -Increased Damage  
@@ -1795,13 +1795,13 @@ $4000
 -Increased damage  
 -Increased attackspeed  
 -Fires 2 fireballs in quick succession, subsequent fireballs deal less damage.  
-ㅤ### Fire Wand \[96d31d8c\]  
+ ### Fire Wand \[96d31d8c\]  
   
 $8000  
 -Increased damage  
 -Increased attackspeed  
 -Fires 3 fireballs in quick succession, subsequent fireballs deal less damage.  
-ㅤㅤ### Fire Wand \[427267b3\]  
+  ### Fire Wand \[427267b3\]  
   
 $12000  
 -Increased damage  
@@ -1821,7 +1821,7 @@ $7000
 -Needs LOS.  
 -Hitting enemies reduces M2 cooldown  
 -If enemies are between you and The crystal they will get damaged heavily.  
-ㅤ### Sanity Sigil Blade \[1407f9ac\]  
+ ### Sanity Sigil Blade \[1407f9ac\]  
   
 $12000  
 -Increased damage  
@@ -1839,18 +1839,18 @@ $4000
 -General stat buffs.  
 -Unlocks {yellow}Kinetic Energy{default}: attack and kill enemies with M1 or get hit while charging Raigeki to build it up.  
 -Kinetic Energy buffs Static Electricity, and supercharges your electric blades after Raigeki strikes.  
-ㅤ### Circuit Breaker \[1b10aada\]  
+ ### Circuit Breaker \[1b10aada\]  
   
 $8000  
 -General stat buffs.  
-## ㅤㅤ _Path 1_  
-ㅤㅤ### Megawatt Massacre \[ac646bb2\]  
+##    _Path 1_  
+  ### Megawatt Massacre \[ac646bb2\]  
   
 $10000  
 -General stat buffs.  
 {yellow}''Imagine the power bill...''  
-## ㅤㅤ _Path 2_  
-ㅤㅤ### Crisis Conductor \[177deffa\]  
+##    _Path 2_  
+  ### Crisis Conductor \[177deffa\]  
   
 $10000  
 -Damage resistance provided while charging Raigeki goes way up.  
@@ -1860,8 +1860,8 @@ $10000
 -Electric blades and Raigeki become drastically weaker.  
 -Raigeki takes longer to strike once cast.  
 {yellow}''Your team's lights will never go out.''  
-## ㅤㅤ _Path 3_  
-ㅤㅤ### TEMP BLOCKED \[42b911b5\]  
+##    _Path 3_  
+  ### TEMP BLOCKED \[42b911b5\]  
   
 $999999  
 TEMP BLOCKED  
@@ -1873,15 +1873,15 @@ $8000
 -Increased damage  
 -Increased attackspeed  
 -M2 gains a delay, but is much stronger.  
-## ㅤ _Path 1_  
-ㅤ### Lightning Staff \[e2e3aab1\]  
+##   _Path 1_  
+ ### Lightning Staff \[e2e3aab1\]  
   
 $11500  
 -Increased damage  
 -Increased attackspeed  
 -M2 Causes both lighting abilities at once.  
-## ㅤ _Path 2_  
-ㅤ### Passanger's Device \[dd828e81\]  
+##   _Path 2_  
+ ### Passanger's Device \[dd828e81\]  
   
 $11500  
 -Massively increased Damage  
@@ -1898,13 +1898,13 @@ Ability changes:
 $8000  
 -Skulls deal more damage, attack faster, and have better range.  
 -Enables you to have up to three skulls active at once.  
-## ㅤ _Path 1_  
-ㅤ### King of the Skull Servants \[ef038050\]  
+##   _Path 1_  
+ ### King of the Skull Servants \[ef038050\]  
   
 $12000  
 -Skulls deal more damage, attack faster, and have better range.  
 -Enables you to have up to four skulls active at once.  
-## ㅤ _Path 2_  
+##   _Path 2_  
 # Junker Staff  
 [Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Junker Staff)  
 ##  _Path 1_  
@@ -1914,7 +1914,7 @@ $5000
 Increase Damage  
 You can enter angel mode with M2, you gain x2 attackspeed but your mana drains.  
 Toggle again to deactivate.  
-ㅤ### Ruina Elite Blade \[c7290fcc\]  
+ ### Ruina Elite Blade \[c7290fcc\]  
   
 $12000  
 Increase Damage  
@@ -1925,7 +1925,7 @@ If you Press M2 While youre in your R ability, at max stacks, heal allies around
   
 $5000  
 More damage, more projectiles and a new model  
-ㅤ### Dr DAM Staff \[425c4385\]  
+ ### Dr DAM Staff \[425c4385\]  
   
 $12000  
 Increase Damage  
@@ -1943,7 +1943,7 @@ R: Stun self but heal to full in 2 seconds.
 $5000  
 Increase Damage  
 Toggle R, When active, lose 100 hp , but each enemy hit you heal 50+ hp.  
-ㅤ### Nightmare's Hoe \[1a9be824\]  
+ ### Nightmare's Hoe \[1a9be824\]  
   
 $12000  
 Increase Damage  
@@ -1956,34 +1956,34 @@ Press M2 To drain your hp, but drains enemies around you aswell to heal you.
 $3250  
 -Increased damage.  
 -Additional Skill Point.  
-ㅤ### Prismatic Wand \[6298c2d9\]  
+ ### Prismatic Wand \[6298c2d9\]  
   
 $4000  
 -Increased damage.  
 -Additional Skill Point.  
-ㅤㅤ### Prismatic Wand \[4a52c7bc\]  
+  ### Prismatic Wand \[4a52c7bc\]  
   
 $5000  
 -Increased damage.  
 -Additional Skill Point.  
 -Hold M2 to charge up a Hexagonal Cannon  
-ㅤㅤㅤ### Prismatic Wand \[9bd24601\]  
+   ### Prismatic Wand \[9bd24601\]  
   
 $5250  
 -Increased damage.  
 -Additional Skill Point.  
-## ㅤㅤㅤㅤ _Path 1_  
-ㅤㅤㅤㅤ### Nightmare Cannon \[0147cd97\]  
+##      _Path 1_  
+    ### Nightmare Cannon \[0147cd97\]  
   
 $5250  
 Neuvellete Nightmare  
-## ㅤㅤㅤㅤ _Path 2_  
-ㅤㅤㅤㅤ### Pulse Cannon \[43da5222\]  
+##      _Path 2_  
+    ### Pulse Cannon \[43da5222\]  
   
 $5250  
 Neuvellete Pulse  
-## ㅤㅤㅤㅤ _Path 3_  
-ㅤㅤㅤㅤ### Feedback Loop \[0147cd97\]  
+##      _Path 3_  
+    ### Feedback Loop \[0147cd97\]  
   
 $5250  
 Neuvellete Feedback  
@@ -1996,7 +1996,7 @@ $8000
 -Increased damage  
 -Increased attackspeed  
 -You may now grab bosses and mini-bosses.  
-ㅤ### Lifetime Supply \[b62764d1\]  
+ ### Lifetime Supply \[b62764d1\]  
   
 $12000  
 ''The withdrawal symptoms of this drug....''  
@@ -2011,7 +2011,7 @@ $8000
 -Increases Damage  
 -M2: A magnetic shockwave, launches zombies into the air.  
 -M1 fires a heavy explosive projectile which deals bonus damage and reduces M2 CD when airshotting zombies launched by M2.  
-ㅤ### Neodymium Nightmare \[753e6287\]  
+ ### Neodymium Nightmare \[753e6287\]  
   
 $12000  
 ''We added a bunch of extra little bits and pieces to the staff to augment its power.  
@@ -2025,7 +2025,7 @@ It is ridiculously heavy now. Have fun carrying it around everywhere!''
   
 $7500  
 Beam Wand Pap 1  
-ㅤ### Beam Wand \[de98c528\]  
+ ### Beam Wand \[de98c528\]  
   
 $7500  
 Beam Wand Pap 2  
@@ -2034,12 +2034,12 @@ Beam Wand Pap 2
   
 $8500  
 Beam Wand pap Alt 1  
-ㅤ### Beam Wand \[72d99c3a\]  
+ ### Beam Wand \[72d99c3a\]  
   
 $10000  
 Beam Wand pap Alt 2  
-## ㅤㅤ _Path 1_  
-## ㅤㅤ _Path 2_  
+##    _Path 1_  
+##    _Path 2_  
 # Impact Lance  
 [Back to weapon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapons#Impact Lance)  
 ##  _Path 1_  
@@ -2050,14 +2050,14 @@ $5000
 -You have the ability to accelerate a particle to high speeds  
 -You will be knocked backwards, can only be used if you are facing a enemy  
 -25％ melee Resistance  
-ㅤ### Impact Lance \[f44dcffe\]  
+ ### Impact Lance \[f44dcffe\]  
   
 $7000  
 -Increased damage  
 -Larger range  
 -Slightly more melee width  
 -Higher Mana Cost  
-ㅤㅤ### Impact Lance \[eefc777e\]  
+  ### Impact Lance \[eefc777e\]  
   
 $10000  
 -Increased damage  
@@ -2071,12 +2071,12 @@ $5000
 -Massively increased attackspeed  
 Using M2 will allow you to throw your lance, Costs 2x primary attack in mana  
 -5％ Melee resistance  
-ㅤ### Impact Lance \[289e1380\]  
+ ### Impact Lance \[289e1380\]  
   
 $7000  
 -Increased damage\-Larger range  
 -Slightly more melee width  
-ㅤㅤ### Impact Lance \[3fc70a94\]  
+  ### Impact Lance \[3fc70a94\]  
   
 $10000  
 -Increased damage  
@@ -2091,12 +2091,12 @@ $3000
 -Increased Damage  
 -M2 now allows you to thorw a buffing potion at an ally.  
 -Non buffed players have an arrow above them.  
-ㅤ### Stronger Stimulant \[aa2ee5be\]  
+ ### Stronger Stimulant \[aa2ee5be\]  
   
 $5000  
 -Increased Damage  
 -Buffing potions last longer.  
-ㅤㅤ### Permanent Brew \[059bd72b\]  
+  ### Permanent Brew \[059bd72b\]  
   
 $10000  
 -Increased Damage  
@@ -2108,12 +2108,12 @@ $10000
 $3000  
 -Increased Damage  
 -Able to apply an explosive coat over an enemy which causes an explosion if killed.  
-ㅤ### Transforming Tonic \[aa2ee5be\]  
+ ### Transforming Tonic \[aa2ee5be\]  
   
 $5000  
 -Increased Damage  
 -M2 will now Increased your fire rate heavily but lower your damage and prevent mana gain for the duration.  
-ㅤㅤ### Transforming Tonic Pap \[9e978036\]  
+  ### Transforming Tonic Pap \[9e978036\]  
   
 $10000  
 -Increased Damage  
@@ -2125,12 +2125,12 @@ $3000
 -Increased Damage  
 -Increased attackspeed  
 -further papping gives debuffs.  
-ㅤ### Skin to Australium \[5047d0e6\]  
+ ### Skin to Australium \[5047d0e6\]  
   
 $5000  
 -Increased Damage  
 -Coated enemies now take extra damage from all sources for a few seconds.  
-ㅤㅤ### Skin Master Alchemist \[2ffecf18\]  
+  ### Skin Master Alchemist \[2ffecf18\]  
   
 $10000  
 -Increased Damage  
@@ -2145,7 +2145,7 @@ $7500
 -Increased Attackspeed  
 -Drones can now penetrate more enemies  
 -Less damage loss on overcharge  
-ㅤ### Lantean Staff \[38c7b087\]  
+ ### Lantean Staff \[38c7b087\]  
   
 $7500  
 -Increased Damage  
@@ -2175,7 +2175,7 @@ $10000
 $8500  
 -Increased Damage  
 -Attacks deal Necrosis elemental damage.  
-ㅤ### The Standchen AltPap 2 \[f6061ba2\]  
+ ### The Standchen AltPap 2 \[f6061ba2\]  
   
 $3500  
 -Increased Damage  
@@ -2196,7 +2196,7 @@ $3000
 -Increased Damage  
 -Up to 4 enemies within range take Necrosis elemental damage every second and take increased Necrosis elemental damage.  
 -Being in a taunt increases Necrosis elemental damage dealt through this.  
-ㅤ### Necrosis Ritualist \[c478fe64\]  
+ ### Necrosis Ritualist \[c478fe64\]  
   
 $8000  
 -Increased Damage  
@@ -2208,7 +2208,7 @@ $8000
 $3000  
 -Increased Damage  
 -Attacks now inflict Nervous Impairment in a splash radius, hitting up to 4 enemies.  
-ㅤ### Impairment Ritualist \[c9734a99\]  
+ ### Impairment Ritualist \[c9734a99\]  
   
 $8000  
 -Increased Damage  
@@ -2261,7 +2261,7 @@ $2000
 $1000  
 -Increased firerate  
 -Doubled clip size.  
-ㅤ### The Savior's Sprayer \[e534de6c\]  
+ ### The Savior's Sprayer \[e534de6c\]  
   
 $1000  
 -Unlocks a special type of übercharge which temporarily buffs your movement and attack speed.  
@@ -2271,7 +2271,7 @@ $1000
 $1000  
 -Fires 6 projectiles per shot.  
 -Reduced clip size and rate of fire.  
-ㅤ### The Savior's Shotgun \[fb338706\]  
+ ### The Savior's Shotgun \[fb338706\]  
   
 $1000  
 -Unlocks a special type of übercharge which temporarily triples your healing.  
