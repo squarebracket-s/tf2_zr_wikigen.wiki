@@ -1135,10 +1135,6 @@ It speaks for we many.
 - Gains power rapidly when falling below half health for the first time
 - When in Leviathan form, attacks targets 6 locations, dealing AOE True damage, and destorys blocking buildings
 - Reverts forms when Leviathan form, spawns Nethesea Brands and heals self  
-# <img src="./hud_images/missing.png" alt="D" width="32"/> ?????????????  
-###### npc_bob_the_first_last_savior  
-Default health: ?  
-  
 # <img src="hud_images/mark_sniper_r1.png" alt="A" width="32"/> Irani  
 ###### npc_irani  
 Default health: 600HP  
@@ -1295,10 +1291,6 @@ If its knife is burning, next melee hit launches you up and marks you.
 If enemy is marked, gains more ammo aswell.
 If enemy is marked, shoots 3x faster.
 Can activate judgement of iberia if close to enemies with a cooldown.  
-# <img src="hud_images/captino_agentus.png" alt="A" width="32"/> Captino Menius  
-###### npc_captino_baguettus  
-Default health: 750HP  
-  
 # <img src="hud_images/captino_agentus.png" alt="A" width="32"/> Batter  
 ###### npc_batter  
 Default health: 750HP  
@@ -1458,10 +1450,6 @@ Default health: 50000HP
 Elite mechanists who rides the Ironshield Mecha. It will ride Ironshield after few seconds. 
  it fires a shotgun and slams the enemy to the ground with hammer 
 (When signalled) calls Ironshield faster  
-# <img src="hud_images/victoria_signaller.png" alt="A" width="32"/> 0h No it's Not Fair  
-###### npc_invisible_trigger  
-Default health: 12000HP  
-  
 # <img src="hud_images/victoria_huscarls_raid.png" alt="A" width="32"/> Victoria Huscarls  
 ###### npc_the_wall  
 Default health: 48000HP  
@@ -1664,10 +1652,6 @@ He will utilize all of the abilites that previous raidbosses used and often call
 ###### npc_aperture_combatant  
 Default health: 700HP  
 Bludgeons you with his bat, every successful hit increases his attack speed.  
-# <img src="./hud_images/missing.png" alt="D" width="32"/> Back  
-###### npc_talker  
-Default health: 100000000HP  
-  
 # <img src="./hud_images/missing.png" alt="D" width="32"/> Aperture Shotgunner  
 ###### npc_aperture_shotgunner  
 Default health: 700HP  
@@ -2150,10 +2134,6 @@ Default health: 1250HP
 Highly dangerous upclose
 Only has short range attacks
 Also poses a powerfull particle accelerator, you can tell when its ready due to the particle effect on his hand  
-# <img src="hud_images/kahmlstein.png" alt="A" width="32"/> Kahmlstein  
-###### npc_kahmlstein_follower  
-Default health: 50000HP  
-A far distant battler, he doesnt care about chaos, he just wants to fight, you cant kill him, hell fake his death and just go away as he is bored.  
 # <img src="hud_images/kahmlstein.png" alt="A" width="32"/> Ealing  
 ###### npc_ealing  
 Default health: 550HP  

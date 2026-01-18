@@ -1,3 +1,4 @@
+**Links to NPC details do not scroll to specified section unless opened in a new tab**  
 # Outline
 - [Infected Silvester](#infected-silvester)
 - [Blitzkrieg](#blitzkrieg)
