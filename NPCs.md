@@ -935,14 +935,6 @@ The revelation reaches not the ears of the children, their kind's destiny quietl
 - Uses attacks based on current form
 - When changing form, consumes the closest remain, killing targets and consumes nearby remains
 - Elite variant gains increased health, damage, and consumes an addtional remain  
-# <img src="hud_images/ds_endspeaker.png" alt="A" width="32"/> The Endspeaker, Will of We Many  
-###### npc_endspeaker_2  
-Default health: [dynamic]  
-The tiny Seaborn that haunted the mighty Stultifera, the blood of its parents once strewn across the ocean's waters.
-The revelation reaches not the ears of the children, their kind's destiny quietly continuing to flow.
-- Uses attacks based on current form
-- When changing form, consumes the closest remain, killing targets and consumes nearby remains
-- Elite variant gains increased health, damage, and consumes an addtional remain  
 # <img src="hud_images/ds_reefbreaker.png" alt="A" width="32"/> Nethersea Reefbreaker  
 ###### npc_netherseareefbreaker  
 Default health: elite?7500:6000HP  
@@ -963,22 +955,6 @@ They seem to call the brand itself to life, hence their name.
 - Immune to slow effects
 - Elite variant gains increased health and damage
 - When consumed by Endspeaker, provides immunity to slow effects and resistance to debuffs  
-# <img src="hud_images/ds_endspeaker.png" alt="A" width="32"/> The Endspeaker, Will of We Many  
-###### npc_endspeaker_3  
-Default health: [dynamic]  
-The tiny Seaborn that haunted the mighty Stultifera, the blood of its parents once strewn across the ocean's waters.
-The revelation reaches not the ears of the children, their kind's destiny quietly continuing to flow.
-- Uses attacks based on current form
-- When changing form, consumes the closest remain, killing targets and consumes nearby remains
-- Elite variant gains increased health, damage, and consumes an addtional remain  
-# <img src="hud_images/ds_endspeaker.png" alt="A" width="32"/> The Endspeaker, Will of We Many  
-###### npc_endspeaker_4  
-Default health: [dynamic]  
-The tiny Seaborn that haunted the mighty Stultifera, the blood of its parents once strewn across the ocean's waters.
-The revelation reaches not the ears of the children, their kind's destiny quietly continuing to flow.
-- Uses attacks based on current form
-- When changing form, consumes the closest remain, killing targets and consumes nearby remains
-- Elite variant gains increased health, damage, and consumes an addtional remain  
 # <img src="hud_images/ds_scout.png" alt="A" width="32"/> Seaborn Scout  
 ###### npc_seaborn_scout  
 Default health: 3500HP  
