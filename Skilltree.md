@@ -1,10 +1,11 @@
 ## Legend
-- MIN: Minimum amount of points needed in parent skill to unlock  
-- MAX: Maximum points  
+- MIN: Minimum amount of ranks needed in parent skill to unlock  
+- MAX: Maximum rank  
+- COST: Amount of points needed per rank  
 - REQ: Required item to unlock skill
 
 ```mermaid
-    %%{init:{'theme':'forest'}}%%
+    %%{init:{'theme':'dark'}}%%
     mindmap a["Luck Up 1
 COST 1
 MAX 5"]
