@@ -33,7 +33,7 @@ Low Damage but very high bleed duration
 #DPS #DoT  
 Author: Artvin  
 $400  
--Applies burn damage  
+ - Applies burn damage  
   
 **Paps**  
 [Flaregun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#-flaregun-0eb55f76)  
@@ -56,7 +56,7 @@ Basic pistol.
 #DPS #AoE #Burst  
 Author: Artvin  
 $500  
--Pierces enemies with falloff  
+ - Pierces enemies with falloff  
  - Hitscan laser weapon  
   
 **Paps**  
@@ -80,7 +80,7 @@ $600
 #DPS #Burst  
 Author: Artvin  
 $600  
--Provides an extra 10％ Resistance to all sources while active.  
+ - Provides an extra 10％ Resistance to all sources while active.  
   
 **Paps**  
  _Path 1_  
@@ -153,7 +153,7 @@ Deagle that throws objects with m2, shoot them to deal even more damage.
 #DPS #RNG  
 Author: Mened, Artvin  
 $1000  
--hitting enemies rewards you with dollars(for the weapon).  
+ - hitting enemies rewards you with dollars(for the weapon).  
  - Press M2 to spend 20 dollars and roll the slots!  
  - Rolling the slots: Chance to gain a special effect/buff  
  - Less ammo usage.  
@@ -180,7 +180,7 @@ Semi automatic shotgun, you cannot hold down to shoot.
 #AoE #DoT  
 Author: Artvin  
 $1400  
--Deals 1.15x the damage against raidbosses  
+ - Deals 1.15x the damage against raidbosses  
  - You take 1.15x damage from raidbosses  
  - Gain extra resistances while weapon is active  
  - Burns enemies on hit  
@@ -208,7 +208,7 @@ $1800
 #DPS  
 Author: Artvin  
 $1800  
--While equipped and in your hand, take 20％ less ranged damage.  
+ - While equipped and in your hand, take 20％ less ranged damage.  
   
 **Paps**  
 [Tommygun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#-tommygun-dd6f2408)  
@@ -218,7 +218,7 @@ $1800
 #Burst #AoE  
 Author: Artvin  
 $1800  
--Reloads entire clip at once  
+ - Reloads entire clip at once  
  - Stickies pierce upto 4 targets only  
  - Stickies stick to enemies and allies  
   
@@ -230,7 +230,7 @@ $1800
 #Burst #DPS  
 Author: jDeivid, Artvin  
 $2000  
--Infinite Fire  
+ - Infinite Fire  
  - Projectile hit weapon.  
   
 **Paps**  
@@ -241,7 +241,7 @@ $2000
 #DPS  
 Author: Artvin  
 $2000  
--Provides an extra 10％ Resistance to all sources while active.  
+ - Provides an extra 10％ Resistance to all sources while active.  
   
 **Paps**  
 [Double Barrel Shotgun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#-double-barrel-shotgun-39cb84dd)  
@@ -262,7 +262,7 @@ The rest of the gun works fine enough, though.
 #AoE  
 Author: Artvin  
 $3000  
--M2 fires a Guided missile, the more it flies the more damage it does, upto a limit.  
+ - M2 fires a Guided missile, the more it flies the more damage it does, upto a limit.  
 Does not deal bonus explosive dmg to raids.  
   
 **Paps**  
@@ -275,7 +275,7 @@ Does not deal bonus explosive dmg to raids.
 #DPS #Crowd-Control  
 Author: Lucella, Artvin  
 $3000  
--Fires a boomerang which returns upon contant.  
+ - Fires a boomerang which returns upon contant.  
  - Doesn't use ammo.  
  - High single target dps.  
   
@@ -308,7 +308,7 @@ Most projectiles travel in an arc and explode on contact.
 #DPS #RNG  
 Author: LeAlex14  
 $3000  
--Weapon shoots randomly  
+ - Weapon shoots randomly  
   
 **Paps**  
 [P15t0l](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#-p15t0l-1af9f51e)  
@@ -375,7 +375,7 @@ Bullets filled with... something.
 #Defense #Crowd-Control  
 Author: Artvin, Batfoxkid  
 $7000  
--With Armor, 60％ (bosses 35％) damage resistance from attacks in front of you.  
+ - With Armor, 60％ (bosses 35％) damage resistance from attacks in front of you.  
  - Ability stuns enemies in front of you and increases attack speed.  
  - Hasty Hops perk reduces ability cooldown.  
  - Be slower with shield on, When shield breaks, gain speed with a cooldown (sound)  
@@ -389,7 +389,7 @@ $7000
 #DPS  
 Author: Miru, Artvin  
 $7000  
--Deals damage twice, 2nd damage instance deals 10％ of your damage as true damage.  
+ - Deals damage twice, 2nd damage instance deals 10％ of your damage as true damage.  
  - Zoom with m2.  
  - Has poor pierce and low damage falloff, but a very thin laser.  
   
@@ -400,7 +400,7 @@ $7000
 #DPS #AoE #Mobility  
 Author: Artvin  
 $7500  
--Load 4 bullets and shoot all at once.  
+ - Load 4 bullets and shoot all at once.  
  - Provides an extra 10％ Resistance to all sources while active.  
   
 **Paps**  
@@ -413,7 +413,7 @@ $7500
 #DPS  
 Author: jDeivid  
 $10000  
--Projectile Weapon  
+ - Projectile Weapon  
  - The longer you hold down fire, the more damage your weapon deals  
   
 **Paps**  
@@ -435,7 +435,7 @@ Your M1 CD will show you how long untill it will cool off again.
 #DPS #Burst #DoT  
 Author: Artvin  
 $400  
--Backstabs enemies under correct conditions  
+ - Backstabs enemies under correct conditions  
  - Bleeds enemies on hit  
  - If enemy attacks you, and you backstab them, you deal 2x damage  
  - Raids take 2x backstab damage.  
@@ -456,7 +456,7 @@ $400
 #DPS #AoE  
 Author: Artvin, Beep_G  
 $600  
--Massive Damage  
+ - Massive Damage  
 (Due to this, easier to gib enemies)  
  - Slow attackspeed  
  - Cleave hits upto 2 targets  
@@ -473,7 +473,7 @@ This cleave deals 0.5x damage with each enemy aftewards
 #DPS #Crowd-Control #Knockback  
 Author: Artvin  
 $700  
--Slow attacking scythe.  
+ - Slow attacking scythe.  
  - High damage.  
  - Gain the ability to shoot projetiles with R, they home onto targets.  
  - they will focus the target you look at when using this ability  
@@ -487,7 +487,7 @@ $700
 #Fast-Recovery #Survival #Crowd-Control #Healing  
 Author: Artvin  
 $700  
--Slow attacking Steel Dagger  
+ - Slow attacking Steel Dagger  
  - provides overall resistances.  
  - M2 ability Heals allies over time with 'heal on kill' stat  
   
@@ -500,7 +500,7 @@ $700
 #DPS #Summon #Crowd-Control  
 Author: Artvin  
 $700  
--Fast attacking melee.  
+ - Fast attacking melee.  
  - Medium damage.  
  - On M2 Ability:  
 Create an aura that buffs allies and yourself with damage and resistance.  
@@ -541,7 +541,7 @@ A ''shield'' that let's you absorb damage and parry enemies for damage.
 #DPS #Survival #Fast-Recovery #Debuff  
 Author: Artvin, Batfoxkid  
 $1000  
--Deals 30％ more damage to burning enemies.  
+ - Deals 30％ more damage to burning enemies.  
  - M2 ignites 5 enemies around you  
   
 **Paps**  
@@ -593,7 +593,7 @@ A rapier that has been degraded to a state of hopelessness.
 #DPS  
 Author: LeAlex14  
 $1500  
--Throws knives that deal your damage on m2  
+ - Throws knives that deal your damage on m2  
  - Knives regenerate overtime  
   
 **Paps**  
@@ -656,7 +656,7 @@ M-2 throws two knives in a tight fan pattern, twice in a row.
 #Debuff #Defense #Support  
 Author: Artvin, Lucella, Batfoxkid  
 $2400  
--M2 Parries attacks, and gives energy, take 90％ less damage  
+ - M2 Parries attacks, and gives energy, take 90％ less damage  
  - Parried attacks damage enemies back, scales with enemy damage  
  - Parry gives charge  
  - Charge allows ranged attacks.  
@@ -681,7 +681,7 @@ $2400
 #DPS #AoE  
 Author: Spookmaster  
 $2400  
--Mini-crits against burning enemies.  
+ - Mini-crits against burning enemies.  
  - INFERNAL FURY: Hold M2 to burn everything nearby and gain buffs, at the  
  - cost of rapidly draining HP. Kills during this grant HP, given when the effect ends.  
  - CD is based on use time. Kills while not active reduce CD.  
@@ -709,7 +709,7 @@ A quick attacking sword.
 #DPS  
 Author: Artvin  
 $3000  
--5％ extra melee resistance  
+ - 5％ extra melee resistance  
   
 **Paps**  
 [Longsword](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#-longsword-3b528221)  
@@ -735,7 +735,7 @@ A blade of those who dare to Fantasize and dream...
 #Defense #Burst  
 Author: Artvin  
 $5500  
--Gain 30％ damage  
+ - Gain 30％ damage  
  - 50％ less knockback  
  - 10％ slower  
  - Cant Attack, reflect damage onto enemies depending on your damage(deals true damage)  
@@ -760,7 +760,7 @@ Deals extreme melee damage, but costs alot of ammo.
 #DPS #Mobility  
 Author: Artvin  
 $6500  
--Extreme faste attackspeed  
+ - Extreme faste attackspeed  
  - Hit enough to gain a speed bonus  
  - Keep attacking to keep this buff  
 Deals 10％ Extra dmg against raids.  
@@ -772,7 +772,7 @@ Deals 10％ Extra dmg against raids.
 #Debuff #DoT #DPS #Crowd-Control  
 Author: Artvin  
 $8500  
--Causes bleed on hit  
+ - Causes bleed on hit  
  - Causes burn on hit  
  - 5％ extra melee resistance  
  - Debuffs enemies on hit.  
@@ -793,7 +793,7 @@ All ''Seaborn'' faction weapons will receive 10％ damage bonus
 #DPS  
 Author: Artvin  
 $25000  
--Each 3rd hit deals 2.75x damage  
+ - Each 3rd hit deals 2.75x damage  
  - R Ability summons a clone that attacks what you look at  
  - During ability, you throw projectiles on attack instead.  
   
@@ -802,7 +802,7 @@ $25000
 #DPS #Burst #Crowd-Control  
 Author: Artvin  
 $25000  
--Double strikes with m1  
+ - Double strikes with m1  
  - Charge ability on hit  
  - Ability causes enemies to levitate near you, and automatically are shot by you with AOE explosives  
  - deal more damage to airborn targets with your gun  
@@ -823,13 +823,14 @@ Iberia will fall, but let it shine for others, The Profound Silence.
 Author: Artvin  
 $50000  
 ....  
+  
 **Paps**  
   ### Mage Weapons  
 #### Basic Wand  
 #DPS  
 Author: Artvin  
 $800  
--M2 Ability gives attackspeed for a short time.  
+ - M2 Ability gives attackspeed for a short time.  
   
 **Paps**  
 [Particle Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#-particle-wand-9f2fae8c)  
@@ -868,7 +869,7 @@ A powerfull AOE Spell, M1 summons a timed explosion.
 #AoE #Debuff #Crowd-Control  
 Author: Spookmaster Bones  
 $900  
--Piercing freeze wind on attack  
+ - Piercing freeze wind on attack  
  - Damage causes cryo elemental damage  
  - Cryo freezes enemies on hit  
  - M2 Ability does AOE damage  
@@ -913,7 +914,7 @@ Your wand uses ammo. While ammo is above 0 you gain a sizeable firerate bonus.
 #DPS #AoE  
 Author: Artvin  
 $1300  
--Ingites on hit  
+ - Ingites on hit  
  - M2 shoots a fireball  
   
 **Paps**  
@@ -938,7 +939,7 @@ Some crystal shard from Ruina.
 #AoE #Crowd-Control #Defense #Burst  
 Author: Spookmaster  
 $3000  
--M1 swings an electric blade which hits multiple targets.  
+ - M1 swings an electric blade which hits multiple targets.  
  - Holding M2 drains mana to charge a huge lightning bolt (Raigeki), which strikes your position when released.  
  - Charging grants resistance and damages nearby enemies with Static Electricity.  
   
@@ -955,7 +956,7 @@ $3000
 #DPS #AoE #Crowd-Control #Debuff  
 Author: Artvin, Spookmaster Bones  
 $3500  
--M2 Summons a very powerful lighting strike at where you aim.  
+ - M2 Summons a very powerful lighting strike at where you aim.  
   
 **Paps**  
 [Lightning Staff](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#-lightning-staff-1ca21934)  
@@ -967,7 +968,7 @@ $3500
 #DPS #Survival #Summon  
 Author: Spookmaster Bones  
 $4000  
--M2 summons a skull to shoot for you  
+ - M2 summons a skull to shoot for you  
  - M1 launches your skulls which explode for heavy damage.  
  - Up to two skulls may orbit you at once  
  - Summoning another one will launch the oldest skull.  
@@ -982,7 +983,9 @@ $4000
 #DPS #AoE  
 Author: LeAlex14, Deivid, Artvin  
 $4000  
-Fire a wave of projectile.\nM2 to change if you attack vertically or horrizontally  
+Fire a wave of projectile.  
+M2 to change if you attack vertically or horrizontally  
+  
 **Paps**  
  _Path 1_  
 [Ruilus Blade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#-ruilus-blade-ebbb14ad)  
@@ -997,7 +1000,7 @@ Fire a wave of projectile.\nM2 to change if you attack vertically or horrizontal
 #AOE  
 Author: jDeivid  
 $4750  
--Piecring Laser  
+ - Piecring Laser  
  - Constant fire  
  - hard to controll laser beam.  
  - Access skill menu with R.  
@@ -1033,6 +1036,7 @@ Fires a shotgun blast of projectiles, which home in on the target you were aimin
 Author: jDeivid  
 $999999  
 Beam Wand Desc  
+  
 **Paps**  
  _Path 1_  
 [Beam Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#-beam-wand-51ae9fc2)  
@@ -1065,7 +1069,7 @@ If you don't have enough mana, it just doesn't deal damage
 #Crowd-Control #Support #Debuff  
 Author: Batfoxkid, Artvin  
 $10000  
--AOE, gravity obeying projectiles  
+ - AOE, gravity obeying projectiles  
  - Causes bleedon hit.  
  - Reduced pierce for AOE.  
  - M2 throws a secondary potion with it's own attack delay.  
@@ -1087,7 +1091,7 @@ $10000
 #AOE  
 Author: jDeivid  
 $10000  
--Wherever you look, the drones fly  
+ - Wherever you look, the drones fly  
  - Going over 10 drones makes the wand go into overcharge meaning they do less damage, and are harder to control  
  - M2: Fire several drones at once  
  - R: Your drones noclip for 2.5 seconds  
@@ -1099,7 +1103,7 @@ $10000
 #DPS #Survival  
 Author: Artvin  
 $14000  
--M2 Summons a shotgun of shots  
+ - M2 Summons a shotgun of shots  
  - Projectiles home onto enemies if you look at them while shooting.  
   
 **Paps**  
@@ -1108,7 +1112,7 @@ $14000
 #Burst #Debuff #DPS  
 Author: Batfoxkid  
 $15000  
--Saves up to 3 attacks, unleash by letting go of attack  
+ - Saves up to 3 attacks, unleash by letting go of attack  
  - Stored shots deal bonus damage.  
  - Ability increases damage, fire rate, and stores another shot but, can only hit giant or boss enemies  
  - ability can be canceled with m2.  
@@ -1146,14 +1150,14 @@ Once enough elemental damage is applied to a target, an effect happens with a co
 #AoE  
 Author: LeAlex14  
 $25000  
--Causes Aoe Wind Storms that damage over time.  
+ - Causes Aoe Wind Storms that damage over time.  
   
 **Paps**  
   #### Elemental Staff  
 #DPS #Burst  
 Author: Artvin  
 $25000  
--M2 Summons a Earth Shattering Aimed Quake.  
+ - M2 Summons a Earth Shattering Aimed Quake.  
  - Applies Elemental debuff  
 Boosts bleed damage by 15％, burn by 20％, elemental damage applied by 30％  
  - Earthquake deals 2x damage to enemies with this debuff.  
@@ -1173,7 +1177,7 @@ Ability executes nearby low-health enemies and has unlimited duration.
 #Survival #Healing  
 Author: Artvin  
 $300  
--M1 heals allies  
+ - M1 heals allies  
  - M2 heals yourself  
   
 **Paps**  
@@ -1192,7 +1196,7 @@ Healing allies, reviving teammates, and hurting with the battle medigun charges 
 #Survival  
 Author: Artvin  
 $400  
--Cooldown based item.  
+ - Cooldown based item.  
  - On Use: Restore mana to max  
   
 **Paps**  
@@ -1200,7 +1204,7 @@ $400
 #Survival #Healing #Fast-Recovery #Support  
 Author: Artvin  
 $1000  
--Heal allies  
+ - Heal allies  
  - Overheal is permanent  
  - Revives from afar but slower  
  - Uber grants high res and immunity to most debuffs  
@@ -1233,7 +1237,7 @@ Fires a stream of rapid healing which pierces allies
 #Healing #Support  
 Author: Artvin  
 $1000  
--Heals an ally for a bit and gives them the medigun buff for 15 seconds and yourself for 5 seconds.  
+ - Heals an ally for a bit and gives them the medigun buff for 15 seconds and yourself for 5 seconds.  
  - Buff works on full HP targets.  
   
 **Paps**  
@@ -1242,7 +1246,7 @@ $1000
 #Healing #Support  
 Author: Artvin, Lucella  
 $1500  
--Heals allies slowly around you and gives them a 10％ dmg buff.  
+ - Heals allies slowly around you and gives them a 10％ dmg buff.  
  - Scales with medigun upgrades.  
  - M1 Casts an extra heal onto allies.  
  - M2 Applies a stronger 25％ dmg buff to all allies for 15 sec.  
@@ -1253,7 +1257,7 @@ $1500
 #Survival #Support  
 Author: Artvin  
 $4500  
--Grant resistance buff (15％) upon use when dealing enough damage/healing to charge it  
+ - Grant resistance buff (15％) upon use when dealing enough damage/healing to charge it  
  - Grants 50+ hp  
   
 **Paps**  
@@ -1261,14 +1265,14 @@ $4500
 #Support  
 Author: Artvin  
 $5500  
--Give everyone 20％ more attackspeed, reloadspeed and healspeed during the duration of the banner.  
+ - Give everyone 20％ more attackspeed, reloadspeed and healspeed during the duration of the banner.  
   
 **Paps**  
   #### Buff Banner  
 #Support  
 Author: Artvin  
 $8000  
--Grant damage (25％)buff upon use when dealing enough damage/healing to charge it  
+ - Grant damage (25％)buff upon use when dealing enough damage/healing to charge it  
   
 **Paps**  
 [Buff Banner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#-buff-banner-c33a17cc)  
@@ -1395,7 +1399,7 @@ On melee hit, gain ammo.
 #DPS #AOE  
 Author: jDeivid  
 $1000  
--A glass cannon kit  
+ - A glass cannon kit  
  - Primary: Rocket launcher, shoots multiple rockets.  
  - Reload is manual.  
  - Reload time scales on how many rockets you have left in your clip.  
@@ -1440,7 +1444,7 @@ Info: Only one allowed at a time [Use with M3]
 #Healing  
 Author: Windflow,Artvin  
 $650  
--A morphine shot chargeable by dealing Melee damage.  
+ - A morphine shot chargeable by dealing Melee damage.  
  - Turns you intangible for 3 seconds and regenerates 15％ of your max health up to a cap of 50％.  
  - Useable twice a wave/Raid.  
   
@@ -1449,7 +1453,7 @@ $650
 #Healing  
 Author: Artvin  
 $1000  
--Throwable grenade which restores armor on each pulse to all allies  
+ - Throwable grenade which restores armor on each pulse to all allies  
  - Scales with allies armor.  
   
 **Paps**  
@@ -1466,7 +1470,7 @@ Teleports barrack units to you
 #Healing  
 Author: Artvin  
 $1000  
--Throwable grenade which restores health on each pulse to all allies  
+ - Throwable grenade which restores health on each pulse to all allies  
  - Pulse also slowly revives  
  - Grenade cannot complete the revive by itself  
  - Scales with Healing Rate Upgrades.  
@@ -1476,7 +1480,7 @@ $1000
 #Mobility  
 Author: Artvin  
 $1500  
--A weak dash, twice a round/Raid battle  
+ - A weak dash, twice a round/Raid battle  
  - While downed, you can dash again for a much higher seperate cooldown.  
   
 **Paps**  
@@ -1492,7 +1496,7 @@ The maximum charge increases with the amount of healing rate
 #Healing  
 Author: Artvin  
 $2000  
--Throwable grenade which restores health to buildings  
+ - Throwable grenade which restores health to buildings  
  - Pulses give 25％ damage resistance  
  - Builder upgrades affect it-  
  - Scales with allies armor.  
@@ -1502,7 +1506,7 @@ $2000
 #Survival #Defense #Burst  
 Author: Artvin, Lucella  
 $4000  
--On use, frozen for 3 seconds, gain resitance during freeze  
+ - On use, frozen for 3 seconds, gain resitance during freeze  
  - Gain a sepearte suit of armor, power scales with money spend  
  - When reaching 0 health, or timer is over, return back to normal.  
   
@@ -1514,7 +1518,7 @@ Info: Buy Wrench to access buildings with R and place with M2.
 #Healing  
 Author: Artvin  
 $0  
--Press RELOAD/SPRAY to place buildings while the wrench is out.  
+ - Press RELOAD/SPRAY to place buildings while the wrench is out.  
  - Allows you to repair buildings and to mount yours.  
  - (Press CTRL/Crouch + RIGHT CLICK while looking at one)  
   
@@ -1524,7 +1528,7 @@ $0
 #DPS  
 Author: Artvin  
 $200  
--Shoots nail projectiles  
+ - Shoots nail projectiles  
  - Scales with builder upgrades.  
   
 **Paps**  
@@ -1536,7 +1540,7 @@ $200
 #Burst #Mobility  
 Author: Artvin, Lucella  
 $400  
--melee axe that scales with builder damage.  
+ - melee axe that scales with builder damage.  
  - M2 to Lunge (must look at enemy) and for the next attack to deal 12x the damage.  
 You need to have enough builder upgrades for this to work.  
   
@@ -1545,7 +1549,7 @@ You need to have enough builder upgrades for this to work.
 #Burst  
 Author: Artvin  
 $1000  
--Spikes that stay forever until its stepped on  
+ - Spikes that stay forever until its stepped on  
  - Scales with builder upgrades.  
  - Press M2 Twice while looking up to pick up all spikes  
  - Press m2 on a spike to pick that one up.  
@@ -1556,7 +1560,7 @@ $1000
 #Healing #Support  
 Author: Artvin  
 $1500  
--Repair buildings from far away.  
+ - Repair buildings from far away.  
   
 **Paps**  
 [Pristine Expidonsan Repair Device](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#-pristine-expidonsan-repair-device-01f7a1d1)  
@@ -1564,7 +1568,7 @@ $1500
 #AoE  
 Author: Artvin, Spookmaster Bones  
 $2000  
--Tripmines that when enemy trips on them, explodes  
+ - Tripmines that when enemy trips on them, explodes  
  - Hafe armtime, take 1 second to ramp up to full damage once placed.  
  - Scales with builder upgrades.  
  - Press M2 Twice while looking up to pick up all spikes  
@@ -1598,7 +1602,7 @@ Info: Upgrades stack with eachother!
 #DPS  
 Author: Artvin  
 $1000  
--Gain 10％ more accuracy  
+ - Gain 10％ more accuracy  
  - Gain 20％ faster projectile speed  
   
 **Paps**  
@@ -1606,14 +1610,14 @@ $1000
 #DPS  
 Author: Artvin  
 $4000  
--Gain 50％ increased Weapon Damage  
+ - Gain 50％ increased Weapon Damage  
   
 **Paps**  
   #### Compacted Rounds  
 #DPS  
 Author: Artvin  
 $4500  
--Gain 15％ faster attackspeed and reload speed  
+ - Gain 15％ faster attackspeed and reload speed  
  - Gain 25％ more max clip.  
   
 **Paps**  
@@ -1621,28 +1625,28 @@ $4500
 #DPS  
 Author: Artvin  
 $9000  
--Gain 60％ increased Weapon Damage  
+ - Gain 60％ increased Weapon Damage  
   
 **Paps**  
   #### Antidote Coated Bullets  
 #DPS  
 Author: Artvin  
 $15000  
--Gain 60％ increased Weapon Damage  
+ - Gain 60％ increased Weapon Damage  
   
 **Paps**  
   #### Anti-Matter Bullets  
 #DPS  
 Author: Artvin  
 $25000  
--Gain 65％ increased Weapon Damage  
+ - Gain 65％ increased Weapon Damage  
   
 **Paps**  
   #### Expidonsan's Black hole Storage Unit  
 #DPS  
 Author: Artvin  
 $50000  
--Gain 70％ More ranged damage  
+ - Gain 70％ More ranged damage  
  - Gain 15％ faster attackspeed  
  - Gain 15％ faster reload  
  - Gain 25％ more clipsize.  
@@ -1653,7 +1657,7 @@ $50000
 #Survival #Fast-Recovery  
 Author: Artvin  
 $300  
--+7 HP on melee kill  
+ - +7 HP on melee kill  
  - You can now eat gibs to regain health.  
  - Health Regained depends on your health on kill.  
  - Killing bosses or raids grants 4x heal on kill.  
@@ -1664,7 +1668,7 @@ $300
 #Survival  
 Author: Artvin  
 $300  
--Gain 28.75％ melee resistance  
+ - Gain 28.75％ melee resistance  
  - Gain 5％ ranged resistance  
  - Gain 10％ extra damage with melee equipped  
   
@@ -1748,7 +1752,7 @@ $40000
 #DPS  
 Author: Artvin  
 $500  
--Gain 25％ Faster Mage Fire Speed  
+ - Gain 25％ Faster Mage Fire Speed  
  - Gain 50％ Mana Regen and Max Mana  
  - Gain 7％ more mage damage.  
   
@@ -1757,14 +1761,14 @@ $500
 #DPS  
 Author: Artvin  
 $1000  
--Gain 50％ More Mage Damage  
+ - Gain 50％ More Mage Damage  
   
 **Paps**  
   #### Hastening Potion  
 #DPS #Survival  
 Author: Artvin  
 $3000  
--Gain 15％ Faster Mage Fire Speed  
+ - Gain 15％ Faster Mage Fire Speed  
  - Gain 50％ Mana Regen and Max Mana  
  - Gain 7％ more mage damage.  
  - Gain 50+ HP  
@@ -1775,14 +1779,14 @@ $3000
 #DPS  
 Author: Artvin  
 $7000  
--Gain 60％ More Mage Damage  
+ - Gain 60％ More Mage Damage  
   
 **Paps**  
   #### Betweenlands Potion  
 #DPS #Survival  
 Author: Artvin  
 $10000  
--Gain 20％ Faster Mage Fire Speed  
+ - Gain 20％ Faster Mage Fire Speed  
  - Gain 100％ Mana Regen and Max Mana  
  - Gain 7％ more mage damage.  
  - Gain 100+ HP  
@@ -1793,21 +1797,21 @@ $10000
 #DPS  
 Author: Artvin  
 $15000  
--Gain 65％ More Mage Damage  
+ - Gain 65％ More Mage Damage  
   
 **Paps**  
   #### Bob's Magic  
 #DPS  
 Author: Artvin  
 $30000  
--Gain 70％ More Mage Damage  
+ - Gain 70％ More Mage Damage  
   
 **Paps**  
   #### Ruina's Sacret Magic Ways  
 #DPS  
 Author: Artvin  
 $50000  
--Gain 70％ More magic damage  
+ - Gain 70％ More magic damage  
  - Gain 2x max mana  
  - Gain 15％ faster attackspeed for mage weapons.  
   
@@ -1817,7 +1821,7 @@ $50000
 #DPS #Healing #Fast-Recovery  
 Author: Artvin  
 $1500  
--Gain 1.5x Medigun Heal rate  
+ - Gain 1.5x Medigun Heal rate  
  - Gain 5％ melee resistance with Healing Support Weapons out  
   
 **Paps**  
@@ -1825,7 +1829,7 @@ $1500
 #DPS #Healing #Fast-Recovery  
 Author: Artvin  
 $2500  
--Gain 1.5x Medigun Heal rate  
+ - Gain 1.5x Medigun Heal rate  
  - Gain 5％ melee resistance with Healing Support Weapons out  
   
 **Paps**  
@@ -1833,7 +1837,7 @@ $2500
 #DPS #Healing #Fast-Recovery #Support  
 Author: Artvin  
 $4000  
--Gain 1.4x Medigun Heal rate  
+ - Gain 1.4x Medigun Heal rate  
  - Gain 35％ extra support weapon damage  
  - Gain 2 extra seconds of uber.  
  - Gain 5％ melee resistance with Healing Support Weapons out  
@@ -1843,7 +1847,7 @@ $4000
 #DPS #Healing #Fast-Recovery #Support  
 Author: Artvin  
 $8000  
--Gain 1.45x Medigun Heal rate  
+ - Gain 1.45x Medigun Heal rate  
  - Gain 45％ extra support weapon damage  
  - Gain 1 extra seconds of uber.  
  - Gain 5％ melee resistance with Healing Support Weapons out  
@@ -1853,7 +1857,7 @@ $8000
 #DPS #Healing #Fast-Recovery #Support  
 Author: Artvin  
 $15000  
--Gain 1.45x Medigun Heal rate  
+ - Gain 1.45x Medigun Heal rate  
  - Gain 35％ extra support weapon damage  
  - Gain 1 extra seconds of uber.  
  - Gain 5％ melee resistance with Healing Support Weapons out  
@@ -1863,7 +1867,7 @@ $15000
 #DPS #Healing #Fast-Recovery  
 Author: Artvin  
 $30000  
--Gain 1.5x Medigun Heal rate  
+ - Gain 1.5x Medigun Heal rate  
  - Gain 20％ extra support weapon damage  
  - Gain 5％ melee resistance with Healing Support Weapons out  
   
@@ -1872,7 +1876,7 @@ $30000
 #DPS #Healing #Fast-Recovery  
 Author: Artvin  
 $50000  
--Gain 1.6x Medigun Heal rate  
+ - Gain 1.6x Medigun Heal rate  
  - Gain 5％ melee resistance with Healing Support Weapons out  
   
 **Paps**  
@@ -1881,7 +1885,7 @@ $50000
 #DPS #Defense  
 Author: Artvin, Dorian  
 $500  
--Gain 50％ more building health  
+ - Gain 50％ more building health  
  - Gain 5.0x sentry damage  
  - Gain 1 more support building added  
  - Gain 50％ more repair Rate  
@@ -1891,7 +1895,7 @@ $500
 #DPS #Defense  
 Author: Artvin, Dorian  
 $1800  
--Gain 65％ more building health  
+ - Gain 65％ more building health  
  - Gain 3.1x sentry damage  
  - Gain 2 more support building added  
  - Gain 50％ more repair Rate  
@@ -1901,7 +1905,7 @@ $1800
 #Defense  
 Author: Artvin, Dorian  
 $2000  
--2.0x Repair Rate  
+ - 2.0x Repair Rate  
  - Building damage increased by 1.15x (Not barracks)  
  - Reduces cost of metal usage by 25％ (Cant go below 1)  
   
@@ -1910,7 +1914,7 @@ $2000
 #DPS #Defense  
 Author: Artvin, Dorian  
 $3500  
--Gain 65％ more building health  
+ - Gain 65％ more building health  
  - Gain 1.4x sentry damage  
  - Gain 1.4x sentry attackspeed  
  - Gain 3 more support building added  
@@ -1920,7 +1924,7 @@ $3500
 #Defense  
 Author: Artvin, Dorian  
 $6000  
--2.0x Repair Rate  
+ - 2.0x Repair Rate  
  - Building damage increased by 1.15x (Not barracks)  
  - Reduces cost of metal usage by 20％ (Cant go below 1)  
   
@@ -1929,7 +1933,7 @@ $6000
 #DPS #Defense  
 Author: Artvin, Dorian  
 $7000  
--Gain 70％ more building health  
+ - Gain 70％ more building health  
  - Gain 2.25x sentry damage  
  - Gain 1.2x sentry attackspeed  
  - Gain 4 more support building added  
@@ -1939,7 +1943,7 @@ $7000
 #Defense  
 Author: Artvin, Dorian  
 $9000  
--3.0x Repair Rate  
+ - 3.0x Repair Rate  
  - Building damage increased by 1.15x (Not barracks)  
  - Reduces cost of metal usage by 20％ (Cant go below 1)  
   
@@ -1948,7 +1952,7 @@ $9000
 #DPS #Defense  
 Author: Artvin, Dorian  
 $13500  
--Gain 40％ more building health  
+ - Gain 40％ more building health  
  - Gain 2.6x sentry damage  
  - Gain 5 more support building added  
   
@@ -1957,14 +1961,14 @@ $13500
 #DPS  
 Author: Artvin, Dorian  
 $30000  
--Gain 2.5x sentry damage  
+ - Gain 2.5x sentry damage  
   
 **Paps**  
   #### Wildingen's Elite Building Components  
 #DPS #Defense  
 Author: Artvin  
 $50000  
--Gain 70％ More building damage  
+ - Gain 70％ More building damage  
  - Gain 70％ More building HP.  
   
 **Paps**  
@@ -1973,7 +1977,7 @@ $50000
 #Survival  
 Author: Artvin  
 $400  
--Increased Max Armor.  
+ - Increased Max Armor.  
  - Gain +50HP  
  - Extra Passive resistances if no armor is active.  
   
@@ -1982,7 +1986,7 @@ $400
 #Survival  
 Author: Artvin  
 $1500  
--Increased Max Armor.  
+ - Increased Max Armor.  
  - Gain +100HP  
  - Extra Passive resistances if no armor is active.  
   
@@ -1991,7 +1995,7 @@ $1500
 #Survival  
 Author: Artvin  
 $2500  
--Increased Max Armor.  
+ - Increased Max Armor.  
  - Gain +150HP  
  - Extra Passive resistances if no armor is active.  
   
@@ -2000,7 +2004,7 @@ $2500
 #Survival #Fast-Recovery  
 Author: Artvin  
 $3000  
--Gain +300 Health  
+ - Gain +300 Health  
  - Life regen 1％ of your max hp per second up to half your HP  
  - During bleedout, you also will survive for longer.  
  - Out of battle, heals extra with more melee upgrades.  
@@ -2011,18 +2015,21 @@ $3000
 Author: Artvin  
 $3200  
 50% more movementspeed and 300 health  
+  
 **Paps**  
   #### Sigmar's Curage  
 #DPS #Survival  
 Author: Artvin  
 $3200  
-HOLY SIGMARRR!!!!!!!!! \n 100 hp regen a second  
+HOLY SIGMARRR!!!!!!!!!   
+ 100 hp regen a second  
+  
 **Paps**  
   #### Full Riot Gear Set  
 #Survival  
 Author: Artvin  
 $4000  
--Increased Max Armor.  
+ - Increased Max Armor.  
  - Gain +150HP  
  - Extra Passive resistances if no armor is active.  
   
@@ -2032,19 +2039,20 @@ $4000
 Author: Artvin  
 $3100  
 You get an extra 350+ HP, and get 4% dmg resistance to all sources.  
+  
 **Paps**  
   #### Healthy Apple from Bob  
 #Survival  
 Author: Artvin  
 $25000  
--Gain +1500 HP  
+ - Gain +1500 HP  
   
 **Paps**  
   #### Spookmaster's Strong Bone Amplifier  
 #Survival  
 Author: Artvin  
 $50000  
--Gain 1500 more hp  
+ - Gain 1500 more hp  
  - Gain 15％ overall damage resistance.  
   
 **Paps**  
@@ -2052,7 +2060,7 @@ $50000
   
 Author: Artvin  
 $0  
--Increased Max Armor.  
+ - Increased Max Armor.  
  - Gain +50HP  
  - Extra Passive resistances if no armor is active.  
   
@@ -2121,7 +2129,7 @@ Trophy: There Can Be Only One
   
   
 $0  
--You attack 15％ slower but the lower your health is, the faster you attack, up to 25％ faster  
+ - You attack 15％ slower but the lower your health is, the faster you attack, up to 25％ faster  
  - Doesn't work with last man alive.  
   
 **Paps**  
@@ -2130,7 +2138,7 @@ $0
   
   
 $0  
--Gain 15％ more health to buildings  
+ - Gain 15％ more health to buildings  
  - 15 flat less health  
  - 5％ less movement speed  
   
@@ -2139,7 +2147,7 @@ $0
   
   
 $0  
--35％ less melee and secondary damage (doesn't include builder weapons)  
+ - 35％ less melee and secondary damage (doesn't include builder weapons)  
  - Gain 25％ Faster Repair for both melee and secondary  
   
 **Paps**  
@@ -2147,7 +2155,7 @@ $0
   
   
 $0  
--Gain 2.0x Builder damage  
+ - Gain 2.0x Builder damage  
  - 2.3x slower builder attackspeed  
  - Gain 2x range for sentry guns and alike  
   
@@ -2156,7 +2164,7 @@ $0
   
   
 $0  
--10％ less damage  
+ - 10％ less damage  
  - Gain 1.4x Attack speed  
  - 0.5x range for sentry guns and alike  
   
@@ -2165,7 +2173,7 @@ $0
   
   
 $0  
--Gain 30％ more building damage  
+ - Gain 30％ more building damage  
  - 75％ less building HP  
  - only have 1 support buidling/cant build more/claim more.  
  - Also works with Barraks, gives units 15％ more damage.  
@@ -2175,7 +2183,7 @@ $0
   
   
 $0  
--Building weapons deal 75％ less damage except for trap weapons  
+ - Building weapons deal 75％ less damage except for trap weapons  
  - Your traps deal 50％ more damage in total.  
   
 **Paps**  
@@ -2184,7 +2192,7 @@ $0
   
   
 $0  
--Gain 15％ more Weapon damage  
+ - Gain 15％ more Weapon damage  
  - 15％ less firerate  
   
 **Paps**  
@@ -2192,7 +2200,7 @@ $0
   
   
 $0  
--Gain 10％ Faster reload  
+ - Gain 10％ Faster reload  
  - 1.45x Slower weapon switch speed.  
   
 **Paps**  
@@ -2200,7 +2208,7 @@ $0
   
   
 $0  
--Headshots deal 1.4x the dmg instead of 1.2x,  
+ - Headshots deal 1.4x the dmg instead of 1.2x,  
  - deal 35％ less bodyshot damage  
  - Falloff, if you headshot, is reduced by 30％.  
   
@@ -2209,7 +2217,7 @@ $0
   
   
 $0  
--Your bullets deal 15％ more damage  
+ - Your bullets deal 15％ more damage  
  - Hitscan damage falloff is amplified by 20％  
  - Most hitscan weapons work with this  
  - if the weapon has no damage falloff, then this does nothing.  
@@ -2220,7 +2228,7 @@ $0
   
   
 $0  
--Gain 25％ more max mana and mana regen  
+ - Gain 25％ more max mana and mana regen  
  - Lose -100 HP  
   
 **Paps**  
@@ -2228,7 +2236,7 @@ $0
   
   
 $0  
--Magic Weapons deal 20％ more damage  
+ - Magic Weapons deal 20％ more damage  
  - 35％ less max mana and mana regen.  
   
 **Paps**  
@@ -2236,7 +2244,7 @@ $0
   
   
 $0  
--Magic Weapons deal 5％ less damage  
+ - Magic Weapons deal 5％ less damage  
  - 10％ less max mana and mana regen  
  - Magic projectiles are 25％ faster.  
   
@@ -2246,7 +2254,7 @@ $0
   
   
 $0  
--10％ slower movementspeed  
+ - 10％ slower movementspeed  
  - Gain +200 health  
   
 **Paps**  
@@ -2254,7 +2262,7 @@ $0
   
   
 $0  
--take 5％ less damage overall  
+ - take 5％ less damage overall  
  - 100 health.  
   
 **Paps**  
@@ -2262,7 +2270,7 @@ $0
   
   
 $0  
--Take 10％ less fall damage  
+ - Take 10％ less fall damage  
   
 **Paps**  
   ##### Living Armor  
@@ -2270,12 +2278,13 @@ $0
   
 $0  
 Living Armor Desc  
+  
 **Paps**  
   ##### Sticky Support Grenades  
   
   
 $0  
--Your extra equipment grenades will now instantly stick on where they land instead of rolling.  
+ - Your extra equipment grenades will now instantly stick on where they land instead of rolling.  
   
 **Paps**  
   ##### Armor Visualiser  
@@ -2304,24 +2313,31 @@ Rarely do enemies feel the tendency to ascend to heaven.
   
   
 $0  
-Iberians Offer their assistance!\nThorns might join up if you help his cause...  
+Iberians Offer their assistance!  
+Thorns might join up if you help his cause...  
+  
 **Paps**  
   #### Iberia's Last Hope  
   
   
 $0  
-Replaces Monk and Hussar with Thorns\nMaybe Iberia's Training might help...\nActivate if you only want thorsn with normal barracks.  
+Replaces Monk and Hussar with Thorns  
+Maybe Iberia's Training might help...  
+Activate if you only want thorsn with normal barracks.  
+  
 **Paps**  
   #### Blitzkrieg's Army  
   
   
 $0  
 With Blitzkrieg being defeated, his army is at your disposal...  
+  
 **Paps**  
   #### Guln's Companions  
   
   
 $0  
 Retain chaos with guln's army!  
+  
 **Paps**  
   
