@@ -315,6 +315,13 @@ Forced into servitutde by Blitzkrieg
 He completely lost his individuality  
 He poses the ability to teleport long distances  
 Highly dangerous up close.  
+# <img src="hud_images/donner.png" alt="A" width="32"/> Donnerkrieg  
+_npc_alt_donnerkrieg_  
+Default health: 25000HP  
+Category: Type_Alt  
+Forced into servitutde by Blitzkrieg  
+Posses a powerful ''Fractal Beam Emitter''  
+It is advised to not touch it..  
 # <img src="hud_images/teutons.png" alt="A" width="32"/> Holy Knight  
 _npc_alt_combine_soldier_deutsch_ritter_  
 Default health: 90000HP  
@@ -326,13 +333,6 @@ _npc_alt_mecha_pyro_giant_
 Default health: 75000HP  
 Category: Type_Alt  
 A rouge giant mechanical pyro, a part of the ''Last Hope'' project  
-# <img src="hud_images/donner.png" alt="A" width="32"/> Donnerkrieg  
-_npc_alt_donnerkrieg_  
-Default health: 25000HP  
-Category: Type_Alt  
-Forced into servitutde by Blitzkrieg  
-Posses a powerful ''Fractal Beam Emitter''  
-It is advised to not touch it..  
 # <img src="hud_images/kahmlstein.png" alt="A" width="32"/> Kahmlstein?  
 _npc_alt_kahml_  
 Default health: 15000HP  
@@ -2783,6 +2783,65 @@ _npc_chaos_evil_demon_
 Default health: 15000HP  
 Category: Type_BlueParadox  
   
+# <img src="./hud_images/missing.png" alt="D" width="32"/> Disturbed Umbral  
+_npc_dimensionfrag_  
+Default health: 22500HP  
+Category: Type_Mutation  
+Alerted by the rip in the curtain, they come to stop the ''invasors''...  
+These creatures are completely crazed, doing various things when harmed.  
+(Silence) Reduces its attackspeed greatly.  
+# <img src="./hud_images/missing.png" alt="D" width="32"/> Vanishing Matter  
+_npc_vanishingmatter_  
+Default health: 75000HP  
+Category: Type_Mutation  
+It begs for the pain to stop...  
+It slowly vanishes overtime. As it attacks, it vanishes faster.  
+Seems to have some sort of barrier that prevents it from being instantly killed...  
+(Silence) Reduces its enraged attackspeed greatly.  
+# <img src="./hud_images/missing.png" alt="D" width="32"/> Immutable Heavy  
+_npc_immutableheavy_  
+Default health: 300000HP  
+Category: Type_Mutation  
+A bigger, stronger enemy from the Curtain.  
+So far, many encounters with it resulted in catastrophic failures, few chances of survival.  
+Don't let it hit anything, and beware of its ranged attacks.  
+(Silence) Blocks debuff immunity.  
+# <img src="hud_images/ltzens.png" alt="A" width="32"/> Umbral Ltzens  
+_npc_umbral_ltzens_  
+Default health: 22500HP  
+Category: Type_Curtain  
+An erratic Umbral, capable of defying the laws of physics.   
+Moves in short bursts, as if it were lagging.  
+# <img src="hud_images/spuud.png" alt="A" width="32"/> Umbral Spuud  
+_npc_umbral_spuud_  
+Default health: 22500HP  
+Category: Type_Curtain  
+An incredibly fast Umbral, capable of moving past the speed of light.   
+Gains additional speed and vulnerability the longer its alive.  
+# <img src="hud_images/rouam.png" alt="A" width="32"/> Umbral Rouam  
+_npc_umbral_rouam_  
+Default health: 22500HP  
+Category: Type_Curtain  
+An easily irritable Umbral, provoke them at your own risk.   
+Starts passive, becoming enraged when hurt.  
+# <img src="hud_images/refract.png" alt="A" width="32"/> Umbral Refract  
+_npc_umbral_refract_  
+Default health: 22500HP  
+Category: Type_Curtain  
+A fierce Umbral, ready to fight to the bitter end.   
+When hurt, leaps and fires an exploding laser at the attacker.  
+# <img src="hud_images/soldier_major_crits.png" alt="B" width="32"/> Major Steam  
+_npc_majorsteam_  
+Default health: 300000HP  
+Category: Type_Interitus  
+A giant steampunk soldier which reloads while not firing.  
+Able to fire when it has enough rounds and can't change target while firing.  
+- Uses a ranged attack and reloads  
+- Immune to slow, stun, and shift effects  
+- Attacks deal AOE and inflict Chaos elemental damage  
+- Has resistances that decrease when damage is taken  
+- On death, deals AOE damage and summons a Vulpo  
+In Red Moon, increased elemental damage and projectile speed  
 # <img src="hud_images/fusion_warrior.png" alt="A" width="32"/> Infected Silvester  
 _npc_true_fusion_warrior_  
 Default health: 25000HP  
@@ -3112,7 +3171,7 @@ A magical demoman that summons clones of itself.
 _npc_chaos_kahmlstein_  
 Default health: 40000HP  
 Category: Type_Raid  
-혼돈에 침식되어 그의 사고가 통제 불능 상태가 되고 말았습니다.  
-그는 엑스피돈사인들을 죽인 당신을 증오합니다.  
--시간이 지날수록 모든 속도가 가속됩니다. 전투를 너무 오래 끌지 마세요.  
--(침묵 상태 시)그의 근접 공격이 당신을 날려버리지 않게 되며, 투사체 공격의 혼돈 원소 피해 부여량이 감소하고, 또한 체력이 일정 수치 이하로 감소할 때 얻는 추가 피해 저항력을 감소시킵니다.  
+Afflicted by chaos to make his reasoning uncontrollable.  
+He hates you for killing expidonsans.  
+Dont let the fight take too long as he gets faster over time.  
+(Silence) makes his melee not glide you around, it also makes his projectiles deal less chaos, also reduces resistances he gets when going below a health threshhold.  

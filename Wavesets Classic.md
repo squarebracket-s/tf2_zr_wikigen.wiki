@@ -1,17 +1,18 @@
-# Outline
-- [Default](#default)
-- [Blitz's Army](#blitz's-army)
-- [Xeno](#xeno)
-- [Medieval](#medieval)
-- [Expidonsa](#expidonsa)
-- [Deep Sea](#deep-sea)
-- [Iberia & Expidonsa](#iberia--expidonsa)
-- [Victoria](#victoria)
-- [Laboratories](#laboratories)
-- [Ruina](#ruina)
-- [Void](#void)
-- [Interitus](#interitus)
-# Default
+# Outline  
+- [Default](#default)  
+- [Blitz's Army](#blitz's-army)  
+- [Xeno](#xeno)  
+- [Medieval](#medieval)  
+- [Expidonsa](#expidonsa)  
+- [Deep Sea](#deep-sea)  
+- [Iberia & Expidonsa](#iberia--expidonsa)  
+- [Victoria Outpost](#victoria-outpost)  
+- [Laboratories](#laboratories)  
+- [Ruina](#ruina)  
+- [Void](#void)  
+- [Interitus](#interitus)  
+- [Cutrain Outbreak](#cutrain-outbreak)  
+# Default  
 [Back to Outline](#outline)  
 Fight against the classic zombies and Whiteflower soldiers!  
 ## 5  
@@ -126,7 +127,7 @@ Fight against the classic zombies and Whiteflower soldiers!
 50 <img src="hud_images/pyro.png" alt="B" width="16"/> [Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-pyro-main)  112500HP  
 50 <img src="hud_images/teutons.png" alt="A" width="16"/> [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  90000HP  
 1 <img src="hud_images/spy_x10_main.png" alt="A" width="16"/> [X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-x10-spy-main)  750000HP  
-# Blitz's-Army
+# Blitz's-Army  
 [Back to Outline](#outline)  
 Blitzkrieg sends his army to attack you. Blitz itself does not see you worthy enough to fight it.  
 ## 5  
@@ -138,9 +139,9 @@ Blitzkrieg sends his army to attack you. Blitz itself does not see you worthy en
 150 <img src="hud_images/norm_poison_zombie.png" alt="A" width="16"/> [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  700HP  
 300 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> [Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-torsoless-headcrab-zombie)  250HP  
 300 <img src="hud_images/norm_fast_zombie.png" alt="A" width="16"/> [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  250HP  
-100 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> [The Shit Slapper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-shit-slapper)  3750HP  
-25 <img src="hud_images/medic.png" alt="B" width="16"/> [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  10HP  
-2 <img src="hud_images/norm_poison_zombie_forti.png" alt="A" width="16"/> [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  3500HP  
+100 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> [The Shit Slapper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-shit-slapper)  2500HP  
+50 <img src="hud_images/medic.png" alt="B" width="16"/> [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  10HP  
+50 <img src="hud_images/norm_poison_zombie_forti.png" alt="A" width="16"/> [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  3000HP  
 ## 15  
 300 <img src="hud_images/norm_headcrab_zombie_forti.png" alt="A" width="16"/> [Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-headcrab-zombie)  500HP  
 150 <img src="hud_images/norm_poison_zombie_forti.png" alt="A" width="16"/> [Fortified Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-poison-zombie)  1250HP  
@@ -226,10 +227,10 @@ Blitzkrieg sends his army to attack you. Blitz itself does not see you worthy en
 100 <img src="hud_images/medic_main.png" alt="A" width="16"/> [Medic Berserker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-berserker)  9000HP  
 150 <img src="hud_images/sniper.png" alt="B" width="16"/> [Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniper-main)  20000HP  
 125 <img src="hud_images/spy.png" alt="B" width="16"/> [Half Cloaked Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-half-cloaked-spy)  18000HP  
+1 <img src="hud_images/donner.png" alt="A" width="16"/> [Donnerkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-donnerkrieg)  500000HP  
 75 <img src="hud_images/medic_main.png" alt="A" width="16"/> [Battle Medic Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-battle-medic-main)  25000HP  
 50 <img src="hud_images/teutons.png" alt="A" width="16"/> [Holy Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-holy-knight)  75000HP  
 50 <img src="hud_images/pyro.png" alt="B" width="16"/> [Mecha Giant Pyro](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-giant-pyro)  112500HP  
-1 <img src="hud_images/donner.png" alt="A" width="16"/> [Donnerkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-donnerkrieg)  500000HP  
 ## 60  
 500 <img src="hud_images/scout.png" alt="B" width="16"/> [Mecha Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-scout)  25000HP  
 500 <img src="hud_images/engineer.png" alt="B" width="16"/> [Mecha Engineer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-engineer)  25000HP  
@@ -240,6 +241,7 @@ Blitzkrieg sends his army to attack you. Blitz itself does not see you worthy en
 500 <img src="hud_images/combine_pistol.png" alt="A" width="16"/> [W.F. Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-mage)  25000HP  
 250 <img src="hud_images/heavy.png" alt="B" width="16"/> [Mecha Giant Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-giant-heavy)  100000HP  
 50 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> [The Shit Slapper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-shit-slapper)  50000HP  
+1 <img src="hud_images/grigori.png" alt="A" width="16"/> [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  250000HP  
 1 <img src="hud_images/kahmlstein.png" alt="A" width="16"/> [Kahmlstein?](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kahmlstein?)  2000000HP  
 1 <img src="hud_images/combine_overlord.png" alt="A" width="16"/> [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  250000HP  
 200 <img src="hud_images/medic_main.png" alt="A" width="16"/> [Medic Berserker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-berserker)  25000HP  
@@ -250,7 +252,7 @@ Blitzkrieg sends his army to attack you. Blitz itself does not see you worthy en
 100 <img src="hud_images/pyro.png" alt="B" width="16"/> [Mecha Giant Pyro](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-giant-pyro)  100000HP  
 50 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> [The Shit Slapper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-shit-slapper)  50000HP  
 1 <img src="hud_images/ikunage.png" alt="A" width="16"/> [Ikunagae](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ikunagae)  250000HP  
-# Xeno
+# Xeno  
 [Back to Outline](#outline)  
 After defeating Blitzkrieg, we start an infection we last saw in Rogue 1, the Xeno infection. It seems to be mutating their victims with new abilities! We need to take this out before it gets bad.  
 ## 5  
@@ -379,7 +381,7 @@ After defeating Blitzkrieg, we start an infection we last saw in Rogue 1, the Xe
 100 <img src="hud_images/spy_x10_main.png" alt="A" width="16"/> [Xeno X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-x10-spy-main)  130000HP  
 100 <img src="hud_images/medic.png" alt="B" width="16"/> [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  130000HP  
 100 <img src="hud_images/norm_poison_zombie.png" alt="A" width="16"/> [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  140000HP  
-# Medieval
+# Medieval  
 [Back to Outline](#outline)  
 While Alaxios is away talking with Sensal, he tells his army to come to you. They ask us to train them? We have nothing else to do, so why not Alaxios can just revive them after we're done.  
 ## 5  
@@ -473,27 +475,31 @@ While Alaxios is away talking with Sensal, he tells his army to come to you. The
 ## 60  
 2 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  80000HP  
 500 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Champion](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-champion)  60000HP  
-500 <img src="hud_images/spearmen.png" alt="A" width="16"/> [Medieval Halberdier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-halberdier)  50000HP  
-500 <img src="hud_images/sniper_bow.png" alt="B" width="16"/> [Medieval Longbowmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-longbowmen)  70000HP  
-500 <img src="hud_images/scout_giant_fast.png" alt="B" width="16"/> [Paladin](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-paladin)  90000HP  
-500 <img src="hud_images/obuch.png" alt="A" width="16"/> [Obuch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-obuch)  90000HP  
-500 <img src="hud_images/demoknight_samurai.png" alt="B" width="16"/> [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  70000HP  
+500 <img src="hud_images/spearmen.png" alt="A" width="16"/> [Medieval Halberdier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-halberdier)  55000HP  
+300 <img src="hud_images/crossbow.png" alt="A" width="16"/> [Medieval Arbalest](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-arbalest)  45000HP  
+200 <img src="hud_images/scout.png" alt="B" width="16"/> [Mounted Archer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mounted-archer)  50000HP  
+500 <img src="hud_images/sniper_bow.png" alt="B" width="16"/> [Medieval Longbowmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-longbowmen)  50000HP  
+500 <img src="hud_images/scout_giant_fast.png" alt="B" width="16"/> [Paladin](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-paladin)  60000HP  
+500 <img src="hud_images/obuch.png" alt="A" width="16"/> [Obuch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-obuch)  75000HP  
+500 <img src="hud_images/demoknight_samurai.png" alt="B" width="16"/> [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  75000HP  
+500 <img src="hud_images/heavy_champ.png" alt="B" width="16"/> [Medieval Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-brawler)  75000HP  
+250 <img src="hud_images/ram.png" alt="A" width="16"/> [Capped Ram](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-capped-ram)  50000HP  
 1 <img src="hud_images/construct.png" alt="A" width="16"/> [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  200000HP  
-1 <img src="hud_images/man_at_arms.png" alt="A" width="16"/> [Swordsman Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-swordsman-giant)  200000HP  
-1 <img src="hud_images/crossbow_big.png" alt="A" width="16"/> [Crossbow Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-giant)  200000HP  
-1 <img src="hud_images/scout_giant_fast.png" alt="B" width="16"/> [Giant Eagle Warrior](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-eagle-warrior)  200000HP  
+1 <img src="hud_images/man_at_arms.png" alt="A" width="16"/> [Swordsman Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-swordsman-giant)  175000HP  
+1 <img src="hud_images/crossbow_big.png" alt="A" width="16"/> [Crossbow Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-giant)  125000HP  
+1 <img src="hud_images/scout_giant_fast.png" alt="B" width="16"/> [Giant Eagle Warrior](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-eagle-warrior)  150000HP  
 2 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  50000HP  
-1 <img src="hud_images/crossbow_big.png" alt="A" width="16"/> [Crossbow Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-giant)  100000HP  
+1 <img src="hud_images/crossbow_big.png" alt="A" width="16"/> [Crossbow Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-giant)  150000HP  
 1 <img src="hud_images/monk.png" alt="A" width="16"/> [Monk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-monk)  75000HP  
 2 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  50000HP  
-1 <img src="hud_images/scout_giant_fast.png" alt="B" width="16"/> [Giant Eagle Warrior](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-eagle-warrior)  100000HP  
-1 <img src="hud_images/achilles.png" alt="A" width="16"/> [Achilles](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-achilles)  400000HP  
+1 <img src="hud_images/scout_giant_fast.png" alt="B" width="16"/> [Giant Eagle Warrior](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-eagle-warrior)  150000HP  
+1 <img src="hud_images/achilles.png" alt="A" width="16"/> [Achilles](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-achilles)  300000HP  
 1 <img src="hud_images/son_of_osiris.png" alt="A" width="16"/> [Son Of Osiris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-son-of-osiris)  700000HP  
 1 <img src="hud_images/villager.png" alt="A" width="16"/> [Medieval Villager](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-villager)  50000HP  
 1 <img src="hud_images/monk.png" alt="A" width="16"/> [Monk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-monk)  50000HP  
 2 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  50000HP  
 1 <img src="hud_images/ram.png" alt="A" width="16"/> [Capped Ram](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-capped-ram)  250000HP  
-# Expidonsa
+# Expidonsa  
 [Back to Outline](#outline)  
 While you're wandering around, while Koshi and Zeina make their simulation to prepare us for whatever Lelouch released, you find some other expidonsans. You go up to greet them, but they immediately attack you?  
 ## 5  
@@ -658,9 +664,9 @@ While you're wandering around, while Koshi and Zeina make their simulation to pr
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  1500000HP  
 1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP  
 1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP  
-# Deep-Sea
+# Deep-Sea  
 [Back to Outline](#outline)  
-You head to W.F.'s Outpost after seeing his elite soldiers infected by the xeno virus to see if there are any remaining soldiers there. Turns out there was, but they're infected by the Seaborn virus. And the sea has an army ready to attack the mainland.  
+You head to W.F.'s Outpost, after seeing his elite soldiers infected by Xeno, to see if there are any remaining soldiers there. Turns out there was, but they're infected by the Seaborn. And the sea has an army ready to attack the mainland.  
 ## 5  
 400 <img src="hud_images/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  data[0]?540:420HP  
 300 <img src="hud_images/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)  data[0]?450:350HP  
@@ -831,7 +837,7 @@ You head to W.F.'s Outpost after seeing his elite soldiers infected by the xeno 
 1 <img src="hud_images/ds_pathshaper.png" alt="A" width="16"/> [Pathshaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pathshaper)  400000HP  
 1 <img src="hud_images/tank.png" alt="B" width="16"/> [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  300000HP  
 1 <img src="hud_images/tank.png" alt="B" width="16"/> [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  300000HP  
-# Iberia-&-Expidonsa
+# Iberia-&-Expidonsa  
 [Back to Outline](#outline)  
 Iberia and expidonsa, but mainly Iberia, Come back to us for more training. But Nemal and Silvester won't be here this time. They're probably on vacation with Sensal.  
 ## 5  
@@ -912,19 +918,18 @@ Iberia and expidonsa, but mainly Iberia, Come back to us for more training. But 
 100 <img src="hud_images/seargent_ideal.png" alt="A" width="16"/> [Ranka S](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ranka-s)  15000HP  
 1 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  35000HP  
 ## 45  
-1 <img src="hud_images/seaborn_annihilator.png" alt="A" width="16"/> [Iberia-Expidonsan Seaborn Eradicator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-expidonsan-seaborn-eradicator)  25000000HP  
+1 <img src="hud_images/seaborn_annihilator.png" alt="A" width="16"/> [Iberia-Expidonsan Seaborn Eradicator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-expidonsan-seaborn-eradicator)  30000000HP  
 225 <img src="hud_images/diversionistico.png" alt="A" width="16"/> [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  7500HP  
 1 <img src="hud_images/lighthouse_1.png" alt="A" width="16"/> [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  dynamically scaled (Base 100.0HP)  
-175 <img src="hud_images/heavy_urgent.png" alt="B" width="16"/> [Combastia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-combastia)  12000HP  
+175 <img src="hud_images/heavy_urgent.png" alt="B" width="16"/> [Combastia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-combastia)  15000HP  
 150 <img src="hud_images/engineer.png" alt="B" width="16"/> [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  9000HP  
 150 <img src="hud_images/soldier_crit.png" alt="B" width="16"/> [Murdarato](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-murdarato)  7500HP  
-125 <img src="hud_images/heavy_chief.png" alt="B" width="16"/> [Ironborus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironborus)  8000HP  
+125 <img src="hud_images/heavy_chief.png" alt="B" width="16"/> [Ironborus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironborus)  15000HP  
 125 <img src="hud_images/seargent_ideal.png" alt="A" width="16"/> [Ranka S](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ranka-s)  15000HP  
 125 <img src="hud_images/scout.png" alt="B" width="16"/> [Ibira Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ibira-kinat)  6500HP  
 125 <img src="hud_images/demo.png" alt="B" width="16"/> [Sea-Xploder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sea-xploder)  6000HP  
 125 <img src="hud_images/mark_sniper_r2.png" alt="A" width="16"/> [Vivintu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vivintu)  8000HP  
 125 <img src="hud_images/sniper.png" alt="B" width="16"/> [Cenula](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cenula)  6000HP  
-50 <img src="hud_images/heavy_urgent.png" alt="B" width="16"/> [Combastia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-combastia)  10000HP  
 1 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  80000HP  
 ## 50  
 300 <img src="hud_images/mark_sniper_r3.png" alt="A" width="16"/> [Death Marker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-death-marker)  22000HP  
@@ -932,17 +937,17 @@ Iberia and expidonsa, but mainly Iberia, Come back to us for more training. But 
 200 <img src="hud_images/diversionistico.png" alt="A" width="16"/> [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  15000HP  
 1 <img src="hud_images/lighthouse_1.png" alt="A" width="16"/> [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  dynamically scaled (Base 100.0HP)  
 200 <img src="hud_images/speedy_adivus.png" alt="A" width="16"/> [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  17000HP  
-1 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  25000HP  
+1 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  90000HP  
 ## 55  
 300 <img src="hud_images/mark_sniper_r3.png" alt="A" width="16"/> [Death Marker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-death-marker)  22000HP  
 300 <img src="hud_images/sniper.png" alt="B" width="16"/> [Cenula](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cenula)  22000HP  
 200 <img src="hud_images/diversionistico.png" alt="A" width="16"/> [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  15000HP  
 200 <img src="hud_images/speedy_adivus.png" alt="A" width="16"/> [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  17000HP  
 200 <img src="hud_images/heavy_urgent.png" alt="B" width="16"/> [Combastia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-combastia)  60000HP  
-200 <img src="hud_images/heavy_chief.png" alt="B" width="16"/> [Ironborus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironborus)  70000HP  
+200 <img src="hud_images/heavy_chief.png" alt="B" width="16"/> [Ironborus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironborus)  80000HP  
 1 <img src="hud_images/lighthouse_1.png" alt="A" width="16"/> [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  dynamically scaled (Base 100.0HP)  
 150 <img src="hud_images/engineer.png" alt="B" width="16"/> [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  20000HP  
-50 <img src="hud_images/seargent_ideal.png" alt="A" width="16"/> [Runaka](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runaka)  120000HP  
+50 <img src="hud_images/seargent_ideal.png" alt="A" width="16"/> [Runaka](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runaka)  100000HP  
 1 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  100000HP  
 ## 60  
 1 <img src="hud_images/seaborn_annihilator.png" alt="A" width="16"/> [Iberia-Expidonsan Seaborn Eradicator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-expidonsan-seaborn-eradicator)  50000000HP  
@@ -973,7 +978,7 @@ Iberia and expidonsa, but mainly Iberia, Come back to us for more training. But 
 300 <img src="hud_images/demo.png" alt="B" width="16"/> [Sea Dryer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sea-dryer)  65000HP  
 300 <img src="hud_images/speedy_adivus.png" alt="A" width="16"/> [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  65000HP  
 1 <img src="hud_images/judgement_1.png" alt="A" width="16"/> [Inquisitor Irene](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inquisitor-irene)  650000HP  
-# Victoria
+# Victoria-Outpost  
 [Back to Outline](#outline)  
 Before Bob the First comes to us for help in Rogue 2, we come across a Victoria outpost. They decide to attack us. Guess they're pissed off about beating them before.  
 ## 5  
@@ -1052,7 +1057,6 @@ Before Bob the First comes to us for help in Rogue 2, we come across a Victoria 
 100 <img src="hud_images/victoria_antiarmor_infantry.png" alt="A" width="16"/> [Anti-Armor Infantry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-armor-infantry)  8000HP  
 100 <img src="hud_images/victoria_artillerist.png" alt="A" width="16"/> [Victorian Mortar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-mortar)  5000HP  
 1 <img src="hud_images/victoria_bombcart.png" alt="A" width="16"/> [Bomb Cart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bomb-cart)  60000HP  
-1 <img src="hud_images/victoria_factory.png" alt="A" width="16"/> [Victoria Factory](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-factory)  [dynamic] HP  
 100 <img src="hud_images/victoria_tacticalprotectors.png" alt="A" width="16"/> [Victoria Tactical Protector](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tactical-protector)  11000HP  
 100 <img src="hud_images/victoria_tacticalunits.png" alt="A" width="16"/> [Victoria Tacticalunit](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tacticalunit)  7500HP  
 100 <img src="hud_images/victoria_booster.png" alt="A" width="16"/> [Booster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-booster)  4000HP  
@@ -1092,7 +1096,6 @@ Before Bob the First comes to us for help in Rogue 2, we come across a Victoria 
 1 <img src="hud_images/victoria_signaller.png" alt="A" width="16"/> [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  50000HP  
 ## 55  
 200 <img src="hud_images/victoria_welder.png" alt="A" width="16"/> [Welder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-welder)  25000HP  
-1 <img src="hud_images/victoria_factory.png" alt="A" width="16"/> [Victoria Factory](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-factory)  [dynamic] HP  
 200 <img src="hud_images/victoria_taser.png" alt="A" width="16"/> [Victoria Taser](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-taser)  25000HP  
 150 <img src="hud_images/victoria_pulverizer.png" alt="A" width="16"/> [Pulverizer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pulverizer)  27000HP  
 150 <img src="hud_images/victoria_tanker.png" alt="A" width="16"/> [Tanker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-tanker)  22000HP  
@@ -1127,7 +1130,7 @@ Before Bob the First comes to us for help in Rogue 2, we come across a Victoria 
 25 <img src="hud_images/victoria_blocker.png" alt="A" width="16"/> [Blocker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blocker)  65000HP  
 50 <img src="hud_images/victoria_tacticalprotectors.png" alt="A" width="16"/> [Victoria Tactical Protector](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tactical-protector)  100000HP  
 25 <img src="hud_images/victoria_payback_v2.png" alt="A" width="16"/> [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  65000HP  
-1 <img src="hud_images/victoria_ironshield.png" alt="A" width="16"/> [IronShield](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironshield)  500000HP  
+1 <img src="hud_images/victoria_ironshield.png" alt="A" width="16"/> [IronShield](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironshield)  300000HP  
 1 <img src="hud_images/victoria_signaller.png" alt="A" width="16"/> [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  100000HP  
 50 <img src="hud_images/victoria_basebreaker.png" alt="A" width="16"/> [Basebreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-basebreaker)  65000HP  
 25 <img src="hud_images/victoria_mowdown.png" alt="A" width="16"/> [Mowdown](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mowdown)  250000HP  
@@ -1153,7 +1156,7 @@ Before Bob the First comes to us for help in Rogue 2, we come across a Victoria 
 1 <img src="hud_images/victoria_tank.png" alt="A" width="16"/> [Victoria Tank](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tank)  250000HP  
 25 <img src="hud_images/victoria_caffeinator.png" alt="A" width="16"/> [Caffeinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-caffeinator)  65000HP  
 1 <img src="hud_images/victoria_radiomast.png" alt="A" width="16"/> [Victoria Radiomast](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-radiomast)  1000000HP  
-# Laboratories
+# Laboratories  
 [Back to Outline](#outline)  
 You find yourself on the outskirts of an old facility. The inhabitants see you as a threat and attack you. Hopefully, we won't have to come back here again after this.  
 ## 5  
@@ -1265,7 +1268,7 @@ You find yourself on the outskirts of an old facility. The inhabitants see you a
 50 <img src="hud_images/heavy_punel.png" alt="A" width="16"/> [Aperture Suppressor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-suppressor)  20000HP  
 50 <img src="hud_images/victoria_igniter.png" alt="A" width="16"/> [Aperture Fueler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-fueler)  20000HP  
 1 <img src="hud_images/engineer.png" alt="B" width="16"/> [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  10000HP  
-1 <img src="hud_images/demo_robot_nys.png" alt="A" width="16"/> [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  100000HP  
+2 <img src="hud_images/demo_robot_nys.png" alt="A" width="16"/> [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  100000HP  
 1 <img src="hud_images/spy.png" alt="B" width="16"/> [Aperture Spokesman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-spokesman)  300000HP  
 ## 50  
 375 <img src="hud_images/scout.png" alt="B" width="16"/> [Perfected Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-combatant)  20000HP  
@@ -1327,7 +1330,7 @@ You find yourself on the outskirts of an old facility. The inhabitants see you a
 1 <img src="hud_images/medic.png" alt="B" width="16"/> [Aperture Researcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-researcher)  750000HP  
 1 <img src="hud_images/demo_robot_nys.png" alt="A" width="16"/> [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  150000HP  
 1 <img src="hud_images/grigori.png" alt="A" width="16"/> [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  100000HP  
-# Ruina
+# Ruina  
 [Back to Outline](#outline)  
 After finishing the Umbral Incursion simulation, Twirl decides to send her army to fight us, in another one of Expidonsa's simulations, to see how strong we are now.  
 ## 5  
@@ -1341,7 +1344,7 @@ After finishing the Umbral Incursion simulation, Twirl decides to send her army 
 300 <img src="hud_images/sniper_bow_multi.png" alt="B" width="16"/> [Aether](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aether)  300HP  
 300 <img src="hud_images/soldier_buff.png" alt="B" width="16"/> [Daedalus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-daedalus)  900HP  
 300 <img src="hud_images/scout_stun.png" alt="B" width="16"/> [Europa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-europa)  700HP  
-300 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Helia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-helia)  1200HP  
+75 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Helia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-helia)  1200HP  
 300 <img src="hud_images/demo.png" alt="B" width="16"/> [Laz](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-laz)  500HP  
 100 <img src="hud_images/scout_jumping.png" alt="B" width="16"/> [Astria](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astria)  150HP  
 300 <img src="hud_images/demoknight_samurai.png" alt="B" width="16"/> [Ruriana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ruriana)  2500HP  
@@ -1354,7 +1357,7 @@ After finishing the Umbral Incursion simulation, Twirl decides to send her army 
 300 <img src="hud_images/sniper_bow_multi.png" alt="B" width="16"/> [Aether](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aether)  300HP  
 300 <img src="hud_images/soldier_buff.png" alt="B" width="16"/> [Daedalus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-daedalus)  1300HP  
 300 <img src="hud_images/scout_stun.png" alt="B" width="16"/> [Europa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-europa)  700HP  
-300 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Helia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-helia)  3000HP  
+75 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Helia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-helia)  3000HP  
 300 <img src="hud_images/demo.png" alt="B" width="16"/> [Laz](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-laz)  500HP  
 100 <img src="hud_images/scout_jumping.png" alt="B" width="16"/> [Astria](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astria)  2500HP  
 300 <img src="hud_images/demoknight_samurai.png" alt="B" width="16"/> [Ruriana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ruriana)  1300HP  
@@ -1373,7 +1376,7 @@ After finishing the Umbral Incursion simulation, Twirl decides to send her army 
 150 <img src="hud_images/sniper_bow_multi.png" alt="B" width="16"/> [Aetheria](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aetheria)  700HP  
 125 <img src="hud_images/soldier_buff.png" alt="B" width="16"/> [Draedon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-draedon)  1300HP  
 150 <img src="hud_images/scout_stun.png" alt="B" width="16"/> [Europis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-europis)  900HP  
-150 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Heliara](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliara)  2500HP  
+75 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Heliara](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliara)  2500HP  
 150 <img src="hud_images/sentry_buster.png" alt="B" width="16"/> [Lazius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lazius)  900HP  
 100 <img src="hud_images/scout_jumping.png" alt="B" width="16"/> [Astriana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astriana)  5000HP  
 50 <img src="hud_images/demoknight_samurai.png" alt="B" width="16"/> [Ruianus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ruianus)  3000HP  
@@ -1386,7 +1389,7 @@ After finishing the Umbral Incursion simulation, Twirl decides to send her army 
 150 <img src="hud_images/sniper_bow_multi.png" alt="B" width="16"/> [Aetheria](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aetheria)  700HP  
 125 <img src="hud_images/soldier_buff.png" alt="B" width="16"/> [Draedon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-draedon)  1300HP  
 150 <img src="hud_images/scout_stun.png" alt="B" width="16"/> [Europis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-europis)  900HP  
-150 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Heliara](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliara)  5000HP  
+75 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Heliara](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliara)  5000HP  
 150 <img src="hud_images/sentry_buster.png" alt="B" width="16"/> [Lazius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lazius)  900HP  
 100 <img src="hud_images/scout_jumping.png" alt="B" width="16"/> [Astriana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astriana)  7500HP  
 50 <img src="hud_images/demoknight_samurai.png" alt="B" width="16"/> [Ruianus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ruianus)  3000HP  
@@ -1404,7 +1407,7 @@ After finishing the Umbral Incursion simulation, Twirl decides to send her army 
 175 <img src="hud_images/sniper_bow_multi.png" alt="B" width="16"/> [Aetherium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aetherium)  1500HP  
 125 <img src="hud_images/soldier_buff.png" alt="B" width="16"/> [Draeonis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-draeonis)  3500HP  
 100 <img src="hud_images/scout_stun.png" alt="B" width="16"/> [Eurainis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eurainis)  3000HP  
-100 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Heliaris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliaris)  5000HP  
+75 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Heliaris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliaris)  5000HP  
 100 <img src="hud_images/laz.png" alt="A" width="16"/> [Lazines](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lazines)  1800HP  
 100 <img src="hud_images/scout_jumping.png" alt="B" width="16"/> [Astrianis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astrianis)  7500HP  
 100 <img src="hud_images/engineer.png" alt="B" width="16"/> [Malianium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-malianium)  2400HP  
@@ -1416,7 +1419,7 @@ After finishing the Umbral Incursion simulation, Twirl decides to send her army 
 175 <img src="hud_images/sniper_bow_multi.png" alt="B" width="16"/> [Aetherium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aetherium)  5000HP  
 125 <img src="hud_images/soldier_buff.png" alt="B" width="16"/> [Draeonis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-draeonis)  3500HP  
 100 <img src="hud_images/scout_stun.png" alt="B" width="16"/> [Eurainis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eurainis)  6000HP  
-100 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Heliaris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliaris)  7500HP  
+75 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Heliaris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliaris)  7500HP  
 100 <img src="hud_images/laz.png" alt="A" width="16"/> [Lazines](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lazines)  3000HP  
 100 <img src="hud_images/scout_jumping.png" alt="B" width="16"/> [Astrianis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astrianis)  9000HP  
 100 <img src="hud_images/demoknight_samurai.png" alt="B" width="16"/> [Rulius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulius)  7000HP  
@@ -1434,22 +1437,22 @@ After finishing the Umbral Incursion simulation, Twirl decides to send her army 
 150 <img src="hud_images/sniper_bow_multi.png" alt="B" width="16"/> [Aetherianus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aetherianus)  9000HP  
 150 <img src="hud_images/soldier_buff.png" alt="B" width="16"/> [Draconia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-draconia)  13000HP  
 125 <img src="hud_images/scout_stun.png" alt="B" width="16"/> [Euranionis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-euranionis)  8000HP  
-125 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Heliarionus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliarionus)  9000HP  
+75 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Heliarionus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliarionus)  9000HP  
 125 <img src="hud_images/lazurus.png" alt="A" width="16"/> [Lazurus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lazurus)  8000HP  
 75 <img src="hud_images/scout_jumping.png" alt="B" width="16"/> [Astrianious](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astrianious)  25000HP  
 50 <img src="hud_images/engineer.png" alt="B" width="16"/> [Malianius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-malianius)  12500HP  
 1 <img src="hud_images/engineer.png" alt="B" width="16"/> [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  90000HP  
 50 <img src="hud_images/demoknight_samurai.png" alt="B" width="16"/> [Rulianius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulianius)  30000HP  
 ## 60  
-500 <img src="hud_images/magia.png" alt="A" width="16"/> [Magianius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magianius)  60000HP  
-500 <img src="hud_images/swordsman.png" alt="A" width="16"/> [Loonarionus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-loonarionus)  75000HP  
-500 <img src="hud_images/sniper_bow_multi.png" alt="B" width="16"/> [Aetherianus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aetherianus)  90000HP  
-500 <img src="hud_images/soldier_buff.png" alt="B" width="16"/> [Draconia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-draconia)  100000HP  
-500 <img src="hud_images/scout_stun.png" alt="B" width="16"/> [Euranionis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-euranionis)  80000HP  
-500 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Heliarionus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliarionus)  80000HP  
-500 <img src="hud_images/lazurus.png" alt="A" width="16"/> [Lazurus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lazurus)  80000HP  
-500 <img src="hud_images/demoknight_samurai.png" alt="B" width="16"/> [Rulianius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulianius)  70000HP  
-500 <img src="hud_images/engineer.png" alt="B" width="16"/> [Malianius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-malianius)  125000HP  
+500 <img src="hud_images/magia.png" alt="A" width="16"/> [Magianius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magianius)  55000HP  
+500 <img src="hud_images/swordsman.png" alt="A" width="16"/> [Loonarionus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-loonarionus)  70000HP  
+500 <img src="hud_images/sniper_bow_multi.png" alt="B" width="16"/> [Aetherianus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aetherianus)  85000HP  
+500 <img src="hud_images/soldier_buff.png" alt="B" width="16"/> [Draconia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-draconia)  95000HP  
+500 <img src="hud_images/scout_stun.png" alt="B" width="16"/> [Euranionis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-euranionis)  75000HP  
+200 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Heliarionus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliarionus)  75000HP  
+500 <img src="hud_images/lazurus.png" alt="A" width="16"/> [Lazurus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lazurus)  75000HP  
+500 <img src="hud_images/demoknight_samurai.png" alt="B" width="16"/> [Rulianius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulianius)  65000HP  
+500 <img src="hud_images/engineer.png" alt="B" width="16"/> [Malianius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-malianius)  120000HP  
 500 <img src="hud_images/scout_jumping.png" alt="B" width="16"/> [Astrianious](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astrianious)  250000HP  
 1 <img src="hud_images/eisenhard.png" alt="A" width="16"/> [Theocracy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-theocracy)  300000HP  
 1 <img src="hud_images/scout_stun_armored.png" alt="B" width="16"/> [Adiantum](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-adiantum)  90000HP  
@@ -1458,7 +1461,7 @@ After finishing the Umbral Incursion simulation, Twirl decides to send her army 
 1 <img src="hud_images/ruliana.png" alt="A" width="16"/> [Ruliana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ruliana)  400000HP  
 1 <img src="hud_images/engineer.png" alt="B" width="16"/> [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  200000HP  
 1 <img src="hud_images/lancelot.png" alt="A" width="16"/> [Lancelot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lancelot)  700000HP  
-# Void
+# Void  
 [Back to Outline](#outline)  
 One of many void outbreaks. Luckily, we were nearby to help out.  
 ## 5  
@@ -1475,10 +1478,10 @@ One of many void outbreaks. Luckily, we were nearby to help out.
 300 <img src="hud_images/demo.png" alt="B" width="16"/> [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  600HP  
 300 <img src="hud_images/heavy_gru.png" alt="B" width="16"/> [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  1000HP  
 50 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Hard Crust](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-hard-crust)  1000HP  
-1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 50 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Hard Crust](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-hard-crust)  50HP  
 1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 50 <img src="hud_images/scout_bat.png" alt="B" width="16"/> [Growing Exat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-growing-exat)  3000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 ## 15  
 400 <img src="hud_images/scout.png" alt="B" width="16"/> [Ealing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing)  525HP  
 150 <img src="hud_images/soldier.png" alt="B" width="16"/> [Framing Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-framing-voider)  800HP  
@@ -1489,14 +1492,15 @@ One of many void outbreaks. Luckily, we were nearby to help out.
 50 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Hard Crust](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-hard-crust)  1000HP  
 1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 75 <img src="hud_images/scout_bat.png" alt="B" width="16"/> [Growing Exat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-growing-exat)  3750HP  
-2 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 1 <img src="hud_images/heavy_psychic.png" alt="A" width="16"/> [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  19000HP  
 ## 20  
 500 <img src="hud_images/militia.png" alt="A" width="16"/> [Blood Pollutor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blood-pollutor)  900HP  
 300 <img src="hud_images/soldier.png" alt="B" width="16"/> [Enframed Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enframed-voider)  1100HP  
 100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1000HP  
-1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 200 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Hosting Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hosting-blob)  2200HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 ## 25  
 275 <img src="hud_images/militia.png" alt="A" width="16"/> [Blood Pollutor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blood-pollutor)  900HP  
 200 <img src="hud_images/soldier.png" alt="B" width="16"/> [Enframed Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enframed-voider)  1100HP  
@@ -1504,11 +1508,12 @@ One of many void outbreaks. Luckily, we were nearby to help out.
 125 <img src="hud_images/demo.png" alt="B" width="16"/> [Void Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-sprayer)  2000HP  
 150 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  1500HP  
 100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1000HP  
-2 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 100 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Expidonsan Fortifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-fortifier)  3000HP  
 100 <img src="hud_images/heavy_gru.png" alt="B" width="16"/> [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  2500HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 50 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Expidonsan Fortifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-fortifier)  50HP  
 50 <img src="hud_images/heavy_champ.png" alt="B" width="16"/> [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  8000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 ## 30  
 275 <img src="hud_images/militia.png" alt="A" width="16"/> [Blood Pollutor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blood-pollutor)  2500HP  
 200 <img src="hud_images/soldier.png" alt="B" width="16"/> [Enframed Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enframed-voider)  2000HP  
@@ -1518,8 +1523,10 @@ One of many void outbreaks. Luckily, we were nearby to help out.
 150 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  2000HP  
 100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1250HP  
 100 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Expidonsan Fortifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-fortifier)  3000HP  
-3 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 75 <img src="hud_images/heavy_champ.png" alt="B" width="16"/> [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  10000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 1 <img src="hud_images/swordsman.png" alt="A" width="16"/> [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  70000HP  
 ## 35  
 375 <img src="hud_images/engineer.png" alt="B" width="16"/> [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  3500HP  
@@ -1527,8 +1534,8 @@ One of many void outbreaks. Luckily, we were nearby to help out.
 175 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  4000HP  
 100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  2500HP  
 150 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  5000HP  
-1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 125 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Void Mini-Gatekeeper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-mini-gatekeeper)  2500HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 ## 40  
 250 <img src="hud_images/engineer.png" alt="B" width="16"/> [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  3500HP  
 200 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  4000HP  
@@ -1537,11 +1544,12 @@ One of many void outbreaks. Luckily, we were nearby to help out.
 100 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  6000HP  
 150 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  5000HP  
 100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  2500HP  
-2 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 100 <img src="hud_images/pyro_freeze_1.png" alt="A" width="16"/> [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  6000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 100 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  50HP  
 1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  25000HP  
 50 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Heavy Perisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-perisher)  15000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 ## 45  
 150 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  7000HP  
 175 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Void Mini-Gatekeeper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-mini-gatekeeper)  2500HP  
@@ -1554,6 +1562,8 @@ One of many void outbreaks. Luckily, we were nearby to help out.
 1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  30000HP  
 3 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 50 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Heavy Perisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-perisher)  22500HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 1 <img src="hud_images/engineer.png" alt="B" width="16"/> [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  300000HP  
 ## 50  
 300 <img src="hud_images/engineer.png" alt="B" width="16"/> [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  20000HP  
@@ -1561,9 +1571,9 @@ One of many void outbreaks. Luckily, we were nearby to help out.
 200 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  15000HP  
 125 <img src="hud_images/heavy_gru.png" alt="B" width="16"/> [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  50000HP  
 50 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  25000HP  
-1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  30000HP  
 200 <img src="hud_images/soldier.png" alt="B" width="16"/> [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void's-offspring)  20000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 ## 55  
 300 <img src="hud_images/engineer.png" alt="B" width="16"/> [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  20000HP  
 300 <img src="hud_images/scout.png" alt="B" width="16"/> [Voided Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-erasus)  25000HP  
@@ -1579,6 +1589,7 @@ One of many void outbreaks. Luckily, we were nearby to help out.
 75 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  50HP  
 1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  40000HP  
 50 <img src="hud_images/soldier_conch.png" alt="B" width="16"/> [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  110000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 ## 60  
 1 <img src="./hud_images/missing.png" alt="D" width="16"/> Sensal  303HP  
 1 <img src="./hud_images/missing.png" alt="D" width="16"/> Zeina  303HP  
@@ -1622,7 +1633,7 @@ One of many void outbreaks. Luckily, we were nearby to help out.
 1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
 250 <img src="hud_images/soldier_conch.png" alt="B" width="16"/> [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  250000HP  
 1 <img src="hud_images/soldier_major_crits.png" alt="B" width="16"/> [Major Voided](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-voided)  750000HP  
-# Interitus
+# Interitus  
 [Back to Outline](#outline)  
 After Kahml sees that we beat his clone in Rogue 1, Kahml decides to send part of his army to attack us because he’s bored.  
 ## 5  
@@ -1755,3 +1766,255 @@ After Kahml sees that we beat his clone in Rogue 1, Kahml decides to send part o
 100 <img src="hud_images/chaos_mage.png" alt="A" width="16"/> [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  50000HP  
 100 <img src="hud_images/chaos_sword.png" alt="A" width="16"/> [Chaos Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-swordsman)  50000HP  
 1 <img src="hud_images/spy.png" alt="B" width="16"/> [Chaos Evil Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-evil-demon)  750000HP  
+# Cutrain-Outbreak  
+[Back to Outline](#outline)  
+Before regrouping with Bob and Twirl in Rogue 3, a rift opens before us, releasing Void and Umbral creatures. With Al-Hallam and Vuntulum nearby, we are attacked from every direction.  
+## 5  
+300 <img src="hud_images/scout.png" alt="B" width="16"/> [Ealing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing)  525HP  
+300 <img src="hud_images/soldier.png" alt="B" width="16"/> [Framing Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-framing-voider)  800HP  
+300 <img src="hud_images/sentry_buster.png" alt="B" width="16"/> [Void Infestor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-infestor)  500HP  
+200 <img src="hud_images/demo.png" alt="B" width="16"/> [Sakratan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sakratan)  700HP  
+100 <img src="hud_images/sniper.png" alt="B" width="16"/> [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  450HP  
+100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  450HP  
+200 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Mutating Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mutating-blob)  700HP  
+100 <img src="./hud_images/missing.png" alt="D" width="16"/> [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  1000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+## 10  
+400 <img src="hud_images/scout.png" alt="B" width="16"/> [Ealing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing)  525HP  
+150 <img src="hud_images/soldier.png" alt="B" width="16"/> [Framing Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-framing-voider)  800HP  
+300 <img src="hud_images/sentry_buster.png" alt="B" width="16"/> [Void Infestor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-infestor)  500HP  
+200 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Mutating Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mutating-blob)  700HP  
+300 <img src="hud_images/demo.png" alt="B" width="16"/> [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  600HP  
+150 <img src="hud_images/demo.png" alt="B" width="16"/> [Sakratan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sakratan)  800HP  
+150 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Inabdil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inabdil)  800HP  
+300 <img src="hud_images/heavy_gru.png" alt="B" width="16"/> [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  1000HP  
+50 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Hard Crust](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-hard-crust)  1000HP  
+100 <img src="hud_images/sniper.png" alt="B" width="16"/> [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  475HP  
+100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  475HP  
+50 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Hard Crust](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-hard-crust)  50HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+100 <img src="./hud_images/missing.png" alt="D" width="16"/> [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  2000HP  
+100 <img src="./hud_images/missing.png" alt="D" width="16"/> [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  2000HP  
+50 <img src="hud_images/scout_bat.png" alt="B" width="16"/> [Growing Exat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-growing-exat)  3000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+## 15  
+400 <img src="hud_images/scout.png" alt="B" width="16"/> [Ealing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing)  525HP  
+150 <img src="hud_images/soldier.png" alt="B" width="16"/> [Framing Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-framing-voider)  800HP  
+300 <img src="hud_images/sentry_buster.png" alt="B" width="16"/> [Void Infestor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-infestor)  500HP  
+200 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Mutating Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mutating-blob)  700HP  
+100 <img src="hud_images/demo.png" alt="B" width="16"/> [Sakratan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sakratan)  900HP  
+100 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Inabdil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inabdil)  900HP  
+100 <img src="hud_images/sniper_camper_1.png" alt="A" width="16"/> [Yadeam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-yadeam)  900HP  
+300 <img src="hud_images/demo.png" alt="B" width="16"/> [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  600HP  
+300 <img src="hud_images/heavy_gru.png" alt="B" width="16"/> [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  1000HP  
+50 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Hard Crust](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-hard-crust)  1000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+100 <img src="hud_images/sniper.png" alt="B" width="16"/> [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  500HP  
+100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  500HP  
+100 <img src="./hud_images/missing.png" alt="D" width="16"/> [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  3000HP  
+100 <img src="./hud_images/missing.png" alt="D" width="16"/> [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  3000HP  
+75 <img src="hud_images/scout_bat.png" alt="B" width="16"/> [Growing Exat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-growing-exat)  3750HP  
+2 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/heavy_psychic.png" alt="A" width="16"/> [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  17500HP  
+1 <img src="hud_images/spy.png" alt="B" width="16"/> [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  25000HP  
+## 20  
+500 <img src="hud_images/militia.png" alt="A" width="16"/> [Blood Pollutor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blood-pollutor)  900HP  
+300 <img src="hud_images/soldier.png" alt="B" width="16"/> [Enframed Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enframed-voider)  1100HP  
+200 <img src="hud_images/demo.png" alt="B" width="16"/> [Sakratan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sakratan)  1400HP  
+100 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Inabdil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inabdil)  1400HP  
+100 <img src="hud_images/sniper_camper_1.png" alt="A" width="16"/> [Yadeam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-yadeam)  1400HP  
+100 <img src="hud_images/sniper.png" alt="B" width="16"/> [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  1000HP  
+100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1000HP  
+200 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Hosting Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hosting-blob)  2200HP  
+100 <img src="./hud_images/missing.png" alt="D" width="16"/> [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  4000HP  
+100 <img src="./hud_images/missing.png" alt="D" width="16"/> [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  4000HP  
+1 <img src="hud_images/spy.png" alt="B" width="16"/> [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  20000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+## 25  
+275 <img src="hud_images/militia.png" alt="A" width="16"/> [Blood Pollutor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blood-pollutor)  900HP  
+200 <img src="hud_images/soldier.png" alt="B" width="16"/> [Enframed Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enframed-voider)  1100HP  
+150 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Hosting Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hosting-blob)  2200HP  
+125 <img src="hud_images/demo.png" alt="B" width="16"/> [Void Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-sprayer)  2000HP  
+200 <img src="hud_images/demo.png" alt="B" width="16"/> [Sakratan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sakratan)  1600HP  
+100 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Inabdil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inabdil)  1600HP  
+100 <img src="hud_images/sniper_camper_1.png" alt="A" width="16"/> [Yadeam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-yadeam)  1600HP  
+150 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  1500HP  
+100 <img src="hud_images/sniper.png" alt="B" width="16"/> [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  1000HP  
+100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1000HP  
+100 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Expidonsan Fortifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-fortifier)  3000HP  
+100 <img src="hud_images/heavy_gru.png" alt="B" width="16"/> [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  2500HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+50 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Expidonsan Fortifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-fortifier)  50HP  
+100 <img src="hud_images/ltzens.png" alt="A" width="16"/> [Umbral Ltzens](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-ltzens)  6000HP  
+100 <img src="./hud_images/missing.png" alt="D" width="16"/> [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  6000HP  
+50 <img src="hud_images/heavy_champ.png" alt="B" width="16"/> [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  8000HP  
+1 <img src="hud_images/spy.png" alt="B" width="16"/> [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  20000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+## 30  
+275 <img src="hud_images/militia.png" alt="A" width="16"/> [Blood Pollutor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blood-pollutor)  2500HP  
+200 <img src="hud_images/soldier.png" alt="B" width="16"/> [Enframed Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enframed-voider)  2000HP  
+150 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Hosting Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hosting-blob)  3000HP  
+125 <img src="hud_images/demo.png" alt="B" width="16"/> [Void Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-sprayer)  2500HP  
+200 <img src="hud_images/demo.png" alt="B" width="16"/> [Sakratan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sakratan)  1800HP  
+100 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Inabdil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inabdil)  1800HP  
+100 <img src="hud_images/sniper_camper_1.png" alt="A" width="16"/> [Yadeam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-yadeam)  1800HP  
+150 <img src="hud_images/heavy_gru.png" alt="B" width="16"/> [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  6000HP  
+150 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  2000HP  
+100 <img src="hud_images/sniper.png" alt="B" width="16"/> [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  1250HP  
+100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1250HP  
+100 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Expidonsan Fortifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-fortifier)  3000HP  
+3 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+100 <img src="hud_images/ltzens.png" alt="A" width="16"/> [Umbral Ltzens](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-ltzens)  8000HP  
+100 <img src="./hud_images/missing.png" alt="D" width="16"/> [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  8000HP  
+75 <img src="hud_images/heavy_champ.png" alt="B" width="16"/> [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  10000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/swordsman.png" alt="A" width="16"/> [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  60000HP  
+1 <img src="hud_images/spy.png" alt="B" width="16"/> [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  80000HP  
+## 35  
+375 <img src="hud_images/engineer.png" alt="B" width="16"/> [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  3500HP  
+325 <img src="hud_images/heavy_gru.png" alt="B" width="16"/> [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  8000HP  
+175 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  4000HP  
+100 <img src="hud_images/sniper.png" alt="B" width="16"/> [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  2500HP  
+200 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Runover](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runover)  5000HP  
+100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  2500HP  
+150 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  5000HP  
+125 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Void Mini-Gatekeeper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-mini-gatekeeper)  2500HP  
+100 <img src="hud_images/ltzens.png" alt="A" width="16"/> [Umbral Ltzens](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-ltzens)  10000HP  
+100 <img src="hud_images/spuud.png" alt="A" width="16"/> [Umbral Spuud](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-spuud)  10000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+## 40  
+250 <img src="hud_images/engineer.png" alt="B" width="16"/> [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  3500HP  
+200 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  4000HP  
+175 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Void Mini-Gatekeeper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-mini-gatekeeper)  2500HP  
+125 <img src="hud_images/heavy_gru.png" alt="B" width="16"/> [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  8000HP  
+200 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Runover](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runover)  7500HP  
+100 <img src="hud_images/medic.png" alt="B" width="16"/> [Mad Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mad-doctor)  7500HP  
+100 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  6000HP  
+150 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  5000HP  
+100 <img src="hud_images/sniper.png" alt="B" width="16"/> [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  2500HP  
+100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  2500HP  
+100 <img src="hud_images/pyro_freeze_1.png" alt="A" width="16"/> [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  6000HP  
+100 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  50HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  25000HP  
+100 <img src="hud_images/rouam.png" alt="A" width="16"/> [Umbral Rouam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-rouam)  15000HP  
+100 <img src="hud_images/spuud.png" alt="A" width="16"/> [Umbral Spuud](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-spuud)  15000HP  
+50 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Heavy Perisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-perisher)  15000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+## 45  
+150 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  7000HP  
+175 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Void Mini-Gatekeeper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-mini-gatekeeper)  2500HP  
+150 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  4000HP  
+150 <img src="hud_images/pyro_freeze_1.png" alt="A" width="16"/> [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  7000HP  
+125 <img src="hud_images/engineer.png" alt="B" width="16"/> [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  4000HP  
+125 <img src="hud_images/heavy_gru.png" alt="B" width="16"/> [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  10000HP  
+125 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  9000HP  
+200 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Runover](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runover)  10000HP  
+100 <img src="hud_images/medic.png" alt="B" width="16"/> [Mad Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mad-doctor)  10000HP  
+100 <img src="hud_images/sniper.png" alt="B" width="16"/> [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  3000HP  
+100 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  3000HP  
+1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  30000HP  
+3 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+100 <img src="hud_images/rouam.png" alt="A" width="16"/> [Umbral Rouam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-rouam)  20000HP  
+100 <img src="hud_images/spuud.png" alt="A" width="16"/> [Umbral Spuud](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-spuud)  20000HP  
+50 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Heavy Perisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-perisher)  22500HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/engineer.png" alt="B" width="16"/> [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  250000HP  
+1 <img src="hud_images/pyro_armored2_1.png" alt="A" width="16"/> [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  300000HP  
+## 50  
+300 <img src="hud_images/engineer.png" alt="B" width="16"/> [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  20000HP  
+200 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Runover](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runover)  20000HP  
+100 <img src="hud_images/medic.png" alt="B" width="16"/> [Mad Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mad-doctor)  20000HP  
+200 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  15000HP  
+125 <img src="hud_images/heavy_gru.png" alt="B" width="16"/> [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  50000HP  
+100 <img src="hud_images/sniper.png" alt="B" width="16"/> [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  15000HP  
+50 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  15000HP  
+1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  30000HP  
+200 <img src="hud_images/soldier.png" alt="B" width="16"/> [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void's-offspring)  20000HP  
+100 <img src="hud_images/rouam.png" alt="A" width="16"/> [Umbral Rouam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-rouam)  25000HP  
+100 <img src="hud_images/refract.png" alt="A" width="16"/> [Umbral Refract](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-refract)  25000HP  
+1 <img src="hud_images/pyro_armored2_1.png" alt="A" width="16"/> [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  200000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+## 55  
+300 <img src="hud_images/engineer.png" alt="B" width="16"/> [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  20000HP  
+200 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  15000HP  
+200 <img src="hud_images/soldier.png" alt="B" width="16"/> [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void's-offspring)  20000HP  
+200 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Runover](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runover)  25000HP  
+100 <img src="hud_images/medic.png" alt="B" width="16"/> [Mad Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mad-doctor)  25000HP  
+200 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  12000HP  
+200 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Void Mini-Gatekeeper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-mini-gatekeeper)  15000HP  
+150 <img src="hud_images/pyro_freeze_1.png" alt="A" width="16"/> [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  20000HP  
+150 <img src="hud_images/demo.png" alt="B" width="16"/> [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  17500HP  
+125 <img src="hud_images/heavy_gru.png" alt="B" width="16"/> [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  50000HP  
+100 <img src="hud_images/sniper.png" alt="B" width="16"/> [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  15000HP  
+50 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  15000HP  
+75 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  50HP  
+1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  40000HP  
+100 <img src="./hud_images/missing.png" alt="D" width="16"/> [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  50000HP  
+100 <img src="hud_images/refract.png" alt="A" width="16"/> [Umbral Refract](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-refract)  50000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+50 <img src="hud_images/soldier_conch.png" alt="B" width="16"/> [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  110000HP  
+1 <img src="hud_images/pyro_armored2_1.png" alt="A" width="16"/> [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  200000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+## 60  
+30 <img src="hud_images/scout.png" alt="B" width="16"/> [Ealing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing)  70000HP  
+15 <img src="hud_images/soldier.png" alt="B" width="16"/> [Framing Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-framing-voider)  70000HP  
+38 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Mutating Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mutating-blob)  70000HP  
+20 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Hard Crust](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-hard-crust)  70000HP  
+100 <img src="hud_images/sniper.png" alt="B" width="16"/> [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  50000HP  
+250 <img src="hud_images/heavy_gru.png" alt="B" width="16"/> [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  70000HP  
+10 <img src="hud_images/sentry_buster.png" alt="B" width="16"/> [Void Infestor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-infestor)  20000HP  
+100 <img src="./hud_images/missing.png" alt="D" width="16"/> [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  75000HP  
+100 <img src="./hud_images/missing.png" alt="D" width="16"/> [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  75000HP  
+250 <img src="hud_images/demo.png" alt="B" width="16"/> [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  70000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+8 <img src="hud_images/scout_bat.png" alt="B" width="16"/> [Growing Exat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-growing-exat)  200000HP  
+1 <img src="hud_images/heavy_psychic.png" alt="A" width="16"/> [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  200000HP  
+1 <img src="hud_images/spy.png" alt="B" width="16"/> [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  500000HP  
+15 <img src="hud_images/militia.png" alt="A" width="16"/> [Blood Pollutor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blood-pollutor)  70000HP  
+13 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Hosting Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hosting-blob)  70000HP  
+13 <img src="hud_images/soldier.png" alt="B" width="16"/> [Enframed Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enframed-voider)  70000HP  
+250 <img src="hud_images/sniper.png" alt="B" width="16"/> [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  70000HP  
+13 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voided Expidonsan Fortifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-fortifier)  70000HP  
+18 <img src="hud_images/demo.png" alt="B" width="16"/> [Void Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-sprayer)  70000HP  
+100 <img src="hud_images/ltzens.png" alt="A" width="16"/> [Umbral Ltzens](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-ltzens)  75000HP  
+100 <img src="./hud_images/missing.png" alt="D" width="16"/> [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  75000HP  
+150 <img src="./hud_images/missing.png" alt="C" width="16"/> [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  50000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  150000HP  
+1 <img src="hud_images/heavy_champ.png" alt="B" width="16"/> [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  250000HP  
+1 <img src="hud_images/swordsman.png" alt="A" width="16"/> [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  450000HP  
+250 <img src="hud_images/teleporter.png" alt="B" width="16"/> [Void Mini-Gatekeeper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-mini-gatekeeper)  70000HP  
+25 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  70000HP  
+25 <img src="hud_images/engineer.png" alt="B" width="16"/> [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  70000HP  
+250 <img src="hud_images/pyro_freeze_1.png" alt="A" width="16"/> [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  70000HP  
+100 <img src="hud_images/sniper.png" alt="B" width="16"/> [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  50000HP  
+100 <img src="hud_images/rouam.png" alt="A" width="16"/> [Umbral Rouam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-rouam)  75000HP  
+100 <img src="hud_images/spuud.png" alt="A" width="16"/> [Umbral Spuud](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-spuud)  75000HP  
+250 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  70000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+18 <img src="hud_images/demoknight.png" alt="B" width="16"/> [Heavy Perisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-perisher)  250000HP  
+1 <img src="hud_images/pyro_armored2_1.png" alt="A" width="16"/> [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  300000HP  
+1 <img src="hud_images/engineer.png" alt="B" width="16"/> [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  450000HP  
+250 <img src="hud_images/engineer.png" alt="B" width="16"/> [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  70000HP  
+100 <img src="hud_images/refract.png" alt="A" width="16"/> [Umbral Refract](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-refract)  75000HP  
+250 <img src="hud_images/soldier.png" alt="B" width="16"/> [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void's-offspring)  70000HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+1 <img src="hud_images/void_gate.png" alt="A" width="16"/> [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP  
+250 <img src="hud_images/soldier_conch.png" alt="B" width="16"/> [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  250000HP  
+1 <img src="hud_images/soldier_major_crits.png" alt="B" width="16"/> [Major Steam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-steam)  200000HP  
+1 <img src="hud_images/soldier_major_crits.png" alt="B" width="16"/> [Major Voided](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-voided)  400000HP  
