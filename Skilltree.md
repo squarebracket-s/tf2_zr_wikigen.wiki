@@ -5,7 +5,7 @@
 - REQ: Required item to unlock skill
 
 ```mermaid
-    %%{init:{'theme':'dark'}}%%
+    %%{init:{'theme':'forest'}}%%
     mindmap a["Luck Up 1
 COST 1
 MAX 5"]
