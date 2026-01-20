@@ -1,6 +1,6 @@
 # Outline  
 - [Default](#default)  
-- [Blitz's Army](#blitz's-army)  
+- [Blitz's Army](#blitzs-army)  
 - [Xeno](#xeno)  
 - [Medieval](#medieval)  
 - [Expidonsa](#expidonsa)  
