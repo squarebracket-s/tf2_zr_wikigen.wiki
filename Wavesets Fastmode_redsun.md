@@ -11,7 +11,7 @@
 - [Twirl](#twirl)  
 - [Unspeakable](#unspeakable)  
 - [Interitus Group](#interitus-group)  
-# Infected-Silvester  
+# Infected Silvester  
 [Back to Outline](#outline)  
 Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents the spreading of it. how can we save him from the infection.  
 ## 1  
@@ -523,7 +523,7 @@ Do not fight him in any expidonsan areas...
 20 <img src="hud_images/soldier.png" alt="B" width="16"/> [Soldier Barrager](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-barrager)  25000HP  
 10 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> [The Shit Slapper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-shit-slapper)  50000HP  
 1 <img src="hud_images/blitzkrieg.png" alt="A" width="16"/> [Blitzkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blitzkrieg)  4000000HP  
-# Silvester-&-Waldch  
+# Silvester & Waldch  
 [Back to Outline](#outline)  
 Lore order: (3) You trying to find out what xeno is... Silvester and waldch are here to stop you from getting infected.  
 ## 1  
@@ -788,7 +788,7 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 4 <img src="hud_images/soldier_libertylauncher.png" alt="B" width="16"/> [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  1000000HP  
 ## 45  
 1 <img src="hud_images/nemesis_boss.png" alt="A" width="16"/> [Calmaticus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-calmaticus)  6000000HP  
-# God-Alaxios  
+# God Alaxios  
 [Back to Outline](#outline)  
 Lore order: (4) Fight him and his rapidly spawning army, kill the army first whenever they show up!  
 ## 1  
@@ -1164,7 +1164,7 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 5 <img src="hud_images/heavy_steelfist.png" alt="B" width="16"/> [Giant Tankus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-tankus)  200000HP  
 1 <img src="hud_images/eisenhard.png" alt="A" width="16"/> [Anfuhrer Eisenhard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anfuhrer-eisenhard)  750000HP  
 1 <img src="hud_images/sensal_raid.png" alt="A" width="16"/> [Sensal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sensal)  5000000HP  
-# Stella-&-Karlas  
+# Stella & Karlas  
 [Back to Outline](#outline)  
 Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts them... however, it seems another party missunderstands this temporary alliance.  
 ## 1  
@@ -2767,7 +2767,7 @@ Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a
 5 <img src="hud_images/soldier_conch.png" alt="B" width="16"/> [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  250000HP  
 1 <img src="hud_images/scout_armored_hyper.png" alt="A" width="16"/> [Speechless](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speechless)  650000HP  
 1 <img src="hud_images/raid_unspeakable.png" alt="A" width="16"/> [Unspeakable](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-unspeakable)  7000000HP  
-# Interitus-Group  
+# Interitus Group  
 [Back to Outline](#outline)  
 Lore order: (7) Chaos has afflicted many cities, His group is ready to serve you justics. Get ready.  
 ## 1  

@@ -127,7 +127,7 @@ Fight against the classic zombies and Whiteflower soldiers!
 50 <img src="hud_images/pyro.png" alt="B" width="16"/> [Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-pyro-main)  112500HP  
 50 <img src="hud_images/teutons.png" alt="A" width="16"/> [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  90000HP  
 1 <img src="hud_images/spy_x10_main.png" alt="A" width="16"/> [X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-x10-spy-main)  750000HP  
-# Blitz's-Army  
+# Blitz's Army  
 [Back to Outline](#outline)  
 Blitzkrieg sends his army to attack you. Blitz itself does not see you worthy enough to fight it.  
 ## 5  
@@ -664,7 +664,7 @@ While you're wandering around, while Koshi and Zeina make their simulation to pr
 1 <img src="./hud_images/missing.png" alt="C" width="16"/> [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  1500000HP  
 1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP  
 1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP  
-# Deep-Sea  
+# Deep Sea  
 [Back to Outline](#outline)  
 You head to W.F.'s Outpost, after seeing his elite soldiers infected by Xeno, to see if there are any remaining soldiers there. Turns out there was, but they're infected by the Seaborn. And the sea has an army ready to attack the mainland.  
 ## 5  
@@ -837,7 +837,7 @@ You head to W.F.'s Outpost, after seeing his elite soldiers infected by Xeno, to
 1 <img src="hud_images/ds_pathshaper.png" alt="A" width="16"/> [Pathshaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pathshaper)  400000HP  
 1 <img src="hud_images/tank.png" alt="B" width="16"/> [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  300000HP  
 1 <img src="hud_images/tank.png" alt="B" width="16"/> [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  300000HP  
-# Iberia-&-Expidonsa  
+# Iberia & Expidonsa  
 [Back to Outline](#outline)  
 Iberia and expidonsa, but mainly Iberia, Come back to us for more training. But Nemal and Silvester won't be here this time. They're probably on vacation with Sensal.  
 ## 5  
@@ -978,7 +978,7 @@ Iberia and expidonsa, but mainly Iberia, Come back to us for more training. But 
 300 <img src="hud_images/demo.png" alt="B" width="16"/> [Sea Dryer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sea-dryer)  65000HP  
 300 <img src="hud_images/speedy_adivus.png" alt="A" width="16"/> [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  65000HP  
 1 <img src="hud_images/judgement_1.png" alt="A" width="16"/> [Inquisitor Irene](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inquisitor-irene)  650000HP  
-# Victoria-Outpost  
+# Victoria Outpost  
 [Back to Outline](#outline)  
 Before Bob the First comes to us for help in Rogue 2, we come across a Victoria outpost. They decide to attack us. Guess they're pissed off about beating them before.  
 ## 5  
@@ -1766,7 +1766,7 @@ After Kahml sees that we beat his clone in Rogue 1, Kahml decides to send part o
 100 <img src="hud_images/chaos_mage.png" alt="A" width="16"/> [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  50000HP  
 100 <img src="hud_images/chaos_sword.png" alt="A" width="16"/> [Chaos Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-swordsman)  50000HP  
 1 <img src="hud_images/spy.png" alt="B" width="16"/> [Chaos Evil Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-evil-demon)  750000HP  
-# Cutrain-Outbreak  
+# Cutrain Outbreak  
 [Back to Outline](#outline)  
 Before regrouping with Bob and Twirl in Rogue 3, a rift opens before us, releasing Void and Umbral creatures. With Al-Hallam and Vuntulum nearby, we are attacked from every direction.  
 ## 5  
