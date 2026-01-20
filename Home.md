@@ -3,3 +3,4 @@
 [NPC Info](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs) (only npcs from the classic and fastmode wavesets are present)  
 [Item Info](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Items)  
 [Weapon Paps](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps)
+[Skill Tree](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Skilltree)
