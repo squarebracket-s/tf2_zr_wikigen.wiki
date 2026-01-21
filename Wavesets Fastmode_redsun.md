@@ -2988,6 +2988,7 @@ Lore order: (7) Chaos has afflicted many cities, His group is ready to serve you
 1 <img src="hud_images/messenger.png" alt="A" width="16"/> [The Messenger](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-messenger)  9999999HP  
 1 <img src="hud_images/kahmlstein.png" alt="A" width="16"/> [Chaos Kahmlstein](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-kahmlstein)  10000000HP  
 # Chaos Intrusion  
+[Back to top](#modifiers)  
 Minimum level: 3000.0  
 You came too late, chaos took its full effect...  
 Waves spawn 25％ more enemies, spawn 20％ faster, and 10％ more zombies are alive at once.  

@@ -2025,21 +2025,25 @@ Before regrouping with Bob and Twirl in Rogue 3, a rift opens before us, releasi
 1 <img src="hud_images/soldier_major_crits.png" alt="B" width="16"/> [Major Steam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-steam)  200000HP  
 1 <img src="hud_images/soldier_major_crits.png" alt="B" width="16"/> [Major Voided](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-voided)  400000HP  
 # Chaos Intrusion  
+[Back to top](#modifiers)  
 Minimum level: 500.0  
 You came too late, chaos took its full effect...  
 Waves spawn 25％ more enemies, spawn 20％ faster, and 10％ more zombies are alive at once.  
 enemies deal 12％ more damage, have 30％ more HP and are 3％ faster.  
 # Paranormal Activity  
+[Back to top](#modifiers)  
 Minimum level: 750.0  
 You killed them all, and now, you will pay the price.  
 Every enemy is a spirit, and they deal 5％ extra damage.  
 # Secondary Mercs  
+[Back to top](#modifiers)  
 Minimum level: 2000.0  
 First batch of mercs failed already.  
 35％ more enemies, spawn 33％ faster, 15％ more are alive at once.  
 They deal +15％ dmg, +25％ dmg to cades, have 50％ + HP, +4％ faster.  
 Enemies heal 50％ more.  
 # Old Times  
+[Back to top](#modifiers)  
 Minimum level: 3000.0  
 Experience ZR on how it feels to be a newbie.  
 35％ more enemies, spawn 33％ faster, 15％ more are alive at once.  
