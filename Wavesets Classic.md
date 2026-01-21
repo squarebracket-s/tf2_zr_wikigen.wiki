@@ -1,3 +1,4 @@
+Starting cash: 700  
 # Outline  
 - [Default](#default)  
 - [Blitz's Army](#blitzs-army)  

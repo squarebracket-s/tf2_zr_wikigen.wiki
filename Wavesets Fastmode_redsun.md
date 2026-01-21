@@ -1,3 +1,4 @@
+Starting cash: 700  
 # Outline  
 - [Infected Silvester](#infected-silvester)  
 - [Blitzkrieg](#blitzkrieg)  
