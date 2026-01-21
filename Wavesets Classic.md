@@ -1,20 +1,10 @@
-Starting cash: 700  
-# Outline  
-- [Default](#default)  
-- [Blitz's Army](#blitzs-army)  
-- [Xeno](#xeno)  
-- [Medieval](#medieval)  
-- [Expidonsa](#expidonsa)  
-- [Deep Sea](#deep-sea)  
-- [Iberia & Expidonsa](#iberia--expidonsa)  
-- [Victoria Outpost](#victoria-outpost)  
-- [Laboratories](#laboratories)  
-- [Ruina](#ruina)  
-- [Void](#void)  
-- [Interitus](#interitus)  
-- [Cutrain Outbreak](#cutrain-outbreak)  
+# Modifiers  
+- [Chaos Intrusion](#chaos-intrusion)  
+- [Paranormal Activity](#paranormal-activity)  
+- [Secondary Mercs](#secondary-mercs)  
+- [Old Times](#old-times)  
 # Default  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Fight against the classic zombies and Whiteflower soldiers!  
 ## 5  
 700 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
@@ -129,7 +119,7 @@ Fight against the classic zombies and Whiteflower soldiers!
 50 <img src="hud_images/teutons.png" alt="A" width="16"/> [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  90000HP  
 1 <img src="hud_images/spy_x10_main.png" alt="A" width="16"/> [X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-x10-spy-main)  750000HP  
 # Blitz's Army  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Blitzkrieg sends his army to attack you. Blitz itself does not see you worthy enough to fight it.  
 ## 5  
 700 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
@@ -254,7 +244,7 @@ Blitzkrieg sends his army to attack you. Blitz itself does not see you worthy en
 50 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> [The Shit Slapper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-shit-slapper)  50000HP  
 1 <img src="hud_images/ikunage.png" alt="A" width="16"/> [Ikunagae](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ikunagae)  250000HP  
 # Xeno  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 After defeating Blitzkrieg, we start an infection we last saw in Rogue 1, the Xeno infection. It seems to be mutating their victims with new abilities! We need to take this out before it gets bad.  
 ## 5  
 700 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
@@ -383,7 +373,7 @@ After defeating Blitzkrieg, we start an infection we last saw in Rogue 1, the Xe
 100 <img src="hud_images/medic.png" alt="B" width="16"/> [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  130000HP  
 100 <img src="hud_images/norm_poison_zombie.png" alt="A" width="16"/> [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  140000HP  
 # Medieval  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 While Alaxios is away talking with Sensal, he tells his army to come to you. They ask us to train them? We have nothing else to do, so why not Alaxios can just revive them after we're done.  
 ## 5  
 700 <img src="hud_images/militia.png" alt="A" width="16"/> [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  400HP  
@@ -501,7 +491,7 @@ While Alaxios is away talking with Sensal, he tells his army to come to you. The
 2 <img src="hud_images/soldier_backup.png" alt="B" width="16"/> [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  50000HP  
 1 <img src="hud_images/ram.png" alt="A" width="16"/> [Capped Ram](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-capped-ram)  250000HP  
 # Expidonsa  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 While you're wandering around, while Koshi and Zeina make their simulation to prepare us for whatever Lelouch released, you find some other expidonsans. You go up to greet them, but they immediately attack you?  
 ## 5  
 700 <img src="hud_images/heavy_shotgun.png" alt="B" width="16"/> [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  350HP  
@@ -666,7 +656,7 @@ While you're wandering around, while Koshi and Zeina make their simulation to pr
 1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP  
 1 <img src="hud_images/medic_uber.png" alt="B" width="16"/> [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP  
 # Deep Sea  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 You head to W.F.'s Outpost, after seeing his elite soldiers infected by Xeno, to see if there are any remaining soldiers there. Turns out there was, but they're infected by the Seaborn. And the sea has an army ready to attack the mainland.  
 ## 5  
 400 <img src="hud_images/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  data[0]?540:420HP  
@@ -839,7 +829,7 @@ You head to W.F.'s Outpost, after seeing his elite soldiers infected by Xeno, to
 1 <img src="hud_images/tank.png" alt="B" width="16"/> [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  300000HP  
 1 <img src="hud_images/tank.png" alt="B" width="16"/> [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  300000HP  
 # Iberia & Expidonsa  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Iberia and expidonsa, but mainly Iberia, Come back to us for more training. But Nemal and Silvester won't be here this time. They're probably on vacation with Sensal.  
 ## 5  
 700 <img src="hud_images/mark_sniper_r1.png" alt="A" width="16"/> [Irani](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani)  450HP  
@@ -980,7 +970,7 @@ Iberia and expidonsa, but mainly Iberia, Come back to us for more training. But 
 300 <img src="hud_images/speedy_adivus.png" alt="A" width="16"/> [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  65000HP  
 1 <img src="hud_images/judgement_1.png" alt="A" width="16"/> [Inquisitor Irene](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inquisitor-irene)  650000HP  
 # Victoria Outpost  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Before Bob the First comes to us for help in Rogue 2, we come across a Victoria outpost. They decide to attack us. Guess they're pissed off about beating them before.  
 ## 5  
 700 <img src="hud_images/scout_bat.png" alt="B" width="16"/> [Batter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-batter)  450HP  
@@ -1158,7 +1148,7 @@ Before Bob the First comes to us for help in Rogue 2, we come across a Victoria 
 25 <img src="hud_images/victoria_caffeinator.png" alt="A" width="16"/> [Caffeinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-caffeinator)  65000HP  
 1 <img src="hud_images/victoria_radiomast.png" alt="A" width="16"/> [Victoria Radiomast](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-radiomast)  1000000HP  
 # Laboratories  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 You find yourself on the outskirts of an old facility. The inhabitants see you as a threat and attack you. Hopefully, we won't have to come back here again after this.  
 ## 5  
 700 <img src="hud_images/scout.png" alt="B" width="16"/> [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  450HP  
@@ -1332,7 +1322,7 @@ You find yourself on the outskirts of an old facility. The inhabitants see you a
 1 <img src="hud_images/demo_robot_nys.png" alt="A" width="16"/> [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  150000HP  
 1 <img src="hud_images/grigori.png" alt="A" width="16"/> [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  100000HP  
 # Ruina  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 After finishing the Umbral Incursion simulation, Twirl decides to send her army to fight us, in another one of Expidonsa's simulations, to see how strong we are now.  
 ## 5  
 700 <img src="hud_images/magia.png" alt="A" width="16"/> [Magia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magia)  400HP  
@@ -1463,7 +1453,7 @@ After finishing the Umbral Incursion simulation, Twirl decides to send her army 
 1 <img src="hud_images/engineer.png" alt="B" width="16"/> [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  200000HP  
 1 <img src="hud_images/lancelot.png" alt="A" width="16"/> [Lancelot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lancelot)  700000HP  
 # Void  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 One of many void outbreaks. Luckily, we were nearby to help out.  
 ## 5  
 300 <img src="hud_images/scout.png" alt="B" width="16"/> [Ealing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing)  525HP  
@@ -1635,7 +1625,7 @@ One of many void outbreaks. Luckily, we were nearby to help out.
 250 <img src="hud_images/soldier_conch.png" alt="B" width="16"/> [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  250000HP  
 1 <img src="hud_images/soldier_major_crits.png" alt="B" width="16"/> [Major Voided](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-voided)  750000HP  
 # Interitus  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 After Kahml sees that we beat his clone in Rogue 1, Kahml decides to send part of his army to attack us because he’s bored.  
 ## 5  
 700 <img src="hud_images/scout_bat.png" alt="B" width="16"/> [Ahim](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ahim)  550HP  
@@ -1768,7 +1758,7 @@ After Kahml sees that we beat his clone in Rogue 1, Kahml decides to send part o
 100 <img src="hud_images/chaos_sword.png" alt="A" width="16"/> [Chaos Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-swordsman)  50000HP  
 1 <img src="hud_images/spy.png" alt="B" width="16"/> [Chaos Evil Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-evil-demon)  750000HP  
 # Cutrain Outbreak  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Before regrouping with Bob and Twirl in Rogue 3, a rift opens before us, releasing Void and Umbral creatures. With Al-Hallam and Vuntulum nearby, we are attacked from every direction.  
 ## 5  
 300 <img src="hud_images/scout.png" alt="B" width="16"/> [Ealing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing)  525HP  
@@ -2019,3 +2009,12 @@ Before regrouping with Bob and Twirl in Rogue 3, a rift opens before us, releasi
 250 <img src="hud_images/soldier_conch.png" alt="B" width="16"/> [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  250000HP  
 1 <img src="hud_images/soldier_major_crits.png" alt="B" width="16"/> [Major Steam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-steam)  200000HP  
 1 <img src="hud_images/soldier_major_crits.png" alt="B" width="16"/> [Major Voided](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-voided)  400000HP  
+# Chaos Intrusion  
+Minimum level: 0.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.50.5  
+{'en': 'You came too late, chaos took its full effect...\\nWaves spawn 25％ more enemies, spawn 20％ faster, and 10％ more zombies are alive at once.\\nenemies deal 12％ more damage, have 30％ more HP and are 3％ faster.', 'it': 'Sei arrivato troppo tardi, il caos ha avuto tutto il suo effetto... Le onde generano 25％ più nemici, generano 20％ più velocemente e 10％ più zombi sono vivi in una volta sola.', 'ko': '당신은 너무 늦게 도착했습니다. 이미 혼돈이 모든것을 삼켜버린 상태입니다...\\n웨이브마다 생성되는 적 수량 +25％, 생성 속도 +20％, 한번에 존재하는 적의 수 +10％\\n적들의 공격 피해량 +12％, 체력 +30％, 이동 속도 +3％'}# Paranormal Activity  
+Minimum level: 0.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.750.75  
+{'en': 'You killed them all, and now, you will pay the price.\\nEvery enemy is a spirit, and they deal 5％ extra damage.', 'it': 'Li hai uccisi tutti e ora ne pagherai il prezzo. Ogni nemico è uno spirito e infligge 5％ danni extra.', 'ko': '당신이 그들을 모두 죽였고, 그들이 당신에게 복수하러 찾아오고 있습니다.\\n모든 적들이 영혼이 되며, 적들의 공격 피해량이 5％ 증가합니다.'}# Secondary Mercs  
+Minimum level: 2.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.02.0  
+{'en': 'First batch of mercs failed already.\\n35％ more enemies, spawn 33％ faster, 15％ more are alive at once.\\nThey deal +15％ dmg, +25％ dmg to cades, have 50％ + HP, +4％ faster.\\nEnemies heal 50％ more.', 'it': 'Il primo gruppo di mercenari ha già fallito.\\n 35 nemici in più, si riproducono 33％ più velocemente, 15％ in più sono vivi contemporaneamente. infliggono +15％ dmg, +25％ dmg ai cad, hanno 50％ + HP, +4％ più velocemente. i nemici guariscono 50％ in più.', 'ko': '최초로 출격한 용병들은 실패했습니다.\\n웨이브 적 수량 +35％, 생성 속도 +33％, 한번에 존재하는 적의 수 +15％\\n적 피해량 +15％, 구조물 대상 피해량 +25％, 체력 +50％, 이동 속도 +4％\\n적들의 체력 회복량 +50％'}# Old Times  
+Minimum level: 3.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.0  
+{'en': 'Experience ZR on how it feels to be a newbie.\\n35％ more enemies, spawn 33％ faster, 15％ more are alive at once.\\nThey deal +25％ dmg, +25％ dmg to cades, +60％ HP, +6％ faster, attack 33％ faster.\\n1 down, enemies heal 50％ more.', 'it': 'Esperienza ZR su come ci si sente ad essere un novellino.\\n35％ più nemici, spawn 33％ più veloce, 15％ più sono vivi in una volta.\\nFanno +25％ dmg, +25％ dmg ai cad, +60％ HP, +6％ più veloce, attacco 33％ più veloce.\\n1 down, i nemici guariscono 50％ in più.', 'ko': '뉴비 시절 좀비 라이엇의 느낌을 다시 체험해보세요.\\n웨이브 적 수량 +35％, 생성 속도 +33％, 한번에 존재하는 적의 수 +15％\\n적 피해량, 구조물 대상 피해량 +25％, 체력 +60％, 이동 속도 +6％, 공격 속도 +33％\\n다운 횟수는 1번 뿐이며, 적들의 체력 회복량 +50％'}

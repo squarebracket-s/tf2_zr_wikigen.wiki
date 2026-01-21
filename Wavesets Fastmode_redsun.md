@@ -1,19 +1,7 @@
-Starting cash: 700  
-# Outline  
-- [Infected Silvester](#infected-silvester)  
-- [Blitzkrieg](#blitzkrieg)  
-- [Silvester & Waldch](#silvester--waldch)  
-- [God Alaxios](#god-alaxios)  
-- [Sensal](#sensal)  
-- [Stella & Karlas](#stella--karlas)  
-- [Nemal](#nemal)  
-- [Victoria](#victoria)  
-- [Laboratories](#laboratories)  
-- [Twirl](#twirl)  
-- [Unspeakable](#unspeakable)  
-- [Interitus Group](#interitus-group)  
+# Modifiers  
+- [Chaos Intrusion](#chaos-intrusion)  
 # Infected Silvester  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents the spreading of it. how can we save him from the infection.  
 ## 1  
 5 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
@@ -220,7 +208,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 1 <img src="hud_images/spy_x10_main.png" alt="A" width="16"/> [X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-x10-spy-main)  750000HP  
 1 <img src="hud_images/fusion_warrior.png" alt="A" width="16"/> [Infected Silvester](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-infected-silvester)  5000000HP  
 # Blitzkrieg  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Lore order: (2) The machine got hacked by someone... it wants you dead.  
 Originally build by Kahmlstein together with Ruina and Expidonsa...  
 Do not fight him in any expidonsan areas...  
@@ -525,7 +513,7 @@ Do not fight him in any expidonsan areas...
 10 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> [The Shit Slapper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-shit-slapper)  50000HP  
 1 <img src="hud_images/blitzkrieg.png" alt="A" width="16"/> [Blitzkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blitzkrieg)  4000000HP  
 # Silvester & Waldch  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Lore order: (3) You trying to find out what xeno is... Silvester and waldch are here to stop you from getting infected.  
 ## 1  
 5 <img src="hud_images/norm_headcrab_zombie.png" alt="A" width="16"/> [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
@@ -790,7 +778,7 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 ## 45  
 1 <img src="hud_images/nemesis_boss.png" alt="A" width="16"/> [Calmaticus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-calmaticus)  6000000HP  
 # God Alaxios  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Lore order: (4) Fight him and his rapidly spawning army, kill the army first whenever they show up!  
 ## 1  
 10 <img src="hud_images/militia.png" alt="A" width="16"/> [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  400HP  
@@ -968,7 +956,7 @@ Lore order: (4) Fight him and his rapidly spawning army, kill the army first whe
 1 <img src="hud_images/son_of_osiris.png" alt="A" width="16"/> [Son Of Osiris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-son-of-osiris)  1000000HP  
 1 <img src="hud_images/alaxios.png" alt="A" width="16"/> [God Alaxios](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-god-alaxios)  3000000HP  
 # Sensal  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, but they were unable to tell Sensal that this was a false alarm, brace yourself.  
 ## 1  
 15 <img src="hud_images/heavy_shotgun.png" alt="B" width="16"/> [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  350HP  
@@ -1166,7 +1154,7 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 1 <img src="hud_images/eisenhard.png" alt="A" width="16"/> [Anfuhrer Eisenhard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anfuhrer-eisenhard)  750000HP  
 1 <img src="hud_images/sensal_raid.png" alt="A" width="16"/> [Sensal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sensal)  5000000HP  
 # Stella & Karlas  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts them... however, it seems another party missunderstands this temporary alliance.  
 ## 1  
 10 <img src="hud_images/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  data[0]?540:420HP  
@@ -1428,7 +1416,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 1 <img src="hud_images/donner.png" alt="A" width="16"/> [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  2028000HP  
 1 <img src="./hud_images/missing.png" alt="D" width="16"/> ?????????????  7000000HP  
 # Nemal  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 (10) Iberia and expidonsa offer training to help against the true final battle against the void... Although iberians seem to take it extremly seriously.  
 ## 1  
 8 <img src="hud_images/mark_sniper_r1.png" alt="A" width="16"/> [Irani](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani)  600HP  
@@ -1646,7 +1634,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 1 <img src="hud_images/judgement_1.png" alt="A" width="16"/> [Inquisitor Irene](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inquisitor-irene)  650000HP  
 1 <img src="hud_images/nemal_1.png" alt="A" width="16"/> [Nemal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nemal)  4400000HP  
 # Victoria  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently under attack by Victoria.  
 ## 1  
 1 <img src="hud_images/captino_agentus.png" alt="A" width="16"/> Captino Menius  2000HP  
@@ -1982,7 +1970,7 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 2 <img src="hud_images/victoria_tank.png" alt="A" width="16"/> [Victoria Tank](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tank)  1000000HP  
 1 <img src="hud_images/victoria_castellan_raid.png" alt="A" width="16"/> [Victoria Castellan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-castellan)  7200000HP  
 # Laboratories  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Lore order: (10) After construction and zilius's attack, Izan sends you to an old facility, it seems to have an exact replica of some places...  
 ## 1  
 15 <img src="hud_images/scout.png" alt="B" width="16"/> [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  500HP  
@@ -2258,7 +2246,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 1 <img src="hud_images/medic.png" alt="B" width="16"/> [Aperture Researcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-researcher)  500000HP  
 1 <img src="hud_images/vincent_1.png" alt="A" width="16"/> [Vincent](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vincent)  9500000HP  
 # Twirl  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Lore order: (8) A certain individual has taken an interest in your group  
 ## 1  
 12 <img src="hud_images/magia.png" alt="A" width="16"/> [Magia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magia)  400HP  
@@ -2549,7 +2537,7 @@ Lore order: (8) A certain individual has taken an interest in your group
 1 <img src="hud_images/lancelot.png" alt="A" width="16"/> [Lancelot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lancelot)  700000HP  
 1 <img src="hud_images/twirl.png" alt="A" width="16"/> [Twirl](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twirl)  6500000HP  
 # Unspeakable  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a different dimension are here to take over ours. Help Kahmlstein against the void!  
 ## 1  
 1 <img src="hud_images/kahmlstein.png" alt="A" width="16"/> Kahmlstein  2000HP  
@@ -2769,7 +2757,7 @@ Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a
 1 <img src="hud_images/scout_armored_hyper.png" alt="A" width="16"/> [Speechless](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speechless)  650000HP  
 1 <img src="hud_images/raid_unspeakable.png" alt="A" width="16"/> [Unspeakable](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-unspeakable)  7000000HP  
 # Interitus Group  
-[Back to Outline](#outline)  
+[Back to top](#wavesets)  
 Lore order: (7) Chaos has afflicted many cities, His group is ready to serve you justics. Get ready.  
 ## 1  
 5 <img src="hud_images/scout_bat.png" alt="B" width="16"/> [Ahim](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ahim)  550HP  
@@ -2985,3 +2973,6 @@ Lore order: (7) Chaos has afflicted many cities, His group is ready to serve you
 1 <img src="hud_images/spy.png" alt="B" width="16"/> [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  1500HP  
 1 <img src="hud_images/messenger.png" alt="A" width="16"/> [The Messenger](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-messenger)  9999999HP  
 1 <img src="hud_images/kahmlstein.png" alt="A" width="16"/> [Chaos Kahmlstein](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-kahmlstein)  10000000HP  
+# Chaos Intrusion  
+Minimum level: 3.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.03.0  
+{'en': 'You came too late, chaos took its full effect...\\nWaves spawn 25％ more enemies, spawn 20％ faster, and 10％ more zombies are alive at once.\\nenemies deal 12％ more damage, have 30％ more HP and are 3％ faster.', 'it': 'Sei arrivato troppo tardi, il caos ha avuto tutto il suo effetto... Le onde generano 25％ più nemici, generano 20％ più velocemente e 10％ più zombi sono vivi in una volta sola.', 'ko': '당신은 너무 늦게 도착했습니다. 이미 혼돈이 모든것을 삼켜버린 상태입니다...\\n웨이브마다 생성되는 적 수량 +25％, 생성 속도 +20％, 한번에 존재하는 적의 수 +10％\\n적들의 공격 피해량 +12％, 체력 +30％, 이동 속도 +3％'}
