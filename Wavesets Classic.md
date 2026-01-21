@@ -1,3 +1,18 @@
+Starting cash: $700  
+# Wavesets  
+- [Default](#default)  
+- [Blitz's Army](#blitzs-army)  
+- [Xeno](#xeno)  
+- [Medieval](#medieval)  
+- [Expidonsa](#expidonsa)  
+- [Deep Sea](#deep-sea)  
+- [Iberia & Expidonsa](#iberia--expidonsa)  
+- [Victoria Outpost](#victoria-outpost)  
+- [Laboratories](#laboratories)  
+- [Ruina](#ruina)  
+- [Void](#void)  
+- [Interitus](#interitus)  
+- [Cutrain Outbreak](#cutrain-outbreak)  
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  

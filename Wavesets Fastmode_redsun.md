@@ -1,3 +1,17 @@
+Starting cash: $700  
+# Wavesets  
+- [Infected Silvester](#infected-silvester)  
+- [Blitzkrieg](#blitzkrieg)  
+- [Silvester & Waldch](#silvester--waldch)  
+- [God Alaxios](#god-alaxios)  
+- [Sensal](#sensal)  
+- [Stella & Karlas](#stella--karlas)  
+- [Nemal](#nemal)  
+- [Victoria](#victoria)  
+- [Laboratories](#laboratories)  
+- [Twirl](#twirl)  
+- [Unspeakable](#unspeakable)  
+- [Interitus Group](#interitus-group)  
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 # Infected Silvester  
