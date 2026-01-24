@@ -1,3 +1,24 @@
+**Available tags:** 
+ - #Healing  
+ - #RNG  
+ - #Knockback  
+ - #Defense  
+ - #AOE  
+ - #AoE  
+ - #DPS  
+ - #Summon  
+ - #Survival  
+ - #Crowd-Control  
+ - #Support  
+ - #DoT  
+ - #Mobility  
+ - #Burst  
+ - #Melee  
+ - #Debuff  
+ - #Brusts  
+ - #debuff  
+ - #Fast-Recovery  
+ - #Cash-Recovery  
 ## Weapons  
 Info: You can equip multiple at once!  
 ### Ranged Weapons  
@@ -922,7 +943,7 @@ $1300
  [Fire Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#-fire-wand-96d31d8c)  
   [Fire Wand](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#-fire-wand-427267b3)  
   #### Crystal Shard  
-#DPS,Brusts,AoE,Mobility  
+#DPS #Brusts #AoE #Mobility  
 Author: Owlbine,e̶,Unknown(Fish)  
 $2500  
 Some crystal shard from Ruina.  
