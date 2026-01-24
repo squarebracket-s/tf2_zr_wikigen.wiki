@@ -1234,114 +1234,114 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts them... however, it seems another party missunderstands this temporary alliance.  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
 ## 1  
-10 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  data[0]?540:420  
+10 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
 ## 2  
-10 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)  data[0]?450:350  
-10 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  data[0]?540:420  
+10 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)  350HP  
+10 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
 ## 3  
-10 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)  data[0]?450:350  
-10 <img src="repo_img/ds_spitter.png" alt="A" width="16"/> [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)  data[0]?750:660  
-10 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  data[0]?540:420  
+10 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)  350HP  
+10 <img src="repo_img/ds_spitter.png" alt="A" width="16"/> [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)  660HP  
+10 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
 ## 4  
-30 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  data[0]?540:420  
-1 <img src="repo_img/ds_reaper.png" alt="A" width="16"/> [Basin Sea Reaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-basin-sea-reaper)  data[0]?3750:3000  
+30 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
+1 <img src="repo_img/ds_reaper.png" alt="A" width="16"/> [Basin Sea Reaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-basin-sea-reaper)  3000HP  
 ## 5  
-2 <img src="repo_img/ds_reaper.png" alt="A" width="16"/> [Basin Sea Reaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-basin-sea-reaper)  data[0]?3750:3000  
-15 <img src="repo_img/ds_spitter.png" alt="A" width="16"/> [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)  data[0]?750:660  
+2 <img src="repo_img/ds_reaper.png" alt="A" width="16"/> [Basin Sea Reaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-basin-sea-reaper)  3000HP  
+15 <img src="repo_img/ds_spitter.png" alt="A" width="16"/> [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)   Type: Elite 750HP  
 ## 6  
-20 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)  data[0]?450:350  
-1 <img src="repo_img/ds_crawler.png" alt="A" width="16"/> [Pocket Sea Crawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pocket-sea-crawler)  data[0]?5250:3750  
+20 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)   Type: Elite 450HP  
+1 <img src="repo_img/ds_crawler.png" alt="A" width="16"/> [Pocket Sea Crawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pocket-sea-crawler)  3750HP  
 ## 7  
-20 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  data[0]?540:420  
-3 <img src="repo_img/ds_piercer.png" alt="A" width="16"/> [Primal Sea Piercer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-primal-sea-piercer)  data[0]?1875:1350  
+20 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)   Type: Elite 540HP  
+3 <img src="repo_img/ds_piercer.png" alt="A" width="16"/> [Primal Sea Piercer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-primal-sea-piercer)  1350HP  
 ## 8  
-6 <img src="repo_img/ds_piercer.png" alt="A" width="16"/> [Primal Sea Piercer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-primal-sea-piercer)  data[0]?1875:1350  
-2 <img src="repo_img/ds_crawler.png" alt="A" width="16"/> [Pocket Sea Crawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pocket-sea-crawler)  data[0]?5250:3750  
+6 <img src="repo_img/ds_piercer.png" alt="A" width="16"/> [Primal Sea Piercer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-primal-sea-piercer)  1350HP  
+2 <img src="repo_img/ds_crawler.png" alt="A" width="16"/> [Pocket Sea Crawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pocket-sea-crawler)  3750HP  
 2 <img src="repo_img/ds_firsttotalk.png" alt="A" width="16"/> [The First To Talk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-first-to-talk)  5000HP  
 ## 9  
-1 <img src="repo_img/ds_crawler.png" alt="A" width="16"/> [Pocket Sea Crawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pocket-sea-crawler)  data[0]?5250:3750  
-15 <img src="repo_img/ds_spitter.png" alt="A" width="16"/> [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)  data[0]?750:660  
-5 <img src="repo_img/ds_piercer.png" alt="A" width="16"/> [Primal Sea Piercer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-primal-sea-piercer)  data[0]?1875:1350  
-20 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)  data[0]?450:350  
-3 <img src="repo_img/ds_reaper.png" alt="A" width="16"/> [Basin Sea Reaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-basin-sea-reaper)  data[0]?3750:3000  
+1 <img src="repo_img/ds_crawler.png" alt="A" width="16"/> [Pocket Sea Crawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pocket-sea-crawler)   Type: Elite 5250HP  
+15 <img src="repo_img/ds_spitter.png" alt="A" width="16"/> [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)   Type: Elite 750HP  
+5 <img src="repo_img/ds_piercer.png" alt="A" width="16"/> [Primal Sea Piercer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-primal-sea-piercer)   Type: Elite 1875HP  
+20 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)   Type: Elite 450HP  
+3 <img src="repo_img/ds_reaper.png" alt="A" width="16"/> [Basin Sea Reaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-basin-sea-reaper)   Type: Elite 3750HP  
 ## 10  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> Under Tide by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/bat_abyssalhunters.mp3)  
 1 <img src="repo_img/ds_quintus.png" alt="A" width="16"/> [Sal Viento Bishop Quintus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sal-viento-bishop-quintus)  45000HP  
-20 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)  data[0]?450:350  
-20 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  data[0]?540:420  
-20 <img src="repo_img/ds_spitter.png" alt="A" width="16"/> [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)  data[0]?750:660  
-5 <img src="repo_img/ds_reaper.png" alt="A" width="16"/> [Basin Sea Reaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-basin-sea-reaper)  data[0]?3750:3000  
-2 <img src="repo_img/ds_crawler.png" alt="A" width="16"/> [Pocket Sea Crawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pocket-sea-crawler)  data[0]?5250:3750  
-10 <img src="repo_img/ds_piercer.png" alt="A" width="16"/> [Primal Sea Piercer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-primal-sea-piercer)  data[0]?1875:1350  
+20 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)   Type: Elite 450HP  
+20 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)   Type: Elite 540HP  
+20 <img src="repo_img/ds_spitter.png" alt="A" width="16"/> [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)   Type: Elite 750HP  
+5 <img src="repo_img/ds_reaper.png" alt="A" width="16"/> [Basin Sea Reaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-basin-sea-reaper)   Type: Elite 3750HP  
+2 <img src="repo_img/ds_crawler.png" alt="A" width="16"/> [Pocket Sea Crawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pocket-sea-crawler)   Type: Elite 5250HP  
+10 <img src="repo_img/ds_piercer.png" alt="A" width="16"/> [Primal Sea Piercer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-primal-sea-piercer)   Type: Elite 1875HP  
 1 <img src="repo_img/ds_firsttotalk.png" alt="A" width="16"/> [The First To Talk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-first-to-talk)  10000HP  
 1 <img src="repo_img/donner.png" alt="A" width="16"/> [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  27300HP  
 ## 11  
-20 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  data[0]?540:420  
-15 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)  data[0]?450:350  
+20 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)   Type: Elite 540HP  
+15 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)   Type: Elite 450HP  
 ## 12  
-20 <img src="repo_img/ds_spitter.png" alt="A" width="16"/> [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)  data[0]?750:660  
-3 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  elite?1500:1200  
+20 <img src="repo_img/ds_spitter.png" alt="A" width="16"/> [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)   Type: Elite 750HP  
+3 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  1200HP  
 ## 13  
-5 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
-10 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  elite?1500:1200  
+5 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  4000)HP  
+10 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  1200HP  
 ## 14  
-25 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)  data[0]?450:350  
-5 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
-25 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  data[0]?540:420  
-5 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
+25 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)   Type: Elite 450HP  
+5 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  4000)HP  
+25 <img src="repo_img/ds_slider.png" alt="A" width="16"/> [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)   Type: Elite 540HP  
+5 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  4000)HP  
 ## 15  
-1 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  elite?2700:2100  
-15 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
+1 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  2100HP  
+15 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  4000)HP  
 ## 16  
-25 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)  data[0]?450:350  
-2 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  elite?7200:5700  
-10 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  elite?1500:1200  
-5 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
+25 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)   Type: Elite 450HP  
+2 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  5700HP  
+10 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)   Type: Elite 1500HP  
+5 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)   Type: Elite 5000HP  
 ## 17  
-4 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
-4 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
-5 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  elite?2700:2100  
-3 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  elite?7200:5700  
-1 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  elite?2700:2100  
-1 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  elite?7200:5700  
+4 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  4000)HP  
+4 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)   Type: Elite 5000HP  
+5 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  2100HP  
+3 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  5700HP  
+1 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  2100HP  
+1 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  5700HP  
 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> [The Endspeaker, Will of We Many](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-endspeaker-will-of-we-many)  5000HP  
-25 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)  data[0]?450:350  
-4 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
-4 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
+25 <img src="repo_img/ds_runner.png" alt="A" width="16"/> [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)   Type: Elite 450HP  
+4 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  4000)HP  
+4 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)   Type: Elite 5000HP  
 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> The Endspeaker, Will of We Many  [dynamic]  
 ## 18  
-3 <img src="repo_img/ds_reefbreaker.png" alt="A" width="16"/> [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  elite?7500:6000  
-5 <img src="repo_img/ds_swarmcaller.png" alt="A" width="16"/> [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)  elite?4200:3000  
-3 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  elite?7200:5700  
+3 <img src="repo_img/ds_reefbreaker.png" alt="A" width="16"/> [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  6000HP  
+5 <img src="repo_img/ds_swarmcaller.png" alt="A" width="16"/> [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)  3000HP  
+3 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)   Type: Elite 7200HP  
 ## 19  
-3 <img src="repo_img/ds_reefbreaker.png" alt="A" width="16"/> [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  elite?7500:6000  
-10 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
-10 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  elite?2700:2100  
-5 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  elite?7200:5700  
+3 <img src="repo_img/ds_reefbreaker.png" alt="A" width="16"/> [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  6000HP  
+10 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)   Type: Elite 5000HP  
+10 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)   Type: Elite 2700HP  
+5 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)   Type: Elite 7200HP  
 ## 20  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> Stultifer Cantus (Song of Fools) by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/bat_dsdevr.mp3)  
-1 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  elite?2700:2100  
-1 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  elite?7200:5700  
-15 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  elite?2700:2100  
-5 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  elite?7200:5700  
+1 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  2100HP  
+1 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  5700HP  
+15 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)   Type: Elite 2700HP  
+5 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)   Type: Elite 7200HP  
 1 <img src="repo_img/donner.png" alt="A" width="16"/> [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  200000HP  
-1 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
-1 <img src="repo_img/ds_swarmcaller.png" alt="A" width="16"/> [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)  elite?4200:3000  
-20 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
-10 <img src="repo_img/ds_swarmcaller.png" alt="A" width="16"/> [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)  elite?4200:3000  
+1 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  4000)HP  
+1 <img src="repo_img/ds_swarmcaller.png" alt="A" width="16"/> [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)  3000HP  
+20 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)   Type: Elite 5000HP  
+10 <img src="repo_img/ds_swarmcaller.png" alt="A" width="16"/> [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)   Type: Elite 4200HP  
 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> The Endspeaker, Will of We Many  [dynamic]  
-1 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  elite?1500:1200  
-1 <img src="repo_img/ds_reefbreaker.png" alt="A" width="16"/> [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  elite?7500:6000  
-15 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  elite?1500:1200  
-5 <img src="repo_img/ds_reefbreaker.png" alt="A" width="16"/> [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  elite?7500:6000  
+1 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  1200HP  
+1 <img src="repo_img/ds_reefbreaker.png" alt="A" width="16"/> [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  6000HP  
+15 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)   Type: Elite 1500HP  
+5 <img src="repo_img/ds_reefbreaker.png" alt="A" width="16"/> [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)   Type: Elite 7500HP  
 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> The Endspeaker, Will of We Many  [dynamic]  
-5 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  elite?2700:2100  
-1 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  elite?7200:5700  
-3 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
-1 <img src="repo_img/ds_swarmcaller.png" alt="A" width="16"/> [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)  elite?4200:3000  
-3 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  carrier?4500:(elite?5000:4000)  
-3 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  elite?1500:1200  
-1 <img src="repo_img/ds_reefbreaker.png" alt="A" width="16"/> [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  elite?7500:6000  
+5 <img src="repo_img/ds_founder.png" alt="A" width="16"/> [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)   Type: Elite 2700HP  
+1 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)   Type: Elite 7200HP  
+3 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)   Type: Elite 5000HP  
+1 <img src="repo_img/ds_swarmcaller.png" alt="A" width="16"/> [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)   Type: Elite 4200HP  
+3 <img src="repo_img/ds_predator.png" alt="A" width="16"/> [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)   Type: Elite 5000HP  
+3 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)   Type: Elite 1500HP  
+1 <img src="repo_img/ds_reefbreaker.png" alt="A" width="16"/> [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)   Type: Elite 7500HP  
 ## 21  
 15 <img src="repo_img/ds_scout.png" alt="A" width="16"/> [Seaborn Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-scout)  3500HP  
 5 <img src="repo_img/ds_soldier.png" alt="A" width="16"/> [Seaborn Soldier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-soldier)  8000HP  
