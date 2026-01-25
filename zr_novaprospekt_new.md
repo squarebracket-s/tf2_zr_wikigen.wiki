@@ -7,7 +7,7 @@ Starting cash: $700
 # Combine Army [Omega]  
 [Back to top](#wavesets)  
 Only Combine here, fight against every single one of them, don't let them get Bob!  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:**  by  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" alt="cross" width="16"/>  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** music/hl2_song19.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" alt="cross" width="16"/>  
 ## 1  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> npc/overwatch/cityvoice/f\_confirmcivilstatus\_1\_spkr.wav <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" alt="cross" width="16"/>  
 always 1 <img src="repo_img/combine_gold.png" alt="A" width="16"/> Bob the First  303HP  
