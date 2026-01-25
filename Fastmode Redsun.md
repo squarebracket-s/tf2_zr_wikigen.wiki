@@ -17,6 +17,9 @@ Starting cash: $700
 # Infected Silvester  
 [Back to top](#wavesets)  
 Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents the spreading of it. how can we save him from the infection.  
+NPC Authors: Artvin, Crust  
+Format Author: Artvin  
+Raid Author: Artvin  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
@@ -242,6 +245,9 @@ always 1 <img src="repo_img/fusion_warrior.png" alt="A" width="16"/>  [Infected 
 Lore order: (2) The machine got hacked by someone... it wants you dead.  
 Originally build by Kahmlstein together with Ruina and Expidonsa...  
 Do not fight him in any expidonsan areas...  
+NPC Authors: Artvin, jDeivid, Crust  
+Format Author: jDeivid  
+Raid Author: jDeivid  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 1  
 7 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
@@ -559,6 +565,9 @@ always 1 <img src="repo_img/blitzkrieg.png" alt="A" width="16"/>  [Blitzkrieg](h
 # Silvester & Waldch  
 [Back to top](#wavesets)  
 Lore order: (3) You trying to find out what xeno is... Silvester and waldch are here to stop you from getting infected.  
+NPC Authors: Artvin, jDeivid, Crust  
+Format Author: jDeivid  
+Raid Authors: Artvin, Batfoxkid  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
@@ -835,6 +844,9 @@ always 1 <img src="repo_img/nemesis_boss.png" alt="A" width="16"/>  [Calmaticus]
 # God Alaxios  
 [Back to top](#wavesets)  
 Lore order: (4) Fight him and his rapidly spawning army, kill the army first whenever they show up!  
+NPC Authors: Artvin, Batfoxkid, Crust  
+Format Author: Artvin  
+Raid Author: Artvin  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
 ## 1  
 10 <img src="repo_img/militia.png" alt="A" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  400HP  
@@ -1022,6 +1034,9 @@ always 1 <img src="repo_img/alaxios.png" alt="A" width="16"/>  [God Alaxios](htt
 # Sensal  
 [Back to top](#wavesets)  
 Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, but they were unable to tell Sensal that this was a false alarm, brace yourself.  
+NPC Author: Artvin  
+Format Author: Artvin  
+Raid Author: Artvin  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
 ## 1  
 15 <img src="repo_img/heavy_shotgun.png" alt="D" width="16"/>  [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  350HP  
@@ -1229,6 +1244,9 @@ always 1 <img src="repo_img/sensal_raid.png" alt="A" width="16"/>  [Sensal](http
 # Stella & Karlas  
 [Back to top](#wavesets)  
 Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts them... however, it seems another party missunderstands this temporary alliance.  
+NPC Authors: Artvin, Batfoxkid, Crust  
+Format Author: Batfoxkid  
+Raid Authors: Artvin, Batfoxkid, jDeivid  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
 ## 1  
 10 <img src="repo_img/ds_slider.png" alt="A" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
@@ -1502,6 +1520,9 @@ always 1 <img src="./builtin_img/missing.png" alt="F" width="16"/> ?????????????
 # Nemal  
 [Back to top](#wavesets)  
 (10) Iberia and expidonsa offer training to help against the true final battle against the void... Although iberians seem to take it extremly seriously.  
+NPC Authors: Artvin, BeepG, Batfoxkid  
+Format Author: Artvin  
+Raid Author: Artvin  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
 ## 1  
 8 <img src="repo_img/mark_sniper_r1.png" alt="A" width="16"/>  [Irani](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani)  600HP  
@@ -1729,6 +1750,9 @@ always 1 <img src="repo_img/nemal_1.png" alt="A" width="16"/>  [Nemal](https://g
 # Victoria  
 [Back to top](#wavesets)  
 Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently under attack by Victoria.  
+NPC Authors: BeepG, Baka, Crust  
+Format Authors: BeepG, Baka  
+Raid Authors: Baka, Artvin, BeepG  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
 ## 1  
 always 1 <img src="repo_img/captino_agentus.png" alt="A" width="16"/> Captino Menius  2000HP  
@@ -2073,6 +2097,9 @@ always 1 <img src="repo_img/victoria_castellan_raid.png" alt="A" width="16"/>  [
 # Laboratories  
 [Back to top](#wavesets)  
 Lore order: (10) After construction and zilius's attack, Izan sends you to an old facility, it seems to have an exact replica of some places...  
+NPC Authors: eno, wo, Artvin, BeepG  
+Format Author: eno  
+Raid Authors: eno, wo, Artvin  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Technical Difficulties by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/technicaldifficulties.mp3)  
 ## 1  
 15 <img src="repo_img/scout.png" alt="D" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  500HP  
@@ -2358,6 +2385,9 @@ always 1 <img src="repo_img/vincent_1.png" alt="A" width="16"/>  [Vincent](https
 # Twirl  
 [Back to top](#wavesets)  
 Lore order: (8) A certain individual has taken an interest in your group  
+NPC Author: jDavid  
+Format Author: jDavid  
+Raid Author: jDavid  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** The Eternal City (Commission) by Nick Nuwe [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/ruina/ruina_setup.mp3)  
 ## 1  
 12 <img src="repo_img/magia.png" alt="A" width="16"/>  [Magia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magia)  400HP  
@@ -2658,6 +2688,9 @@ always 1 <img src="repo_img/twirl.png" alt="A" width="16"/>  [Twirl](https://git
 # Unspeakable  
 [Back to top](#wavesets)  
 Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a different dimension are here to take over ours. Help Kahmlstein against the void!  
+NPC Authors: Artvin, Polaric  
+Format Author: Artvin  
+Raid Author: Artvin  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Suipelagic - Utero by RENREN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/void_wave/setup_void_1.mp3)  
 ## 1  
 always 1 <img src="repo_img/kahmlstein.png" alt="A" width="16"/> Kahmlstein  2000HP  
@@ -2887,6 +2920,9 @@ always 1 <img src="repo_img/raid_unspeakable.png" alt="A" width="16"/>  [Unspeak
 # Interitus Group  
 [Back to top](#wavesets)  
 Lore order: (7) Chaos has afflicted many cities, His group is ready to serve you justics. Get ready.  
+NPC Authors: Artvin, Batfoxkid, Polaric  
+Format Authors: Artvin, Batfoxkid  
+Raid Authors: Artvin, Batfoxkid, Polaric  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Lets Waste Some Money by REN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/internius/setup_interitus_1.mp3)  
 ## 1  
 5 <img src="repo_img/scout_bat.png" alt="D" width="16"/>  [Ahim](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ahim)  550HP  

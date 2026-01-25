@@ -21,6 +21,8 @@ Starting cash: $700
 # Default  
 [Back to top](#wavesets)  
 Fight against the classic zombies and Whiteflower soldiers!  
+NPC Authors: Artvin, Crust  
+Format Author: Batfoxkid  
 ## 5  
 700 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 100 <img src="repo_img/norm_poison_zombie.png" alt="A" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  700HP  
@@ -145,6 +147,8 @@ Fight against the classic zombies and Whiteflower soldiers!
 # Blitz's Army  
 [Back to top](#wavesets)  
 Blitzkrieg sends his army to attack you. Blitz itself does not see you worthy enough to fight it.  
+NPC Authors: Artvin, jDeivid, Crust  
+Format Author: SuperGamer  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 5  
 700 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
@@ -278,6 +282,8 @@ always 1 <img src="repo_img/kahmlstein.png" alt="A" width="16"/>  [Kahmlstein?](
 # Xeno  
 [Back to top](#wavesets)  
 After defeating Blitzkrieg, we start an infection we last saw in Rogue 1, the Xeno infection. It seems to be mutating their victims with new abilities! We need to take this out before it gets bad.  
+NPC Authors: Artvin, Crust  
+Format Authors: Batfoxkid, SuperGamer  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 5  
 700 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
@@ -414,6 +420,8 @@ After defeating Blitzkrieg, we start an infection we last saw in Rogue 1, the Xe
 # Medieval  
 [Back to top](#wavesets)  
 While Alaxios is away talking with Sensal, he tells his army to come to you. They ask us to train them? We have nothing else to do, so why not Alaxios can just revive them after we're done.  
+NPC Authors: Artvin, Batfoxkid, Crust  
+Format Author: SuperGamer  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
 ## 5  
 700 <img src="repo_img/militia.png" alt="A" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  400HP  
@@ -538,6 +546,8 @@ always 1 <img src="repo_img/ram.png" alt="A" width="16"/>  [Capped Ram](https://
 # Expidonsa  
 [Back to top](#wavesets)  
 While you're wandering around, while Koshi and Zeina make their simulation to prepare us for whatever Lelouch released, you find some other expidonsans. You go up to greet them, but they immediately attack you?  
+NPC Author: Artvin  
+Format Author: SuperGamer  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
 ## 5  
 700 <img src="repo_img/heavy_shotgun.png" alt="C" width="16"/>  [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  350HP  
@@ -710,6 +720,8 @@ always 1 <img src="repo_img/medic_uber.png" alt="D" width="16"/>  [Hia Expidonsa
 # Deep Sea  
 [Back to top](#wavesets)  
 You head to W.F.'s Outpost, after seeing his elite soldiers infected by Xeno, to see if there are any remaining soldiers there. Turns out there was, but they're infected by the Seaborn. And the sea has an army ready to attack the mainland.  
+NPC Authors: Artvin, Batfoxkid  
+Format Authors: Batfoxkid, SuperGamer  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
 ## 5  
 400 <img src="repo_img/ds_slider.png" alt="A" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
@@ -891,6 +903,8 @@ always 1 <img src="repo_img/tank.png" alt="D" width="16"/>  [Merlton](https://gi
 # Iberia & Expidonsa  
 [Back to top](#wavesets)  
 Iberia and expidonsa, but mainly Iberia, Come back to us for more training. But Nemal and Silvester won't be here this time. They're probably on vacation with Sensal.  
+NPC Authors: Artvin, BeepG, Batfoxkid  
+Format Author: SuperGamer  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
 ## 5  
 700 <img src="repo_img/mark_sniper_r1.png" alt="A" width="16"/>  [Irani](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani)  450HP  
@@ -1038,6 +1052,8 @@ always 1 <img src="repo_img/judgement_1.png" alt="A" width="16"/>  [Inquisitor I
 # Victoria Outpost  
 [Back to top](#wavesets)  
 Before Bob the First comes to us for help in Rogue 2, we come across a Victoria outpost. They decide to attack us. Guess they're pissed off about beating them before.  
+NPC Authors: BeepG, Baka, Crust  
+Format Author: SuperGamer  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
 ## 5  
 700 <img src="repo_img/scout_bat.png" alt="D" width="16"/>  [Batter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-batter)  450HP  
@@ -1222,6 +1238,8 @@ always 1 <img src="repo_img/victoria_radiomast.png" alt="A" width="16"/>  [Victo
 # Laboratories  
 [Back to top](#wavesets)  
 You find yourself on the outskirts of an old facility. The inhabitants see you as a threat and attack you. Hopefully, we won't have to come back here again after this.  
+NPC Authors: eno, wo, Artvin, BeepG  
+Format Author: SuperGamer  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Technical Difficulties by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/technicaldifficulties.mp3)  
 ## 5  
 700 <img src="repo_img/scout.png" alt="D" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  450HP  
@@ -1402,6 +1420,8 @@ always 1 <img src="repo_img/medic.png" alt="D" width="16"/>  [Aperture Researche
 # Ruina  
 [Back to top](#wavesets)  
 After finishing the Umbral Incursion simulation, Twirl decides to send her army to fight us, in another one of Expidonsa's simulations, to see how strong we are now.  
+NPC Author: jDavid  
+Format Author: SuperGamer  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** The Eternal City (Commission) by Nick Nuwe [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/ruina/ruina_setup.mp3)  
 ## 5  
 700 <img src="repo_img/magia.png" alt="A" width="16"/>  [Magia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magia)  400HP  
@@ -1539,6 +1559,8 @@ always 1 <img src="repo_img/engineer.png" alt="D" width="16"/>  [Valiant](https:
 # Void  
 [Back to top](#wavesets)  
 One of many void outbreaks. Luckily, we were nearby to help out.  
+NPC Authors: Artvin, Polaric  
+Format Author: SuperGamer  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Suipelagic - Utero by RENREN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/void_wave/setup_void_1.mp3)  
 ## 5  
 300 <img src="repo_img/scout.png" alt="D" width="16"/>  [Ealing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing)  525HP  
@@ -1717,6 +1739,8 @@ always 1 <img src="repo_img/soldier_major_crits.png" alt="C" width="16"/>  [Majo
 # Interitus  
 [Back to top](#wavesets)  
 After Kahml sees that we beat his clone in Rogue 1, Kahml decides to send part of his army to attack us because he’s bored.  
+NPC Authors: Artvin, Batfoxkid, Polaric  
+Format Author: SuperGamer  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Lets Waste Some Money by REN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/internius/setup_interitus_1.mp3)  
 ## 5  
 700 <img src="repo_img/scout_bat.png" alt="D" width="16"/>  [Ahim](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ahim)  550HP  
@@ -1856,6 +1880,8 @@ always 1 <img src="repo_img/spy.png" alt="D" width="16"/>  [Chaos Evil Demon](ht
 # Cutrain Outbreak  
 [Back to top](#wavesets)  
 Before regrouping with Bob and Twirl in Rogue 3, a rift opens before us, releasing Void and Umbral creatures. With Al-Hallam and Vuntulum nearby, we are attacked from every direction.  
+NPC Authors: Artvin, Batfoxkid, Polaric  
+Format Author: SuperGamer  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** Silverfrost Frontier by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme1.mp3)  
 ## 5  
 300 <img src="repo_img/scout.png" alt="D" width="16"/>  [Ealing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing)  525HP  
