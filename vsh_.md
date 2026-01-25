@@ -1,0 +1,58 @@
+Starting cash: $85000  
+  
+# Modifiers  
+- [Chaos Intrusion](#chaos-intrusion)  
+- [Paranormal Activity](#paranormal-activity)  
+- [Turbulance](#turbulance)  
+- [Secondary Mercs](#secondary-mercs)  
+- [Old Times](#old-times)  
+# Gladiator Arena  
+[Back to top](#wavesets)  
+fight 10 random raids to win  
+Format Author: Artvin  
+## 1  
+## 2  
+## 3  
+## 4  
+## 5  
+## 6  
+always 1 <img src="repo_img/void_gate.png" alt="A" width="16"/> Random Boss  3500000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" alt="A" width="16"/> Random Boss  3600000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" alt="A" width="16"/> Random Boss  3700000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" alt="A" width="16"/> Random Boss  3800000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" alt="A" width="16"/> Random Boss  3900000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" alt="A" width="16"/> Random Boss  4000000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" alt="A" width="16"/> Random Boss  4100000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" alt="A" width="16"/> Random Boss  4200000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" alt="A" width="16"/> Random Boss  4300000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" alt="A" width="16"/> Random Boss  4500000HP Miniboss  
+# Chaos Intrusion  
+[Back to top](#modifiers)  
+Minimum level: 500.0  
+You came too late, chaos took its full effect...  
+Waves spawn 25％ more enemies, spawn 20％ faster, and 10％ more zombies are alive at once.  
+enemies deal 12％ more damage, have 30％ more HP and are 3％ faster.  
+# Paranormal Activity  
+[Back to top](#modifiers)  
+Minimum level: 750.0  
+You killed them all, and now, you will pay the price.  
+Every enemy is a spirit, and they deal 5％ extra damage.  
+# Turbulance  
+[Back to top](#modifiers)  
+Minimum level: 2000.0  
+Play the game under extreme Speed.  
+Everyone gets the ''Dimensional Turbulance'' Buff.  
+# Secondary Mercs  
+[Back to top](#modifiers)  
+Minimum level: 2000.0  
+First batch of mercs failed already.  
+35％ more enemies, spawn 33％ faster, 15％ more are alive at once.  
+They deal +15％ dmg, +25％ dmg to cades, have 50％ + HP, +4％ faster.  
+Enemies heal 50％ more.  
+# Old Times  
+[Back to top](#modifiers)  
+Minimum level: 3000.0  
+Experience ZR on how it feels to be a newbie.  
+35％ more enemies, spawn 33％ faster, 15％ more are alive at once.  
+They deal +25％ dmg, +25％ dmg to cades, +60％ HP, +6％ faster, attack 33％ faster.  
+1 down, enemies heal 50％ more.  
