@@ -5,7 +5,6 @@ Starting cash: $700
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Bloonarius TD  
-[Back to top](#wavesets)  
   
 NPC Authors: Batfoxkid, Crust  
 Format Author: Batfoxkid  

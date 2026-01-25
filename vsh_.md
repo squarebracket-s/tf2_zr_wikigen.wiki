@@ -7,7 +7,6 @@ Starting cash: $85000
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Gladiator Arena  
-[Back to top](#wavesets)  
 fight 10 random raids to win  
 Format Author: Artvin  
 ## 1  

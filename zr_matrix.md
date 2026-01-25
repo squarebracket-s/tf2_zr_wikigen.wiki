@@ -1,7 +1,6 @@
 Starting cash: $700  
   
 # The Matrix  
-[Back to top](#wavesets)  
   
 NPC Authors: eno, Unknown(fish), Crust  
 Format Authors: eno, Unknown(fish)  

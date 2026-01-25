@@ -1,7 +1,6 @@
 Starting cash: $10000  
   
 # Taaannnkk!  
-[Back to top](#wavesets)  
 Only Tanks spawn in this mode.  
 ## 1  
 always 1 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  1HP  

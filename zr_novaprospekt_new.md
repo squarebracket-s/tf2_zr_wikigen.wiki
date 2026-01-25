@@ -5,7 +5,6 @@ Starting cash: $700
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Combine Army [Omega]  
-[Back to top](#wavesets)  
 Only Combine here, fight against every single one of them, don't let them get Bob!  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** music/hl2_song19.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" alt="cross" width="16"/>  
 ## 1  

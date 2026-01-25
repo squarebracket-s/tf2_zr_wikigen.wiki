@@ -6,7 +6,6 @@ Starting cash: $700
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Sea Monster Annihilation ⚠  
-[Back to top](#wavesets)  
 If the sea creatues ever attacked here.... then.. something went MAJORILY wrong. Why are they so.. strong?!  
 NPC Authors: Artvin, Batfoxkid, Crust  
 Format Author: Batfoxkid  
@@ -314,7 +313,6 @@ always 1 <img src="repo_img/donner.png" alt="A" width="16"/>  [Stella](https://g
 always 1 <img src="./builtin_img/missing.png" alt="F" width="16"/> ?????????????  7000000HP  
 always 1 <img src="repo_img/alaxios.png" alt="A" width="16"/> God Alaxios  5000000HP  
 # Xeno Investigation ⚠  
-[Back to top](#wavesets)  
 You enter the source of the Xeno infection, they're much stronger here, beware...  
 NPC Authors: Artvin, jDeivid, Crust  
 Format Authors: Artvin, jDeivid  

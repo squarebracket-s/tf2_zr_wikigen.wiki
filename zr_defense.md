@@ -5,7 +5,6 @@ Starting cash: $700
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Tower Defense  
-[Back to top](#wavesets)  
 Easier difficulty.  
 Format Author: Artvin  
 ## 1  

@@ -1,7 +1,6 @@
 Starting cash: $700  
   
 # Insanity  
-[Back to top](#wavesets)  
 After defeating Smith, the survivors find themselves in a(n) (un)known forest...  
 NPC Authors: eno, Unknown(fish), Crust  
 Format Author: eno  

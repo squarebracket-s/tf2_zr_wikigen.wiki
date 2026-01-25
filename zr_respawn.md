@@ -5,7 +5,6 @@ Starting cash: $700
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Respawn  
-[Back to top](#wavesets)  
   
 NPC Authors: Artvin, Crust  
 Format Author: Artvin  

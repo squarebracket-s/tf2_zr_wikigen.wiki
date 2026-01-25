@@ -5,7 +5,6 @@ Starting cash: $2500
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Survival  
-[Back to top](#wavesets)  
 No shitcading, guys.  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** I don't fucking know by it's from Zombie Survival [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/beats/defaultzombiev2/1.mp3)  
 ## 1  

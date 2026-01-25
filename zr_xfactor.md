@@ -5,7 +5,6 @@ Starting cash: $700
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Bloons TD  
-[Back to top](#wavesets)  
   
 NPC Authors: Batfoxkid, Crust  
 Format Author: Batfoxkid  
@@ -358,7 +357,6 @@ always 1 <img src="./builtin_img/missing.png" alt="E" width="16"/>  [VIP Buildin
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> ui/gamestartup18.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" alt="cross" width="16"/>  
 1 <img src="repo_img/special_blimp.png" alt="D" width="16"/>  [Big Airship of Doom](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-big-airship-of-doom)  dynamicHP  
 # Alt Bloons TD  
-[Back to top](#wavesets)  
   
 NPC Authors: Batfoxkid, Crust  
 Format Author: Batfoxkid  

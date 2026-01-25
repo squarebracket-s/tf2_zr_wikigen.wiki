@@ -3,7 +3,6 @@ Starting cash: $1500
 # Modifiers  
 - [Busting](#busting)  
 # Busting [Advanced]  
-[Back to top](#wavesets)  
 BUSTIN' MAKES ME FEEL GOOD  
 ## 1  
 always 1 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  1HP  

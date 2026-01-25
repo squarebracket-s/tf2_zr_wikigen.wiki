@@ -5,7 +5,6 @@ Starting cash: $700
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Nightmare  
-[Back to top](#wavesets)  
 Enter Simon's Mind.  
 NPC Authors: eno, Unknown(Fish), Artvin, Batfoxkid, Crust  
 Format Author: eno  

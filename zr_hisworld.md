@@ -1,7 +1,6 @@
 Starting cash: $700  
   
 # Insanity  
-[Back to top](#wavesets)  
   
 NPC Authors: Artvin, jDeivid, Batfoxkid, Crust  
 Format Author: eno  
