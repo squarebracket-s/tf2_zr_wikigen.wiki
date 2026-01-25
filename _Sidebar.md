@@ -8,3 +8,10 @@
  - [Classic](Wavesets-Classic)
  - [Fastmode](Wavesets-Fastmode)
  - [redsun.tf Fastmode](Wavesets-Fastmode-Redsun)
+
+<details>
+    <summary>Map-specific wavesets</summary>
+ - a  
+ - a  
+ - a  
+</details>
