@@ -991,16 +991,14 @@ Category: Type_Expidonsa
   
 # <img src="repo_img/ds_slider.png" alt="A" width="32"/> Deep Sea Slider  
 _npc_seaslider_  
-Default health: {'any': '540', 'default': '420'}  
-Category: Type_Seaborn  
+Any: 540HPDefault: 420HPCategory: Type_Seaborn  
 A Sea Terror that crawled onto the shore.  
 It brandishes its tough appendages menacingly.  
 - Attacks inflict Nervous Impairment  
 - Elite variant gains increased health and damage  
 # <img src="repo_img/ds_runner.png" alt="A" width="32"/> Shell Sea Runner  
 _npc_searunner_  
-Default health: {'any': '450', 'default': '350'}  
-Category: Type_Seaborn  
+Any: 450HPDefault: 350HPCategory: Type_Seaborn  
 A Sea Terror that grew four limbs, but lacks an internal skeleton.  
 It seems to have once hunted quadrupeds on land.  
 - Elite variant gains increased health, damage, and speed  
@@ -1012,16 +1010,14 @@ Their combat has been enhanced by the Seaborn infection.
 Fires bullets extremely fast.  
 # <img src="repo_img/ds_spitter.png" alt="A" width="32"/> Ridge Sea Spitter  
 _npc_seaspitter_  
-Default health: {'any': '750', 'default': '660'}  
-Category: Type_Seaborn  
+Any: 750HPDefault: 660HPCategory: Type_Seaborn  
 A mysterious Sea Terror.  
 In the sea, it can spit at even greater speeds, fast enough to destroy reefs.  
 - Uses a ranged attack  
 - Elite variant gains increased health and damage  
 # <img src="repo_img/ds_reaper.png" alt="A" width="32"/> Basin Sea Reaper  
 _npc_seareaper_  
-Default health: {'any': '3750', 'default': '3000'}  
-Category: Type_Seaborn  
+Any: 3750HPDefault: 3000HPCategory: Type_Seaborn  
 A Sea Terror that emits ear-splitting screeches.  
 Should its nourishment be interrupted, it will immediately counterattack any nearby threats, until all other signs of life have ceased.  
 - Starts in Standby state  
@@ -1032,8 +1028,7 @@ Should its nourishment be interrupted, it will immediately counterattack any nea
 - Elite variant gains increased health and damage  
 # <img src="repo_img/ds_crawler.png" alt="A" width="32"/> Pocket Sea Crawler  
 _npc_seacrawler_  
-Default health: {'any': '5250', 'default': '3750'}  
-Category: Type_Seaborn  
+Any: 5250HPDefault: 3750HPCategory: Type_Seaborn  
 A Sea Terror imbued with impurities.  
 The density of its body tissue surpasses that of some alloys.  
 Victims stabbed by it will feel as if they have been set alight.  
@@ -1050,8 +1045,7 @@ Melee resistances will not help against this enemy.
 -Throws a gernade when close enough.  
 # <img src="repo_img/ds_piercer.png" alt="A" width="32"/> Primal Sea Piercer  
 _npc_seapiercer_  
-Default health: {'any': '1875', 'default': '1350'}  
-Category: Type_Seaborn  
+Any: 1875HPDefault: 1350HPCategory: Type_Seaborn  
 A Sea Terror that grew a solid organ.  
 The other parts of its body seem to be forming impregnable outer spikes.  
 - Attacks deal True damage  
@@ -1096,8 +1090,7 @@ The revelation reaches not the ears of the children, their kind's destiny quietl
 - Elite variant gains increased health, damage, and consumes an addtional remain  
 # <img src="repo_img/ds_spewer.png" alt="A" width="32"/> Nethersea Spewer  
 _npc_netherseaspewer_  
-Default health: {'elite': '1500', 'default': '1200'}  
-Category: Type_Seaborn  
+Elite: 1500HPDefault: 1200HPCategory: Type_Seaborn  
 Possesses a hard, chitinous shell that it uses to protect itself, possibly capable of sporulation or a similar function.  
 A commonly seen Sea Terror where the nethersea brand proliferates.  
 - Uses a ranged attack, up to 3 targets  
@@ -1107,8 +1100,7 @@ A commonly seen Sea Terror where the nethersea brand proliferates.
 - When consumed by Endspeaker, provides AOE to ranged attacks  
 # <img src="repo_img/ds_predator.png" alt="A" width="32"/> Nethersea Predator  
 _npc_netherseapredator_  
-Default health: {'carrier': '4500', 'elite': '5000', 'default': '4000)'}  
-Category: Type_Seaborn  
+Carrier: 4500HPElite: 5000HPDefault: 4000HPCategory: Type_Seaborn  
 A Sea Terror that has learned to use its chitinous skull to deal physical attacks, storing scraps of food in its body comprised of countless tiny creatures.  
 - Attacks inflict Nervous Impairment  
 - While on Nethersea Brands, has a chance to dodge attacks when not stunned  
@@ -1117,8 +1109,7 @@ A Sea Terror that has learned to use its chitinous skull to deal physical attack
 - When consumed by Endspeaker, provides a chance to dodge attacks  
 # <img src="repo_img/ds_founder.png" alt="A" width="32"/> Nethersea Founder  
 _npc_netherseafounder_  
-Default health: {'elite': '2700', 'default': '2100'}  
-Category: Type_Seaborn  
+Elite: 2700HPDefault: 2100HPCategory: Type_Seaborn  
 A Sea Terror that has inexplicably grown a chitinous skull.  
 There is no corresponding organ to be found beneath it.  
 - Attacks inflict Nervous Impairment  
@@ -1128,8 +1119,7 @@ There is no corresponding organ to be found beneath it.
 - When consumed by Endspeaker, provides ranged damage resistance  
 # <img src="repo_img/ds_brandguide.png" alt="A" width="32"/> Nethersea Brandguider  
 _npc_netherseabrandguider_  
-Default health: {'elite': '7200', 'default': '5700'}  
-Category: Type_Seaborn  
+Elite: 7200HPDefault: 5700HPCategory: Type_Seaborn  
 A new type of Sea Terror formed from a colony that was about to decay and die.  
 In order to effectively utilize the last bit of nutrients in their bodies, all they need to do is smear themselves across the ground.  
 - When below half health, spawns Nethersea Brands and gains melee damage resistance  
@@ -1137,8 +1127,7 @@ In order to effectively utilize the last bit of nutrients in their bodies, all t
 - When consumed by Endspeaker, provides melee damage resistance when below half health  
 # <img src="repo_img/ds_reefbreaker.png" alt="A" width="32"/> Nethersea Reefbreaker  
 _npc_netherseareefbreaker_  
-Default health: {'elite': '7500', 'default': '6000'}  
-Category: Type_Seaborn  
+Elite: 7500HPDefault: 6000HPCategory: Type_Seaborn  
 An extremely aggressive individual born from the nethersea brand, capable of inflicting tremendous damage to its surrounding environment for its kin to transform.  
 Lifeforms not considered kin fall under this category.  
 - Uses melee and ranged attacks  
@@ -1148,8 +1137,7 @@ Lifeforms not considered kin fall under this category.
 - When consumed by Endspeaker, provides increased damage for every attack, decays over time  
 # <img src="repo_img/ds_swarmcaller.png" alt="A" width="32"/> Nethersea Swarmcaller  
 _npc_netherseaswarmcaller_  
-Default health: {'elite': '4200', 'default': '3000'}  
-Category: Type_Seaborn  
+Elite: 4200HPDefault: 3000HPCategory: Type_Seaborn  
 A rare Sea Terror, able to manipulate the tiny creatures in the air and on the ground to eat away at their surroundings even in the absence of the nethersea brand.  
 They seem to call the brand itself to life, hence their name.  
 - Does not attack  
@@ -1634,7 +1622,7 @@ Giant melee of Irongate Defense Units. Has high health and armor by sacrificing 
 (When signalled) Gains additional resistance  
 # <img src="repo_img/victoria_factory.png" alt="A" width="32"/> Victoria Factory  
 _npc_victoria_factory_  
-Default health: dynamic building health  
+Default health: dynamicHP  
 Category: Type_Victoria  
 Victorian frontline arms factory which create and store drones   
 When specific enemies order support fire or heal, it will release the drones to support them.  
