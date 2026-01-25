@@ -1116,7 +1116,7 @@ A W.F. Rifler corrupted by the sea.
 -Throws a gernade when close enough.  
 # <img src="repo_img/ds_endspeaker.png" alt="A" width="32"/> The Endspeaker, Will of We Many  
 _npc_endspeaker_1_  
-Default health: 1200HP  
+Default health: ?  
 Flags: Normal  
 Category: Type_Seaborn  
 The tiny Seaborn that haunted the mighty Stultifera, the blood of its parents once strewn across the ocean's waters.  
@@ -3288,3 +3288,734 @@ Afflicted by chaos to make his reasoning uncontrollable.
 He hates you for killing expidonsans.  
 Dont let the fight take too long as he gets faster over time.  
 (Silence) makes his melee not glide you around, it also makes his projectiles deal less chaos, also reduces resistances he gets when going below a health threshhold.  
+# <img src="./builtin_img/missing.png" alt="E" width="32"/> VIP Building, The Objective  
+_npc_vip_building_  
+Default health: ?  
+Category: Type_Ally  
+Tower defense objective, defend it, if it dies you lose!  
+# <img src="./builtin_img/missing.png" alt="F" width="32"/> Bloon  
+_npc_bloon_  
+Default health: dynamicHP  
+Category: Type_BTD  
+Default Bloon, pop it.  
+# <img src="repo_img/special_blimp.png" alt="C" width="32"/> Massive Ornery Air Blimp  
+_npc_moab_  
+Default health: dynamicHP  
+Category: Type_BTD  
+A Moab with high health.  
+# <img src="repo_img/special_blimp.png" alt="D" width="32"/> Brutal Floating Behemoth  
+_npc_bfb_  
+Default health: dynamicHP  
+Category: Type_BTD  
+BFB, splits into multiple MOABS.  
+# <img src="repo_img/special_blimp.png" alt="D" width="32"/> Zeppelin of Mighty Gargantuaness  
+_npc_zomg_  
+Default health: dynamicHP  
+Category: Type_BTD  
+ZOMG, huge and devastates buildings, but slow.  
+# <img src="repo_img/special_blimp.png" alt="D" width="32"/> Dark Dirigible Titan  
+_npc_ddt_  
+Default health: dynamicHP  
+Category: Type_BTD  
+a DDT. Invis and having heavy resistances to most damage types.  
+# <img src="repo_img/special_blimp.png" alt="D" width="32"/> Big Airship of Doom  
+_npc_bad_  
+Default health: dynamicHP  
+Category: Type_BTD  
+The Biggest of all Blimps! (for now...)  
+# <img src="repo_img/kamikaze.png" alt="A" width="32"/> Beheaded Kamikaze  
+_npc_beheaded_kami_  
+Default health: Miniboss health scaling (Base 2.HP)  
+Category: Type_Special  
+Blows up when touching you or dying, kills own allies aswell.  
+Spawns randomly around the map.  
+# <img src="repo_img/psycho.png" alt="A" width="32"/> The Addiction  
+_npc_addiction_  
+Any: 250000HPDefault: 10000HPFlags: Miniboss, Crits  
+Category: Type_COF  
+Kill zombies before him, otherwise he will gain major power, in nightmare this doesnt matter, youre in for a fight.  
+# <img src="repo_img/purnell.png" alt="A" width="32"/> Doctor Purnell  
+_npc_doctor_city_  
+Any: 200000HPDefault: 30000HPFlags: Miniboss, Crits  
+Category: Type_COF  
+Shoots and melees you, if he melees he will reload 1 bullet, he will buff allied zombies one at a time forever.  
+# <img src="repo_img/mb_sawrunner.png" alt="A" width="32"/> Sawrunner  
+_npc_sawrunner_  
+Default health: Miniboss health scaling (Base 90.0HP)  
+Category: Type_Special  
+The monster from cry of fear, made from pure fear and depression, will go after you. and only you. The xeno infection is having an effect on him, making him even more erratic...  
+Receives 2x headshot damage.  
+# <img src="repo_img/simon.png" alt="A" width="32"/> Book Simon  
+_npc_simon_  
+Any: 300000HPDefault: 200000HPFlags: Miniboss, Crits  
+Category: Type_COF  
+Do not let him escape, do not let him down you.  
+# <img src="repo_img/mb_l4dtank.png" alt="A" width="32"/> L4D2 Tank  
+_npc_l4d2_tank_  
+Default health: Miniboss health scaling (Base 100.0HP)  
+Category: Type_Special  
+A tank from L4D2, he can throw barricades, people and even his own fellow npc's to kill you.  
+But he can hurt his own teammates.  
+# <img src="repo_img/mb_phantom.png" alt="A" width="32"/> Phantom Knight  
+_npc_phantom_knight_  
+Default health: Miniboss health scaling (Base 110.0HP)  
+Category: Type_Special  
+A phantom knight, he is slow, he has the ability to teleport behind you, he can make clones of himself which are weaker compared to the main host. Highly dangerous up close.  
+# <img src="repo_img/expidonsan_doctor.png" alt="A" width="32"/> Rouge Expidonsan Doctor  
+_npc_doctor_special_  
+Default health: Miniboss health scaling (Base 70.0HP)  
+Category: Type_Special  
+An Rouge Expidonsan Doctor who refused to stay with his people, he hates them, he hates everyone.  
+Simular to doctor pernell, he buffs allies.  
+# <img src="repo_img/matrix_agent_smith.png" alt="A" width="32"/> Agent Smith  
+_npc_agent_smith_  
+Default health: 30000HP  
+Flags: Miniboss, Crits  
+Category: Type_Matrix  
+It is purpose that defines us.  
+Initially appears as a normal boss which can multiply for up to 64 times.  
+Appears later on once more, with the ability to infect players and turn them into clones, better cure them fast!  
+# <img src="repo_img/troll.png" alt="A" width="32"/> Troll Brawler  
+_npc_troll_melee_  
+Default health: 700HP  
+Category: Type_Mutation  
+  
+# <img src="repo_img/troll.png" alt="A" width="32"/> Troll Cop  
+_npc_troll_pistol_  
+Default health: 550HP  
+Category: Type_Mutation  
+  
+# <img src="repo_img/redheavysoul.png" alt="A" width="32"/> Red Heavy  
+_npc_red_heavy_  
+Default health: 1000000000000HP  
+Category: Type_Mutation  
+  
+# <img src="./builtin_img/missing.png" alt="E" width="32"/> Spiritrunner  
+_npc_spiritrunner_  
+Default health: dynamicHP  
+Category: Type_Special  
+A mix of a sawrunner and a spirit.  
+Half invis and deals true damage.  
+# <img src="repo_img/troll.png" alt="A" width="32"/> Troll Rifler  
+_npc_troll_ar2_  
+Default health: 1250HP  
+Category: Type_Mutation  
+  
+# <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="32"/> Z-Main  
+_npc_zmain_headcrabzombie_  
+Default health: Miniboss health scaling (Base 20.0HP)  
+Category: Type_Mutation  
+  
+# <img src="repo_img/norm_poison_zombie.png" alt="A" width="32"/> Z-Main Poison Zombie  
+_npc_zmain_poisonzombie_  
+Default health: 5000HP  
+Category: Type_Mutation  
+  
+# <img src="./builtin_img/missing.png" alt="F" width="32"/> Z-Main Headcrab  
+_npc_zmain_headcrab_  
+Default health: Miniboss health scaling (Base 20.0HP)  
+Category: Type_Mutation  
+Zmaining is full time job now.  
+# <img src="repo_img/medic.png" alt="D" width="32"/> Sphynx  
+_npc_sphynx_  
+Default health: 1000HP  
+Flags: Miniboss, Crits  
+Category: Type_Mutation  
+Rumors say this beast was created in the Abandoned Lab. It emits noxious gasses and heals zombies.  
+# <img src="repo_img/tank.png" alt="D" width="32"/> Petrisis' Baron  
+_npc_petrisisbaron_  
+Default health: 1000HP  
+Flags: Miniboss, Crits  
+Category: Type_Mutation  
+It's neverending hunger works very well against barricades. The ability to regenerate health per barricade hit makes it very dangerous. Not very effective against humans.  
+# <img src="repo_img/cyanheavysoul.png" alt="A" width="32"/> Cyan Heavy  
+_npc_cyan_heavy_  
+Default health: 1000000000000HP  
+Category: Type_Mutation  
+  
+# <img src="repo_img/male07.png" alt="A" width="32"/> Male 07  
+_npc_male07_  
+Default health: ?  
+Category: Type_Mutation  
+  
+# <img src="repo_img/troll.png" alt="A" width="32"/> Troll RPG Carrier  
+_npc_troll_rpg_  
+Default health: 550HP  
+Category: Type_Mutation  
+  
+# <img src="repo_img/mb_spirit.png" alt="A" width="32"/> Wandering Spirit  
+_npc_wandering_spirit_  
+Default health: Miniboss health scaling (Base 50.0HP)  
+Category: Type_Special  
+Spirit that couldnt move on, free it.  
+Deals Massive damage, heals on attack, if it hits 4 players it splits apart.  
+# <img src="repo_img/orangeheavysoul.png" alt="A" width="32"/> Orange Heavy  
+_npc_orange_heavy_  
+Default health: 1000000000000HP  
+Category: Type_Mutation  
+  
+# <img src="repo_img/kevinmery.png" alt="A" width="32"/> kevinmery2009  
+_npc_kevinmery2009_  
+Default health: 700HP  
+Category: Type_Mutation  
+  
+# <img src="repo_img/baby.png" alt="A" width="32"/> Baby  
+_npc_baby_  
+Default health: 300HP  
+Category: Type_COF  
+An annoying little baby.   
+-Kills itself on contact, dealing damage  
+# <img src="repo_img/sewmo.png" alt="A" width="32"/> Sewmo  
+_npc_sewmo_  
+Default health: 400HP  
+Category: Type_COF  
+Tanky, attacks with its tongue, therefore it has extra melee range.  
+# <img src="repo_img/stranger.png" alt="A" width="32"/> Stranger  
+_npc_stranger_  
+Default health: 300HP  
+Category: Type_COF  
+A man with a book for a head.   
+-Deals only ranged damage.   
+-Has infinite range.  
+# <img src="repo_img/crazylady.png" alt="A" width="32"/> Crazy Lady  
+_npc_crazylady_  
+Default health: 300HP  
+Category: Type_COF  
+A crazed lady who attacks you with a knife.   
+-Attacks inflict a debuff that decreases movement speed.  
+# <img src="repo_img/blueheavysoul.png" alt="A" width="32"/> Blue Heavy  
+_npc_blue_heavy_  
+Default health: 1000000000000HP  
+Category: Type_Mutation  
+  
+# <img src="repo_img/pap.png" alt="A" width="32"/> Pack-a-Punch  
+_npc_packapunch_  
+Default health: ?  
+Category: Type_Mutation  
+  
+# <img src="repo_img/perk.png" alt="A" width="32"/> Perk Machine  
+_npc_perkmachine_  
+Default health: ?  
+Category: Type_Mutation  
+  
+# <img src="./builtin_img/missing.png" alt="E" width="32"/> Anti-Camp Temperal Buster  
+_npc_buster_man_  
+Default health: 3000HP  
+Flags: Crits  
+Category: Type_Mutation  
+  
+# <img src="repo_img/ammobox.png" alt="A" width="32"/> Ammo Box  
+_npc_ammobox_  
+Default health: ?  
+Category: Type_Mutation  
+  
+# <img src="repo_img/purpleheavysoul.png" alt="A" width="32"/> Purple Heavy  
+_npc_purple_heavy_  
+Default health: 1000000000000HP  
+Category: Type_Mutation  
+  
+# <img src="./builtin_img/missing.png" alt="E" width="32"/> nothing  
+_npc_error_melee_  
+Default health: 700HP  
+Category: Type_Mutation  
+Example Text!  
+# <img src="./builtin_img/missing.png" alt="E" width="32"/> nothing  
+_npc_error_ranged_  
+Default health: 700HP  
+Category: Type_Mutation  
+Example Text!  
+# <img src="repo_img/toddhoward.png" alt="A" width="32"/> Todd Howard  
+_npc_toddhoward_  
+Default health: 25000HP  
+Flags: Miniboss, Crits  
+Category: Type_Mutation  
+  
+# <img src="./builtin_img/missing.png" alt="F" width="32"/> Headcrab  
+_npc_headcrab_  
+Default health: 200HP  
+Category: Type_Mutation  
+A 'crab' that tries to latch onto your head, very fast and annoying.  
+# <img src="repo_img/greenheavysoul.png" alt="A" width="32"/> Green Heavy  
+_npc_green_heavy_  
+Default health: 1000000000000HP  
+Category: Type_Mutation  
+  
+# <img src="repo_img/yellowheavysoul.png" alt="A" width="32"/> Yellow Heavy  
+_npc_yellow_heavy_  
+Default health: 1000000000000HP  
+Category: Type_Mutation  
+  
+# <img src="repo_img/mb_guln.png" alt="A" width="32"/> Guln the Fallen One  
+_npc_fallen_warrior_  
+Default health: Miniboss health scaling (Base 100.0HP)  
+Category: Type_Special  
+Casts an aura of attack reduction.  
+When dying, this stays for 1 more wave.  
+Once half health, deals more damage and ignites you.  
+# <img src="repo_img/ds_bishop.png" alt="A" width="32"/> Tidelinked Bishop  
+_npc_tidelinkedbishop_  
+Default health: 40000HP  
+Flags: Normal, Miniboss  
+Category: Type_Seaborn  
+A bishop that has partially mutated.  
+It is partly human, partly—  
+Uses a ranged attack  
+- When its 'Other Half' is alive and not in coma, enters a coma when HP reaches 0 and begins regenerating revives when HP reaches max  
+# <img src="./builtin_img/missing.png" alt="F" width="32"/> Zombine  
+_npc_zombine_  
+Default health: 20000HP  
+Category: Type_Mutation  
+  
+# <img src="repo_img/suicider.png" alt="A" width="32"/> Suicider  
+_npc_suicider_  
+Default health: 400HP  
+Category: Type_COF  
+A man on the brink of committing suicide.   
+-Deals only ranged damage.   
+-Predict their shots.   
+-If gotten close to, kills themself, deal damage to nearby enemies  
+# <img src="repo_img/chaos_cultist.png" alt="A" width="32"/> Chaos Injured Cultist  
+_npc_chaos_injured_cultist_  
+Default health: 1500HP  
+Flags: Miniboss  
+Category: Type_BlueParadox  
+Hes on the brink of death.  
+Summons extreme slow areas that nerf attackspeed, and deal immensive damage if power reaches 100%, recives power when taking damage.  
+Kicks very strongly.  
+# <img src="./builtin_img/missing.png" alt="F" width="32"/> Poison Headcrab  
+_npc_poisonheadcrab_  
+Default health: 200HP  
+Category: Type_Mutation  
+Yet another crab that tries to latch onto your head, inflicts bleed on hit.  
+# <img src="./builtin_img/missing.png" alt="F" width="32"/> Nightmare  
+_npc_nightmare_  
+Default health: 400HP  
+Flags: Miniboss, Crits  
+Category: Type_Mutation  
+Stronger than the every day zombie in almost every way, the Nightmare is a force to be reckoned with. One swipe of its claws is enough to put down almost any person.  
+# <img src="./builtin_img/missing.png" alt="F" width="32"/> Rebel  
+_npc_citizen_  
+Default health: 150HP  
+Category: Type_Ally  
+Survivor of zombies and outlaw of all. Assist them and they will assist you.  
+Interact with them to give them orders.  
+Their damage scales with your cash.  
+# <img src="repo_img/faster.png" alt="A" width="32"/> Faster  
+_npc_faster_  
+Default health: 300HP  
+Category: Type_COF  
+A mutilated woman with blade-like appendages for her arms and legs.   
+-Applies bleed on hit  
+# <img src="repo_img/crazylady.png" alt="A" width="32"/> Children  
+_npc_children_  
+Default health: 300HP  
+Category: Type_COF  
+Just like real-life children, they are annoying as hell.   
+-Applies bleed on hit.  
+# <img src="repo_img/psycho.png" alt="A" width="32"/> Psycho  
+_npc_psycho_  
+Default health: 400HP  
+Category: Type_COF  
+A man who moves quickly and wields an axe.   
+-Very fast  
+# <img src="./builtin_img/missing.png" alt="F" width="32"/> Cured Purnell  
+_npc_cured_purnell_  
+Default health: 10000HP  
+Category: Type_Ally  
+He was always on your side.  
+# <img src="repo_img/heavy.png" alt="D" width="32"/> Xeno Malfunctioning Robot  
+_npc_xenomalf_robot_  
+Default health: 30000HP  
+Flags: Miniboss, Crits  
+Category: Type_COF  
+A Xeno Robot that overheats after hitting enough targets. Overheat releases a shockwave that deals massive AoE damage. Figment of Simon's Mind.  
+# <img src="repo_img/taller.png" alt="A" width="32"/> Taller  
+_npc_taller_  
+Default health: 300HP  
+Category: Type_COF  
+A giant, distorted, man.   
+-Attacks launch target back and fully stuns them for a few seconds.  
+# <img src="repo_img/corruptedbarney.png" alt="A" width="32"/> Corrupted Barney  
+_npc_corruptedbarney_  
+Default health: 400HP  
+Flags: Miniboss, Crits  
+Category: Type_Raid  
+I̶̡̡͕̟̍͋͑̒ț̵̜̈̉̉'̶̹̃͜s̸̟̗̺̀͐͠ ̵͐̃͜m̴̹̩̓̏̑̕è̷̖͍ ̵̡̮̟̑̾͝G̷͚͍̈́͆͜ő̶̡̧̀̃͒r̵̛̘̙̳̐͝d̵̹̼̭̃̌̀͘ö̶̙͖̬́̄n̷̫̾̈,̸̨̻̲̩̿͛̒͠ ̴̢̼̝̗͛͊͋͠B̸̩̜̲̔a̵̙̜͈͔̐r̵̜͂ṇ̵̥̯̥͊́̏̎e̵̦̙͘y̸̪̏͌ f̷̭̋͆̌ŕ̵͇̦͈͎͗͝ó̶̞̐̇m̵̡̭͔̦̃̚̚ ̶̠̞̝̓̈̎̀B̵͚̼̯̕ľ̴̝̙͕̭́a̷̬̔c̸̟̅́k̶ M̴̬̐͘͝e̶̺̹͋̌͆s̷̻͔̙̅͗͜a̵̢͔̍͛̚  
+# <img src="repo_img/matrix_scout.png" alt="A" width="32"/> Agent John  
+_npc_agent_john_  
+Default health: 700HP  
+Category: Type_Matrix  
+The most basic of agents.   
+-No special Effects.  
+# <img src="repo_img/matrix_spy.png" alt="A" width="32"/> Agent James  
+_npc_agent_james_  
+Default health: 700HP  
+Category: Type_Matrix  
+A less basic agent, but doesn't have anything special.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.  
+# <img src="repo_img/matrix_sniper_agility.png" alt="A" width="32"/> Agent Chase  
+_npc_agent_chase_  
+Default health: 700HP  
+Category: Type_Matrix  
+This agent starts extremely slow, but gains velocity over time, uncapped.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-Gains more movement speed over time.  
+# <img src="repo_img/matrix_engineer_reflect.png" alt="A" width="32"/> Agent Dave  
+_npc_agent_dave_  
+Default health: 700HP  
+Category: Type_Matrix  
+He has the ability to reflect incoming attacks, gaining insane resistance under reflect.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-Able to go into a reflecting state, turning himself green, and reflects damage taken back to the attacker.  
+# <img src="repo_img/matrix_demoman_plague.png" alt="A" width="32"/> Agent Graham  
+_npc_agent_graham_  
+Default health: 700HP  
+Category: Type_Matrix  
+Applies insane Corruption Debuff.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.  
+# <img src="repo_img/matrix_engineer_reflect.png" alt="A" width="32"/> Hijacked Red Pill  
+_npc_giant_reflector_  
+Default health: 5000HP  
+Flags: Miniboss  
+Category: Type_Matrix  
+Much more powerful than any regular Agents, humans are stronger than AI after-all...  
+# <img src="repo_img/matrix_soldier_haste.png" alt="A" width="32"/> Agent Steve  
+_npc_agent_steve_  
+Default health: 700HP  
+Category: Type_Matrix  
+Attacks faster the less health he has.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-The more he is hurt, the faster he attacks.  
+# <img src="repo_img/matrix_soldier_haste.png" alt="A" width="32"/> Hijacked Red Pill  
+_npc_giant_haste_  
+Default health: 5000HP  
+Flags: Miniboss  
+Category: Type_Matrix  
+Much more powerful than any regular Agents, humans are stronger than AI after-all...  
+# <img src="repo_img/matrix_heavy_knockout.png" alt="A" width="32"/> Agent Alexander  
+_npc_agent_alexander_  
+Default health: 700HP  
+Category: Type_Matrix  
+A agent that gets stronger the lower his health is.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-The more he is hurt, the more damage he deals.  
+# <img src="repo_img/matrix_medic_regeneration.png" alt="A" width="32"/> Agent Alan  
+_npc_agent_alan_  
+Default health: 700HP  
+Category: Type_Matrix  
+This agent gets buffed if you're too close to his proximity.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-Buffs himself if enemies are near him.  
+# <img src="repo_img/matrix_heavy_knockout.png" alt="A" width="32"/> Hijacked Red Pill  
+_npc_giant_knockout_  
+Default health: 5000HP  
+Flags: Miniboss  
+Category: Type_Matrix  
+Much more powerful than any regular Agents, humans are stronger than AI after-all...  
+# <img src="repo_img/matrix_agent_thompson.png" alt="A" width="32"/> Agent Thompson  
+_npc_agent_thompson_  
+Default health: 700HP  
+Flags: Miniboss, Crits  
+Category: Type_Matrix  
+Independent Agent.  
+Appears to have the ability to teleport behind the enemy on hit.  
+# <img src="repo_img/matrix_pyro_plague.png" alt="A" width="32"/> Agent Tyler  
+_npc_agent_tyler_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Graham.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.  
+# <img src="repo_img/matrix_scout.png" alt="A" width="32"/> Agent Josh  
+_npc_agent_josh_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent John.   
+-No special Effects.  
+# <img src="repo_img/matrix_sniper_haste.png" alt="A" width="32"/> Agent Jack  
+_npc_agent_jack_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Steve.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-The more he is hurt, the faster he attacks.  
+# <img src="repo_img/matrix_engineer_agility.png" alt="A" width="32"/> Agent Kenneth  
+_npc_agent_kenneth_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Chase.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-Gains more movement speed over time.  
+# <img src="repo_img/matrix_spy.png" alt="A" width="32"/> Agent Jim  
+_npc_agent_jim_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent James.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.  
+# <img src="repo_img/matrix_medic_regeneration.png" alt="A" width="32"/> Agent Paul  
+_npc_agent_paul_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Alan.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-Buffs himself if enemies are near him.  
+# <img src="repo_img/matrix_medic_regeneration.png" alt="A" width="32"/> Hijacked Red Pill  
+_npc_giant_regeneration_  
+Default health: 5000HP  
+Flags: Miniboss  
+Category: Type_Matrix  
+Much more powerful than any regular Agents, humans are stronger than AI after-all...  
+# <img src="repo_img/matrix_soldier_knockout.png" alt="A" width="32"/> Agent Eric  
+_npc_agent_eric_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Alexander.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-The more he is hurt, the more damage he deals.  
+# <img src="repo_img/matrix_merovingian.png" alt="A" width="32"/> Merovingian  
+_npc_merovingian_  
+Default health: 700HP  
+Category: Type_Matrix  
+Generally nearly the same as other Spy Agents.  
+Hitting a barricade will cause him to create a temporary spawn point on it.  
+# <img src="repo_img/matrix_demoman_reflect.png" alt="A" width="32"/> Agent Wayne  
+_npc_agent_wayne_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Dave.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-Able to go into a reflecting state, turning himself green, and reflects damage taken back to the attacker.  
+# <img src="repo_img/matrix_twin.png" alt="A" width="32"/> Twin No.  
+_npc_twins_  
+Default health: 700HP  
+Category: Type_Matrix  
+We are getting aggravated.  
+Yes we are.  
+They share the same characteristics and skill sets.  
+Better focus on one of them to prevent them from fully healing back.  
+# <img src="repo_img/matrix_spy.png" alt="A" width="32"/> Agent Chris  
+_npc_agent_chris_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Jim.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.  
+# <img src="repo_img/matrix_scout.png" alt="A" width="32"/> Agent Sam  
+_npc_agent_sam_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Josh.   
+-No special Effects.  
+# <img src="repo_img/matrix_medic_regeneration.png" alt="A" width="32"/> Agent Chad  
+_npc_agent_chad_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Paul.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-Buffs himself if enemies are near him.  
+# <img src="repo_img/matrix_soldier_knockout.png" alt="A" width="32"/> Agent Dick  
+_npc_agent_dick_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Eric.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-The more he is hurt, the more damage he deals.  
+# <img src="repo_img/matrix_sniper_haste.png" alt="A" width="32"/> Agent Ben  
+_npc_agent_ben_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Jack.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-The more he is hurt, the faster he attacks.  
+# <img src="repo_img/matrix_pyro_plague.png" alt="A" width="32"/> Agent Mike  
+_npc_agent_mike_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Tyler.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.  
+# <img src="repo_img/matrix_agent_jackson.png" alt="A" width="32"/> Agent Jackson  
+_npc_agent_jackson_  
+Default health: 700HP  
+Category: Type_Matrix  
+Independent Agent. Acts as a spawn point for the other agents.  
+# <img src="repo_img/matrix_heavy_reflect.png" alt="A" width="32"/> Agent Ian  
+_npc_agent_ian_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Wayne.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-Able to go into a reflecting state, turning himself green, and reflects damage taken back to the attacker.  
+# <img src="repo_img/matrix_agent_johnson.png" alt="A" width="32"/> Agent Johnson  
+_npc_agent_johnson_  
+Default health: 700HP  
+Category: Type_Matrix  
+Independent Agent.  
+Adapts very fast to the type of damage he takes.  
+Better have a balanced team of melee and ranged users.  
+# <img src="repo_img/matrix_scout.png" alt="A" width="32"/> Agent Todd  
+_npc_agent_todd_  
+Default health: 700HP  
+Category: Type_Matrix  
+Strongest variant of Agent Sam.   
+-No special Effects.  
+# <img src="repo_img/matrix_soldier_knockout.png" alt="A" width="32"/> Agent Kurt  
+_npc_agent_kurt_  
+Default health: 700HP  
+Category: Type_Matrix  
+Strongest variant of Agent Dick.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-The more he is hurt, the more damage he deals.  
+# <img src="repo_img/matrix_pyro_plague.png" alt="A" width="32"/> Agent Jeremy  
+_npc_agent_jeremy_  
+Default health: 700HP  
+Category: Type_Matrix  
+Strongest variant of Agent Mike.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.  
+# <img src="repo_img/matrix_heavy_reflect.png" alt="A" width="32"/> Agent Spencer  
+_npc_agent_spencer_  
+Default health: 700HP  
+Category: Type_Matrix  
+Strongest variant of Agent Ian.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-Able to go into a reflecting state, turning himself green, and reflects damage taken back to the attacker.  
+# <img src="repo_img/matrix_engineer_agility.png" alt="A" width="32"/> Agent Zack  
+_npc_agent_zack_  
+Default health: 700HP  
+Category: Type_Matrix  
+Stronger variant of Agent Kenneth.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-Gains more movement speed over time.  
+# <img src="repo_img/matrix_engineer_agility.png" alt="A" width="32"/> Agent Logan  
+_npc_agent_logan_  
+Default health: 700HP  
+Category: Type_Matrix  
+Strongest variant of Agent Zach.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-Gains more movement speed over time.  
+# <img src="repo_img/matrix_medic_regeneration.png" alt="A" width="32"/> Agent Henry  
+_npc_agent_henry_  
+Default health: 700HP  
+Category: Type_Matrix  
+Strongest variant of Agents Chad.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-Buffs himself if enemies are near him.  
+# <img src="repo_img/matrix_sniper_haste.png" alt="A" width="32"/> Agent Ross  
+_npc_agent_ross_  
+Default health: 700HP  
+Category: Type_Matrix  
+Strongest variant of Agent Ben.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-The more he is hurt, the faster he attacks.  
+# <img src="repo_img/matrix_agent_jones.png" alt="A" width="32"/> Agent Jones  
+_npc_agent_jones_  
+Default health: 700HP  
+Category: Type_Matrix  
+Independent Agent.  
+Has a continuous pull around him, don't get pinned.  
+# <img src="repo_img/matrix_spy.png" alt="A" width="32"/> Agent Connor  
+_npc_agent_connor_  
+Default health: 700HP  
+Category: Type_Matrix  
+Strongest variant of Agent Chris.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.  
+# <img src="repo_img/mrx.png" alt="A" width="32"/> Vivithorn  
+_npc_xeno_mrx_  
+Default health: 20000000HP  
+Flags: Miniboss, Crits  
+Category: Type_Raid  
+Activator of the xeno infection source. He won't let you stop him from infecting the world with the Xeno infection.   
+-Melee attack hits multiple times and launches the target at the end.   
+-Able to start sprinting towards the closest enemy, starting slow and gaining speed until he grabs someone. He will pick them up and snap their neck. Dropping them onto the floor afterward, and stunning them for a few seconds   
+-Occasionally charges to the closest enemy, ramming into them. This will deal damage and knockback on contact. At the end of this, he will be dazed for a few seconds.  
+# <img src="repo_img/combine_elite.png" alt="A" width="32"/> Voided W.F. Elite  
+_npc_voided_combine_soldier_elite_  
+Default health: 1500HP  
+Category: Type_Mutation  
+A W.F. Elite controled by the void.  
+-Has a ranged attack and reloads.   
+-Shoots 3 explosive projectiles one after another.  
+# <img src="repo_img/combine_pistol.png" alt="A" width="32"/> Voided Metro Cop  
+_npc_voided_combine_police_pistol_  
+Default health: 550HP  
+Category: Type_Mutation  
+A Metro Cop controled by the void.   
+-Has a ranged attack and reloads.   
+-Stunstick applies cripple debuff  
+# <img src="repo_img/combine_shotgun.png" alt="A" width="32"/> Voided W.F. Shotgunner  
+_npc_voided_combine_soldier_shotgun_  
+Default health: 650HP  
+Category: Type_Mutation  
+A W.F. Shotgunner controled by the void. Deals only Ranged damage.   
+-Lunges at you to close the distance.   
+-Very Fast  
+# <img src="repo_img/combine_smg.png" alt="A" width="32"/> Voided Metro Raider  
+_npc_voided_combine_police_smg_  
+Default health: 700HP  
+Category: Type_Mutation  
+A Metro Raider controled by the void.   
+Melee resistances will not help against this enemy.  
+-Has a ranged attack.  
+-Attacks inflict void elemental damage  
+# <img src="repo_img/combine_rifle.png" alt="A" width="32"/> Voided W.F. Rifler  
+_npc_voided_combine_soldier_ar2_  
+Default health: 1250HP  
+Category: Type_Mutation  
+A W.F. Rifler controled by the void.   
+-Has a ranged attack.   
+-Once they reload once they wont have to again.  
+# <img src="./builtin_img/missing.png" alt="E" width="32"/> Hunter  
+_npc_hunter_  
+Default health: 1000HP  
+Category: Type_Mutation  
+A dog-like creature that isn't very friendly to Mercenaries.  
+Will occasionally charge, gaining 50 percent resistance while actively charging.  
+Will occasionally fire flechettes.  
+Every 5th hit, it'll skewer whatever is in its way, dealing extra damage and inflicting bleed.  
+# <img src="./builtin_img/missing.png" alt="E" width="32"/> Lost Knight  
+_npc_combine_lost_knight_  
+Default health: 90000HP  
+Category: Type_Mutation  
+This Knight does not belong here.  
+A thick fog enters the room with the Knight.  
+The Knight applies 3 permanent buffs on every enemy.  
+Better not leave him as the last one alive...  
+# <img src="repo_img/omega.png" alt="A" width="32"/> Omega  
+_npc_omega_raid_  
+Default health: 1000000HP  
+Flags: Miniboss, Crits  
+Category: Type_Raid  
+He has come to save Bob from Whiteflower's Soldiers.  
+The unfortunate part? He thinks you're a part of them.  
+Despite performing hand-to-hand combat, he still keeps his trusty Rocket Launcher with him.  
+After enough hits, his hands will start generating enough energy to perform a powerful attack.  
+# <img src="./builtin_img/missing.png" alt="F" width="32"/> W.F. Subject  
+_npc_stalker_combine_  
+Default health: 6666HP  
+Category: Type_Special  
+Immortal, run.  

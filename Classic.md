@@ -749,7 +749,7 @@ always 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/>  [The Endspe
 200 <img src="repo_img/ds_predator.png" alt="A" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  2000HP  
 always 1 <img src="repo_img/ds_founder.png" alt="A" width="16"/> Regressed [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)   2100HP  
 always 1 <img src="repo_img/ds_brandguide.png" alt="A" width="16"/> Regressed [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)   5700HP  
-always 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> The Endspeaker, Will of We Many  [dynamic] Normal Miniboss  
+always 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> The Endspeaker, Will of We Many  ? Normal Miniboss  
 ## 25  
 125 <img src="repo_img/ds_slider.png" alt="A" width="16"/> Elite [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)   540HP  
 125 <img src="repo_img/ds_runner.png" alt="A" width="16"/> Elite [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)   450HP  
@@ -764,7 +764,7 @@ always 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> The Endspeak
 75 <img src="repo_img/ds_swarmcaller.png" alt="A" width="16"/>  [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)  3000HP  
 always 1 <img src="repo_img/ds_predator.png" alt="A" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  2000HP  
 always 1 <img src="repo_img/ds_swarmcaller.png" alt="A" width="16"/> Regressed [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)   3000HP  
-always 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> The Endspeaker, Will of We Many  [dynamic] Normal Miniboss  
+always 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> The Endspeaker, Will of We Many  ? Normal Miniboss  
 ## 30  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> Stultifer Cantus (Song of Fools) by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/bat_dsdevr.mp3)  
 250 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> Elite [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)   1500HP  
@@ -778,7 +778,7 @@ always 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> The Endspeak
 125 <img src="repo_img/ds_swarmcaller.png" alt="A" width="16"/> Elite [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)   4200HP  
 always 1 <img src="repo_img/ds_spewer.png" alt="A" width="16"/> Regressed [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)   1200HP  
 always 1 <img src="repo_img/ds_reefbreaker.png" alt="A" width="16"/> Regressed [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)   6000HP  
-always 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> The Endspeaker, Will of We Many  [dynamic] Normal Miniboss Crits  
+always 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> The Endspeaker, Will of We Many  ? Normal Miniboss Crits  
 ## 35  
 150 <img src="repo_img/ds_scout.png" alt="A" width="16"/>  [Seaborn Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-scout)  3500HP  
 100 <img src="repo_img/ds_soldier.png" alt="A" width="16"/>  [Seaborn Soldier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-soldier)  8000HP  
@@ -860,7 +860,7 @@ always 1 <img src="repo_img/ds_quintus.png" alt="A" width="16"/>  [Sal Viento Bi
 always 1 <img src="repo_img/ds_predator.png" alt="A" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  15000HP  
 always 1 <img src="repo_img/ds_spewer.png" alt="A" width="16"/>  [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  5000HP  
 always 1 <img src="repo_img/ds_reefbreaker.png" alt="A" width="16"/>  [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  20000HP  
-always 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> The Endspeaker, Will of We Many  [dynamic] Normal Miniboss Crits  
+always 1 <img src="repo_img/ds_endspeaker.png" alt="A" width="16"/> The Endspeaker, Will of We Many  ? Normal Miniboss Crits  
 150 <img src="repo_img/ds_scout.png" alt="A" width="16"/>  [Seaborn Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-scout)  30000HP  
 100 <img src="repo_img/ds_soldier.png" alt="A" width="16"/>  [Seaborn Soldier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-soldier)  35000HP  
 150 <img src="repo_img/ds_pyro.png" alt="A" width="16"/>  [Seaborn Pyro](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-pyro)  25000HP  
