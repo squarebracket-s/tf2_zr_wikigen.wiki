@@ -1,6 +1,5 @@
 Starting cash: $700  
-# Wavesets  
-- [Bloonarius TD](#bloonarius-td)  
+  
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Secondary Mercs](#secondary-mercs)  

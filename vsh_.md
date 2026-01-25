@@ -1,6 +1,5 @@
 Starting cash: $85000  
-# Wavesets  
-- [Gladiator Arena](#gladiator-arena)  
+  
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  

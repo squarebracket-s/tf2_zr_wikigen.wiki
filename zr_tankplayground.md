@@ -1,6 +1,5 @@
 Starting cash: $10000  
-# Wavesets  
-- [Taaannnkk!](#taaannnkk!)  
+  
 # Taaannnkk!  
 [Back to top](#wavesets)  
 Only Tanks spawn in this mode.  

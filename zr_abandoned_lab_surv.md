@@ -1,7 +1,5 @@
 Starting cash: $700  
-# Wavesets  
-- [Sea Monster Annihilation ⚠](#sea-monster-annihilation-⚠)  
-- [Xeno Investigation ⚠](#xeno-investigation-⚠)  
+  
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  

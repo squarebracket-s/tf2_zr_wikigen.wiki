@@ -1,6 +1,5 @@
 Starting cash: $700  
-# Wavesets  
-- [Combine Army [Omega]](#combine-army-omega)  
+  
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Secondary Mercs](#secondary-mercs)  

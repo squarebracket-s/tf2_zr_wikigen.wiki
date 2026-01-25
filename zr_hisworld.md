@@ -1,6 +1,5 @@
 Starting cash: $700  
-# Wavesets  
-- [Insanity](#insanity)  
+  
 # Insanity  
 [Back to top](#wavesets)  
   

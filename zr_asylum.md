@@ -1,6 +1,5 @@
 Starting cash: $1500  
-# Wavesets  
-- [Busting [Advanced]](#busting-advanced)  
+  
 # Modifiers  
 - [Busting](#busting)  
 # Busting [Advanced]  

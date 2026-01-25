@@ -1,6 +1,5 @@
 Starting cash: $700  
-# Wavesets  
-- [Insanity](#insanity)  
+  
 # Insanity  
 [Back to top](#wavesets)  
 After defeating Smith, the survivors find themselves in a(n) (un)known forest...  

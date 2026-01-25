@@ -1,6 +1,5 @@
 Starting cash: $700  
-# Wavesets  
-- [Respawn](#respawn)  
+  
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Secondary Mercs](#secondary-mercs)  

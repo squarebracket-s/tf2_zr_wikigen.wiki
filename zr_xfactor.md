@@ -1,7 +1,5 @@
 Starting cash: $700  
-# Wavesets  
-- [Bloons TD](#bloons-td)  
-- [Alt Bloons TD](#alt-bloons-td)  
+  
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Secondary Mercs](#secondary-mercs)  

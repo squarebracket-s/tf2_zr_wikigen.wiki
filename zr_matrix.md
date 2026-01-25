@@ -1,10 +1,8 @@
 Starting cash: $700  
-# Wavesets  
-- [The Matrix](#the-matrix)  
+  
 # The Matrix  
 [Back to top](#wavesets)  
   
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:**  by  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" alt="cross" width="16"/>  
 ## 1  
 10 <img src="repo_img/matrix_scout.png" alt="A" width="16"/>  [Agent John](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-john)  700HP  
 ## 2  

@@ -1,6 +1,5 @@
 Starting cash: $700  
-# Wavesets  
-- [Tower Defense](#tower-defense)  
+  
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Secondary Mercs](#secondary-mercs)  

@@ -1,17 +1,5 @@
 Starting cash: $4130  
-# Wavesets  
-- [cash](#cash)  
-- [gift_drop_chance_multiplier](#gift_drop_chance_multiplier)  
-- [grigori_special_shop_logic](#grigori_special_shop_logic)  
-- [resourceregen](#resourceregen)  
-- [fakemaxwaves](#fakemaxwaves)  
-- [10](#10)  
-- [20](#20)  
-- [30](#30)  
-- [40](#40)  
-- [45](#45)  
-- [46](#46)  
-- [Freeplay](#freeplay)  
+  
 ## 10  
 always 1 <img src="repo_img/messenger.png" alt="A" width="16"/>  [The Messenger](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-messenger)  85000HP  
 ## 20  
