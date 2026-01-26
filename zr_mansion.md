@@ -6,47 +6,47 @@ Starting cash: $2500
 - [Old Times](#old-times)  
 # Survival  
 No shitcading, guys.  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" alt="music" width="16"/> **Setup:** I don't fucking know by it's from Zombie Survival [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" alt="download" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/beats/defaultzombiev2/1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** I don't fucking know by it's from Zombie Survival [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/beats/defaultzombiev2/1.mp3)  
 ## 1  
-1000 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  1000HP  
-9000 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  750HP  
+1000 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  1000HP  
+9000 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  750HP  
 ## 2  
-500 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  3000HP  
-500 <img src="./builtin_img/missing.png" alt="F" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  1500HP  
-1000 <img src="./builtin_img/missing.png" alt="F" width="16"/>  [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  1500HP  
-8000 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  3000HP  
+500 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  3000HP  
+500 <img src="./builtin_img/missing.png" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  1500HP  
+1000 <img src="./builtin_img/missing.png" width="16"/>  [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  1500HP  
+8000 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  3000HP  
 ## 3  
-500 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  4500HP  
-500 <img src="./builtin_img/missing.png" alt="F" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  2000HP  
-2000 <img src="./builtin_img/missing.png" alt="F" width="16"/>  [Poison Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-headcrab)  2500HP  
-2000 <img src="repo_img/norm_poison_zombie.png" alt="A" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  5000HP  
-6000 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  4500HP  
+500 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  4500HP  
+500 <img src="./builtin_img/missing.png" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  2000HP  
+2000 <img src="./builtin_img/missing.png" width="16"/>  [Poison Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-headcrab)  2500HP  
+2000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  5000HP  
+6000 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  4500HP  
 ## 4  
-always 1 <img src="repo_img/mb_l4dtank.png" alt="A" width="16"/>  [L4D2 Tank](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-l4d2-tank)  150000HP  
-1000 <img src="./builtin_img/missing.png" alt="F" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  3500HP  
-2000 <img src="repo_img/norm_poison_zombie.png" alt="A" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  6500HP  
-4000 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  6000HP  
-6000 <img src="repo_img/norm_fast_zombie.png" alt="A" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  3000HP  
+always 1 <img src="repo_img/mb_l4dtank.png" width="16"/>  [L4D2 Tank](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-l4d2-tank)  150000HP  
+1000 <img src="./builtin_img/missing.png" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  3500HP  
+2000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  6500HP  
+4000 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  6000HP  
+6000 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  3000HP  
 ## 5  
-always 1 <img src="repo_img/tank.png" alt="D" width="16"/>  [Petrisis' Baron](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-petrisis'-baron)  300000HP Miniboss Crits  
-2000 <img src="repo_img/norm_poison_zombie.png" alt="A" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  9500HP  
-500 <img src="repo_img/norm_poison_zombie.png" alt="A" width="16"/>  [Z-Main Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-poison-zombie)  9500HP  
-500 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  9500HP  
-2000 <img src="./builtin_img/missing.png" alt="F" width="16"/>  [Poison Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-headcrab)  5000HP  
-1000 <img src="repo_img/norm_fast_zombie.png" alt="A" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  4000HP  
-4000 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  9000HP  
+always 1 <img src="repo_img/tank.png" width="16"/>  [Petrisis' Baron](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-petrisis'-baron)  300000HP Miniboss Crits  
+2000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  9500HP  
+500 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Z-Main Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-poison-zombie)  9500HP  
+500 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  9500HP  
+2000 <img src="./builtin_img/missing.png" width="16"/>  [Poison Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-headcrab)  5000HP  
+1000 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  4000HP  
+4000 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  9000HP  
 ## 6  
-always 1 <img src="repo_img/medic.png" alt="D" width="16"/>  [Sphynx](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sphynx)  450000HP Miniboss Crits  
-1000 <img src="repo_img/norm_fast_zombie.png" alt="A" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  5000HP  
-1000 <img src="./builtin_img/missing.png" alt="F" width="16"/>  [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  5000HP  
-1000 <img src="repo_img/norm_poison_zombie.png" alt="A" width="16"/>  [Z-Main Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-poison-zombie)  5000HP  
-500 <img src="./builtin_img/missing.png" alt="F" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  5000HP  
-2000 <img src="repo_img/norm_poison_zombie.png" alt="A" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  11000HP  
-1500 <img src="repo_img/norm_headcrab_zombie.png" alt="A" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  10500HP  
+always 1 <img src="repo_img/medic.png" width="16"/>  [Sphynx](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sphynx)  450000HP Miniboss Crits  
+1000 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  5000HP  
+1000 <img src="./builtin_img/missing.png" width="16"/>  [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  5000HP  
+1000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Z-Main Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-poison-zombie)  5000HP  
+500 <img src="./builtin_img/missing.png" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  5000HP  
+2000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  11000HP  
+1500 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  10500HP  
 ## 7  
-always 1 <img src="./builtin_img/missing.png" alt="F" width="16"/>  [Nightmare](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nightmare)  600000HP Miniboss Crits  
-100 <img src="repo_img/norm_poison_zombie.png" alt="A" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  15000HP  
-6000 <img src="./builtin_img/missing.png" alt="F" width="16"/>  [Zombine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zombine)  35000HP  
+always 1 <img src="./builtin_img/missing.png" width="16"/>  [Nightmare](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nightmare)  600000HP Miniboss Crits  
+100 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  15000HP  
+6000 <img src="./builtin_img/missing.png" width="16"/>  [Zombine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zombine)  35000HP  
 # Chaos Intrusion  
 [Back to top](#modifiers)  
 Minimum level: 500.0  
