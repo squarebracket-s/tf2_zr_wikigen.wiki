@@ -1,23 +1,23 @@
 **Available tags:** 
- - #Support  
- - #Summon  
- - #Cash-Recovery  
- - #Crowd-Control  
+ - #Fast-Recovery  
  - #AoE  
- - #AOE  
- - #Brusts  
- - #Knockback  
- - #Survival  
  - #DoT  
  - #Burst  
- - #Mobility  
- - #Healing  
- - #DPS  
- - #Debuff  
- - #Melee  
- - #Defense  
+ - #Knockback  
+ - #Survival  
+ - #Summon  
  - #RNG  
- - #Fast-Recovery  
+ - #Mobility  
+ - #Defense  
+ - #Crowd-Control  
+ - #DPS  
+ - #Cash-Recovery  
+ - #Healing  
+ - #Brusts  
+ - #Debuff  
+ - #AOE  
+ - #Melee  
+ - #Support  
 ## Weapons  
 Info: You can equip multiple at once!  
 ### Ranged Weapons  
