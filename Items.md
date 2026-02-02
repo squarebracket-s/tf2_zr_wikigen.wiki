@@ -1,23 +1,23 @@
 **Available tags:** 
- - #Fast-Recovery  
- - #AoE  
- - #DoT  
- - #Burst  
- - #Knockback  
  - #Survival  
- - #Summon  
- - #RNG  
  - #Mobility  
+ - #Fast-Recovery  
+ - #Melee  
+ - #AOE  
+ - #Knockback  
  - #Defense  
- - #Crowd-Control  
- - #DPS  
- - #Cash-Recovery  
  - #Healing  
+ - #Support  
+ - #Summon  
+ - #Burst  
+ - #AoE  
+ - #RNG  
+ - #Cash-Recovery  
+ - #DoT  
  - #Brusts  
  - #Debuff  
- - #AOE  
- - #Melee  
- - #Support  
+ - #Crowd-Control  
+ - #DPS  
 ## Weapons  
 Info: You can equip multiple at once!  
 ### Ranged Weapons  
@@ -2103,15 +2103,21 @@ Trophy: Medieval Crown
 Trophy: Alaxios's Godly assistance  
 Trophy: Expidonsan Battery Device  
 Trophy: Bob's Curing Hand  
+Trophy: Kahml's Contained Chaos  
+Trophy: Xeno Virus Vial  
+Trophy: Chaos Machina Waldch Chip  
+Trophy: Opened Void Portal  
+Trophy: Gem from the Curtain  
+Trophy: Foreign Expidonsan Chip  
 Trophy: Iberian and Expidonsan Training  
 Trophy: Scythe Color Option 1  
 Trophy: Scythe Color Option 2  
 Trophy: Scythe Color Option 3  
 Trophy: Copycat Truthful Evidence  
+Trophy: Almagest Data Card  
 Trophy: Expidonsan Research Card  
 Trophy: Twirl's Hairpins  
 Trophy: Kahmlsteins Last Will  
-Trophy: Kahml's Contained Chaos  
 Trophy: Dropped Secret Letter  
 Trophy: Xeno Virus Sample  
 Trophy: Son of Osiris’s Gift  
@@ -2124,24 +2130,19 @@ Trophy: Ruianian Necklace
 Trophy: Major Voided’s Hat  
 Trophy: Ancient Demon Horn  
 Trophy: Warped Crystal  
-Trophy: Chaos Machina Waldch Chip  
 Trophy: Corrupted Barney's Chainsaw  
 Trophy: Matrix's Curse  
 Trophy: Omega's Medallion  
 Trophy: A Block of Cheese  
-Trophy: Xeno Virus Vial  
 Trophy: Mr. X's Files  
 Trophy: Overlords Final Wish  
 Trophy: Bob's true fear  
 Trophy: Whiteflower's Elite Grenade  
 Trophy: Major Steam's Rocket  
 Trophy: Waldch's Expidonsan Sword  
-Trophy: Opened Void Portal  
-Trophy: Gem from the Curtain  
 Trophy: Reila's Scorn Keycard  
 Trophy: Jkei's Broken Entry Chip  
 Trophy: Shadow's Letter  
-Trophy: Foreign Expidonsan Chip  
 Trophy: There Can Be Only One  
 ### Level Perks  
 #### Melee Perks  

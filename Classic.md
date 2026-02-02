@@ -553,7 +553,7 @@ Format Author: SuperGamer
 700 <img src="repo_img/heavy_shotgun.png" width="16"/>  [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  350HP  
 100 <img src="repo_img/scout.png" width="16"/>  [Pental](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pental)  500HP  
 100 <img src="repo_img/demoknight_samurai.png" width="16"/>  [Selfam Ire](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-ire)  550HP  
-100 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  750HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  750HP <mark>Support</mark>  
 200 <img src="repo_img/medic.png" width="16"/>  [Defanda](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-defanda)  800HP  
 ## 10  
 700 <img src="repo_img/heavy_shotgun.png" width="16"/>  [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  500HP  
@@ -561,7 +561,7 @@ Format Author: SuperGamer
 100 <img src="repo_img/demoknight_samurai.png" width="16"/>  [Selfam Ire](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-ire)  550HP  
 100 <img src="repo_img/pistoleer.png" width="16"/>  [Pistoleer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pistoleer)  600HP  
 200 <img src="repo_img/medic.png" width="16"/>  [Defanda](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-defanda)  900HP  
-100 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  750HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  750HP <mark>Support</mark>  
 100 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Vaus Magica](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-magica)  1000HP  
 50 <img src="repo_img/heavy_punel.png" width="16"/>  [Heavy Punuel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-punuel)  1500HP Miniboss  
 ## 15  
@@ -572,21 +572,21 @@ Format Author: SuperGamer
 100 <img src="repo_img/pistoleer.png" width="16"/>  [Pistoleer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pistoleer)  600HP  
 200 <img src="repo_img/medic.png" width="16"/>  [Defanda](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-defanda)  1000HP  
 100 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Vaus Magica](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-magica)  1250HP  
-100 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  750HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  750HP <mark>Support</mark>  
 75 <img src="repo_img/heavy_punel.png" width="16"/>  [Heavy Punuel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-punuel)  1750HP Miniboss  
 1 <img src="repo_img/seargent_ideal.png" width="16"/>  [Sergeant Ideal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sergeant-ideal)  30000HP  
 ## 20  
 500 <img src="repo_img/scout.png" width="16"/>  [Siccerino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-siccerino)  1250HP  
 300 <img src="repo_img/rifler.png" width="16"/>  [Rifal Manu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rifal-manu)  1000HP  
 300 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Vaus Magica](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-magica)  2500HP  
-100 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  2000HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  2000HP <mark>Support</mark>  
 200 <img src="repo_img/medic.png" width="16"/>  [Protecta](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-protecta)  2500HP  
 ## 25  
 275 <img src="repo_img/scout.png" width="16"/>  [Siccerino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-siccerino)  1750HP  
 200 <img src="repo_img/rifler.png" width="16"/>  [Rifal Manu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rifal-manu)  1000HP  
 150 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Vaus Magica](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-magica)  5000HP  
 150 <img src="repo_img/medic.png" width="16"/>  [Protecta](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-protecta)  2500HP  
-100 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  2500HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  2500HP <mark>Support</mark>  
 25 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Enega Kapus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enega-kapus)  1500HP  
 50 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  1000HP  
 50 <img src="repo_img/demoknight.png" width="16"/>  [Ega Bunar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ega-bunar)  1500HP  
@@ -600,14 +600,14 @@ Format Author: SuperGamer
 175 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  1000HP  
 125 <img src="repo_img/demoknight.png" width="16"/>  [Ega Bunar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ega-bunar)  1500HP  
 25 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Enega Kapus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enega-kapus)  5000HP  
-100 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  2500HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  2500HP <mark>Support</mark>  
 1 <img src="repo_img/soldier_crit.png" width="16"/>  [Soldine Prototype](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldine-prototype)  25000HP Miniboss  
 1 <img src="repo_img/soldine.png" width="16"/>  [Soldine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldine)  50000HP  
 ## 35  
 375 <img src="repo_img/scout.png" width="16"/>  [Dual Rea](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dual-rea)  3500HP  
 325 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Vaus Techicus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-techicus)  7500HP  
 175 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  2500HP  
-100 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  5000HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  5000HP <mark>Support</mark>  
 125 <img src="repo_img/medic_uber.png" width="16"/>  [Guardus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-guardus)  10000HP Miniboss  
 ## 40  
 250 <img src="repo_img/scout.png" width="16"/>  [Dual Rea](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dual-rea)  3500HP  
@@ -615,14 +615,14 @@ Format Author: SuperGamer
 25 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Enega Kapus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enega-kapus)  3000HP  
 125 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  2500HP  
 100 <img src="repo_img/heavy.png" width="16"/>  [Minigun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-minigun-assisa)  10000HP  
-100 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  7500HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  7500HP <mark>Support</mark>  
 100 <img src="repo_img/medic_uber.png" width="16"/>  [Guardus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-guardus)  15000HP Miniboss  
 100 <img src="repo_img/medic.png" width="16"/>  [Helena](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-helena)  5500HP  
 50 <img src="repo_img/pyro.png" width="16"/>  [Ignitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ignitus)  17500HP Miniboss  
 ## 45  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Diabolus Ex Machina by Pertubator [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/wave_45_music_1.mp3)  
 225 <img src="repo_img/scout.png" width="16"/>  [Dual Rea](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dual-rea)  3500HP  
-150 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  10000HP Support  
+150 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  10000HP <mark>Support</mark>  
 175 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Vaus Techicus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-techicus)  10000HP  
 25 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Enega Kapus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enega-kapus)  3000HP  
 150 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  4000HP  
@@ -631,19 +631,19 @@ Format Author: SuperGamer
 125 <img src="repo_img/medic_uber.png" width="16"/>  [Guardus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-guardus)  20000HP Miniboss  
 50 <img src="repo_img/pyro.png" width="16"/>  [Ignitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ignitus)  20000HP Miniboss  
 125 <img src="repo_img/medic.png" width="16"/>  [Helena](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-helena)  3500HP  
-150 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  2500HP Support  
+150 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  2500HP <mark>Support</mark>  
 1 <img src="repo_img/captino_agentus.png" width="16"/>  [Captino Agentus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-captino-agentus)  225000HP  
 ## 50  
 300 <img src="repo_img/scout.png" width="16"/>  [Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-erasus)  20000HP  
 300 <img src="repo_img/heavy.png" width="16"/>  [Minigun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-minigun-assisa)  20000HP  
 200 <img src="repo_img/medic_uber.png" width="16"/>  [Guardus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-guardus)  50000HP Miniboss  
-100 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  20000HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  20000HP <mark>Support</mark>  
 200 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Adivus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-adivus)  20000HP  
 ## 55  
 200 <img src="repo_img/scout.png" width="16"/>  [Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-erasus)  35000HP  
 200 <img src="repo_img/heavy.png" width="16"/>  [Minigun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-minigun-assisa)  35000HP  
 125 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Adivus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-adivus)  30000HP  
-100 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  30000HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  30000HP <mark>Support</mark>  
 150 <img src="repo_img/demoknight_samurai.png" width="16"/>  [Selfam Ire](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-ire)  60000HP  
 150 <img src="repo_img/pyro.png" width="16"/>  [Ignitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ignitus)  100000HP Miniboss  
 50 <img src="repo_img/medic_uber.png" width="16"/>  [Guardus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-guardus)  100000HP Miniboss  
@@ -655,7 +655,7 @@ Format Author: SuperGamer
 38 <img src="repo_img/medic.png" width="16"/>  [Defanda](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-defanda)  120000HP  
 10 <img src="repo_img/demoknight_samurai.png" width="16"/>  [Selfam Ire](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-ire)  80000HP  
 10 <img src="repo_img/pistoleer.png" width="16"/>  [Pistoleer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pistoleer)  40000HP  
-150 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  50000HP Support  
+150 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  50000HP <mark>Support</mark>  
 8 <img src="repo_img/heavy_punel.png" width="16"/>  [Heavy Punuel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-punuel)  100000HP Miniboss  
 1 <img src="repo_img/seargent_ideal.png" width="16"/>  [Sergeant Ideal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sergeant-ideal)  250000HP  
 15 <img src="repo_img/rifler.png" width="16"/>  [Rifal Manu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rifal-manu)  65000HP  
@@ -685,7 +685,7 @@ Format Author: SuperGamer
 100 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Absolutos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-absolutos)  75000HP  
 100 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Vaus Shaldus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-shaldus)  75000HP  
 100 <img src="repo_img/demoknight_samurai.png" width="16"/>  [Selfam Scythus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-scythus)  75000HP  
-100 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  75000HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  75000HP <mark>Support</mark>  
 always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  200000HP Miniboss  
 ## 70  
 100 <img src="repo_img/scout.png" width="16"/>  [Eirasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eirasus)  100000HP  
@@ -695,7 +695,7 @@ always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvi
 100 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Absolutos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-absolutos)  100000HP  
 100 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Vaus Shaldus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-shaldus)  100000HP  
 100 <img src="repo_img/demoknight_samurai.png" width="16"/>  [Selfam Scythus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-scythus)  100000HP  
-100 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  100000HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  100000HP <mark>Support</mark>  
 always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  400000HP Miniboss  
 100 <img src="repo_img/medic_uber.png" width="16"/>  [Haltera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-haltera)  300000HP Miniboss  
 100 <img src="repo_img/heavy.png" width="16"/>  [Biggun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-biggun-assisa)  150000HP  
@@ -710,7 +710,7 @@ always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvi
 100 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Absolutos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-absolutos)  125000HP  
 100 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Vaus Shaldus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-shaldus)  125000HP  
 100 <img src="repo_img/demoknight_samurai.png" width="16"/>  [Selfam Scythus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-scythus)  125000HP  
-100 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  125000HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  125000HP <mark>Support</mark>  
 100 <img src="repo_img/medic_uber.png" width="16"/>  [Haltera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-haltera)  450000HP Miniboss  
 100 <img src="repo_img/heavy.png" width="16"/>  [Biggun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-biggun-assisa)  225000HP  
 always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP Miniboss  
@@ -962,7 +962,7 @@ Format Author: SuperGamer
 50 <img src="repo_img/heavy_urgent.png" width="16"/>  [Combastia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-combastia)  12000HP Miniboss  
 1 <img src="repo_img/tank.png" width="16"/>  [Anti Sea Robot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-sea-robot)  60000HP Miniboss  
 ## 35  
-375 <img src="repo_img/diversionistico.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  3000HP Support  
+375 <img src="repo_img/sentry_buster.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  3000HP <mark>Support</mark>  
 325 <img src="repo_img/mark_sniper_r2.png" width="16"/>  [Vivintu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vivintu)  4500HP  
 175 <img src="repo_img/scout.png" width="16"/>  [Ibira Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ibira-kinat)  3500HP  
 125 <img src="repo_img/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  7000HP  
@@ -971,7 +971,7 @@ Format Author: SuperGamer
 375 <img src="repo_img/spy.png" width="16"/>  [Kumbai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kumbai)  6500HP  
 always 1 <img src="repo_img/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  25000HP Support  
 ## 40  
-375 <img src="repo_img/diversionistico.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  4500HP Support  
+375 <img src="repo_img/sentry_buster.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  4500HP <mark>Support</mark>  
 325 <img src="repo_img/mark_sniper_r2.png" width="16"/>  [Vivintu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vivintu)  5500HP  
 175 <img src="repo_img/scout.png" width="16"/>  [Ibira Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ibira-kinat)  4500HP  
 375 <img src="repo_img/sniper.png" width="16"/>  [Cenula](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cenula)  6500HP  
@@ -988,7 +988,7 @@ always 1 <img src="repo_img/soldier_backup.png" width="16"/>  [Sentinel](https:/
 ## 45  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Extinguish by Bao.Uner [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/wave_45.mp3)  
 1 <img src="repo_img/seaborn_annihilator.png" width="16"/>  [Iberia-Expidonsan Seaborn Eradicator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-expidonsan-seaborn-eradicator)  30000000HP Miniboss  
-225 <img src="repo_img/diversionistico.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  7500HP Support  
+225 <img src="repo_img/sentry_buster.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  7500HP <mark>Support</mark>  
 1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss  
 175 <img src="repo_img/heavy_urgent.png" width="16"/>  [Combastia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-combastia)  15000HP Miniboss  
 150 <img src="repo_img/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  9000HP  
@@ -1003,14 +1003,14 @@ always 1 <img src="repo_img/soldier_backup.png" width="16"/>  [Sentinel](https:/
 ## 50  
 300 <img src="repo_img/mark_sniper_r3.png" width="16"/>  [Death Marker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-death-marker)  22000HP  
 300 <img src="repo_img/sniper.png" width="16"/>  [Cenula](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cenula)  22000HP  
-200 <img src="repo_img/diversionistico.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  15000HP Support  
+200 <img src="repo_img/sentry_buster.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  15000HP <mark>Support</mark>  
 1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss  
 200 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  17000HP  
 always 1 <img src="repo_img/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  90000HP Support  
 ## 55  
 300 <img src="repo_img/mark_sniper_r3.png" width="16"/>  [Death Marker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-death-marker)  22000HP  
 300 <img src="repo_img/sniper.png" width="16"/>  [Cenula](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cenula)  22000HP  
-200 <img src="repo_img/diversionistico.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  15000HP Support  
+200 <img src="repo_img/sentry_buster.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  15000HP <mark>Support</mark>  
 200 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  17000HP  
 200 <img src="repo_img/heavy_urgent.png" width="16"/>  [Combastia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-combastia)  60000HP Miniboss  
 200 <img src="repo_img/heavy_chief.png" width="16"/>  [Ironborus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironborus)  80000HP Miniboss  
@@ -1038,7 +1038,7 @@ always 1 <img src="repo_img/soldier_backup.png" width="16"/>  [Sentinel](https:/
 300 <img src="repo_img/spy.png" width="16"/>  [Kumbai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kumbai)  65000HP  
 13 <img src="repo_img/demo.png" width="16"/>  [Sea-Xploder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sea-xploder)  65000HP  
 1 <img src="repo_img/tank.png" width="16"/>  [Anti Sea Robot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-sea-robot)  400000HP Miniboss  
-300 <img src="repo_img/diversionistico.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  65000HP Support  
+300 <img src="repo_img/sentry_buster.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  65000HP <mark>Support</mark>  
 20 <img src="repo_img/seargent_ideal.png" width="16"/>  [Ranka S](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ranka-s)  250000HP Miniboss  
 300 <img src="repo_img/heavy_chief.png" width="16"/>  [Ironborus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironborus)  80000HP Miniboss  
 300 <img src="repo_img/scout.png" width="16"/>  [Ibira Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ibira-kinat)  65000HP  
@@ -1305,7 +1305,7 @@ Format Author: SuperGamer
 150 <img src="repo_img/spy.png" width="16"/>  [Aperture Specialist V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-specialist-v2)  1500HP  
 50 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Aperture Halter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-halter)  10000HP Miniboss  
 50 <img src="repo_img/heavy_punel.png" width="16"/>  [Aperture Suppressor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-suppressor)  10000HP Miniboss  
-always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  10000HP  
+always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  10000HP <mark>Support</mark>  
 1 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  70000HP  
 ## 35  
 375 <img src="repo_img/scout.png" width="16"/>  [Perfected Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-combatant)  3000HP  
@@ -1315,7 +1315,7 @@ always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https
 325 <img src="repo_img/soldier.png" width="16"/>  [Aperture Demolisher V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-demolisher-v2)  5500HP  
 325 <img src="repo_img/demo.png" width="16"/>  [Aperture Devastator V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-devastator-v2)  5000HP  
 125 <img src="repo_img/soldier.png" width="16"/>  [Perfected Aperture Jumper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-jumper)  7000HP  
-always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  10000HP  
+always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  10000HP <mark>Support</mark>  
 ## 40  
 375 <img src="repo_img/scout.png" width="16"/>  [Perfected Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-combatant)  3000HP  
 325 <img src="repo_img/engineer.png" width="16"/>  [Perfected Aperture Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-shotgunner)  5000HP  
@@ -1330,7 +1330,7 @@ always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https
 100 <img src="repo_img/sniper.png" width="16"/>  [Perfected Aperture Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-sniper)  4500HP Support  
 100 <img src="repo_img/medic_uber.png" width="16"/>  [Aperture Supporter V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-supporter-v2)  5000HP  
 100 <img src="repo_img/pyro.png" width="16"/>  [Aperture Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-container)  8000HP  
-always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  10000HP  
+always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  10000HP <mark>Support</mark>  
 75 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Aperture Halter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-halter)  16000HP Miniboss  
 75 <img src="repo_img/heavy_punel.png" width="16"/>  [Aperture Suppressor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-suppressor)  15000HP Miniboss  
 75 <img src="repo_img/victoria_igniter.png" width="16"/>  [Aperture Fueler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-fueler)  14000HP Miniboss  
@@ -1352,7 +1352,7 @@ always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https
 50 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Aperture Halter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-halter)  20000HP Miniboss  
 50 <img src="repo_img/heavy_punel.png" width="16"/>  [Aperture Suppressor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-suppressor)  20000HP Miniboss  
 50 <img src="repo_img/victoria_igniter.png" width="16"/>  [Aperture Fueler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-fueler)  20000HP Miniboss  
-always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  10000HP  
+always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  10000HP <mark>Support</mark>  
 2 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  100000HP  
 always 1 <img src="repo_img/spy.png" width="16"/>  [Aperture Spokesman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-spokesman)  300000HP  
 ## 50  
@@ -1364,7 +1364,7 @@ always 1 <img src="repo_img/spy.png" width="16"/>  [Aperture Spokesman](https://
 325 <img src="repo_img/demo.png" width="16"/>  [Perfected Aperture Devastator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-devastator)  30000HP  
 125 <img src="repo_img/soldier.png" width="16"/>  [Perfected Aperture Jumper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-jumper)  30000HP  
 200 <img src="repo_img/engineer.png" width="16"/>  [Aperture Traveller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-traveller)  30000HP  
-always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  100000HP  
+always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  100000HP <mark>Support</mark>  
 ## 55  
 375 <img src="repo_img/scout.png" width="16"/>  [Perfected Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-combatant)  20000HP  
 325 <img src="repo_img/engineer.png" width="16"/>  [Perfected Aperture Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-shotgunner)  40000HP  
@@ -1380,7 +1380,7 @@ always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https
 100 <img src="repo_img/sniper.png" width="16"/>  [Perfected Aperture Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-sniper)  45000HP Support  
 100 <img src="repo_img/medic_uber.png" width="16"/>  [Perfected Aperture Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-supporter)  40000HP  
 100 <img src="repo_img/pyro.png" width="16"/>  [Aperture Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-container)  20000HP  
-always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  50000HP  
+always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  50000HP <mark>Support</mark>  
 75 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Aperture Halter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-halter)  100000HP Miniboss  
 75 <img src="repo_img/heavy_punel.png" width="16"/>  [Aperture Suppressor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-suppressor)  100000HP Miniboss  
 75 <img src="repo_img/victoria_igniter.png" width="16"/>  [Aperture Fueler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-fueler)  100000HP Miniboss  
@@ -1396,7 +1396,7 @@ always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https
 300 <img src="repo_img/spy.png" width="16"/>  [Perfected Aperture Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-specialist)  80000HP  
 300 <img src="repo_img/spy.png" width="16"/>  [Perfected Aperture Phaser](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-phaser)  80000HP  
 200 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Aperture Halter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-halter)  150000HP Miniboss  
-always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  100000HP  
+always 1 <img src="repo_img/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  100000HP <mark>Support</mark>  
 1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  200000HP  
 300 <img src="repo_img/soldier.png" width="16"/>  [Perfected Aperture Demolisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-demolisher)  80000HP  
 300 <img src="repo_img/demo.png" width="16"/>  [Perfected Aperture Devastator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-devastator)  80000HP  
@@ -1597,7 +1597,7 @@ Format Author: SuperGamer
 ## 20  
 500 <img src="repo_img/militia.png" width="16"/>  [Blood Pollutor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blood-pollutor)  900HP  
 300 <img src="repo_img/soldier.png" width="16"/>  [Enframed Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enframed-voider)  1100HP  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1000HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1000HP <mark>Support</mark>  
 200 <img src="repo_img/teleporter.png" width="16"/>  [Hosting Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hosting-blob)  2200HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 ## 25  
@@ -1606,7 +1606,7 @@ Format Author: SuperGamer
 150 <img src="repo_img/teleporter.png" width="16"/>  [Hosting Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hosting-blob)  2200HP  
 125 <img src="repo_img/demo.png" width="16"/>  [Void Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-sprayer)  2000HP  
 150 <img src="repo_img/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  1500HP  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1000HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1000HP <mark>Support</mark>  
 100 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voided Expidonsan Fortifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-fortifier)  3000HP  
 100 <img src="repo_img/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  2500HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
@@ -1621,7 +1621,7 @@ Format Author: SuperGamer
 125 <img src="repo_img/demo.png" width="16"/>  [Void Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-sprayer)  2500HP  
 150 <img src="repo_img/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  6000HP  
 150 <img src="repo_img/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  2000HP  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1250HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1250HP <mark>Support</mark>  
 100 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voided Expidonsan Fortifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-fortifier)  3000HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 75 <img src="repo_img/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  10000HP Miniboss  
@@ -1632,7 +1632,7 @@ Format Author: SuperGamer
 375 <img src="repo_img/engineer.png" width="16"/>  [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  3500HP  
 325 <img src="repo_img/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  8000HP  
 175 <img src="repo_img/soldier_backup.png" width="16"/>  [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  4000HP  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  2500HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  2500HP <mark>Support</mark>  
 150 <img src="repo_img/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  5000HP  
 125 <img src="repo_img/teleporter.png" width="16"/>  [Void Mini-Gatekeeper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-mini-gatekeeper)  2500HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
@@ -1643,7 +1643,7 @@ Format Author: SuperGamer
 125 <img src="repo_img/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  8000HP  
 100 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  6000HP  
 150 <img src="repo_img/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  5000HP  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  2500HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  2500HP <mark>Support</mark>  
 100 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  6000HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 100 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  50HP  
@@ -1659,7 +1659,7 @@ always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Voided Expidonsan Rej
 125 <img src="repo_img/engineer.png" width="16"/>  [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  4000HP  
 125 <img src="repo_img/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  10000HP  
 125 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  9000HP  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  3500HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  3500HP <mark>Support</mark>  
 always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  30000HP Miniboss  
 3 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 50 <img src="repo_img/demoknight.png" width="16"/>  [Heavy Perisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-perisher)  22500HP Miniboss  
@@ -1671,7 +1671,7 @@ always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Voided Expidonsan Rej
 300 <img src="repo_img/scout.png" width="16"/>  [Voided Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-erasus)  25000HP  
 200 <img src="repo_img/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  15000HP  
 125 <img src="repo_img/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  50000HP  
-50 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  25000HP Support  
+50 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  25000HP <mark>Support</mark>  
 always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  30000HP Miniboss  
 200 <img src="repo_img/soldier.png" width="16"/>  [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void's-offspring)  20000HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
@@ -1685,7 +1685,7 @@ always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Voided Expidonsan Rej
 150 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  20000HP  
 150 <img src="repo_img/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  17500HP  
 125 <img src="repo_img/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  50000HP  
-50 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  25000HP Support  
+50 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  25000HP <mark>Support</mark>  
 2 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 75 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  50HP  
 always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  40000HP Miniboss  
@@ -1717,7 +1717,7 @@ always 1 <img src="./builtin_img/missing.png" width="16"/> Zeina  303HP
 250 <img src="repo_img/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  70000HP  
 18 <img src="repo_img/demo.png" width="16"/>  [Void Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-sprayer)  70000HP  
 13 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voided Expidonsan Fortifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-fortifier)  70000HP  
-150 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  50000HP Support  
+150 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  50000HP <mark>Support</mark>  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  150000HP Miniboss  
 1 <img src="repo_img/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  250000HP Miniboss  
@@ -1889,7 +1889,7 @@ Format Author: SuperGamer
 300 <img src="repo_img/sentry_buster.png" width="16"/>  [Void Infestor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-infestor)  500HP  
 200 <img src="repo_img/demo.png" width="16"/>  [Sakratan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sakratan)  700HP  
 100 <img src="repo_img/sniper.png" width="16"/>  [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  450HP Support  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  450HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  450HP <mark>Support</mark>  
 200 <img src="repo_img/teleporter.png" width="16"/>  [Mutating Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mutating-blob)  700HP  
 100 <img src="./builtin_img/missing.png" width="16"/>  [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  1000HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
@@ -1905,7 +1905,7 @@ Format Author: SuperGamer
 300 <img src="repo_img/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  1000HP  
 50 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voided Hard Crust](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-hard-crust)  1000HP  
 100 <img src="repo_img/sniper.png" width="16"/>  [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  475HP Support  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  475HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  475HP <mark>Support</mark>  
 50 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voided Hard Crust](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-hard-crust)  50HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 100 <img src="./builtin_img/missing.png" width="16"/>  [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  2000HP  
@@ -1928,7 +1928,7 @@ Format Author: SuperGamer
 50 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voided Hard Crust](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-hard-crust)  1000HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 100 <img src="repo_img/sniper.png" width="16"/>  [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  500HP Support  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  500HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  500HP <mark>Support</mark>  
 100 <img src="./builtin_img/missing.png" width="16"/>  [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  3000HP  
 100 <img src="./builtin_img/missing.png" width="16"/>  [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  3000HP  
 75 <img src="repo_img/scout_bat.png" width="16"/>  [Growing Exat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-growing-exat)  3750HP Miniboss  
@@ -1944,7 +1944,7 @@ always 1 <img src="repo_img/spy.png" width="16"/>  [Ancient Demon](https://githu
 100 <img src="repo_img/demoknight.png" width="16"/>  [Inabdil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inabdil)  1400HP  
 100 <img src="repo_img/sniper_camper_1.png" width="16"/>  [Yadeam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-yadeam)  1400HP  
 100 <img src="repo_img/sniper.png" width="16"/>  [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  1000HP Support  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1000HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1000HP <mark>Support</mark>  
 200 <img src="repo_img/teleporter.png" width="16"/>  [Hosting Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hosting-blob)  2200HP  
 100 <img src="./builtin_img/missing.png" width="16"/>  [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  4000HP  
 100 <img src="./builtin_img/missing.png" width="16"/>  [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  4000HP  
@@ -1961,7 +1961,7 @@ always 1 <img src="repo_img/spy.png" width="16"/>  [Ancient Demon](https://githu
 100 <img src="repo_img/sniper_camper_1.png" width="16"/>  [Yadeam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-yadeam)  1600HP  
 150 <img src="repo_img/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  1500HP  
 100 <img src="repo_img/sniper.png" width="16"/>  [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  1000HP Support  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1000HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1000HP <mark>Support</mark>  
 100 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voided Expidonsan Fortifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-fortifier)  3000HP  
 100 <img src="repo_img/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  2500HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
@@ -1984,7 +1984,7 @@ always 1 <img src="repo_img/spy.png" width="16"/>  [Ancient Demon](https://githu
 150 <img src="repo_img/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  6000HP  
 150 <img src="repo_img/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  2000HP  
 100 <img src="repo_img/sniper.png" width="16"/>  [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  1250HP Support  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1250HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1250HP <mark>Support</mark>  
 100 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voided Expidonsan Fortifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-fortifier)  3000HP  
 3 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 100 <img src="repo_img/ltzens.png" width="16"/>  [Umbral Ltzens](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-ltzens)  8000HP  
@@ -2001,7 +2001,7 @@ always 1 <img src="repo_img/spy.png" width="16"/>  [Ancient Demon](https://githu
 175 <img src="repo_img/soldier_backup.png" width="16"/>  [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  4000HP  
 100 <img src="repo_img/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  2500HP Support  
 200 <img src="repo_img/demoknight.png" width="16"/>  [Runover](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runover)  5000HP  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  2500HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  2500HP <mark>Support</mark>  
 150 <img src="repo_img/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  5000HP  
 125 <img src="repo_img/teleporter.png" width="16"/>  [Void Mini-Gatekeeper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-mini-gatekeeper)  2500HP  
 100 <img src="repo_img/ltzens.png" width="16"/>  [Umbral Ltzens](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-ltzens)  10000HP  
@@ -2018,7 +2018,7 @@ always 1 <img src="repo_img/spy.png" width="16"/>  [Ancient Demon](https://githu
 100 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  6000HP  
 150 <img src="repo_img/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  5000HP  
 100 <img src="repo_img/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  2500HP Support  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  2500HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  2500HP <mark>Support</mark>  
 100 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  6000HP  
 100 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  50HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
@@ -2041,7 +2041,7 @@ always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Voided Expidonsan Rej
 200 <img src="repo_img/demoknight.png" width="16"/>  [Runover](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runover)  10000HP  
 100 <img src="repo_img/medic.png" width="16"/>  [Mad Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mad-doctor)  10000HP  
 100 <img src="repo_img/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  3000HP Support  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  3000HP Support  
+100 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  3000HP <mark>Support</mark>  
 always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  30000HP Miniboss  
 3 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 100 <img src="repo_img/rouam.png" width="16"/>  [Umbral Rouam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-rouam)  20000HP  
@@ -2059,7 +2059,7 @@ always 1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](htt
 200 <img src="repo_img/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  15000HP  
 125 <img src="repo_img/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  50000HP  
 100 <img src="repo_img/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  15000HP Support  
-50 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  15000HP Support  
+50 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  15000HP <mark>Support</mark>  
 always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  30000HP Miniboss  
 200 <img src="repo_img/soldier.png" width="16"/>  [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void's-offspring)  20000HP  
 100 <img src="repo_img/rouam.png" width="16"/>  [Umbral Rouam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-rouam)  25000HP  
@@ -2079,7 +2079,7 @@ always 1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](htt
 150 <img src="repo_img/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  17500HP  
 125 <img src="repo_img/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  50000HP  
 100 <img src="repo_img/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  15000HP Support  
-50 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  15000HP Support  
+50 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  15000HP <mark>Support</mark>  
 75 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  50HP  
 always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  40000HP Miniboss  
 100 <img src="./builtin_img/missing.png" width="16"/>  [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  50000HP  
@@ -2115,7 +2115,7 @@ always 1 <img src="repo_img/spy.png" width="16"/>  [Ancient Demon](https://githu
 18 <img src="repo_img/demo.png" width="16"/>  [Void Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-sprayer)  70000HP  
 100 <img src="repo_img/ltzens.png" width="16"/>  [Umbral Ltzens](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-ltzens)  75000HP  
 100 <img src="./builtin_img/missing.png" width="16"/>  [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  75000HP  
-150 <img src="./builtin_img/missing.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  50000HP Support  
+150 <img src="repo_img/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  50000HP <mark>Support</mark>  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 always 1 <img src="repo_img/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  150000HP Miniboss  
 1 <img src="repo_img/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  250000HP Miniboss  

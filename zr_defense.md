@@ -20,7 +20,7 @@ always 1 <img src="./builtin_img/missing.png" width="16"/>  [VIP Building, The O
 ## 4  
 25 <img src="repo_img/scout.png" width="16"/>  [Eagle Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eagle-scout)  400HP  
 25 <img src="repo_img/man_at_arms.png" width="16"/>  [Man-At-Arms](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-man-at-arms)  1200HP  
-20 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  700HP Support  
+20 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  700HP <mark>Support</mark>  
 ## 5  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Arknights Jakiller by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/wave_15_music.mp3)  
 always 1 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  12000HP <mark>Support</mark>  
@@ -197,7 +197,7 @@ always 1 <img src="repo_img/captino_agentus.png" width="16"/>  [Captino Agentus]
 25 <img src="repo_img/pyro.png" width="16"/>  [Aegir](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aegir)  60000HP  
 25 <img src="repo_img/soldier.png" width="16"/>  [Perro](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perro)  60000HP  
 ## 47  
-25 <img src="repo_img/diversionistico.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  80000HP Support  
+25 <img src="repo_img/sentry_buster.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  80000HP <mark>Support</mark>  
 25 <img src="repo_img/heavy_champ.png" width="16"/>  [Ursus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ursus)  130000HP  
 ## 48  
 always 1 <img src="repo_img/ram.png" width="16"/>  [Capped Ram](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-capped-ram)  100000HP  
@@ -230,7 +230,7 @@ always 1 <img src="repo_img/scout_armored_hyper.png" width="16"/>  [Speechless](
 25 <img src="repo_img/heavy_steelfist.png" width="16"/>  [Giant Tankus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-tankus)  400000HP Miniboss  
 7 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Adivus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-adivus)  45000HP  
 7 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  45000HP  
-30 <img src="repo_img/diversionistico.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  180000HP Support  
+30 <img src="repo_img/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  180000HP <mark>Support</mark>  
 always 1 <img src="repo_img/eisenhard.png" width="16"/>  [Anfuhrer Eisenhard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anfuhrer-eisenhard)  450000HP  
 ## 56  
 50 <img src="repo_img/scout_giant_fast.png" width="16"/>  [Paladin](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-paladin)  250000HP  
