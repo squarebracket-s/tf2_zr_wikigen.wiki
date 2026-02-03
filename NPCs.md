@@ -17,7 +17,8 @@ A very fast zombie.   -Jumps at you when in view.
 # <img src="repo_img/norm_poison_zombie_forti.png" width="32"/> Fortified Giant Poison Zombie  
 _npc_poisonzombie_fortified_giant_  
 Default health: 3000HP  
-Flags: Miniboss   Giants that are extreamly slow but very heavy hitting.   -No special Effects.  
+Flags: Miniboss  
+Giants that are extreamly slow but very heavy hitting.   -No special Effects.  
 # <img src="repo_img/norm_headcrab_zombie_forti.png" width="32"/> Fortified Headcrab Zombie  
 _npc_headcrabzombie_fortified_  
 Default health: 500HP  
@@ -61,7 +62,8 @@ Robot Build by W.F. against all.   -Very Fast
 # <img src="repo_img/demoknight.png" width="32"/> W.F. Giant Swordsman  
 _npc_combine_soldier_giant_swordsman_  
 Default health: 5000HP  
-Flags: Miniboss   Giant Swordsman genetically enhanced to be more resistable.   -Performs pulse attack, gives resistance during usage.  
+Flags: Miniboss  
+Giant Swordsman genetically enhanced to be more resistable.   -Performs pulse attack, gives resistance during usage.  
 # <img src="repo_img/combine_elite.png" width="32"/> W.F. Elite  
 _npc_combine_soldier_elite_  
 Default health: 1500HP  
@@ -69,7 +71,8 @@ Elites trained to elimitate.   -Has a ranged attack and reloads.   -Shoots explo
 # <img src="repo_img/combine_gold.png" width="32"/> W.F. Golden Collos  
 _npc_combine_soldier_collos_swordsman_  
 Default health: 30000HP  
-Flags: Miniboss   W.f. Collos giants, failed to imitate constructs.   -Performs pulse attack, gives resistance during usage.  
+Flags: Miniboss  
+W.f. Collos giants, failed to imitate constructs.   -Performs pulse attack, gives resistance during usage.  
 # <img src="repo_img/combine_overlord.png" width="32"/> W.F. Overlord  
 _npc_combine_soldier_overlord_  
 Default health: 35000HP  
@@ -101,7 +104,8 @@ This medic will heal any zombie near it.   -Touching medic enrages it   -Enrages
 # <img src="repo_img/heavy_champ.png" width="32"/> Giant Heavy Brawler  
 _npc_zombie_heavy_giant_grave_  
 Default health: 15000HP  
-Flags: Miniboss   Giant Brawlers, Massive meat to attack.   -No Special Abilities.  
+Flags: Miniboss  
+Giant Brawlers, Massive meat to attack.   -No Special Abilities.  
 # <img src="repo_img/soldier_libertylauncher.png" width="32"/> Soldier Giant Summoner  
 _npc_zombie_soldier_giant_grave_  
 Default health: 200000HP  
@@ -133,7 +137,8 @@ The Strongest Zombie that exists without any Modifications.   Medics pure rage c
 # <img src="repo_img/pyro.png" width="32"/> Giant Pyro Main  
 _npc_zombie_pyro_giant_main_  
 Default health: 75000HP  
-Flags: Miniboss   Giant Menaces high of all stats..   -No special abilities  
+Flags: Miniboss  
+Giant Menaces high of all stats..   -No special abilities  
 # <img src="repo_img/teutons.png" width="32"/> W.F. Deutsch Ritter  
 _npc_combine_soldier_deutsch_ritter_  
 Default health: 90000HP  
@@ -145,7 +150,8 @@ Infections cancers all around.   When hit, activates deadringer and gives Extrea
 # <img src="repo_img/norm_headcrab_zombie.png" width="32"/> The Shit Slapper  
 _npc_alt_the_shit_slapper_  
 Default health: 500HP  
-Flags: Miniboss, Crits   An unusually large torsoless zombie   its been nick-named ''The Shit Slapper'' by people who have encountered it  
+Flags: Miniboss, Crits  
+An unusually large torsoless zombie   its been nick-named ''The Shit Slapper'' by people who have encountered it  
 # <img src="repo_img/combine_pistol.png" width="32"/> W.F. Mage  
 _npc_alt_combine_soldier_mage_  
 Default health: 200HP  
@@ -181,11 +187,13 @@ A rouge mechanical medic constructor, a part of the ''Last Hope'' project   Heal
 # <img src="repo_img/heavy_punel.png" width="32"/> Medic Supperior Mage  
 _npc_alt_medic_supperior_mage_  
 Default health: 25000HP  
-Flags: Miniboss   A medic mage who decided to pay attention in magic class   Being close to this mage may not be healthy...   Uses a close range energy burst   And uses a close range magic ion burst  
+Flags: Miniboss  
+A medic mage who decided to pay attention in magic class   Being close to this mage may not be healthy...   Uses a close range energy burst   And uses a close range magic ion burst  
 # <img src="repo_img/heavy.png" width="32"/> Mecha Giant Heavy  
 _npc_alt_mecha_heavy_giant_  
 Default health: 15000HP  
-Flags: Miniboss   A rouge giant mechanical heavy, a part of the ''Last Hope'' project  
+Flags: Miniboss  
+A rouge giant mechanical heavy, a part of the ''Last Hope'' project  
 # <img src="repo_img/demoknight.png" width="32"/> Medic Charger  
 _npc_alt_medic_charger_  
 Default health: 13500HP  
@@ -193,15 +201,18 @@ A charging jumping Strong Medic Warrior.
 # <img src="repo_img/ikunage.png" width="32"/> Ikunagae  
 _npc_alt_ikunagae_  
 Default health: 13500HP  
-Flags: Miniboss   High amounts of abilities to throw magic bolts, beware.  
+Flags: Miniboss  
+High amounts of abilities to throw magic bolts, beware.  
 # <img src="repo_img/schwert.png" width="32"/> Schwertkrieg  
 _npc_alt_schwertkrieg_  
 Default health: 25000HP  
-Flags: Miniboss   Forced into servitutde by Blitzkrieg   He completely lost his individuality   He poses the ability to teleport long distances   Highly dangerous up close.  
+Flags: Miniboss  
+Forced into servitutde by Blitzkrieg   He completely lost his individuality   He poses the ability to teleport long distances   Highly dangerous up close.  
 # <img src="repo_img/donner.png" width="32"/> Donnerkrieg  
 _npc_alt_donnerkrieg_  
 Default health: 25000HP  
-Flags: Miniboss   Forced into servitutde by Blitzkrieg   Posses a powerful ''Fractal Beam Emitter''   It is advised to not touch it..  
+Flags: Miniboss  
+Forced into servitutde by Blitzkrieg   Posses a powerful ''Fractal Beam Emitter''   It is advised to not touch it..  
 # <img src="repo_img/teutons.png" width="32"/> Holy Knight  
 _npc_alt_combine_soldier_deutsch_ritter_  
 Default health: 90000HP  
@@ -209,11 +220,13 @@ A derivitive of the Deutch ritters   These knights decided to study magic while 
 # <img src="repo_img/pyro.png" width="32"/> Mecha Giant Pyro  
 _npc_alt_mecha_pyro_giant_  
 Default health: 75000HP  
-Flags: Miniboss   A rouge giant mechanical pyro, a part of the ''Last Hope'' project  
+Flags: Miniboss  
+A rouge giant mechanical pyro, a part of the ''Last Hope'' project  
 # <img src="repo_img/kahmlstein.png" width="32"/> Kahmlstein?  
 _npc_alt_kahml_  
 Default health: 15000HP  
-Flags: Miniboss, Crits     
+Flags: Miniboss, Crits  
+  
 # <img src="repo_img/norm_headcrab_zombie.png" width="32"/> Xeno Headcrab Zombie  
 _npc_xeno_headcrabzombie_  
 Default health: 400HP  
@@ -233,7 +246,8 @@ Somehow, the Xeno infection is able to completely block a hit. But only 1.    -W
 # <img src="repo_img/norm_poison_zombie_forti.png" width="32"/> Xeno Fortified Giant Poison Zombie  
 _npc_xeno_poisonzombie_fortified_giant_  
 Default health: 3000HP  
-Flags: Miniboss   Giant version of the Xeno Fortified Poison Zombie.    -When first hit, gains heavy resistances for 3 seconds. This ability can recharge.  
+Flags: Miniboss  
+Giant version of the Xeno Fortified Poison Zombie.    -When first hit, gains heavy resistances for 3 seconds. This ability can recharge.  
 # <img src="repo_img/norm_headcrab_zombie_forti.png" width="32"/> Xeno Fortified Headcrab Zombie  
 _npc_xeno_headcrabzombie_fortified_  
 Default health: 650HP  
@@ -281,7 +295,8 @@ They gained cloak abilities, once hurt they will go almost invis for a short tim
 # <img src="repo_img/demoknight.png" width="32"/> Xeno Giant Swordsman  
 _npc_xeno_combine_soldier_giant_swordsman_  
 Default health: 5000HP  
-Flags: Miniboss   The xeno infection caused these roman ancients to be able to run and attack way faster!.   Pulse attack resistance still applies.  
+Flags: Miniboss  
+The xeno infection caused these roman ancients to be able to run and attack way faster!.   Pulse attack resistance still applies.  
 # <img src="repo_img/combine_elite.png" width="32"/> Xeno Elite  
 _npc_xeno_combine_soldier_elite_  
 Default health: 1750HP  
@@ -289,7 +304,8 @@ Xeno infection didnt seem to alter much in this one.
 # <img src="repo_img/combine_gold.png" width="32"/> Xeno Golden Collos  
 _npc_xeno_combine_soldier_collos_swordsman_  
 Default health: 30000HP  
-Flags: Miniboss   Even statues of pure gold can be infected by the Xeno Radiation.   Pulse attack resistance still applies.  
+Flags: Miniboss  
+Even statues of pure gold can be infected by the Xeno Radiation.   Pulse attack resistance still applies.  
 # <img src="repo_img/scout_stun_armored.png" width="32"/> Xeno Infected Lab Doctor  
 _npc_xeno_infected_lab_doctor_  
 Default health: 10000HP  
@@ -325,7 +341,8 @@ They heal twice as fast due to xeno compatability.
 # <img src="repo_img/heavy_champ.png" width="32"/> Xeno Giant Heavy Brawler  
 _npc_xeno_zombie_heavy_giant_grave_  
 Default health: 15000HP  
-Flags: Miniboss   The giants have heavily mutated, when dying they will split into the smaller ones.  
+Flags: Miniboss  
+The giants have heavily mutated, when dying they will split into the smaller ones.  
 # <img src="repo_img/demoknight.png" width="32"/> Xeno Acclaimed Swordsman  
 _npc_xeno_acclaimed_swordsman_  
 Default health: 200000HP  
@@ -361,7 +378,8 @@ Absolute crazed battle monsters. Once hurt they will go at RAPID speeds and atta
 # <img src="repo_img/pyro.png" width="32"/> Xeno Giant Pyro Main  
 _npc_xeno_zombie_pyro_giant_main_  
 Default health: 85000HP  
-Flags: Miniboss   Stronger, faster, hits harder.  
+Flags: Miniboss  
+Stronger, faster, hits harder.  
 # <img src="repo_img/teutons.png" width="32"/> Xeno Deutsch Ritter  
 _npc_xeno_combine_soldier_deutsch_ritter_  
 Default health: 110000HP  
@@ -449,11 +467,13 @@ Attacks faster the more he attacks the same enemy.
 # <img src="repo_img/man_at_arms.png" width="32"/> Swordsman Giant  
 _npc_medival_swordsman_giant_  
 Default health: 25000HP  
-Flags: Miniboss   Deals extreme damage and attackspeed, but is very slow.   Resistant to melee, do not melee.  
+Flags: Miniboss  
+Deals extreme damage and attackspeed, but is very slow.   Resistant to melee, do not melee.  
 # <img src="repo_img/crossbow_big.png" width="32"/> Crossbow Giant  
 _npc_medival_crossbow_giant_  
 Default health: 20000HP  
-Flags: Miniboss   Deals extreme damage and attackspeed, but is very slow.  
+Flags: Miniboss  
+Deals extreme damage and attackspeed, but is very slow.  
 # <img src="repo_img/heavy_champ.png" width="32"/> Medieval Brawler  
 _npc_medival_brawler_  
 Default health: 4500HP  
@@ -489,7 +509,8 @@ Deals extreme damage to buildings and players, but is unmoving.   Do not let it 
 # <img src="repo_img/scout_giant_fast.png" width="32"/> Giant Eagle Warrior  
 _npc_medival_eagle_giant_  
 Default health: 12000HP  
-Flags: Miniboss   Giant version of eagle warriors, they have high knockback.  
+Flags: Miniboss  
+Giant version of eagle warriors, they have high knockback.  
 # <img src="repo_img/achilles.png" width="32"/> Achilles  
 _npc_medival_achilles_  
 Default health: 100000HP  
@@ -521,7 +542,8 @@ takes 0.01％ dmg from ranged attacks and does high damage to barricades.
 # <img src="repo_img/son_of_osiris.png" width="32"/> Son Of Osiris  
 _npc_medival_son_of_osiris_  
 Default health: 750000HP  
-Flags: Miniboss, Crits   Is immune to most debuffs and weaknesses.   Chain lighting will damage all allies around you, the more it chains, the more damage it deals.  
+Flags: Miniboss, Crits  
+Is immune to most debuffs and weaknesses.   Chain lighting will damage all allies around you, the more it chains, the more damage it deals.  
 # <img src="repo_img/villager.png" width="32"/> Medieval Villager  
 _npc_medival_villager_  
 Default health: Miniboss health scaling (Base 50.0HP)  
@@ -541,7 +563,8 @@ Gains high speeds upon getting close to an enemy.
 # <img src="repo_img/spy.png" width="32"/> Diversionistico  
 _npc_diversionistico_  
 Default health: 750HP  
-Flags: <mark>Support</mark>   An enemy that comes from time to time, Will try to backstab you. (Backstabbing can be silenced)  
+Flags: <mark>Support</mark>  
+An enemy that comes from time to time, Will try to backstab you. (Backstabbing can be silenced)  
 # <img src="repo_img/medic.png" width="32"/> Defanda  
 _npc_defanda_  
 Default health: 1250HP  
@@ -557,7 +580,8 @@ Grants a shield to all allied around it.
 # <img src="repo_img/heavy_punel.png" width="32"/> Heavy Punuel  
 _npc_heavy_punuel_  
 Default health: 1000HP  
-Flags: Miniboss   A heavily armored enemy, once armor breaks, he will gain high speeds.   Melee deals 2x as much damage to the armor.  
+Flags: Miniboss  
+A heavily armored enemy, once armor breaks, he will gain high speeds.   Melee deals 2x as much damage to the armor.  
 # <img src="repo_img/seargent_ideal.png" width="32"/> Sergeant Ideal  
 _npc_sergeant_ideal_  
 Default health: 25000HP  
@@ -589,7 +613,8 @@ An enemy with heavy armor, although when it breaks they lose all their speed.   
 # <img src="repo_img/soldier_crit.png" width="32"/> Soldine Prototype  
 _npc_soldine_prototype_  
 Default health: 7500HP  
-Flags: Miniboss   A prototype made by sensal on the way to you.   Shoots rockets slowly.  
+Flags: Miniboss  
+A prototype made by sensal on the way to you.   Shoots rockets slowly.  
 # <img src="repo_img/soldine.png" width="32"/> Soldine  
 _npc_soldine_  
 Default health: 40000HP  
@@ -605,7 +630,8 @@ A better version of the vaus magica's, grants more shield stacks.
 # <img src="repo_img/medic_uber.png" width="32"/> Guardus  
 _npc_guardus_  
 Default health: 20000HP  
-Flags: Miniboss   A heavy tank, heals all allied around itself when hitting an enemy.   Heals on death aswell.   Much stronger.  
+Flags: Miniboss  
+A heavy tank, heals all allied around itself when hitting an enemy.   Heals on death aswell.   Much stronger.  
 # <img src="repo_img/heavy.png" width="32"/> Minigun Assisa  
 _npc_minigun_assisa_  
 Default health: 10000HP  
@@ -617,7 +643,8 @@ A field medic that enrages when its patient dies, or you get too close to it.
 # <img src="repo_img/pyro.png" width="32"/> Ignitus  
 _npc_ignitus_  
 Default health: 27500HP  
-Flags: Miniboss   A giant that ignites upon attacking.  
+Flags: Miniboss  
+A giant that ignites upon attacking.  
 # <img src="repo_img/captino_agentus.png" width="32"/> Captino Agentus  
 _npc_captino_agentus_  
 Default health: 750HP  
@@ -633,7 +660,8 @@ A high speed saber-ist.
 # <img src="repo_img/heavy_steelfist.png" width="32"/> Giant Tankus  
 _npc_gianttankus_  
 Default health: 85000HP  
-Flags: Miniboss   A absolute giant of a tank.  
+Flags: Miniboss  
+A absolute giant of a tank.  
 # <img src="repo_img/eisenhard.png" width="32"/> Anfuhrer Eisenhard  
 _npc_anfuhrer_eisenhard_  
 Default health: 500000HP  
@@ -669,15 +697,18 @@ Default health: 550HP
 # <img src="repo_img/spy.png" width="32"/> Diversionistico Elitus  
 _npc_diversionistico_elitus_  
 Default health: 750HP  
-Flags: <mark>Support</mark>     
+Flags: <mark>Support</mark>  
+  
 # <img src="repo_img/medic_uber.png" width="32"/> Hia Expidonsan Rejuvinator  
 _npc_hia_rejuvinator_  
 Default health: 50000HP  
-Flags: Miniboss   Very fast medic that spawns with shields.   -When shield is broken, their lose alot of their speed.   -When they heal an ally they give the 'Rejuvinator' Buff.  
+Flags: Miniboss  
+Very fast medic that spawns with shields.   -When shield is broken, their lose alot of their speed.   -When they heal an ally they give the 'Rejuvinator' Buff.  
 # <img src="repo_img/medic_uber.png" width="32"/> Haltera  
 _npc_haltera_  
 Default health: 20000HP  
-Flags: Miniboss   Similar to a Guardus   -Once below half HP, gains 2x attackspeed but loses half their damage, healing is unchanged  
+Flags: Miniboss  
+Similar to a Guardus   -Once below half HP, gains 2x attackspeed but loses half their damage, healing is unchanged  
 # <img src="repo_img/heavy.png" width="32"/> Biggun Assisa  
 _npc_biggun_assisa_  
 Default health: 10000HP  
@@ -701,17 +732,20 @@ _npc_seaspitter_
 Any: 750HPDefault: 660HPA mysterious Sea Terror.   In the sea, it can spit at even greater speeds, fast enough to destroy reefs.   - Uses a ranged attack   - Elite variant gains increased health and damage  
 # <img src="repo_img/ds_reaper.png" width="32"/> Basin Sea Reaper  
 _npc_seareaper_  
-Any: 3750HPDefault: 3000HPFlags: Normal, Miniboss   A Sea Terror that emits ear-splitting screeches.   Should its nourishment be interrupted, it will immediately counterattack any nearby threats, until all other signs of life have ceased.   - Starts in Standby state   - Does not attack in Standby state   - When injured, enters Combat state   - When in Combat state, inflicts Nervous Impairment in an AOE   - When in Combat state, loses health over time   - Elite variant gains increased health and damage  
+Any: 3750HPDefault: 3000HPFlags: Normal, Miniboss  
+A Sea Terror that emits ear-splitting screeches.   Should its nourishment be interrupted, it will immediately counterattack any nearby threats, until all other signs of life have ceased.   - Starts in Standby state   - Does not attack in Standby state   - When injured, enters Combat state   - When in Combat state, inflicts Nervous Impairment in an AOE   - When in Combat state, loses health over time   - Elite variant gains increased health and damage  
 # <img src="repo_img/ds_crawler.png" width="32"/> Pocket Sea Crawler  
 _npc_seacrawler_  
-Any: 5250HPDefault: 3750HPFlags: Normal, Miniboss   A Sea Terror imbued with impurities.   The density of its body tissue surpasses that of some alloys.   Victims stabbed by it will feel as if they have been set alight.   - Does not attack   - Deals damage and inflicts Nervous Impairment in an AOE when a certain amount of health is lost   - Elite variant gains increased health and damage  
+Any: 5250HPDefault: 3750HPFlags: Normal, Miniboss  
+A Sea Terror imbued with impurities.   The density of its body tissue surpasses that of some alloys.   Victims stabbed by it will feel as if they have been set alight.   - Does not attack   - Deals damage and inflicts Nervous Impairment in an AOE when a certain amount of health is lost   - Elite variant gains increased health and damage  
 # <img src="repo_img/combine_smg.png" width="32"/> Seaborn Metro Raider  
 _npc_seaborn_combine_police_smg_  
 Default health: 700HP  
 A Metro Raider corrupted by the sea.    Melee resistances will not help against this enemy.   -Has a ranged attack.    -Throws a gernade when close enough.  
 # <img src="repo_img/ds_piercer.png" width="32"/> Primal Sea Piercer  
 _npc_seapiercer_  
-Any: 1875HPDefault: 1350HPFlags: Normal, Miniboss   A Sea Terror that grew a solid organ.   The other parts of its body seem to be forming impregnable outer spikes.   - Attacks deal True damage   - Elite variant gains increased health and damage  
+Any: 1875HPDefault: 1350HPFlags: Normal, Miniboss  
+A Sea Terror that grew a solid organ.   The other parts of its body seem to be forming impregnable outer spikes.   - Attacks deal True damage   - Elite variant gains increased health and damage  
 # <img src="repo_img/ds_firsttotalk.png" width="32"/> The First To Talk  
 _npc_firsttotalk_  
 Default health: 5000HP  
@@ -719,7 +753,8 @@ Fires projectiles with armor erosion, can fire rapid amounts in AOE area.   The 
 # <img src="repo_img/ds_quintus.png" width="32"/> Sal Viento Bishop Quintus  
 _npc_undertides_  
 Default health: 15000HP  
-Flags: Normal, Miniboss   A member of the Church of the Deep who snuck into disaster-ravaged Iberia.   He changed the law of the land through his sincere beliefs, in pursuit of the perfect form, yet he was unable to fathom the will of the ocean.   Then again, who could?   - Spawns at a random position, does not move, and becomes a spawn point   - Uses a ranged attack, up to 2 targets with the highest ranged resistance in range   - Attacks inflict Nervous Impairment   - Periodically attacks up to 8 targets   - Periodically deals damage to all targets in line-of-sight  
+Flags: Normal, Miniboss  
+A member of the Church of the Deep who snuck into disaster-ravaged Iberia.   He changed the law of the land through his sincere beliefs, in pursuit of the perfect form, yet he was unable to fathom the will of the ocean.   Then again, who could?   - Spawns at a random position, does not move, and becomes a spawn point   - Uses a ranged attack, up to 2 targets with the highest ranged resistance in range   - Attacks inflict Nervous Impairment   - Periodically attacks up to 8 targets   - Periodically deals damage to all targets in line-of-sight  
 # <img src="repo_img/combine_rifle.png" width="32"/> Seaborn W.F. Rifler  
 _npc_seaborn_combine_soldier_ar2_  
 Default health: 1250HP  
@@ -727,7 +762,8 @@ A W.F. Rifler corrupted by the sea.    -Has a ranged attack and reloads.    -Thr
 # <img src="repo_img/ds_endspeaker.png" width="32"/> The Endspeaker, Will of We Many  
 _npc_endspeaker_1_  
 Default health: ?  
-Flags: Normal   The tiny Seaborn that haunted the mighty Stultifera, the blood of its parents once strewn across the ocean's waters.   The revelation reaches not the ears of the children, their kind's destiny quietly continuing to flow.   - Uses attacks based on current form   - When changing form, consumes the closest remain, killing targets and consumes nearby remains   - Elite variant gains increased health, damage, and consumes an addtional remain  
+Flags: Normal  
+The tiny Seaborn that haunted the mighty Stultifera, the blood of its parents once strewn across the ocean's waters.   The revelation reaches not the ears of the children, their kind's destiny quietly continuing to flow.   - Uses attacks based on current form   - When changing form, consumes the closest remain, killing targets and consumes nearby remains   - Elite variant gains increased health, damage, and consumes an addtional remain  
 # <img src="repo_img/ds_spewer.png" width="32"/> Nethersea Spewer  
 _npc_netherseaspewer_  
 Elite: 1500HPDefault: 1200HPPossesses a hard, chitinous shell that it uses to protect itself, possibly capable of sporulation or a similar function.   A commonly seen Sea Terror where the nethersea brand proliferates.   - Uses a ranged attack, up to 3 targets   - Attacks inflict Nervous Impairment   - Can attack targets on Nethersea Brands at any range   - Elite variant gains increased health and damage   - When consumed by Endspeaker, provides AOE to ranged attacks  
@@ -773,11 +809,13 @@ We adapt to what comes, sharing the knowledge.   - Attacks inflict Nervous Impai
 # <img src="repo_img/ds_engi.png" width="32"/> Seaborn Engineer  
 _npc_seaborn_engineer_  
 Default health: 15000HP  
-Flags: <mark>Support</mark>   Not even man kind's technology can surpass We Many.   - Attacks inflict Nervous Impairment   - On spawn after a delay, targets a random building and disables it, constantly reduces repairable health, otherwise deals Nervous Impairment  
+Flags: <mark>Support</mark>  
+Not even man kind's technology can surpass We Many.   - Attacks inflict Nervous Impairment   - On spawn after a delay, targets a random building and disables it, constantly reduces repairable health, otherwise deals Nervous Impairment  
 # <img src="repo_img/ds_medic.png" width="32"/> Seaborn Medic  
 _npc_seaborn_medic_  
 Default health: 6000HP  
-Flags: <mark>Support</mark>   We Many makes us strong, together as one.   - Does not attack and follows it's allies   - Increases damage and resistance of it's current target   - Increases damage of all it's allies  
+Flags: <mark>Support</mark>  
+We Many makes us strong, together as one.   - Does not attack and follows it's allies   - Increases damage and resistance of it's current target   - Increases damage of all it's allies  
 # <img src="repo_img/ds_sniper.png" width="32"/> Seaborn Sniper  
 _npc_seaborn_sniper_  
 Default health: 9000HP  
@@ -801,7 +839,8 @@ Invis from afar and deal immensive damage.
 # <img src="repo_img/ds_berserker.png" width="32"/> Bloodboil Knightclub Trainee  
 _npc_seaborn_kazimersch_beserker_  
 Default health: 70000HP  
-Flags: Normal, Miniboss   The Bloodboil Knights have long been known for their ferocity and aggression.   - Gains stacking increased damage and attack speed when their ally has died within range  
+Flags: Normal, Miniboss  
+The Bloodboil Knights have long been known for their ferocity and aggression.   - Gains stacking increased damage and attack speed when their ally has died within range  
 # <img src="repo_img/ds_assasin.png" width="32"/> Armorless Union Assassin  
 _npc_seaborn_kazimersch_melee_assasin_  
 Default health: 11000HP  
@@ -813,11 +852,13 @@ A W.F. Elite corrupted by the sea.    -Has a ranged attack and reloads.   -Shoot
 # <img src="repo_img/ds_lastknight.png" width="32"/> The Last Knight  
 _npc_lastknight_  
 Default health: 125000HP  
-Flags: Normal, Miniboss   The basis of a well-known folk tale in Kazimierz.   The past died on the land, and neither the present nor the future have any meaning.   Only the ocean, kill the ocean.   - Targets enemy and allies   - Taking damage inflicts a debuff to the attacker, reducing attack speed   - Deals increased damage to targets with enough debuff stacks   - Changes form when below 1/5 of health, increased speed, attacks now deal contact damage, ignores buildings  
+Flags: Normal, Miniboss  
+The basis of a well-known folk tale in Kazimierz.   The past died on the land, and neither the present nor the future have any meaning.   Only the ocean, kill the ocean.   - Targets enemy and allies   - Taking damage inflicts a debuff to the attacker, reducing attack speed   - Deals increased damage to targets with enough debuff stacks   - Changes form when below 1/5 of health, increased speed, attacks now deal contact damage, ignores buildings  
 # <img src="repo_img/ds_vanguard.png" width="32"/> Seaborn Vanguard  
 _npc_seaborn_vanguard_  
 Default health: 35000HP  
-Flags: <mark>Support</mark>   We must stick together, or is it that what he wants.   - Provides increased movement speed to all enemies while alive, stacks with others  
+Flags: <mark>Support</mark>  
+We must stick together, or is it that what he wants.   - Provides increased movement speed to all enemies while alive, stacks with others  
 # <img src="repo_img/ds_guard.png" width="32"/> Seaborn Guard  
 _npc_seaborn_guard_  
 Default health: 40000HP  
@@ -841,11 +882,13 @@ I'm not We Many, I'm not We Many, We Many, We Many...   ...   ...   Sea... the s
 # <img src="repo_img/ds_saint.png" width="32"/> Saint Carmen  
 _npc_saintcarmen_  
 Default health: 50000HP  
-Flags: Normal, Miniboss   The last surviving Saint of Iberia, living well past mortal life expectancy.   His longevity came at a price, but he remembers his duty and his enemies, despite having lost his reason.   - Targets enemy and allies   - Attacks levitate the target and deals extra hit of True damage  
+Flags: Normal, Miniboss  
+The last surviving Saint of Iberia, living well past mortal life expectancy.   His longevity came at a price, but he remembers his duty and his enemies, despite having lost his reason.   - Targets enemy and allies   - Attacks levitate the target and deals extra hit of True damage  
 # <img src="repo_img/ds_pathshaper.png" width="32"/> Pathshaper  
 _npc_pathshaper_  
 Default health: 35000HP  
-Flags: Normal, Miniboss   Seaborn tasked with exploring evolutionary pathways, its fractals mapping out dead ends so that we many can stay on the right path.   - Spawns a Pathshaper Fractal after several attacks and damage taken   - On death, kills all Pathshaper Fractals.  
+Flags: Normal, Miniboss  
+Seaborn tasked with exploring evolutionary pathways, its fractals mapping out dead ends so that we many can stay on the right path.   - Spawns a Pathshaper Fractal after several attacks and damage taken   - On death, kills all Pathshaper Fractals.  
 # <img src="repo_img/tank.png" width="32"/> Merlton  
 _npc_merlton_boss_  
 Default health: 25000HP  
@@ -877,7 +920,8 @@ If the ceiling is high enough, shoots a high damage arcing mortar shot.   If cei
 # <img src="repo_img/lighthouse_1.png" width="32"/> Iberia Lighthouse  
 _npc_iberia_lighthouse_  
 Default health: Miniboss health scaling (Base 100.0HP)  
-Flags: Miniboss   Gives morale to any NPC in its line of sight, snipes enemies from afar, has a secondary shortrange gun.   If low enough or enough time passes, Huirgrajo appears.  
+Flags: Miniboss  
+Gives morale to any NPC in its line of sight, snipes enemies from afar, has a secondary shortrange gun.   If low enough or enough time passes, Huirgrajo appears.  
 # <img src="repo_img/speedy_adivus.png" width="32"/> Speedus Initus  
 _npc_speedus_initus_  
 Default health: 500HP  
@@ -885,7 +929,8 @@ Very fast, if it hits a melee attack, teleports behind target with a CD.   If en
 # <img src="repo_img/heavy_steelfist.png" width="32"/> Anania  
 _npc_anania_  
 Default health: 3500HP  
-Flags: Miniboss   Gives morale to nearby enemies when it screams its horn.  
+Flags: Miniboss  
+Gives morale to nearby enemies when it screams its horn.  
 # <img src="repo_img/shattertide_1.png" width="32"/> Inquisitor IIdutas  
 _npc_inqusitor_iidutas_  
 Default health: 15000HP  
@@ -917,15 +962,18 @@ Very fast, if it hits a melee attack, teleports behind target with a CD.   If en
 # <img src="repo_img/heavy_urgent.png" width="32"/> Combastia  
 _npc_combastia_  
 Default health: 9000HP  
-Flags: Miniboss   Buffs allies once it screams   Immune to most bleeds and fire.  
+Flags: Miniboss  
+Buffs allies once it screams   Immune to most bleeds and fire.  
 # <img src="repo_img/tank.png" width="32"/> Anti Sea Robot  
 _npc_anti_sea_robot_  
 Default health: 3500HP  
-Flags: Miniboss   Deals immensive damage and takes 2x Melee dmg   Takes 0 dmg outside of its red radius.  
+Flags: Miniboss  
+Deals immensive damage and takes 2x Melee dmg   Takes 0 dmg outside of its red radius.  
 # <img src="repo_img/sentry_buster.png" width="32"/> Destructius  
 _npc_destructius_  
 Default health: 6000HP  
-Flags: <mark>Support</mark>   Foccuses buildings and deals massive damage to them.  
+Flags: <mark>Support</mark>  
+Foccuses buildings and deals massive damage to them.  
 # <img src="repo_img/scout.png" width="32"/> Ibira Kinat  
 _npc_elite_kinat_  
 Default health: 6500HP  
@@ -933,7 +981,8 @@ Deletes 1 projectile from the air with its bullet, if a player is too close, sho
 # <img src="repo_img/soldier_backup.png" width="32"/> Sentinel  
 _npc_sentinel_  
 Default health: 15000HP  
-Flags: Support   If it loses its armor, it buffs everyone around it massively for a short time.  
+Flags: Support  
+If it loses its armor, it buffs everyone around it massively for a short time.  
 # <img src="repo_img/speedy_adivus.png" width="32"/> Speedus Itus  
 _npc_speedus_itus_  
 Default health: 4000HP  
@@ -945,15 +994,18 @@ If the ceiling is high enough, shoots a high damage arcing mortar shot.   If cei
 # <img src="repo_img/heavy_chief.png" width="32"/> Ironborus  
 _npc_ironborus_  
 Default health: 8000HP  
-Flags: Miniboss   Gives itself Quantum suit after some time.  
+Flags: Miniboss  
+Gives itself Quantum suit after some time.  
 # <img src="repo_img/seargent_ideal.png" width="32"/> Ranka S  
 _npc_ranka_s_  
 Default health: 15000HP  
-Flags: Miniboss   Gives armor to all allies near it if it hits something, reduced if its an ubered enemy or a building.  
+Flags: Miniboss  
+Gives armor to all allies near it if it hits something, reduced if its an ubered enemy or a building.  
 # <img src="repo_img/seaborn_annihilator.png" width="32"/> Iberia-Expidonsan Seaborn Eradicator  
 _npc_seaborn_eradicator_  
 Default health: 50000000HP  
-Flags: Miniboss   Acts as a spawnpoint, unkillable and oneshots anything.   Once most allies died, it enrages, loses all its resistance and 99％ hp and gets very fast, loses alot of damage too.  
+Flags: Miniboss  
+Acts as a spawnpoint, unkillable and oneshots anything.   Once most allies died, it enrages, loses all its resistance and 99％ hp and gets very fast, loses alot of damage too.  
 # <img src="repo_img/mark_sniper_r3.png" width="32"/> Death Marker  
 _npc_death_marker_  
 Default health: 10000HP  
@@ -965,7 +1017,8 @@ Very fast, if it hits a melee attack, teleports behind target with a CD.   If en
 # <img src="repo_img/seargent_ideal.png" width="32"/> Runaka  
 _npc_runaka_  
 Default health: 100000HP  
-Flags: Miniboss   Gives armor to all allies near it if it hits something, reduced if its an ubered enemy or a building.  
+Flags: Miniboss  
+Gives armor to all allies near it if it hits something, reduced if its an ubered enemy or a building.  
 # <img src="repo_img/demo.png" width="32"/> Sea Dryer  
 _npc_sea_dryer_  
 Default health: 12000HP  
@@ -993,7 +1046,8 @@ Cyborg Ranged unit of Leatherboots Scoutsquad    Fires 3 projectiles per attack 
 # <img src="repo_img/victoria_signaller.png" width="32"/> Signaller  
 _npc_signaller_  
 Default health: 6000HP  
-Flags: Support   Elite unit of Victorian army. He receives a direct opertion order from radiotower and deliver it to all enemies     While alive, all the enemies get Signal buff which increases their damage and speed.    Also, all victorian enemies will unlock special traits  
+Flags: Support  
+Elite unit of Victorian army. He receives a direct opertion order from radiotower and deliver it to all enemies     While alive, all the enemies get Signal buff which increases their damage and speed.    Also, all victorian enemies will unlock special traits  
 # <img src="repo_img/spearmen.png" width="32"/> Victorian Vanguard  
 _npc_victorian_vanguard_  
 Default health: 1000HP  
@@ -1009,7 +1063,8 @@ Ranged Support unit of Leatherboots Scoutsquad.   Supports team by providing amm
 # <img src="repo_img/victoria_igniter.png" width="32"/> Victorian Igniter  
 _npc_igniter_  
 Default health: 3500HP  
-Flags: Miniboss   Giant ranged unit of Leatherboots Scoutsquad    Fires a flare that ignites its target    (When signalled) afterburn damage increased  
+Flags: Miniboss  
+Giant ranged unit of Leatherboots Scoutsquad    Fires a flare that ignites its target    (When signalled) afterburn damage increased  
 # <img src="repo_img/victoria_squadleaders.png" width="32"/> Victorian ScoutSquad Leader  
 _npc_squadleader_  
 Default health: 15000HP  
@@ -1029,7 +1084,8 @@ Ranged robotic unit of Irongate Defense Units. It fires strong but slow plasma p
 # <img src="repo_img/victoria_humbee.png" width="32"/> Humbee  
 _npc_humbee_  
 Default health: 9000HP  
-Flags: Miniboss   Rocketlauncher mounted vehicle of Irongate Defense Units. It ensures the safety of the driver until it breaks     On death, spawns Irongate Shotgunner to continue the battle    (When signalled) rocket's projectile speed is increased  
+Flags: Miniboss  
+Rocketlauncher mounted vehicle of Irongate Defense Units. It ensures the safety of the driver until it breaks     On death, spawns Irongate Shotgunner to continue the battle    (When signalled) rocket's projectile speed is increased  
 # <img src="repo_img/victoria_blocker.png" width="32"/> Blocker  
 _npc_blocker_  
 Default health: 3450HP  
@@ -1045,7 +1101,8 @@ Victorian frontline arms factory which create and store drones    When specific 
 # <img src="repo_img/victoria_tacticalprotectors.png" width="32"/> Victoria Tactical Protector  
 _npc_victoria_protector_  
 Default health: 15000HP  
-Flags: Miniboss   Giant robot unit that calls for Anvil drone when below half health    However, they will not order drones if factory does not exist in the map  
+Flags: Miniboss  
+Giant robot unit that calls for Anvil drone when below half health    However, they will not order drones if factory does not exist in the map  
 # <img src="repo_img/victoria_hardener.png" width="32"/> Hardender  
 _npc_hardener_  
 Default health: 1500HP  
@@ -1057,7 +1114,8 @@ Ranged unit of Irongate Defense Units. Creates explosion that ignites all target
 # <img src="repo_img/victoria_payback_v2.png" width="32"/> Payback  
 _npc_payback_  
 Default health: 8000HP  
-Flags: Miniboss   Elite Combine unit of Irongate Defense Units. He inject himself with strong adrenaline that will delay his death.     Damage increases as health drops. On death, revives and gain massive speed but will perish in few seconds    (When signalled) Damage increase  
+Flags: Miniboss  
+Elite Combine unit of Irongate Defense Units. He inject himself with strong adrenaline that will delay his death.     Damage increases as health drops. On death, revives and gain massive speed but will perish in few seconds    (When signalled) Damage increase  
 # <img src="repo_img/victoria_aviator.png" width="32"/> Victoria Aviator  
 _npc_aviator_  
 Default health: 50000HP  
@@ -1105,11 +1163,13 @@ Medical unit of StormTrooper team. Heals and gives damage boost to its patient. 
 # <img src="repo_img/victoria_breachcart.png" width="32"/> Breachcart  
 _npc_breachcart_  
 Default health: 50000HP  
-Flags: Miniboss   Vehicle of Irongate Defense Units filled with bombcarts. Releases bombcart with cooldown.     Unlike Humbee, they could ram into players and buildings    (When signalled) summon bombcarts faster  
+Flags: Miniboss  
+Vehicle of Irongate Defense Units filled with bombcarts. Releases bombcart with cooldown.     Unlike Humbee, they could ram into players and buildings    (When signalled) summon bombcarts faster  
 # <img src="repo_img/victoria_mowdown.png" width="32"/> Mowdown  
 _npc_mowdown_  
 Default health: 26000HP  
-Flags: Miniboss   Giant mehanical unit of Stormtrooper team. Closes up and fire full barrage of bullets.     Moves very slowly, but VERY deadly up close and hardens its head when operation orders are given    (When signalled) Cannot be headshotted  
+Flags: Miniboss  
+Giant mehanical unit of Stormtrooper team. Closes up and fire full barrage of bullets.     Moves very slowly, but VERY deadly up close and hardens its head when operation orders are given    (When signalled) Cannot be headshotted  
 # <img src="repo_img/sniper_headshot.png" width="32"/> Birdeye  
 _npc_birdeye_  
 Default health: 150000HP  
@@ -1117,11 +1177,13 @@ One of the elite mercenaries hired by Castellan. Always support Harbringer and B
 # <img src="repo_img/big_pipe.png" width="32"/> Bigpipe  
 _npc_bigpipe_  
 Default health: 1250HP  
-Flags: Miniboss   One of the elite mercenaries hired by Castellan. Always get along with Bigpipe and Birdeye.    Equipped with special grenade launcher, Bigpipe fires arching pipes that will explode on contact. He perfroms good crowd-control against enemies and building destruction   He is also equipped with HE ammunition and victorian transmitter which he will use on given orders    (When signalled) Ignite targets hit by pipes  
+Flags: Miniboss  
+One of the elite mercenaries hired by Castellan. Always get along with Bigpipe and Birdeye.    Equipped with special grenade launcher, Bigpipe fires arching pipes that will explode on contact. He perfroms good crowd-control against enemies and building destruction   He is also equipped with HE ammunition and victorian transmitter which he will use on given orders    (When signalled) Ignite targets hit by pipes  
 # <img src="repo_img/knight.png" width="32"/> Harbringer  
 _npc_harbringer_  
 Default health: 1000HP  
-Flags: Miniboss   One of the elite mercenaries hired by Castellan. Always get along with Bigpipe and Birdeye.    Holds LMG and rushes in fast speed. He also got painkiller and transmitter from victorian army which he would use it on command    (When signalled) sets max cap of damage that he could take per hit  
+Flags: Miniboss  
+One of the elite mercenaries hired by Castellan. Always get along with Bigpipe and Birdeye.    Holds LMG and rushes in fast speed. He also got painkiller and transmitter from victorian army which he would use it on command    (When signalled) sets max cap of damage that he could take per hit  
 # <img src="repo_img/victoria_welder.png" width="32"/> Welder  
 _npc_welder_  
 Default health: 25000HP  
@@ -1149,7 +1211,8 @@ Ranged unit of Brassbunker Special Force. They randomly spawn around the players
 # <img src="repo_img/victoria_assault_vehicle.png" width="32"/> Victorian Assault Vehicle  
 _npc_victorian_assault_vehicle_  
 Default health: 30000HP  
-Flags: Miniboss   Armored Transport Vehicle of Victorian army.    -It slowly speeds up to build up momentum and damage.    -It prioritizes buildings over players /n-Spawn units from other factions when it rams into building    (When signalled) Spawn units more often  
+Flags: Miniboss  
+Armored Transport Vehicle of Victorian army.    -It slowly speeds up to build up momentum and damage.    -It prioritizes buildings over players /n-Spawn units from other factions when it rams into building    (When signalled) Spawn units more often  
 # <img src="repo_img/victoria_caffeinator.png" width="32"/> Caffeinator  
 _npc_caffeinator_  
 Default health: 30000HP  
@@ -1157,7 +1220,8 @@ Robotic medic unit of Brassbunker Special Force.    Heals its target and injects
 # <img src="repo_img/victoria_tank.png" width="32"/> Victoria Tank  
 _npc_victorian_tank_  
 Default health: 300000HP  
-Flags: Miniboss   Elite Vehicle of Brassbunker Special Force. Slow and powerful unit that fires a rocket dealing deadly damage.    However, it turns slowly and moves slowly    Upon death, it releases the squad it was carrying with     (When signalled) projecticle speed increased  
+Flags: Miniboss  
+Elite Vehicle of Brassbunker Special Force. Slow and powerful unit that fires a rocket dealing deadly damage.    However, it turns slowly and moves slowly    Upon death, it releases the squad it was carrying with     (When signalled) projecticle speed increased  
 # <img src="repo_img/heavy_urgent.png" width="32"/> Irritated Person  
 _npc_irritated_person_  
 Default health: 60000HP  
@@ -1169,7 +1233,8 @@ Powerful Mecha of Irongate Defense Units. moves slowly but hits hard.    perform
 # <img src="repo_img/victoria_radiomast.png" width="32"/> Victoria Radiomast  
 _npc_victoria_radiomast_  
 Default health: 1000000HP  
-Flags: Miniboss   Giant radiotower that receives a signal and spreads it to other places via signaller.    Since radiotower is crucial for transmission, Victorians will do everything to preotect it    WHile the Radiotower is alive, endless waves of enemies will appear and all enemies existing in the map will receive signal buff    When below half health, summons radio repair and guard to protect and heal  
+Flags: Miniboss  
+Giant radiotower that receives a signal and spreads it to other places via signaller.    Since radiotower is crucial for transmission, Victorians will do everything to preotect it    WHile the Radiotower is alive, endless waves of enemies will appear and all enemies existing in the map will receive signal buff    When below half health, summons radio repair and guard to protect and heal  
 # <img src="repo_img/scout.png" width="32"/> Aperture Combatant  
 _npc_aperture_combatant_  
 Default health: 700HP  
@@ -1189,7 +1254,8 @@ Attempts to jump over barricades, every jump increases his damage.
 # <img src="repo_img/sniper.png" width="32"/> Aperture Sniper  
 _npc_aperture_sniper_  
 Default health: 4000HP  
-Flags: Support   Spawns in silently and shoots you from a lengthy distance.  
+Flags: Support  
+Spawns in silently and shoots you from a lengthy distance.  
 # <img src="repo_img/spy.png" width="32"/> Aperture Specialist  
 _npc_aperture_specialist_  
 Default health: 6500HP  
@@ -1201,7 +1267,8 @@ Phases through barricades, dealing damage in the process.
 # <img src="repo_img/scout_stun_armored.png" width="32"/> Aperture Halter  
 _npc_aperture_halter_  
 Default health: 7500HP  
-Flags: Miniboss   Spawns with a shield deployed, the shield expires on its own but it can be redeployed after some time.  
+Flags: Miniboss  
+Spawns with a shield deployed, the shield expires on its own but it can be redeployed after some time.  
 # <img src="repo_img/grigori.png" width="32"/> Perfected Father Grigori  
 _npc_last_survivor_science_  
 Default health: 10000HP  
@@ -1249,7 +1316,8 @@ Phases through barricades and players, dealing damage in the process.   Upgraded
 # <img src="repo_img/sniper.png" width="32"/> Aperture Sniper V2  
 _npc_aperture_sniper_v2_  
 Default health: 4000HP  
-Flags: Support   Spawns in silently and shoots you from a lengthy distance, the laser is more translucent.   Upgraded version of Aperture Sniper.  
+Flags: Support  
+Spawns in silently and shoots you from a lengthy distance, the laser is more translucent.   Upgraded version of Aperture Sniper.  
 # <img src="repo_img/spy.png" width="32"/> Aperture Specialist V2  
 _npc_aperture_specialist_v2_  
 Default health: 6500HP  
@@ -1257,11 +1325,13 @@ Fires one bullet that debuffs, switches to melee afterwards.   Upgraded version 
 # <img src="repo_img/heavy_punel.png" width="32"/> Aperture Suppressor  
 _npc_aperture_suppressor_  
 Default health: 3000HP  
-Flags: Miniboss   Gains a temporary speed and damage boost after taking damage.  
+Flags: Miniboss  
+Gains a temporary speed and damage boost after taking damage.  
 # <img src="repo_img/engineer.png" width="32"/> Aperture Builder  
 _npc_aperture_builder_  
 Default health: 700HP  
-Flags: <mark>Support</mark>   Appears anywhere at random, if given enough time, he'll set-up a sentry, dispenser, and a teleporter.  
+Flags: <mark>Support</mark>  
+Appears anywhere at random, if given enough time, he'll set-up a sentry, dispenser, and a teleporter.  
 # <img src="repo_img/demo_robot_nys.png" width="32"/> Aperture Exterminator  
 _npc_aperture_exterminator_  
 Default health: 700HP  
@@ -1309,7 +1379,8 @@ Phases through barricades and players, dealing damage in the process.   Perfecte
 # <img src="repo_img/sniper.png" width="32"/> Perfected Aperture Sniper  
 _npc_aperture_sniper_perfected_  
 Default health: 4000HP  
-Flags: Support   Spawns in silently and shoots you from a lengthy distance, the laser is nigh invisible unless paying close attention.   Perfected version of Aperture Sniper.  
+Flags: Support  
+Spawns in silently and shoots you from a lengthy distance, the laser is nigh invisible unless paying close attention.   Perfected version of Aperture Sniper.  
 # <img src="repo_img/medic_uber.png" width="32"/> Aperture Supporter V2  
 _npc_aperture_supporter_v2_  
 Default health: 30000HP  
@@ -1321,7 +1392,8 @@ On death, applies a random buff to allies close to his vicinity.
 # <img src="repo_img/victoria_igniter.png" width="32"/> Aperture Fueler  
 _npc_aperture_fueler_  
 Default health: 20000HP  
-Flags: Miniboss   Creates a ring of fire whenever attacking with melee, pushes enemies back with it as well.  
+Flags: Miniboss  
+Creates a ring of fire whenever attacking with melee, pushes enemies back with it as well.  
 # <img src="repo_img/spy.png" width="32"/> Aperture Spokesman  
 _npc_aperture_spokesman_  
 Default health: 700HP  
@@ -1353,7 +1425,8 @@ Heals allies, grants armor by healing.   Perfected version of Aperture Supporter
 # <img src="repo_img/heavy_steelfist.png" width="32"/> Aperture Collector  
 _npc_aperture_collector_  
 Default health: 10000HP  
-Flags: Miniboss   Gets increased resistance and damage by allies dying around him.  
+Flags: Miniboss  
+Gets increased resistance and damage by allies dying around him.  
 # <img src="repo_img/medic.png" width="32"/> Aperture Researcher  
 _npc_aperture_researcher_  
 Default health: 700HP  
@@ -1373,7 +1446,8 @@ A long ranged sniper that casts spells from a far.   This npc likes to group up 
 # <img src="repo_img/soldier_buff.png" width="32"/> Daedalus  
 _npc_ruina_daedalus_  
 Default health: 1250HP  
-Flags: Support   Gives a shield to nearbly ruina alies  
+Flags: Support  
+Gives a shield to nearbly ruina alies  
 # <img src="repo_img/scout_stun.png" width="32"/> Europa  
 _npc_ruina_europa_  
 Default health: 1250HP  
@@ -1389,7 +1463,8 @@ A magical laser wielding mage   Its laser acts moreso like a rocket with slight 
 # <img src="repo_img/scout_jumping.png" width="32"/> Astria  
 _npc_ruina_astria_  
 Default health: 1250HP  
-Flags: Support   A slow npc that boosts the speed of nearby melee npc's   Battery: When battery is nearly charged npc's rally around this npc, once fully charged he teleports them to the masters target   Master: Commands Melee Npc's...  
+Flags: Support  
+A slow npc that boosts the speed of nearby melee npc's   Battery: When battery is nearly charged npc's rally around this npc, once fully charged he teleports them to the masters target   Master: Commands Melee Npc's...  
 # <img src="repo_img/demoknight_samurai.png" width="32"/> Ruriana  
 _npc_ruina_ruriana_  
 Default health: 25000HP  
@@ -1401,15 +1476,18 @@ Has the ability to boost nearby npc's battery   Its best to take these out first
 # <img src="repo_img/engineer.png" width="32"/> Valiant  
 _npc_ruina_valiant_  
 Default health: 1250HP  
-Flags: Miniboss, Crits   An engineer that builds Magia anchors, apart from that, not very special  
+Flags: Miniboss, Crits  
+An engineer that builds Magia anchors, apart from that, not very special  
 # <img src="repo_img/scout_stun_armored.png" width="32"/> Adiantum  
 _npc_ruina_adiantum_  
 Default health: 13500HP  
-Flags: Miniboss, Crits   The other half of Theocracy, doesn't have a battery   Wields a powerfull ion barrage, with a heafty cooldown   Master: Ranged npc's follow his orders.  
+Flags: Miniboss, Crits  
+The other half of Theocracy, doesn't have a battery   Wields a powerfull ion barrage, with a heafty cooldown   Master: Ranged npc's follow his orders.  
 # <img src="repo_img/eisenhard.png" width="32"/> Theocracy  
 _npc_ruina_theocracy_  
 Default health: 15000HP  
-Flags: Miniboss, Crits   A pseudo magic knight, the first half of itself.   Battery: The npc's Melee hits gain the ability to hit multiple targets, however each target takes the same amount of damage   Additionally, that damage is reduced for targets hit by the ''strings''   Master: Commands Melee npc's  
+Flags: Miniboss, Crits  
+A pseudo magic knight, the first half of itself.   Battery: The npc's Melee hits gain the ability to hit multiple targets, however each target takes the same amount of damage   Additionally, that damage is reduced for targets hit by the ''strings''   Master: Commands Melee npc's  
 # <img src="repo_img/magia.png" width="32"/> Magnium  
 _npc_ruina_magnium_  
 Default health: 1250HP  
@@ -1425,7 +1503,8 @@ Now wields a bow.
 # <img src="repo_img/soldier_buff.png" width="32"/> Draedon  
 _npc_ruina_draedon_  
 Default health: 1250HP  
-Flags: Support   A stronger Daedalus   thats it, oh also it holds a magic gun instead of a magic dumpster device  
+Flags: Support  
+A stronger Daedalus   thats it, oh also it holds a magic gun instead of a magic dumpster device  
 # <img src="repo_img/scout_stun.png" width="32"/> Europis  
 _npc_ruina_europis_  
 Default health: 1250HP  
@@ -1441,7 +1520,8 @@ A stronger Laz, additionally it has the ability to fire an EVEN STRONGER laser!!
 # <img src="repo_img/scout_jumping.png" width="32"/> Astriana  
 _npc_ruina_astriana_  
 Default health: 1250HP  
-Flags: Support   Stronger variant  
+Flags: Support  
+Stronger variant  
 # <img src="repo_img/demoknight_samurai.png" width="32"/> Ruianus  
 _npc_ruina_ruianus_  
 Default health: 25000HP  
@@ -1453,11 +1533,13 @@ While it is standing still it creates an aura that makes nearby Ruina npc's batt
 # <img src="repo_img/iana.png" width="32"/> Iana  
 _npc_ruina_iana_  
 Default health: 1250HP  
-Flags: Miniboss, Crits   The second half of Lexiana  
+Flags: Miniboss, Crits  
+The second half of Lexiana  
 # <img src="repo_img/lex.png" width="32"/> Lex  
 _npc_ruina_lex_  
 Default health: 1250HP  
-Flags: Miniboss, Crits   The first half of Lexiana  
+Flags: Miniboss, Crits  
+The first half of Lexiana  
 # <img src="repo_img/magia.png" width="32"/> Magianas  
 _npc_ruina_magianas_  
 Default health: 1250HP  
@@ -1473,7 +1555,8 @@ A stronger variant, its battery allows it to fire a powerfull laser.   Caution i
 # <img src="repo_img/soldier_buff.png" width="32"/> Draeonis  
 _npc_ruina_draeonis_  
 Default health: 1250HP  
-Flags:    Stronger variant  
+Flags:   
+Stronger variant  
 # <img src="repo_img/scout_stun.png" width="32"/> Eurainis  
 _npc_ruina_eurainis_  
 Default health: 1250HP  
@@ -1489,7 +1572,8 @@ A stronger variant
 # <img src="repo_img/scout_jumping.png" width="32"/> Astrianis  
 _npc_ruina_astrianis_  
 Default health: 1250HP  
-Flags: Support   A stronger Variant  
+Flags: Support  
+A stronger Variant  
 # <img src="repo_img/engineer.png" width="32"/> Malianium  
 _npc_ruina_malianium_  
 Default health: 1250HP  
@@ -1501,7 +1585,8 @@ Alongside what the previous one was capable of but stronger   This variant can e
 # <img src="repo_img/ruliana.png" width="32"/> Ruliana  
 _npc_ruina_ruliana_  
 Default health: 1250HP  
-Flags: Miniboss, Crits   Once Power hits 100% and there are more then 4 targets infront-in line of sight, she fires several ICBM's   Thse ICBM's hurt like a truck   Once she goes bellow 50% hp, she will start to suck up nearby ally hp to heal herself  
+Flags: Miniboss, Crits  
+Once Power hits 100% and there are more then 4 targets infront-in line of sight, she fires several ICBM's   Thse ICBM's hurt like a truck   Once she goes bellow 50% hp, she will start to suck up nearby ally hp to heal herself  
 # <img src="repo_img/magia.png" width="32"/> Magianius  
 _npc_ruina_magianius_  
 Default health: 1250HP  
@@ -1517,7 +1602,8 @@ Is a stronger variant   In addition it buffs the damage of other neavy aether cl
 # <img src="repo_img/soldier_buff.png" width="32"/> Draconia  
 _npc_ruina_draconia_  
 Default health: 1250HP  
-Flags: Support   Is a stronger variant   In addition, it can refresh ANY shields, regardless of cooldowns   Eliminate as soon as possible  
+Flags: Support  
+Is a stronger variant   In addition, it can refresh ANY shields, regardless of cooldowns   Eliminate as soon as possible  
 # <img src="repo_img/scout_stun.png" width="32"/> Euranionis  
 _npc_ruina_euranionis_  
 Default health: 1250HP  
@@ -1533,7 +1619,8 @@ Is a stronger variant
 # <img src="repo_img/scout_jumping.png" width="32"/> Astrianious  
 _npc_ruina_astrianious_  
 Default health: 1250HP  
-Flags: Support   Is a stronger variant  
+Flags: Support  
+Is a stronger variant  
 # <img src="repo_img/engineer.png" width="32"/> Malianius  
 _npc_ruina_malianius_  
 Default health: 1250HP  
@@ -1545,7 +1632,8 @@ A stronger variant   Additionally, poses a short range laser pulse
 # <img src="repo_img/lancelot.png" width="32"/> Lancelot  
 _npc_ruina_lancelot_  
 Default health: 1250HP  
-Flags: Miniboss, Crits   Highly dangerous upclose   Only has short range attacks   Also poses a powerfull particle accelerator, you can tell when its ready due to the particle effect on his hand  
+Flags: Miniboss, Crits  
+Highly dangerous upclose   Only has short range attacks   Also poses a powerfull particle accelerator, you can tell when its ready due to the particle effect on his hand  
 # <img src="repo_img/scout.png" width="32"/> Ealing  
 _npc_ealing_  
 Default health: 550HP  
@@ -1565,7 +1653,8 @@ Void Spawn.   When dead, corpse acts as a spawnpoint for 1 enemy.
 # <img src="repo_img/void_gate.png" width="32"/> Void Portal  
 _npc_void_portal_  
 Default health: 700HP  
-Flags: Miniboss   Summons near enemies, stays for 2 waves and spreads void where it stands.   It also acts as a spawnpoint for enemies aswell.  
+Flags: Miniboss  
+Summons near enemies, stays for 2 waves and spreads void where it stands.   It also acts as a spawnpoint for enemies aswell.  
 # <img src="repo_img/demo.png" width="32"/> Void Spreader  
 _npc_void_spreader_  
 Default health: 1000HP  
@@ -1581,11 +1670,13 @@ Void Spawn.   Has Hard flat resistance, attack with high damage single target we
 # <img src="repo_img/scout_bat.png" width="32"/> Growing Exat  
 _npc_growing_exat_  
 Default health: 2000HP  
-Flags: Miniboss   Void Spawn.   Each singular hit makes it grow in size, the bigger, the stronger.  
+Flags: Miniboss  
+Void Spawn.   Each singular hit makes it grow in size, the bigger, the stronger.  
 # <img src="repo_img/heavy_psychic.png" width="32"/> Void Ixufan  
 _npc_void_ixufan_  
 Default health: 15000HP  
-Flags: Miniboss   Void Mother Spawn.   Is extra buffed in void terretory, deals immensive void damage.  
+Flags: Miniboss  
+Void Mother Spawn.   Is extra buffed in void terretory, deals immensive void damage.  
 # <img src="repo_img/militia.png" width="32"/> Blood Pollutor  
 _npc_blood_pollutor_  
 Default health: 1350HP  
@@ -1597,7 +1688,8 @@ Their intelligence grows.   Buffs enemies on death.
 # <img src="repo_img/spy.png" width="32"/> Voided Diversionistico  
 _npc_voided_diversionistico_  
 Default health: 750HP  
-Flags: <mark>Support</mark>   Elite forces, taken by the void.   Acts equal to normal ones, but they are slower , visible from longer ranges and deal void damage aswell.  
+Flags: <mark>Support</mark>  
+Elite forces, taken by the void.   Acts equal to normal ones, but they are slower , visible from longer ranges and deal void damage aswell.  
 # <img src="repo_img/teleporter.png" width="32"/> Hosting Blob  
 _npc_hosting_blob_  
 Default health: 2200HP  
@@ -1617,11 +1709,13 @@ An expidonsan fell against the void.   Has flat resistance, and gains a shield o
 # <img src="repo_img/heavy_champ.png" width="32"/> Blobbing Monster  
 _npc_blobbing_monster_  
 Default health: 8000HP  
-Flags: Miniboss   Each hit makes it stronger and have more resistance.  
+Flags: Miniboss  
+Each hit makes it stronger and have more resistance.  
 # <img src="repo_img/swordsman.png" width="32"/> Void Encasualtor  
 _npc_void_encasulator_  
 Default health: 100000HP  
-Flags: Miniboss   Teleports to a target they try to attack if they are in void terretory.   if they didnt attack for a while, then their next attack will make them rapdily attack.  
+Flags: Miniboss  
+Teleports to a target they try to attack if they are in void terretory.   if they didnt attack for a while, then their next attack will make them rapdily attack.  
 # <img src="repo_img/engineer.png" width="32"/> Voided Expidonsan Container  
 _npc_void_expidonsan_container_  
 Default health: 3500HP  
@@ -1645,15 +1739,18 @@ Too many expidonsens fell to them.   Jumps at you, and deals immensive void dama
 # <img src="repo_img/medic_uber.png" width="32"/> Voided Expidonsan Rejuvinator  
 _npc_void_rejuvinator_  
 Default health: 50000HP  
-Flags: Miniboss   One of the finest expidonsan doctors fell to the void.   heals almost any ally instantly and overheals them, will try to heal every target (silence makes the heal 5x slower)   Has extreme speeds, will suicide if its alone.  
+Flags: Miniboss  
+One of the finest expidonsan doctors fell to the void.   heals almost any ally instantly and overheals them, will try to heal every target (silence makes the heal 5x slower)   Has extreme speeds, will suicide if its alone.  
 # <img src="repo_img/demoknight.png" width="32"/> Heavy Perisher  
 _npc_heavy_perisher_  
 Default health: 15000HP  
-Flags: Miniboss   Grows with each hit received.  
+Flags: Miniboss  
+Grows with each hit received.  
 # <img src="repo_img/engineer.png" width="32"/> Brooding Petra  
 _npc_void_brooding_petra_  
 Default health: 450000HP  
-Flags: Miniboss   Spreads void whereever it walks.   Is very slow and spawns minions overtime.   Its suprisingly Extreamly light.  
+Flags: Miniboss  
+Spreads void whereever it walks.   Is very slow and spawns minions overtime.   Its suprisingly Extreamly light.  
 # <img src="repo_img/engineer.png" width="32"/> Kunul  
 _npc_void_kunul_  
 Default health: 9000HP  
@@ -1669,7 +1766,8 @@ Buffs all void entities on death.
 # <img src="repo_img/soldier_conch.png" width="32"/> Total Growth  
 _npc_void_total_growth_  
 Default health: 65000HP  
-Flags: Miniboss   Grows with each hit it receives.  
+Flags: Miniboss  
+Grows with each hit it receives.  
 # <img src="repo_img/soldier_major_crits.png" width="32"/> Major Voided  
 _npc_majorvoided_  
 Default health: 300000HP  
@@ -1685,7 +1783,8 @@ A spy that deals low damage but inflicts bleed.    -Attacks afflict bleed on hit
 # <img src="repo_img/sniper.png" width="32"/> Qanaas  
 _npc_qanaas_  
 Default health: 550HP  
-Flags: Support   A sniper that spawns randomly around the map.   Their aim isnt good so dodging is easy.   Deals immensive damage to barricades.  
+Flags: Support  
+A sniper that spawns randomly around the map.   Their aim isnt good so dodging is easy.   Deals immensive damage to barricades.  
 # <img src="repo_img/demoknight.png" width="32"/> Inabdil  
 _npc_inabdil_  
 Default health: 1250HP  
@@ -1705,7 +1804,8 @@ A sniper that heals his allies.    -Heals all allies around himself.    -Throws 
 # <img src="repo_img/heavy_heal_intertius_1.png" width="32"/> Rajul  
 _npc_rajul_  
 Default health: 3000HP  
-Flags: Miniboss   When taking damage, depending onthe damage he will heal 3 allies around himself.   If they receive enough overheal, they will receive a permanent buff.  
+Flags: Miniboss  
+When taking damage, depending onthe damage he will heal 3 allies around himself.   If they receive enough overheal, they will receive a permanent buff.  
 # <img src="repo_img/spy.png" width="32"/> Ancient Demon  
 _npc_ancient_demon_  
 Default health: 15000HP  
@@ -1721,7 +1821,8 @@ Can jump and while midair they gain 3x damage, 3x range, and take 2x ranged dama
 # <img src="repo_img/sniper.png" width="32"/> Winter Sniper  
 _npc_winter_sniper_  
 Default health: 1500HP  
-Flags: Support   A stronger Ziberian sniper which deals massive chaos damage.  
+Flags: Support  
+A stronger Ziberian sniper which deals massive chaos damage.  
 # <img src="repo_img/heavy_shotgun.png" width="32"/> Snowey Gunner  
 _npc_snowey_gunner_  
 Default health: 2000HP  
@@ -1741,7 +1842,8 @@ A engineer back from the mines to destroy your buildings.    -Attacks deal bonus
 # <img src="repo_img/heavy_heal_intertius_1.png" width="32"/> Arctic Mage  
 _npc_arctic_mage_  
 Default health: 15000HP  
-Flags: Miniboss   When taking damage, depending on the damage he will heal 3 allies around himself.   If they receive enough overheal, they will receive a permanent buff.   Gives himself a shield sometimes on hit, and shields allies on hit aswell.   Deals huge chaos damage.  
+Flags: Miniboss  
+When taking damage, depending on the damage he will heal 3 allies around himself.   If they receive enough overheal, they will receive a permanent buff.   Gives himself a shield sometimes on hit, and shields allies on hit aswell.   Deals huge chaos damage.  
 # <img src="repo_img/scout_bat.png" width="32"/> Ransacker  
 _npc_ransacker_  
 Default health: 5000HP  
@@ -1757,7 +1859,8 @@ Ramps up speed over time, at max speed it gains massive damage and resistance, a
 # <img src="repo_img/sniper.png" width="32"/> Anarchist Enforcer  
 _npc_enforcer_  
 Default health: 4000HP  
-Flags: Support   A sniper that deals huge damage and gives bleed.  
+Flags: Support  
+A sniper that deals huge damage and gives bleed.  
 # <img src="repo_img/soldier.png" width="32"/> Braindead  
 _npc_braindead_  
 Default health: 7000HP  
@@ -1773,7 +1876,8 @@ attacks very very fast and each 3rd attack gives it resistance and a big attack 
 # <img src="repo_img/heavy_chief.png" width="32"/> Behemoth  
 _npc_behemoth_  
 Default health: 60000HP  
-Flags: Miniboss   A heavy, the size of a giant, with strong headgear.    -Attacks apply Chaos elemental damage.    -Takes 0 headshot damage.  
+Flags: Miniboss  
+A heavy, the size of a giant, with strong headgear.    -Attacks apply Chaos elemental damage.    -Takes 0 headshot damage.  
 # <img src="repo_img/pyro_armored2_1.png" width="32"/> Abomination  
 _npc_abomination_  
 Default health: 500000HP  
@@ -1833,7 +1937,8 @@ A giant steampunk soldier which reloads while not firing.   Able to fire when it
 # <img src="repo_img/fusion_warrior.png" width="32"/> Infected Silvester  
 _npc_true_fusion_warrior_  
 Default health: 25000HP  
-Flags: Miniboss, Crits   An Expidonsan warrior, infected. He Gets stronger everytime he comes back.   Can you cure him?   His ground slam (can be silenced).  
+Flags: Miniboss, Crits  
+An Expidonsan warrior, infected. He Gets stronger everytime he comes back.   Can you cure him?   His ground slam (can be silenced).  
 # <img src="repo_img/soldier.png" width="32"/> Soldier Rocketeer  
 _npc_zombie_soldier_grave_  
 Default health: 2000HP  
@@ -1857,7 +1962,8 @@ Xeno Soldier Minion
 # <img src="repo_img/silvester_raid.png" width="32"/> Silvester  
 _npc_xeno_raidboss_silvester_  
 Default health: 25000HP  
-Flags: Miniboss, Crits   The superpowered warrior returns but something is up. You cured him yes?   He brought along a friend this time to help.   Laser resistance (can be silenced).  
+Flags: Miniboss, Crits  
+The superpowered warrior returns but something is up. You cured him yes?   He brought along a friend this time to help.   Laser resistance (can be silenced).  
 # <img src="repo_img/soldier.png" width="32"/> Xeno Soldier Rocketeer  
 _npc_xeno_zombie_soldier_grave_  
 Default health: 3000HP  
@@ -1869,11 +1975,13 @@ Spy facestabbers are unaffected mostly.
 # <img src="repo_img/nemesis_boss.png" width="32"/> Calmaticus  
 _npc_xeno_raidboss_nemesis_  
 Default health: 20000000HP  
-Flags: Miniboss, Crits   The originator of the Xeno infection. Silvester and Waldch tried to warn you, but you didn't listen.    -Melee attack hits multiple times and launches the target at the end.    -Causes infection blast below every enemy, in LoS, after performing or ending any attack.    -If hit by the infection blast, you are afflicted with a heavy bleed.    -Occasionally, he'll charge towards the closest enemy, picking them up, and ripping them apart. He'll then throw them into the sky.    -Has a minigun that shoots explosive bullets.    -Once he hits 25% of his HP, he will drop to the floor and regen 50% of his total HP back over 20 seconds. During this, he gains 70% damage resistance.  
+Flags: Miniboss, Crits  
+The originator of the Xeno infection. Silvester and Waldch tried to warn you, but you didn't listen.    -Melee attack hits multiple times and launches the target at the end.    -Causes infection blast below every enemy, in LoS, after performing or ending any attack.    -If hit by the infection blast, you are afflicted with a heavy bleed.    -Occasionally, he'll charge towards the closest enemy, picking them up, and ripping them apart. He'll then throw them into the sky.    -Has a minigun that shoots explosive bullets.    -Once he hits 25% of his HP, he will drop to the floor and regen 50% of his total HP back over 20 seconds. During this, he gains 70% damage resistance.  
 # <img src="repo_img/alaxios.png" width="32"/> God Alaxios  
 _npc_god_alaxios_  
 Default health: 25000HP  
-Flags: Miniboss, Crits   Summons his army, each time he comes back he gains extra abilities.   Kill his army before him, otherwise he will revive and spawn more.   Can buff his allies with a buff after wave 30 (Silence decreases battle cry buff on himself in half).  
+Flags: Miniboss, Crits  
+Summons his army, each time he comes back he gains extra abilities.   Kill his army before him, otherwise he will revive and spawn more.   Can buff his allies with a buff after wave 30 (Silence decreases battle cry buff on himself in half).  
 # <img src="repo_img/sniper_bow_multi.png" width="32"/> Medieval Elite Longbowmen  
 _npc_medival_elite_longbowmen_  
 Default health: 17500HP  
@@ -1881,35 +1989,43 @@ Upgraded longbowmen.
 # <img src="repo_img/sensal_raid.png" width="32"/> Sensal  
 _npc_sensal_  
 Default health: 40000HP  
-Flags: Miniboss, Crits   The leader of the scouting group and a friend of silvester and Waldch, he is here for what you did.   Each new time he returns he gains new abilities and gets stronger.   He summons scythes that home onto you, summons portals which summon sythes, fires a laser onto all enemies in range aswell.   Gets a shield which is the same as the vaus magica shield upon using any ability.   Slide on hit (can be silenced)  
+Flags: Miniboss, Crits  
+The leader of the scouting group and a friend of silvester and Waldch, he is here for what you did.   Each new time he returns he gains new abilities and gets stronger.   He summons scythes that home onto you, summons portals which summon sythes, fires a laser onto all enemies in range aswell.   Gets a shield which is the same as the vaus magica shield upon using any ability.   Slide on hit (can be silenced)  
 # <img src="repo_img/donner.png" width="32"/> Stella  
 _npc_stella_  
 Default health: 25000HP  
-Flags: Miniboss, Crits   The true name of ''Donnerkrieg''   Her spells are far more refined and ''pure'' compared to her enslaved state   Alonside that she's wearing the most recent Ruanian fashion AND protective gear   Just don't get poked by her ears...   (Silence: makes crystall speed and turn rate 10％ slower)  
+Flags: Miniboss, Crits  
+The true name of ''Donnerkrieg''   Her spells are far more refined and ''pure'' compared to her enslaved state   Alonside that she's wearing the most recent Ruanian fashion AND protective gear   Just don't get poked by her ears...   (Silence: makes crystall speed and turn rate 10％ slower)  
 # <img src="./builtin_img/missing.png" width="32"/> Citizen  
 _npc_citizen_runner_  
 Default health: 500HP  
-Flags: Support   Helpless.   - Allied, does not attack, follows an allied player   - On death, spawns Nethersea Brands and a random enemy   - Retreats during a setup period  
+Flags: Support  
+Helpless.   - Allied, does not attack, follows an allied player   - On death, spawns Nethersea Brands and a random enemy   - Retreats during a setup period  
 # <img src="repo_img/ds_isharmla.png" width="32"/> Ishar'mla, Heart of Corruption  
 _npc_isharmla_  
 Default health: 90000HP  
-Flags: Normal, Miniboss   It speaks for we many.   - Starts in Healer form   - When in Healer form, follows it's allies and attacks heal up to 2 targets   - Gains power over time and enters Leviathan form when full, increased while on Nethersea Brands   - Gains power rapidly when falling below half health for the first time   - When in Leviathan form, attacks targets 6 locations, dealing AOE True damage, and destorys blocking buildings   - Reverts forms when Leviathan form, spawns Nethesea Brands and heals self  
+Flags: Normal, Miniboss  
+It speaks for we many.   - Starts in Healer form   - When in Healer form, follows it's allies and attacks heal up to 2 targets   - Gains power over time and enters Leviathan form when full, increased while on Nethersea Brands   - Gains power rapidly when falling below half health for the first time   - When in Leviathan form, attacks targets 6 locations, dealing AOE True damage, and destorys blocking buildings   - Reverts forms when Leviathan form, spawns Nethesea Brands and heals self  
 # <img src="repo_img/nemal_1.png" width="32"/> Nemal  
 _npc_nemal_  
 Default health: 40000HP  
-Flags: Miniboss, Crits   Each 4th hit gives you a teslar debuff.   Lays mines:   Red: damages, marks you, if marked, more damage.   Green: Cures of teslar debuff, launches up, cant be sniped for 4 seconds and no fall damage   Each 10 seconds she marks you if hit with melee.   Laser attack predicts, anti predict it.   Wave ability predicts if youre marked.   Simular abilities on Silvester.   Her melee makes you glide (Silencable)  
+Flags: Miniboss, Crits  
+Each 4th hit gives you a teslar debuff.   Lays mines:   Red: damages, marks you, if marked, more damage.   Green: Cures of teslar debuff, launches up, cant be sniped for 4 seconds and no fall damage   Each 10 seconds she marks you if hit with melee.   Laser attack predicts, anti predict it.   Wave ability predicts if youre marked.   Simular abilities on Silvester.   Her melee makes you glide (Silencable)  
 # <img src="repo_img/victoria_atomizer_raid.png" width="32"/> Victoria Atomizer  
 _npc_atomizer_  
 Default health: 45000HP  
-Flags: Miniboss, Crits    `You can't outrun me!`    Captain of Victoria's Leatherboots Scoutsquad. Priorities speed over everything    Fires barrage of homing energy balls which will slow targets down and often drags all people to him to swing a homerun     Harrison will help Atomizer by controlling victorian artillery and target the furtherest target from atomizer dealing devastating damage  
+Flags: Miniboss, Crits  
+ `You can't outrun me!`    Captain of Victoria's Leatherboots Scoutsquad. Priorities speed over everything    Fires barrage of homing energy balls which will slow targets down and often drags all people to him to swing a homerun     Harrison will help Atomizer by controlling victorian artillery and target the furtherest target from atomizer dealing devastating damage  
 # <img src="repo_img/victoria_huscarls_raid.png" width="32"/> Victoria Huscarls  
 _npc_the_wall_  
 Default health: 48000HP  
-Flags: Miniboss, Crits    `You're up against the wall and I am the fucking wall!`    Lieutenant of Victoria's Irongate Defense Units. Aquires adaptive armor on each amount of health loss    Peform various abilities focused on defense and blocking attacks   He will summon Brassbunker Avangards when he is in danger. However, they are not ready yet so easy to kill     Harrison will help Atomizer by controlling victorian artillery and target the furtherest target from atomizer dealing devastating damage  
+Flags: Miniboss, Crits  
+ `You're up against the wall and I am the fucking wall!`    Lieutenant of Victoria's Irongate Defense Units. Aquires adaptive armor on each amount of health loss    Peform various abilities focused on defense and blocking attacks   He will summon Brassbunker Avangards when he is in danger. However, they are not ready yet so easy to kill     Harrison will help Atomizer by controlling victorian artillery and target the furtherest target from atomizer dealing devastating damage  
 # <img src="repo_img/victoria_harrison_raid.png" width="32"/> Victoria Harrison  
 _npc_harrison_  
 Default health: 40000HP  
-Flags: Miniboss, Crits    `Do I really have to do this myself?`    Lieutenant Colonel of Victoria's Stormtrooper Team and controller of Victorian Artillery.    Utilizes lots of ranged firearms    He will call in massive airstrikes and rearm himself when he takes enough damage. Then, he will set Victorian Artillery to automode and greatly increase his firepower   
+Flags: Miniboss, Crits  
+ `Do I really have to do this myself?`    Lieutenant Colonel of Victoria's Stormtrooper Team and controller of Victorian Artillery.    Utilizes lots of ranged firearms    He will call in massive airstrikes and rearm himself when he takes enough damage. Then, he will set Victorian Artillery to automode and greatly increase his firepower   
 # <img src="repo_img/victoria_fragments.png" width="32"/> Victoria Fragments  
 _npc_victoria_fragments_  
 Default health: 3000HP  
@@ -1921,27 +2037,33 @@ Victorian supportive drone which spawns from drone factory   They fly and heal a
 # <img src="repo_img/victoria_castellan_raid.png" width="32"/> Victoria Castellan  
 _npc_castellan_  
 Default health: 40000HP  
-Flags: Miniboss, Crits    `Did you really thought you could get out this mess that easily?`    Colonel of Victoria's Army. He has mastered skill for explosives and command    He wants your death for the amends of Radiotower's destruction. Do we really have to fight him while we got same enemeis in common?    He will utilize all of the abilites that previous raidbosses used and often call in for support  
+Flags: Miniboss, Crits  
+ `Did you really thought you could get out this mess that easily?`    Colonel of Victoria's Army. He has mastered skill for explosives and command    He wants your death for the amends of Radiotower's destruction. Do we really have to fight him while we got same enemeis in common?    He will utilize all of the abilites that previous raidbosses used and often call in for support  
 # <img src="repo_img/void_gate.png" width="32"/> Portal Gate  
 _npc_portal_gate_  
 Default health: 100000000HP  
-Flags: Miniboss   Gates that seem to be opening up on their own...or are they?   Portal Gates teleport foes that you may or may not have went up against in the past.   Living beings that are deemed too weak get refragmented.  
+Flags: Miniboss  
+Gates that seem to be opening up on their own...or are they?   Portal Gates teleport foes that you may or may not have went up against in the past.   Living beings that are deemed too weak get refragmented.  
 # <img src="repo_img/cat.png" width="32"/> C.A.T.  
 _npc_cat_  
 Default health: 5000HP  
-Flags: Miniboss, Crits   C.A.T. is a robot built by a certain faction, to keep the laboratories safe from...trespassers.   C.A.T. is not self-aware, it can't go against its programming, and since you're trespassing, well...  
+Flags: Miniboss, Crits  
+C.A.T. is a robot built by a certain faction, to keep the laboratories safe from...trespassers.   C.A.T. is not self-aware, it can't go against its programming, and since you're trespassing, well...  
 # <img src="repo_img/aris.png" width="32"/> A.R.I.S.  
 _npc_aris_  
 Default health: 700HP  
-Flags: Miniboss, Crits   A.R.I.S. never makes an appearance in the main laboratories unless C.A.T. fails to fulfill its task, or if it requires assistance.    but since C.A.T. was never assumed to fail its task, A.R.I.S. was never equipped with any high defense mechanisms to deal with intruders.  
+Flags: Miniboss, Crits  
+A.R.I.S. never makes an appearance in the main laboratories unless C.A.T. fails to fulfill its task, or if it requires assistance.    but since C.A.T. was never assumed to fail its task, A.R.I.S. was never equipped with any high defense mechanisms to deal with intruders.  
 # <img src="repo_img/chimera.png" width="32"/> C.H.I.M.E.R.A.  
 _npc_chimera_  
 Default health: 700HP  
-Flags: Miniboss, Crits   Built by someone in Ziberia. Does not belong in the labs, maybe it's looking for something?   Is very fast paced, seems to be trying to replicate Sensal's Portal Gates  
+Flags: Miniboss, Crits  
+Built by someone in Ziberia. Does not belong in the labs, maybe it's looking for something?   Is very fast paced, seems to be trying to replicate Sensal's Portal Gates  
 # <img src="repo_img/vincent_1.png" width="32"/> Vincent  
 _npc_vincent_  
 Default health: 700HP  
-Flags: Miniboss, Crits   Oldest robot in the facility    Developed with self-consciousness to see how much better robots could fare in fights if given the ability to make their own choices,    rather than to follow programming.  
+Flags: Miniboss, Crits  
+Oldest robot in the facility    Developed with self-consciousness to see how much better robots could fare in fights if given the ability to make their own choices,    rather than to follow programming.  
 # <img src="repo_img/twirl.png" width="32"/> Twirl  
 _npc_ruina_twirl_  
 Default health: 1250HP  
@@ -1953,11 +2075,13 @@ Is a stronger variant   Also gives a 25% dmg bonus to everyone around it. self n
 # <img src="repo_img/raid_unspeakable.png" width="32"/> Unspeakable  
 _npc_void_unspeakable_  
 Default health: 25000HP  
-Flags: Miniboss, Crits   Hearts of the void...   Ability1: Sucks all allies in and if too close, damages them heavily.   Can rapid attack if it didnt attack for a while.   During its existance, void spreading is immensively increased.   Void Pillars are summoned below enemeis.   If too low on health, will spread void where it walks.   (Silence)makes voidbuff weaker  
+Flags: Miniboss, Crits  
+Hearts of the void...   Ability1: Sucks all allies in and if too close, damages them heavily.   Can rapid attack if it didnt attack for a while.   During its existance, void spreading is immensively increased.   Void Pillars are summoned below enemeis.   If too low on health, will spread void where it walks.   (Silence)makes voidbuff weaker  
 # <img src="repo_img/scout_armored_hyper.png" width="32"/> Speechless  
 _npc_void_speechless_  
 Default health: 12500HP  
-Flags: Miniboss   One of the first expidonsans to try to explore the void.   -Each hit it does gives it a shield.   -Fires an laser if too far away, that also regens it shield.   -He ignores the shield cooldown if hitting a barricade, or anything with his laser.   -Gains attackspeed as he attacks, lowers when he doesnt   -Slows down the faster he attacks.  
+Flags: Miniboss  
+One of the first expidonsans to try to explore the void.   -Each hit it does gives it a shield.   -Fires an laser if too far away, that also regens it shield.   -He ignores the shield cooldown if hitting a barricade, or anything with his laser.   -Gains attackspeed as he attacks, lowers when he doesnt   -Slows down the faster he attacks.  
 # <img src="repo_img/messenger.png" width="32"/> The Messenger  
 _npc_the_messenger_  
 Default health: 40000HP  
@@ -1977,7 +2101,8 @@ A spy that jumps around often.   - Periodically jumps at targets   - Able to bac
 # <img src="repo_img/sniper_sydneysleeper.png" width="32"/> Archosauria  
 _npc_archosauria_  
 Default health: 20000HP  
-Flags: Support   A hunter sniper with silent and deadly toxicants.   - Uses a ranged attack   - Attacks inflict Chaos elemental damage   - Attacks inflict a debuff that increases damage taken   - In Red Moon, increases elemental damage and debuff duration  
+Flags: Support  
+A hunter sniper with silent and deadly toxicants.   - Uses a ranged attack   - Attacks inflict Chaos elemental damage   - Attacks inflict a debuff that increases damage taken   - In Red Moon, increases elemental damage and debuff duration  
 # <img src="repo_img/pyro.png" width="32"/> Aegir  
 _npc_aegir_  
 Default health: 35000HP  
@@ -1997,7 +2122,8 @@ A fast scout that can pin players in place.   - Attacks inflict a debuff that de
 # <img src="repo_img/demo.png" width="32"/> Caprinae  
 _npc_caprinae_  
 Default health: 175000HP  
-Flags: Miniboss   A magical demoman that summons clones of itself.   - Does not attack   - Periodically summons a clone of self and increases movement speed   - On death, deals AOE damage   - In Red Moon, increased damage, speed, and resistance  
+Flags: Miniboss  
+A magical demoman that summons clones of itself.   - Does not attack   - Periodically summons a clone of self and increases movement speed   - On death, deals AOE damage   - In Red Moon, increased damage, speed, and resistance  
 # <img src="repo_img/kahmlstein.png" width="32"/> Chaos Kahmlstein  
 _npc_chaos_kahmlstein_  
 Default health: 40000HP  
@@ -2036,17 +2162,20 @@ Default health: Miniboss health scaling (Base 2.HP)
 Blows up when touching you or dying, kills own allies aswell.   Spawns randomly around the map.  
 # <img src="repo_img/psycho.png" width="32"/> The Addiction  
 _npc_addiction_  
-Any: 250000HPDefault: 10000HPFlags: Miniboss, Crits   Kill zombies before him, otherwise he will gain major power, in nightmare this doesnt matter, youre in for a fight.  
+Any: 250000HPDefault: 10000HPFlags: Miniboss, Crits  
+Kill zombies before him, otherwise he will gain major power, in nightmare this doesnt matter, youre in for a fight.  
 # <img src="repo_img/purnell.png" width="32"/> Doctor Purnell  
 _npc_doctor_city_  
-Any: 200000HPDefault: 30000HPFlags: Miniboss, Crits   Shoots and melees you, if he melees he will reload 1 bullet, he will buff allied zombies one at a time forever.  
+Any: 200000HPDefault: 30000HPFlags: Miniboss, Crits  
+Shoots and melees you, if he melees he will reload 1 bullet, he will buff allied zombies one at a time forever.  
 # <img src="repo_img/mb_sawrunner.png" width="32"/> Sawrunner  
 _npc_sawrunner_  
 Default health: Miniboss health scaling (Base 90.0HP)  
 The monster from cry of fear, made from pure fear and depression, will go after you. and only you. The xeno infection is having an effect on him, making him even more erratic...   Receives 2x headshot damage.  
 # <img src="repo_img/simon.png" width="32"/> Book Simon  
 _npc_simon_  
-Any: 300000HPDefault: 200000HPFlags: Miniboss, Crits   Do not let him escape, do not let him down you.  
+Any: 300000HPDefault: 200000HPFlags: Miniboss, Crits  
+Do not let him escape, do not let him down you.  
 # <img src="repo_img/mb_l4dtank.png" width="32"/> L4D2 Tank  
 _npc_l4d2_tank_  
 Default health: Miniboss health scaling (Base 100.0HP)  
@@ -2062,7 +2191,8 @@ An Rouge Expidonsan Doctor who refused to stay with his people, he hates them, h
 # <img src="repo_img/matrix_agent_smith.png" width="32"/> Agent Smith  
 _npc_agent_smith_  
 Default health: 30000HP  
-Flags: Miniboss, Crits   It is purpose that defines us.   Initially appears as a normal boss which can multiply for up to 64 times.   Appears later on once more, with the ability to infect players and turn them into clones, better cure them fast!  
+Flags: Miniboss, Crits  
+It is purpose that defines us.   Initially appears as a normal boss which can multiply for up to 64 times.   Appears later on once more, with the ability to infect players and turn them into clones, better cure them fast!  
 # <img src="repo_img/troll.png" width="32"/> Troll Brawler  
 _npc_troll_melee_  
 Default health: 700HP  
@@ -2098,11 +2228,13 @@ Zmaining is full time job now.
 # <img src="repo_img/medic.png" width="32"/> Sphynx  
 _npc_sphynx_  
 Default health: 1000HP  
-Flags: Miniboss, Crits   Rumors say this beast was created in the Abandoned Lab. It emits noxious gasses and heals zombies.  
+Flags: Miniboss, Crits  
+Rumors say this beast was created in the Abandoned Lab. It emits noxious gasses and heals zombies.  
 # <img src="repo_img/tank.png" width="32"/> Petrisis' Baron  
 _npc_petrisisbaron_  
 Default health: 1000HP  
-Flags: Miniboss, Crits   It's neverending hunger works very well against barricades. The ability to regenerate health per barricade hit makes it very dangerous. Not very effective against humans.  
+Flags: Miniboss, Crits  
+It's neverending hunger works very well against barricades. The ability to regenerate health per barricade hit makes it very dangerous. Not very effective against humans.  
 # <img src="repo_img/cyanheavysoul.png" width="32"/> Cyan Heavy  
 _npc_cyan_heavy_  
 Default health: 1000000000000HP  
@@ -2158,7 +2290,8 @@ Default health: ?
 # <img src="./builtin_img/missing.png" width="32"/> Anti-Camp Temperal Buster  
 _npc_buster_man_  
 Default health: 3000HP  
-Flags: Crits     
+Flags: Crits  
+  
 # <img src="repo_img/ammobox.png" width="32"/> Ammo Box  
 _npc_ammobox_  
 Default health: ?  
@@ -2178,7 +2311,8 @@ Example Text!
 # <img src="repo_img/toddhoward.png" width="32"/> Todd Howard  
 _npc_toddhoward_  
 Default health: 25000HP  
-Flags: Miniboss, Crits     
+Flags: Miniboss, Crits  
+  
 # <img src="./builtin_img/missing.png" width="32"/> Headcrab  
 _npc_headcrab_  
 Default health: 200HP  
@@ -2198,7 +2332,8 @@ Casts an aura of attack reduction.   When dying, this stays for 1 more wave.   O
 # <img src="repo_img/ds_bishop.png" width="32"/> Tidelinked Bishop  
 _npc_tidelinkedbishop_  
 Default health: 40000HP  
-Flags: Normal, Miniboss   A bishop that has partially mutated.   It is partly human, partly—   Uses a ranged attack   - When its 'Other Half' is alive and not in coma, enters a coma when HP reaches 0 and begins regenerating revives when HP reaches max  
+Flags: Normal, Miniboss  
+A bishop that has partially mutated.   It is partly human, partly—   Uses a ranged attack   - When its 'Other Half' is alive and not in coma, enters a coma when HP reaches 0 and begins regenerating revives when HP reaches max  
 # <img src="./builtin_img/missing.png" width="32"/> Zombine  
 _npc_zombine_  
 Default health: 20000HP  
@@ -2210,7 +2345,8 @@ A man on the brink of committing suicide.    -Deals only ranged damage.    -Pred
 # <img src="repo_img/chaos_cultist.png" width="32"/> Chaos Injured Cultist  
 _npc_chaos_injured_cultist_  
 Default health: 1500HP  
-Flags: Miniboss   Hes on the brink of death.   Summons extreme slow areas that nerf attackspeed, and deal immensive damage if power reaches 100%, recives power when taking damage.   Kicks very strongly.  
+Flags: Miniboss  
+Hes on the brink of death.   Summons extreme slow areas that nerf attackspeed, and deal immensive damage if power reaches 100%, recives power when taking damage.   Kicks very strongly.  
 # <img src="./builtin_img/missing.png" width="32"/> Poison Headcrab  
 _npc_poisonheadcrab_  
 Default health: 200HP  
@@ -2218,7 +2354,8 @@ Yet another crab that tries to latch onto your head, inflicts bleed on hit.
 # <img src="./builtin_img/missing.png" width="32"/> Nightmare  
 _npc_nightmare_  
 Default health: 400HP  
-Flags: Miniboss, Crits   Stronger than the every day zombie in almost every way, the Nightmare is a force to be reckoned with. One swipe of its claws is enough to put down almost any person.  
+Flags: Miniboss, Crits  
+Stronger than the every day zombie in almost every way, the Nightmare is a force to be reckoned with. One swipe of its claws is enough to put down almost any person.  
 # <img src="./builtin_img/missing.png" width="32"/> Rebel  
 _npc_citizen_  
 Default health: 150HP  
@@ -2242,7 +2379,8 @@ He was always on your side.
 # <img src="repo_img/heavy.png" width="32"/> Xeno Malfunctioning Robot  
 _npc_xenomalf_robot_  
 Default health: 30000HP  
-Flags: Miniboss, Crits   A Xeno Robot that overheats after hitting enough targets. Overheat releases a shockwave that deals massive AoE damage. Figment of Simon's Mind.  
+Flags: Miniboss, Crits  
+A Xeno Robot that overheats after hitting enough targets. Overheat releases a shockwave that deals massive AoE damage. Figment of Simon's Mind.  
 # <img src="repo_img/taller.png" width="32"/> Taller  
 _npc_taller_  
 Default health: 300HP  
@@ -2250,7 +2388,8 @@ A giant, distorted, man.    -Attacks launch target back and fully stuns them for
 # <img src="repo_img/corruptedbarney.png" width="32"/> Corrupted Barney  
 _npc_corruptedbarney_  
 Default health: 400HP  
-Flags: Miniboss, Crits   I̶̡̡͕̟̍͋͑̒ț̵̜̈̉̉'̶̹̃͜s̸̟̗̺̀͐͠ ̵͐̃͜m̴̹̩̓̏̑̕è̷̖͍ ̵̡̮̟̑̾͝G̷͚͍̈́͆͜ő̶̡̧̀̃͒r̵̛̘̙̳̐͝d̵̹̼̭̃̌̀͘ö̶̙͖̬́̄n̷̫̾̈,̸̨̻̲̩̿͛̒͠ ̴̢̼̝̗͛͊͋͠B̸̩̜̲̔a̵̙̜͈͔̐r̵̜͂ṇ̵̥̯̥͊́̏̎e̵̦̙͘y̸̪̏͌ f̷̭̋͆̌ŕ̵͇̦͈͎͗͝ó̶̞̐̇m̵̡̭͔̦̃̚̚ ̶̠̞̝̓̈̎̀B̵͚̼̯̕ľ̴̝̙͕̭́a̷̬̔c̸̟̅́k̶ M̴̬̐͘͝e̶̺̹͋̌͆s̷̻͔̙̅͗͜a̵̢͔̍͛̚  
+Flags: Miniboss, Crits  
+I̶̡̡͕̟̍͋͑̒ț̵̜̈̉̉'̶̹̃͜s̸̟̗̺̀͐͠ ̵͐̃͜m̴̹̩̓̏̑̕è̷̖͍ ̵̡̮̟̑̾͝G̷͚͍̈́͆͜ő̶̡̧̀̃͒r̵̛̘̙̳̐͝d̵̹̼̭̃̌̀͘ö̶̙͖̬́̄n̷̫̾̈,̸̨̻̲̩̿͛̒͠ ̴̢̼̝̗͛͊͋͠B̸̩̜̲̔a̵̙̜͈͔̐r̵̜͂ṇ̵̥̯̥͊́̏̎e̵̦̙͘y̸̪̏͌ f̷̭̋͆̌ŕ̵͇̦͈͎͗͝ó̶̞̐̇m̵̡̭͔̦̃̚̚ ̶̠̞̝̓̈̎̀B̵͚̼̯̕ľ̴̝̙͕̭́a̷̬̔c̸̟̅́k̶ M̴̬̐͘͝e̶̺̹͋̌͆s̷̻͔̙̅͗͜a̵̢͔̍͛̚  
 # <img src="repo_img/matrix_scout.png" width="32"/> Agent John  
 _npc_agent_john_  
 Default health: 700HP  
@@ -2274,7 +2413,8 @@ Applies insane Corruption Debuff.    -Has a ranged attack.    -Attacks inflict C
 # <img src="repo_img/matrix_engineer_reflect.png" width="32"/> Hijacked Red Pill  
 _npc_giant_reflector_  
 Default health: 5000HP  
-Flags: Miniboss   Much more powerful than any regular Agents, humans are stronger than AI after-all...  
+Flags: Miniboss  
+Much more powerful than any regular Agents, humans are stronger than AI after-all...  
 # <img src="repo_img/matrix_soldier_haste.png" width="32"/> Agent Steve  
 _npc_agent_steve_  
 Default health: 700HP  
@@ -2282,7 +2422,8 @@ Attacks faster the less health he has.    -Has a ranged attack.    -Attacks infl
 # <img src="repo_img/matrix_soldier_haste.png" width="32"/> Hijacked Red Pill  
 _npc_giant_haste_  
 Default health: 5000HP  
-Flags: Miniboss   Much more powerful than any regular Agents, humans are stronger than AI after-all...  
+Flags: Miniboss  
+Much more powerful than any regular Agents, humans are stronger than AI after-all...  
 # <img src="repo_img/matrix_heavy_knockout.png" width="32"/> Agent Alexander  
 _npc_agent_alexander_  
 Default health: 700HP  
@@ -2294,11 +2435,13 @@ This agent gets buffed if you're too close to his proximity.    -Has a ranged at
 # <img src="repo_img/matrix_heavy_knockout.png" width="32"/> Hijacked Red Pill  
 _npc_giant_knockout_  
 Default health: 5000HP  
-Flags: Miniboss   Much more powerful than any regular Agents, humans are stronger than AI after-all...  
+Flags: Miniboss  
+Much more powerful than any regular Agents, humans are stronger than AI after-all...  
 # <img src="repo_img/matrix_agent_thompson.png" width="32"/> Agent Thompson  
 _npc_agent_thompson_  
 Default health: 700HP  
-Flags: Miniboss, Crits   Independent Agent.   Appears to have the ability to teleport behind the enemy on hit.  
+Flags: Miniboss, Crits  
+Independent Agent.   Appears to have the ability to teleport behind the enemy on hit.  
 # <img src="repo_img/matrix_pyro_plague.png" width="32"/> Agent Tyler  
 _npc_agent_tyler_  
 Default health: 700HP  
@@ -2326,7 +2469,8 @@ Stronger variant of Agent Alan.    -Has a ranged attack.    -Attacks inflict Cor
 # <img src="repo_img/matrix_medic_regeneration.png" width="32"/> Hijacked Red Pill  
 _npc_giant_regeneration_  
 Default health: 5000HP  
-Flags: Miniboss   Much more powerful than any regular Agents, humans are stronger than AI after-all...  
+Flags: Miniboss  
+Much more powerful than any regular Agents, humans are stronger than AI after-all...  
 # <img src="repo_img/matrix_soldier_knockout.png" width="32"/> Agent Eric  
 _npc_agent_eric_  
 Default health: 700HP  
@@ -2422,7 +2566,8 @@ Strongest variant of Agent Chris.    -Has a ranged attack.    -Attacks inflict C
 # <img src="repo_img/mrx.png" width="32"/> Vivithorn  
 _npc_xeno_mrx_  
 Default health: 20000000HP  
-Flags: Miniboss, Crits   Activator of the xeno infection source. He won't let you stop him from infecting the world with the Xeno infection.    -Melee attack hits multiple times and launches the target at the end.    -Able to start sprinting towards the closest enemy, starting slow and gaining speed until he grabs someone. He will pick them up and snap their neck. Dropping them onto the floor afterward, and stunning them for a few seconds    -Occasionally charges to the closest enemy, ramming into them. This will deal damage and knockback on contact. At the end of this, he will be dazed for a few seconds.  
+Flags: Miniboss, Crits  
+Activator of the xeno infection source. He won't let you stop him from infecting the world with the Xeno infection.    -Melee attack hits multiple times and launches the target at the end.    -Able to start sprinting towards the closest enemy, starting slow and gaining speed until he grabs someone. He will pick them up and snap their neck. Dropping them onto the floor afterward, and stunning them for a few seconds    -Occasionally charges to the closest enemy, ramming into them. This will deal damage and knockback on contact. At the end of this, he will be dazed for a few seconds.  
 # <img src="repo_img/combine_elite.png" width="32"/> Voided W.F. Elite  
 _npc_voided_combine_soldier_elite_  
 Default health: 1500HP  
@@ -2454,7 +2599,8 @@ This Knight does not belong here.   A thick fog enters the room with the Knight.
 # <img src="repo_img/omega.png" width="32"/> Omega  
 _npc_omega_raid_  
 Default health: 1000000HP  
-Flags: Miniboss, Crits   He has come to save Bob from Whiteflower's Soldiers.   The unfortunate part? He thinks you're a part of them.   Despite performing hand-to-hand combat, he still keeps his trusty Rocket Launcher with him.   After enough hits, his hands will start generating enough energy to perform a powerful attack.  
+Flags: Miniboss, Crits  
+He has come to save Bob from Whiteflower's Soldiers.   The unfortunate part? He thinks you're a part of them.   Despite performing hand-to-hand combat, he still keeps his trusty Rocket Launcher with him.   After enough hits, his hands will start generating enough energy to perform a powerful attack.  
 # <img src="./builtin_img/missing.png" width="32"/> W.F. Subject  
 _npc_stalker_combine_  
 Default health: 6666HP  
