@@ -1097,17 +1097,17 @@ Only the ocean, kill the ocean.
 - Taking damage inflicts a debuff to the attacker, reducing attack speed  
 - Deals increased damage to targets with enough debuff stacks  
 - Changes form when below 1/5 of health, increased speed, attacks now deal contact damage, ignores buildings  
+# <img src="repo_img/ds_guard.png" width="32"/> Seaborn Guard  
+_npc_seaborn_guard_  
+Default health: 40000HP  
+They infect, swarming us like hell. What can we do now?  
+- Deals increased damage every 3rd attack  
 # <img src="repo_img/ds_vanguard.png" width="32"/> Seaborn Vanguard  
 _npc_seaborn_vanguard_  
 Default health: 35000HP  
 Flags: <mark>Support</mark>  
 We must stick together, or is it that what he wants.  
 - Provides increased movement speed to all enemies while alive, stacks with others  
-# <img src="repo_img/ds_guard.png" width="32"/> Seaborn Guard  
-_npc_seaborn_guard_  
-Default health: 40000HP  
-They infect, swarming us like hell. What can we do now?  
-- Deals increased damage every 3rd attack  
 # <img src="repo_img/ds_caster.png" width="32"/> Seaborn Caster  
 _npc_seaborn_caster_  
 Default health: 25000HP  
@@ -2785,34 +2785,6 @@ Afflicted by chaos to make his reasoning uncontrollable.
 He hates you for killing expidonsans.  
 Dont let the fight take too long as he gets faster over time.  
 (Silence) makes his melee not glide you around, it also makes his projectiles deal less chaos, also reduces resistances he gets when going below a health threshhold.  
-# <img src="./builtin_img/missing.png" width="32"/> VIP Building, The Objective  
-_npc_vip_building_  
-Default health: ?  
-Tower defense objective, defend it, if it dies you lose!  
-# <img src="./builtin_img/missing.png" width="32"/> Bloon  
-_npc_bloon_  
-Default health: dynamicHP  
-Default Bloon, pop it.  
-# <img src="repo_img/special_blimp.png" width="32"/> Massive Ornery Air Blimp  
-_npc_moab_  
-Default health: dynamicHP  
-A Moab with high health.  
-# <img src="repo_img/special_blimp.png" width="32"/> Brutal Floating Behemoth  
-_npc_bfb_  
-Default health: dynamicHP  
-BFB, splits into multiple MOABS.  
-# <img src="repo_img/special_blimp.png" width="32"/> Zeppelin of Mighty Gargantuaness  
-_npc_zomg_  
-Default health: dynamicHP  
-ZOMG, huge and devastates buildings, but slow.  
-# <img src="repo_img/special_blimp.png" width="32"/> Dark Dirigible Titan  
-_npc_ddt_  
-Default health: dynamicHP  
-a DDT. Invis and having heavy resistances to most damage types.  
-# <img src="repo_img/special_blimp.png" width="32"/> Big Airship of Doom  
-_npc_bad_  
-Default health: dynamicHP  
-The Biggest of all Blimps! (for now...)  
 # <img src="repo_img/kamikaze.png" width="32"/> Beheaded Kamikaze  
 _npc_beheaded_kami_  
 Default health: Miniboss health scaling (Base 2.HP)  
@@ -2856,6 +2828,178 @@ Flags: Miniboss, Crits
 It is purpose that defines us.  
 Initially appears as a normal boss which can multiply for up to 64 times.  
 Appears later on once more, with the ability to infect players and turn them into clones, better cure them fast!  
+# <img src="./builtin_img/missing.png" width="32"/> Rebel  
+_npc_citizen_  
+Default health: 150HP  
+Survivor of zombies and outlaw of all. Assist them and they will assist you.  
+Interact with them to give them orders.  
+Their damage scales with your cash.  
+# <img src="repo_img/sewmo.png" width="32"/> Sewmo  
+_npc_sewmo_  
+Default health: 400HP  
+Tanky, attacks with its tongue, therefore it has extra melee range.  
+# <img src="repo_img/faster.png" width="32"/> Faster  
+_npc_faster_  
+Default health: 300HP  
+A mutilated woman with blade-like appendages for her arms and legs.   
+-Applies bleed on hit  
+# <img src="repo_img/crazylady.png" width="32"/> Children  
+_npc_children_  
+Default health: 300HP  
+Just like real-life children, they are annoying as hell.   
+-Applies bleed on hit.  
+# <img src="repo_img/psycho.png" width="32"/> Psycho  
+_npc_psycho_  
+Default health: 400HP  
+A man who moves quickly and wields an axe.   
+-Very fast  
+# <img src="./builtin_img/missing.png" width="32"/> Cured Purnell  
+_npc_cured_purnell_  
+Default health: 10000HP  
+He was always on your side.  
+# <img src="repo_img/baby.png" width="32"/> Baby  
+_npc_baby_  
+Default health: 300HP  
+An annoying little baby.   
+-Kills itself on contact, dealing damage  
+# <img src="repo_img/heavy.png" width="32"/> Xeno Malfunctioning Robot  
+_npc_xenomalf_robot_  
+Default health: 30000HP  
+Flags: Miniboss, Crits  
+A Xeno Robot that overheats after hitting enough targets. Overheat releases a shockwave that deals massive AoE damage. Figment of Simon's Mind.  
+# <img src="repo_img/crazylady.png" width="32"/> Crazy Lady  
+_npc_crazylady_  
+Default health: 300HP  
+A crazed lady who attacks you with a knife.   
+-Attacks inflict a debuff that decreases movement speed.  
+# <img src="repo_img/stranger.png" width="32"/> Stranger  
+_npc_stranger_  
+Default health: 300HP  
+A man with a book for a head.   
+-Deals only ranged damage.   
+-Has infinite range.  
+# <img src="repo_img/suicider.png" width="32"/> Suicider  
+_npc_suicider_  
+Default health: 400HP  
+A man on the brink of committing suicide.   
+-Deals only ranged damage.   
+-Predict their shots.   
+-If gotten close to, kills themself, deal damage to nearby enemies  
+# <img src="repo_img/taller.png" width="32"/> Taller  
+_npc_taller_  
+Default health: 300HP  
+A giant, distorted, man.   
+-Attacks launch target back and fully stuns them for a few seconds.  
+# <img src="repo_img/corruptedbarney.png" width="32"/> Corrupted Barney  
+_npc_corruptedbarney_  
+Default health: 400HP  
+Flags: Miniboss, Crits  
+I̶̡̡͕̟̍͋͑̒ț̵̜̈̉̉'̶̹̃͜s̸̟̗̺̀͐͠ ̵͐̃͜m̴̹̩̓̏̑̕è̷̖͍ ̵̡̮̟̑̾͝G̷͚͍̈́͆͜ő̶̡̧̀̃͒r̵̛̘̙̳̐͝d̵̹̼̭̃̌̀͘ö̶̙͖̬́̄n̷̫̾̈,̸̨̻̲̩̿͛̒͠ ̴̢̼̝̗͛͊͋͠B̸̩̜̲̔a̵̙̜͈͔̐r̵̜͂ṇ̵̥̯̥͊́̏̎e̵̦̙͘y̸̪̏͌ f̷̭̋͆̌ŕ̵͇̦͈͎͗͝ó̶̞̐̇m̵̡̭͔̦̃̚̚ ̶̠̞̝̓̈̎̀B̵͚̼̯̕ľ̴̝̙͕̭́a̷̬̔c̸̟̅́k̶ M̴̬̐͘͝e̶̺̹͋̌͆s̷̻͔̙̅͗͜a̵̢͔̍͛̚  
+# <img src="./builtin_img/missing.png" width="32"/> VIP Building, The Objective  
+_npc_vip_building_  
+Default health: ?  
+Tower defense objective, defend it, if it dies you lose!  
+# <img src="./builtin_img/missing.png" width="32"/> Bloon  
+_npc_bloon_  
+Default health: dynamicHP  
+Default Bloon, pop it.  
+# <img src="repo_img/special_blimp.png" width="32"/> Massive Ornery Air Blimp  
+_npc_moab_  
+Default health: dynamicHP  
+A Moab with high health.  
+# <img src="repo_img/special_blimp.png" width="32"/> Brutal Floating Behemoth  
+_npc_bfb_  
+Default health: dynamicHP  
+BFB, splits into multiple MOABS.  
+# <img src="repo_img/special_blimp.png" width="32"/> Zeppelin of Mighty Gargantuaness  
+_npc_zomg_  
+Default health: dynamicHP  
+ZOMG, huge and devastates buildings, but slow.  
+# <img src="repo_img/special_blimp.png" width="32"/> Dark Dirigible Titan  
+_npc_ddt_  
+Default health: dynamicHP  
+a DDT. Invis and having heavy resistances to most damage types.  
+# <img src="repo_img/special_blimp.png" width="32"/> Big Airship of Doom  
+_npc_bad_  
+Default health: dynamicHP  
+The Biggest of all Blimps! (for now...)  
+# <img src="repo_img/mrx.png" width="32"/> Vivithorn  
+_npc_xeno_mrx_  
+Default health: 20000000HP  
+Flags: Miniboss, Crits  
+Activator of the xeno infection source. He won't let you stop him from infecting the world with the Xeno infection.   
+-Melee attack hits multiple times and launches the target at the end.   
+-Able to start sprinting towards the closest enemy, starting slow and gaining speed until he grabs someone. He will pick them up and snap their neck. Dropping them onto the floor afterward, and stunning them for a few seconds   
+-Occasionally charges to the closest enemy, ramming into them. This will deal damage and knockback on contact. At the end of this, he will be dazed for a few seconds.  
+# <img src="repo_img/norm_headcrab_zombie.png" width="32"/> Z-Main  
+_npc_zmain_headcrabzombie_  
+Default health: Miniboss health scaling (Base 20.0HP)  
+  
+# <img src="./builtin_img/missing.png" width="32"/> Z-Main Headcrab  
+_npc_zmain_headcrab_  
+Default health: Miniboss health scaling (Base 20.0HP)  
+Zmaining is full time job now.  
+# <img src="./builtin_img/missing.png" width="32"/> Headcrab  
+_npc_headcrab_  
+Default health: 200HP  
+A 'crab' that tries to latch onto your head, very fast and annoying.  
+# <img src="./builtin_img/missing.png" width="32"/> Poison Headcrab  
+_npc_poisonheadcrab_  
+Default health: 200HP  
+Yet another crab that tries to latch onto your head, inflicts bleed on hit.  
+# <img src="repo_img/tank.png" width="32"/> Petrisis' Baron  
+_npc_petrisisbaron_  
+Default health: 1000HP  
+Flags: Miniboss, Crits  
+It's neverending hunger works very well against barricades. The ability to regenerate health per barricade hit makes it very dangerous. Not very effective against humans.  
+# <img src="repo_img/norm_poison_zombie.png" width="32"/> Z-Main Poison Zombie  
+_npc_zmain_poisonzombie_  
+Default health: 5000HP  
+  
+# <img src="repo_img/medic.png" width="32"/> Sphynx  
+_npc_sphynx_  
+Default health: 1000HP  
+Flags: Miniboss, Crits  
+Rumors say this beast was created in the Abandoned Lab. It emits noxious gasses and heals zombies.  
+# <img src="./builtin_img/missing.png" width="32"/> Nightmare  
+_npc_nightmare_  
+Default health: 400HP  
+Flags: Miniboss, Crits  
+Stronger than the every day zombie in almost every way, the Nightmare is a force to be reckoned with. One swipe of its claws is enough to put down almost any person.  
+# <img src="./builtin_img/missing.png" width="32"/> Zombine  
+_npc_zombine_  
+Default health: 20000HP  
+  
+# <img src="./builtin_img/missing.png" width="32"/> W.F. Subject  
+_npc_stalker_combine_  
+Default health: 6666HP  
+Immortal, run.  
+# <img src="repo_img/mb_spirit.png" width="32"/> Wandering Spirit  
+_npc_wandering_spirit_  
+Default health: Miniboss health scaling (Base 50.0HP)  
+Spirit that couldnt move on, free it.  
+Deals Massive damage, heals on attack, if it hits 4 players it splits apart.  
+# <img src="repo_img/mb_guln.png" width="32"/> Guln the Fallen One  
+_npc_fallen_warrior_  
+Default health: Miniboss health scaling (Base 100.0HP)  
+Casts an aura of attack reduction.  
+When dying, this stays for 1 more wave.  
+Once half health, deals more damage and ignites you.  
+# <img src="repo_img/ds_bishop.png" width="32"/> Tidelinked Bishop  
+_npc_tidelinkedbishop_  
+Default health: 40000HP  
+Flags: Normal, Miniboss  
+A bishop that has partially mutated.  
+It is partly human, partly—  
+Uses a ranged attack  
+- When its 'Other Half' is alive and not in coma, enters a coma when HP reaches 0 and begins regenerating revives when HP reaches max  
+# <img src="repo_img/chaos_cultist.png" width="32"/> Chaos Injured Cultist  
+_npc_chaos_injured_cultist_  
+Default health: 1500HP  
+Flags: Miniboss  
+Hes on the brink of death.  
+Summons extreme slow areas that nerf attackspeed, and deal immensive damage if power reaches 100%, recives power when taking damage.  
+Kicks very strongly.  
 # <img src="repo_img/troll.png" width="32"/> Troll Brawler  
 _npc_troll_melee_  
 Default health: 700HP  
@@ -2877,28 +3021,6 @@ Half invis and deals true damage.
 _npc_troll_ar2_  
 Default health: 1250HP  
   
-# <img src="repo_img/norm_headcrab_zombie.png" width="32"/> Z-Main  
-_npc_zmain_headcrabzombie_  
-Default health: Miniboss health scaling (Base 20.0HP)  
-  
-# <img src="repo_img/norm_poison_zombie.png" width="32"/> Z-Main Poison Zombie  
-_npc_zmain_poisonzombie_  
-Default health: 5000HP  
-  
-# <img src="./builtin_img/missing.png" width="32"/> Z-Main Headcrab  
-_npc_zmain_headcrab_  
-Default health: Miniboss health scaling (Base 20.0HP)  
-Zmaining is full time job now.  
-# <img src="repo_img/medic.png" width="32"/> Sphynx  
-_npc_sphynx_  
-Default health: 1000HP  
-Flags: Miniboss, Crits  
-Rumors say this beast was created in the Abandoned Lab. It emits noxious gasses and heals zombies.  
-# <img src="repo_img/tank.png" width="32"/> Petrisis' Baron  
-_npc_petrisisbaron_  
-Default health: 1000HP  
-Flags: Miniboss, Crits  
-It's neverending hunger works very well against barricades. The ability to regenerate health per barricade hit makes it very dangerous. Not very effective against humans.  
 # <img src="repo_img/cyanheavysoul.png" width="32"/> Cyan Heavy  
 _npc_cyan_heavy_  
 Default health: 1000000000000HP  
@@ -2911,11 +3033,6 @@ Default health: ?
 _npc_troll_rpg_  
 Default health: 550HP  
   
-# <img src="repo_img/mb_spirit.png" width="32"/> Wandering Spirit  
-_npc_wandering_spirit_  
-Default health: Miniboss health scaling (Base 50.0HP)  
-Spirit that couldnt move on, free it.  
-Deals Massive damage, heals on attack, if it hits 4 players it splits apart.  
 # <img src="repo_img/orangeheavysoul.png" width="32"/> Orange Heavy  
 _npc_orange_heavy_  
 Default health: 1000000000000HP  
@@ -2924,26 +3041,6 @@ Default health: 1000000000000HP
 _npc_kevinmery2009_  
 Default health: 700HP  
   
-# <img src="repo_img/baby.png" width="32"/> Baby  
-_npc_baby_  
-Default health: 300HP  
-An annoying little baby.   
--Kills itself on contact, dealing damage  
-# <img src="repo_img/sewmo.png" width="32"/> Sewmo  
-_npc_sewmo_  
-Default health: 400HP  
-Tanky, attacks with its tongue, therefore it has extra melee range.  
-# <img src="repo_img/stranger.png" width="32"/> Stranger  
-_npc_stranger_  
-Default health: 300HP  
-A man with a book for a head.   
--Deals only ranged damage.   
--Has infinite range.  
-# <img src="repo_img/crazylady.png" width="32"/> Crazy Lady  
-_npc_crazylady_  
-Default health: 300HP  
-A crazed lady who attacks you with a knife.   
--Attacks inflict a debuff that decreases movement speed.  
 # <img src="repo_img/blueheavysoul.png" width="32"/> Blue Heavy  
 _npc_blue_heavy_  
 Default health: 1000000000000HP  
@@ -2982,10 +3079,6 @@ _npc_toddhoward_
 Default health: 25000HP  
 Flags: Miniboss, Crits  
   
-# <img src="./builtin_img/missing.png" width="32"/> Headcrab  
-_npc_headcrab_  
-Default health: 200HP  
-A 'crab' that tries to latch onto your head, very fast and annoying.  
 # <img src="repo_img/greenheavysoul.png" width="32"/> Green Heavy  
 _npc_green_heavy_  
 Default health: 1000000000000HP  
@@ -2994,87 +3087,6 @@ Default health: 1000000000000HP
 _npc_yellow_heavy_  
 Default health: 1000000000000HP  
   
-# <img src="repo_img/mb_guln.png" width="32"/> Guln the Fallen One  
-_npc_fallen_warrior_  
-Default health: Miniboss health scaling (Base 100.0HP)  
-Casts an aura of attack reduction.  
-When dying, this stays for 1 more wave.  
-Once half health, deals more damage and ignites you.  
-# <img src="repo_img/ds_bishop.png" width="32"/> Tidelinked Bishop  
-_npc_tidelinkedbishop_  
-Default health: 40000HP  
-Flags: Normal, Miniboss  
-A bishop that has partially mutated.  
-It is partly human, partly—  
-Uses a ranged attack  
-- When its 'Other Half' is alive and not in coma, enters a coma when HP reaches 0 and begins regenerating revives when HP reaches max  
-# <img src="./builtin_img/missing.png" width="32"/> Zombine  
-_npc_zombine_  
-Default health: 20000HP  
-  
-# <img src="repo_img/suicider.png" width="32"/> Suicider  
-_npc_suicider_  
-Default health: 400HP  
-A man on the brink of committing suicide.   
--Deals only ranged damage.   
--Predict their shots.   
--If gotten close to, kills themself, deal damage to nearby enemies  
-# <img src="repo_img/chaos_cultist.png" width="32"/> Chaos Injured Cultist  
-_npc_chaos_injured_cultist_  
-Default health: 1500HP  
-Flags: Miniboss  
-Hes on the brink of death.  
-Summons extreme slow areas that nerf attackspeed, and deal immensive damage if power reaches 100%, recives power when taking damage.  
-Kicks very strongly.  
-# <img src="./builtin_img/missing.png" width="32"/> Poison Headcrab  
-_npc_poisonheadcrab_  
-Default health: 200HP  
-Yet another crab that tries to latch onto your head, inflicts bleed on hit.  
-# <img src="./builtin_img/missing.png" width="32"/> Nightmare  
-_npc_nightmare_  
-Default health: 400HP  
-Flags: Miniboss, Crits  
-Stronger than the every day zombie in almost every way, the Nightmare is a force to be reckoned with. One swipe of its claws is enough to put down almost any person.  
-# <img src="./builtin_img/missing.png" width="32"/> Rebel  
-_npc_citizen_  
-Default health: 150HP  
-Survivor of zombies and outlaw of all. Assist them and they will assist you.  
-Interact with them to give them orders.  
-Their damage scales with your cash.  
-# <img src="repo_img/faster.png" width="32"/> Faster  
-_npc_faster_  
-Default health: 300HP  
-A mutilated woman with blade-like appendages for her arms and legs.   
--Applies bleed on hit  
-# <img src="repo_img/crazylady.png" width="32"/> Children  
-_npc_children_  
-Default health: 300HP  
-Just like real-life children, they are annoying as hell.   
--Applies bleed on hit.  
-# <img src="repo_img/psycho.png" width="32"/> Psycho  
-_npc_psycho_  
-Default health: 400HP  
-A man who moves quickly and wields an axe.   
--Very fast  
-# <img src="./builtin_img/missing.png" width="32"/> Cured Purnell  
-_npc_cured_purnell_  
-Default health: 10000HP  
-He was always on your side.  
-# <img src="repo_img/heavy.png" width="32"/> Xeno Malfunctioning Robot  
-_npc_xenomalf_robot_  
-Default health: 30000HP  
-Flags: Miniboss, Crits  
-A Xeno Robot that overheats after hitting enough targets. Overheat releases a shockwave that deals massive AoE damage. Figment of Simon's Mind.  
-# <img src="repo_img/taller.png" width="32"/> Taller  
-_npc_taller_  
-Default health: 300HP  
-A giant, distorted, man.   
--Attacks launch target back and fully stuns them for a few seconds.  
-# <img src="repo_img/corruptedbarney.png" width="32"/> Corrupted Barney  
-_npc_corruptedbarney_  
-Default health: 400HP  
-Flags: Miniboss, Crits  
-I̶̡̡͕̟̍͋͑̒ț̵̜̈̉̉'̶̹̃͜s̸̟̗̺̀͐͠ ̵͐̃͜m̴̹̩̓̏̑̕è̷̖͍ ̵̡̮̟̑̾͝G̷͚͍̈́͆͜ő̶̡̧̀̃͒r̵̛̘̙̳̐͝d̵̹̼̭̃̌̀͘ö̶̙͖̬́̄n̷̫̾̈,̸̨̻̲̩̿͛̒͠ ̴̢̼̝̗͛͊͋͠B̸̩̜̲̔a̵̙̜͈͔̐r̵̜͂ṇ̵̥̯̥͊́̏̎e̵̦̙͘y̸̪̏͌ f̷̭̋͆̌ŕ̵͇̦͈͎͗͝ó̶̞̐̇m̵̡̭͔̦̃̚̚ ̶̠̞̝̓̈̎̀B̵͚̼̯̕ľ̴̝̙͕̭́a̷̬̔c̸̟̅́k̶ M̴̬̐͘͝e̶̺̹͋̌͆s̷̻͔̙̅͗͜a̵̢͔̍͛̚  
 # <img src="repo_img/matrix_scout.png" width="32"/> Agent John  
 _npc_agent_john_  
 Default health: 700HP  
@@ -3336,14 +3348,6 @@ Default health: 700HP
 Strongest variant of Agent Chris.   
 -Has a ranged attack.   
 -Attacks inflict Corruption Debuff.  
-# <img src="repo_img/mrx.png" width="32"/> Vivithorn  
-_npc_xeno_mrx_  
-Default health: 20000000HP  
-Flags: Miniboss, Crits  
-Activator of the xeno infection source. He won't let you stop him from infecting the world with the Xeno infection.   
--Melee attack hits multiple times and launches the target at the end.   
--Able to start sprinting towards the closest enemy, starting slow and gaining speed until he grabs someone. He will pick them up and snap their neck. Dropping them onto the floor afterward, and stunning them for a few seconds   
--Occasionally charges to the closest enemy, ramming into them. This will deal damage and knockback on contact. At the end of this, he will be dazed for a few seconds.  
 # <img src="repo_img/combine_elite.png" width="32"/> Voided W.F. Elite  
 _npc_voided_combine_soldier_elite_  
 Default health: 1500HP  
@@ -3397,7 +3401,3 @@ He has come to save Bob from Whiteflower's Soldiers.
 The unfortunate part? He thinks you're a part of them.  
 Despite performing hand-to-hand combat, he still keeps his trusty Rocket Launcher with him.  
 After enough hits, his hands will start generating enough energy to perform a powerful attack.  
-# <img src="./builtin_img/missing.png" width="32"/> W.F. Subject  
-_npc_stalker_combine_  
-Default health: 6666HP  
-Immortal, run.  

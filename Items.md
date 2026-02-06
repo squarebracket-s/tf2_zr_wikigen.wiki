@@ -1,23 +1,23 @@
 **Available tags:** 
- - #Mobility  
- - #Survival  
- - #RNG  
- - #Healing  
- - #Melee  
- - #Burst  
- - #Fast-Recovery  
- - #Support  
- - #DPS  
- - #AoE  
- - #Knockback  
- - #AOE  
- - #Brusts  
  - #Summon  
  - #Cash-Recovery  
+ - #Healing  
  - #DoT  
+ - #Mobility  
+ - #RNG  
+ - #Burst  
+ - #Fast-Recovery  
+ - #Survival  
+ - #Melee  
  - #Crowd-Control  
+ - #AoE  
  - #Defense  
+ - #Knockback  
+ - #DPS  
  - #Debuff  
+ - #AOE  
+ - #Support  
+ - #Brusts  
 ## Weapons  
 Info: You can equip multiple at once!  
 ### Ranged Weapons  
@@ -1906,7 +1906,7 @@ $50000
 Author: Artvin, Dorian  
 $500  
  - Gain 50％ more building health  
- - Gain 5.0x sentry damage  
+ - Gain 8.0x sentry damage  
  - Gain 1 more support building added  
  - Gain 50％ more repair Rate  
   
@@ -2102,25 +2102,21 @@ Trophy: Calmaticus' Heart Piece
 Trophy: Medieval Crown  
 Trophy: Alaxios's Godly assistance  
 Trophy: Expidonsan Battery Device  
+Trophy: There Can Be Only One  
 Trophy: Bob's Curing Hand  
-Trophy: Kahml's Contained Chaos  
-Trophy: Xeno Virus Vial  
-Trophy: Chaos Machina Waldch Chip  
-Trophy: Opened Void Portal  
-Trophy: Gem from the Curtain  
-Trophy: Foreign Expidonsan Chip  
 Trophy: Iberian and Expidonsan Training  
 Trophy: Scythe Color Option 1  
 Trophy: Scythe Color Option 2  
 Trophy: Scythe Color Option 3  
 Trophy: Copycat Truthful Evidence  
-Trophy: Almagest Data Card  
 Trophy: Expidonsan Research Card  
 Trophy: Twirl's Hairpins  
 Trophy: Kahmlsteins Last Will  
+Trophy: Kahml's Contained Chaos  
 Trophy: Dropped Secret Letter  
 Trophy: Xeno Virus Sample  
 Trophy: Son of Osiris’s Gift  
+Trophy: Tiny Flower  
 Trophy: Broken Expidonsan Tech  
 Trophy: Iberia's Last Hope...  
 Trophy: Iberian Badge of Honor  
@@ -2130,20 +2126,25 @@ Trophy: Ruianian Necklace
 Trophy: Major Voided’s Hat  
 Trophy: Ancient Demon Horn  
 Trophy: Warped Crystal  
+Trophy: Chaos Machina Waldch Chip  
 Trophy: Corrupted Barney's Chainsaw  
 Trophy: Matrix's Curse  
 Trophy: Omega's Medallion  
 Trophy: A Block of Cheese  
+Trophy: Xeno Virus Vial  
 Trophy: Mr. X's Files  
 Trophy: Overlords Final Wish  
 Trophy: Bob's true fear  
 Trophy: Whiteflower's Elite Grenade  
 Trophy: Major Steam's Rocket  
 Trophy: Waldch's Expidonsan Sword  
+Trophy: Opened Void Portal  
+Trophy: Gem from the Curtain  
 Trophy: Reila's Scorn Keycard  
 Trophy: Jkei's Broken Entry Chip  
 Trophy: Shadow's Letter  
-Trophy: There Can Be Only One  
+Trophy: Foreign Expidonsan Chip  
+Trophy: Almagest Data Card  
 ### Level Perks  
 #### Melee Perks  
 ##### Panic Attack  

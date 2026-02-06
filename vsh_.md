@@ -1,5 +1,4 @@
 Starting cash: $85000  
-  
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
@@ -10,21 +9,16 @@ Starting cash: $85000
 fight 10 random raids to win  
 Format Author: Artvin  
 ## 1  
-## 2  
-## 3  
-## 4  
-## 5  
-## 6  
-always 1 <img src="repo_img/void_gate.png" width="16"/> Random Boss  3500000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/> Random Boss  3600000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/> Random Boss  3700000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/> Random Boss  3800000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/> Random Boss  3900000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/> Random Boss  4000000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/> Random Boss  4100000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/> Random Boss  4200000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/> Random Boss  4300000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/> Random Boss  4500000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3500000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3600000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3700000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3800000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3900000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4000000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4100000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4200000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4300000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4500000HP Miniboss  
 # Chaos Intrusion  
 [Back to top](#modifiers)  
 Minimum level: 500.0  
