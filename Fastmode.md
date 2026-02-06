@@ -841,24 +841,24 @@ Setup time: 1m
 1 <img src="repo_img/spy_x10_main.png" width="16"/>  [Xeno X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-x10-spy-main)  750000HP  
 1 <img src="repo_img/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  100000HP  
 always 1 <img src="repo_img/silvester_raid.png" width="16"/>  [Silvester](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-silvester)  2500000HP Miniboss Crits  
-## ==41==  
+## 41  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> npc/fast\_zombie/fz\_alertfar1.wav <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 10 <img src="repo_img/spy_x10_main.png" width="16"/>  [Xeno X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-x10-spy-main)  100000HP  
 30 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  150000HP  
 30 <img src="repo_img/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  100000HP  
-## ==42==  
+## 42  
 20 <img src="repo_img/pyro.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  300000HP Miniboss  
 50 <img src="repo_img/sniper.png" width="16"/>  [Xeno Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-sniper-main)  100000HP  
 10 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  100000HP  
-## ==43==  
+## 43  
 10 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Xeno Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fast-zombie)  50000HP  
 9 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Xeno Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-headcrab-zombie)  75000HP  
 2 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  100000HP  
-## ==44==  
+## 44  
 5 <img src="repo_img/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  70000HP  
 4 <img src="repo_img/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  1000000HP  
-## ==45==  
+## 45  
 Setup time: 1m   
 Wave XP: 1500  
 always 1 <img src="repo_img/nemesis_boss.png" width="16"/>  [Calmaticus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-calmaticus)  6000000HP Miniboss Crits  

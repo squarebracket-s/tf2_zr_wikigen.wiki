@@ -384,7 +384,7 @@ always 1 <img src="repo_img/simon.png" width="16"/>  [Book Simon](https://github
 7 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  60000HP <mark>Support</mark>  
 7 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  60000HP  
 7 <img src="repo_img/ds_firsttotalk.png" width="16"/>  [The First To Talk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-first-to-talk)  75000HP  
-## ==41==  
+## 41  
 Wave cash: $45000  
 Setup time: 1m   
 always 1 <img src="repo_img/corruptedbarney.png" width="16"/>  [Corrupted Barney](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-corrupted-barney)  4000000HP Miniboss Crits  

@@ -618,28 +618,28 @@ Setup time: 1m
 1 <img src="repo_img/spy_x10_main.png" width="16"/>  [Xeno X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-x10-spy-main)  750000HP  
 1 <img src="repo_img/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  100000HP  
 always 1 <img src="repo_img/silvester_raid.png" width="16"/>  [Silvester](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-silvester)  2500000HP Miniboss Crits  
-## ==41==  
+## 41  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> npc/fast\_zombie/fz\_alertfar1.wav <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 10 <img src="repo_img/spy_x10_main.png" width="16"/>  [Xeno X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-x10-spy-main)  100000HP  
 30 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  100000HP  
 30 <img src="repo_img/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  100000HP  
-## ==42==  
+## 42  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 20 <img src="repo_img/pyro.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  300000HP Miniboss  
 50 <img src="repo_img/sniper.png" width="16"/>  [Xeno Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-sniper-main)  100000HP  
 10 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  100000HP  
-## ==43==  
+## 43  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 10 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Xeno Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-headcrab-zombie)  125000HP  
 15 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  120000HP  
 2 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  100000HP  
-## ==44==  
+## 44  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 30 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  150000HP  
 4 <img src="repo_img/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  1000000HP  
-## ==45==  
+## 45  
 Wave cash: $15000  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Xenostate by Universe - Tyeski [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_shared_bossmusic.mp3)  
@@ -647,35 +647,35 @@ always 1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](htt
 always 1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  2000000HP  
 always 1 <img src="repo_img/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  2000000HP  
 always 1 <img src="repo_img/spy_x10_main.png" width="16"/>  [Xeno X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-x10-spy-main)  1500000HP  
-## ==46==  
+## 46  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Wave cash: $2500  
 20 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  150000HP  
 20 <img src="repo_img/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  100000HP  
 25 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  100000HP  
-## ==47==  
+## 47  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Wave cash: $2500  
 23 <img src="repo_img/pyro.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  250000HP Miniboss  
 10 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  500000HP  
-## ==48==  
+## 48  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Wave cash: $3000  
 15 <img src="repo_img/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  250000HP  
 5 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  500000HP  
 15 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  200000HP  
 25 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  150000HP  
-## ==49==  
+## 49  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Wave cash: $4000  
 15 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  750000HP  
 15 <img src="repo_img/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  500000HP  
-## ==50==  
+## 50  
 Wave cash: $25000  
 Setup time: 1m   
 3 <img src="repo_img/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  500000HP  
 always 1 <img src="repo_img/mrx.png" width="16"/>  [Vivithorn](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vivithorn)  15000000HP Miniboss Crits  
-## ==51==  
+## 51  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Setup time: 1m   
 Wave cash: $3000  
@@ -683,23 +683,23 @@ Wave cash: $3000
 23 <img src="repo_img/pyro.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  500000HP Miniboss  
 15 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  300000HP  
 2 <img src="repo_img/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  1000000HP  
-## ==52==  
+## 52  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Wave cash: $3000  
 35 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  100000HP  
-## ==53==  
+## 53  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Wave cash: $3000  
 20 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  150000HP  
 15 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  1000000HP  
-## ==54==  
+## 54  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 25 <img src="repo_img/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  600000HP  
 15 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  300000HP  
 15 <img src="repo_img/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  400000HP  
 15 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  1200000HP  
 7 <img src="repo_img/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  1500000HP  
-## ==55==  
+## 55  
 Setup time: 1m   
 Wave XP: 1500  
 always 1 <img src="repo_img/nemesis_boss.png" width="16"/>  [Calmaticus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-calmaticus)  12000000HP Miniboss Crits  
