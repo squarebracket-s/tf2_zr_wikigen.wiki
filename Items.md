@@ -199,6 +199,65 @@
     [Spookmaster's Strong Bone Amplifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#spookmasters-strong-bone-amplifier)  
     [Bob's Server Cleaner Polisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#bobs-server-cleaner-polisher)  
   Misc Items  
+   Trophies  
+   Magia Wings [???]  
+   Silvester Wings [???]  
+   ZR Content Creator  
+   ZR Contest 2024 Artist  
+   ZR Contest 2024 Top 10  
+   ZR Contest 2024 Top 20  
+   ZR Contest 2024 Top 30  
+   ZR Contest Nominator 2023  
+   Cured Silvester  
+   Blitzkrieg's destroyed Core  
+   Head Equipped Blue Goggles  
+   Calmaticus' Heart Piece  
+   Medieval Crown  
+   Alaxios's Godly assistance  
+   Expidonsan Battery Device  
+   There Can Be Only One  
+   Bob's Curing Hand  
+   Iberian and Expidonsan Training  
+   Scythe Color Option 1  
+   Scythe Color Option 2  
+   Scythe Color Option 3  
+   Copycat Truthful Evidence  
+   Expidonsan Research Card  
+   Twirl's Hairpins  
+   Kahmlsteins Last Will  
+   Kahml's Contained Chaos  
+   Dropped Secret Letter  
+   Xeno Virus Sample  
+   Son of Osiris’s Gift  
+   Tiny Flower  
+   Broken Expidonsan Tech  
+   Iberia's Last Hope...  
+   Iberian Badge of Honor  
+   Avangard's Processing Core-B  
+   Collector’s Backpack  
+   Ruianian Necklace  
+   Major Voided’s Hat  
+   Ancient Demon Horn  
+   Warped Crystal  
+   Chaos Machina Waldch Chip  
+   Corrupted Barney's Chainsaw  
+   Matrix's Curse  
+   Omega's Medallion  
+   A Block of Cheese  
+   Xeno Virus Vial  
+   Mr. X's Files  
+   Overlords Final Wish  
+   Bob's true fear  
+   Whiteflower's Elite Grenade  
+   Major Steam's Rocket  
+   Waldch's Expidonsan Sword  
+   Opened Void Portal  
+   Gem from the Curtain  
+   Reila's Scorn Keycard  
+   Jkei's Broken Entry Chip  
+   Shadow's Letter  
+   Foreign Expidonsan Chip  
+   Almagest Data Card  
    Level Perks  
     Melee Perks  
      [Panic Attack](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#panic-attack)  
