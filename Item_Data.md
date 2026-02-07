@@ -1,23 +1,23 @@
 **Available tags:** 
+ - #Fast-Recovery  
+ - #RNG  
+ - #AOE  
+ - #Melee  
+ - #Support  
+ - #Survival  
+ - #Debuff  
+ - #Cash-Recovery  
+ - #Defense  
+ - #DPS  
+ - #Burst  
+ - #Healing  
+ - #Summon  
+ - #Knockback  
  - #AoE  
  - #Brusts  
- - #Summon  
+ - #Crowd-Control  
  - #Mobility  
  - #DoT  
- - #Melee  
- - #Fast-Recovery  
- - #Survival  
- - #Burst  
- - #Knockback  
- - #AOE  
- - #Cash-Recovery  
- - #RNG  
- - #Support  
- - #DPS  
- - #Crowd-Control  
- - #Healing  
- - #Defense  
- - #Debuff  
 ## Weapons  
 ### Ranged Weapons  
 #### Grenade  
@@ -1990,13 +1990,13 @@ $0
  - Extra Passive resistances if no armor is active.  
   
   ## Misc Items  
-### Trophies  
 ### Level Perks  
 #### Melee Perks  
 ##### Panic Attack  
   
   
 $0  
+Level: 7  
  - You attack 15％ slower but the lower your health is, the faster you attack, up to 25％ faster  
  - Doesn't work with last man alive.  
   
@@ -2005,6 +2005,7 @@ $0
   
   
 $0  
+Level: 8  
  - Gain 15％ more health to buildings  
  - 15 flat less health  
  - 5％ less movement speed  
@@ -2013,6 +2014,7 @@ $0
   
   
 $0  
+Level: 16  
  - 35％ less melee and secondary damage (doesn't include builder weapons)  
  - Gain 25％ Faster Repair for both melee and secondary  
   
@@ -2020,6 +2022,7 @@ $0
   
   
 $0  
+Level: 21  
  - Gain 2.0x Builder damage  
  - 2.3x slower builder attackspeed  
  - Gain 2x range for sentry guns and alike  
@@ -2028,6 +2031,7 @@ $0
   
   
 $0  
+Level: 25  
  - 10％ less damage  
  - Gain 1.4x Attack speed  
  - 0.5x range for sentry guns and alike  
@@ -2036,6 +2040,7 @@ $0
   
   
 $0  
+Level: 27  
  - Gain 30％ more building damage  
  - 75％ less building HP  
  - only have 1 support buidling/cant build more/claim more.  
@@ -2045,6 +2050,7 @@ $0
   
   
 $0  
+Level: 29  
  - Building weapons deal 75％ less damage except for trap weapons  
  - Your traps deal 50％ more damage in total.  
   
@@ -2053,6 +2059,7 @@ $0
   
   
 $0  
+Level: 6  
  - Gain 15％ more Weapon damage  
  - 15％ less firerate  
   
@@ -2060,6 +2067,7 @@ $0
   
   
 $0  
+Level: 13  
  - Gain 10％ Faster reload  
  - 1.45x Slower weapon switch speed.  
   
@@ -2067,6 +2075,7 @@ $0
   
   
 $0  
+Level: 19  
  - Headshots deal 1.4x the dmg instead of 1.2x,  
  - deal 35％ less bodyshot damage  
  - Falloff, if you headshot, is reduced by 30％.  
@@ -2075,6 +2084,7 @@ $0
   
   
 $0  
+Level: 24  
  - Your bullets deal 15％ more damage  
  - Hitscan damage falloff is amplified by 20％  
  - Most hitscan weapons work with this  
@@ -2085,6 +2095,7 @@ $0
   
   
 $0  
+Level: 9  
  - Gain 25％ more max mana and mana regen  
  - Lose -100 HP  
   
@@ -2092,6 +2103,7 @@ $0
   
   
 $0  
+Level: 11  
  - Magic Weapons deal 20％ more damage  
  - 35％ less max mana and mana regen.  
   
@@ -2099,6 +2111,7 @@ $0
   
   
 $0  
+Level: 17  
  - Magic Weapons deal 5％ less damage  
  - 10％ less max mana and mana regen  
  - Magic projectiles are 25％ faster.  
@@ -2108,6 +2121,7 @@ $0
   
   
 $0  
+Level: 5  
  - 10％ slower movementspeed  
  - Gain +200 health  
   
@@ -2115,6 +2129,7 @@ $0
   
   
 $0  
+Level: 12  
  - take 5％ less damage overall  
  - 100 health.  
   
@@ -2122,36 +2137,42 @@ $0
   
   
 $0  
+Level: 18  
  - Take 10％ less fall damage  
   
   ##### Living Armor  
   
   
 $0  
+Level: 23  
 Living Armor Desc  
   
   ##### Sticky Support Grenades  
   
   
 $0  
+Level: 28  
  - Your extra equipment grenades will now instantly stick on where they land instead of rolling.  
   
   ##### Armor Visualiser  
   
   
 $0  
+Level: 5  
 You can now see the armor of fellow allies via their shield.  
   
   ##### Building Health Forcer  
   
   
 $0  
+Level: 5  
 This makes you always see building HP, No matter what weapon you have.  
   
   ##### Rapturing Zombies  
   
   
 $0  
+Level: 100  
 Rarely do enemies feel the tendency to ascend to heaven.  
   
   ### Barracks Civilization  

@@ -1,5 +1,5 @@
   Weapons  
-   Info: You can equip multiple at once!  
+  You can equip multiple at once!  
    Ranged Weapons  
     [Grenade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#grenade)  
     [Syringe Gun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#syringe-gun)  
@@ -99,8 +99,8 @@
     [Ancient Banner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#ancient-banner)  
     [Buff Banner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#buff-banner)  
    Weapon Kits  
-    Info: Kits will override all other non-extra weapons and upgrades  
-    Info: (Wrenches and Survival upgrades are Excluded)  
+   Kits will override all other non-extra weapons and upgrades  
+   (Wrenches and Survival upgrades are Excluded)  
     [The Tinker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#the-tinker)  
     [The Merchant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#the-merchant)  
     [The Dragon of Dojima](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#the-dragon-of-dojima)  
@@ -116,7 +116,7 @@
     [Mechanized Terror](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#mechanized-terror)  
     [The Arsenal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#the-arsenal)  
    Extra Gear  
-    Info: Only one allowed at a time [Use with M3]  
+   Only one allowed at a time [Use with M3]  
     [Morphine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#morphine)  
     [Throwable Armor Grenade](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#throwable-armor-grenade)  
     [Reconstructive Teleporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#reconstructive-teleporter)  
@@ -126,8 +126,8 @@
     [Throwable Repair Kit](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#throwable-repair-kit)  
     [Deployable Quantum Suit](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#deployable-quantum-suit)  
   Builder Gear  
-   Info: All Items here are affected by Building Upgrades.  
-   Info: Buy Wrench to access buildings with R and place with M2.  
+  All Items here are affected by Building Upgrades.  
+  Buy Wrench to access buildings with R and place with M2.  
    [Wrench](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#wrench)  
    Builder Weapons  
     [Nail Gun](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#nail-gun)  
@@ -137,9 +137,9 @@
     [Aresenal's Tripmine Layer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#aresenals-tripmine-layer)  
     [Chemical Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#chemical-spewer)  
     [Ancestor Launcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#ancestor-launcher)  
-   Info: Press your Inspect Key (f) to access an extra menu!  
+  Press your Inspect Key (f) to access an extra menu!  
   Upgrades  
-   Info: Upgrades stack with eachother!  
+  Upgrades stack with eachother!  
    Ranged Upgrades  
     [Accurate Marksman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#accurate-marksman)  
     [Ammo Coat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#ammo-coat)  
@@ -199,65 +199,6 @@
     [Spookmaster's Strong Bone Amplifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#spookmasters-strong-bone-amplifier)  
     [Bob's Server Cleaner Polisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#bobs-server-cleaner-polisher)  
   Misc Items  
-   Trophies  
-    Trophy: Magia Wings [???]  
-    Trophy: Silvester Wings [???]  
-    Trophy: ZR Content Creator  
-    Trophy: ZR Contest 2024 Artist  
-    Trophy: ZR Contest 2024 Top 10  
-    Trophy: ZR Contest 2024 Top 20  
-    Trophy: ZR Contest 2024 Top 30  
-    Trophy: ZR Contest Nominator 2023  
-    Trophy: Cured Silvester  
-    Trophy: Blitzkrieg's destroyed Core  
-    Trophy: Head Equipped Blue Goggles  
-    Trophy: Calmaticus' Heart Piece  
-    Trophy: Medieval Crown  
-    Trophy: Alaxios's Godly assistance  
-    Trophy: Expidonsan Battery Device  
-    Trophy: There Can Be Only One  
-    Trophy: Bob's Curing Hand  
-    Trophy: Iberian and Expidonsan Training  
-    Trophy: Scythe Color Option 1  
-    Trophy: Scythe Color Option 2  
-    Trophy: Scythe Color Option 3  
-    Trophy: Copycat Truthful Evidence  
-    Trophy: Expidonsan Research Card  
-    Trophy: Twirl's Hairpins  
-    Trophy: Kahmlsteins Last Will  
-    Trophy: Kahml's Contained Chaos  
-    Trophy: Dropped Secret Letter  
-    Trophy: Xeno Virus Sample  
-    Trophy: Son of Osiris’s Gift  
-    Trophy: Tiny Flower  
-    Trophy: Broken Expidonsan Tech  
-    Trophy: Iberia's Last Hope...  
-    Trophy: Iberian Badge of Honor  
-    Trophy: Avangard's Processing Core-B  
-    Trophy: Collector’s Backpack  
-    Trophy: Ruianian Necklace  
-    Trophy: Major Voided’s Hat  
-    Trophy: Ancient Demon Horn  
-    Trophy: Warped Crystal  
-    Trophy: Chaos Machina Waldch Chip  
-    Trophy: Corrupted Barney's Chainsaw  
-    Trophy: Matrix's Curse  
-    Trophy: Omega's Medallion  
-    Trophy: A Block of Cheese  
-    Trophy: Xeno Virus Vial  
-    Trophy: Mr. X's Files  
-    Trophy: Overlords Final Wish  
-    Trophy: Bob's true fear  
-    Trophy: Whiteflower's Elite Grenade  
-    Trophy: Major Steam's Rocket  
-    Trophy: Waldch's Expidonsan Sword  
-    Trophy: Opened Void Portal  
-    Trophy: Gem from the Curtain  
-    Trophy: Reila's Scorn Keycard  
-    Trophy: Jkei's Broken Entry Chip  
-    Trophy: Shadow's Letter  
-    Trophy: Foreign Expidonsan Chip  
-    Trophy: Almagest Data Card  
    Level Perks  
     Melee Perks  
      [Panic Attack](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#panic-attack)  
