@@ -34,6 +34,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Infected Silvester  
@@ -42,7 +43,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 NPC Authors: Artvin, Crust  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 ## 2  
@@ -289,6 +290,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Infected Silvester  
@@ -297,7 +299,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 NPC Authors: Artvin, Crust  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 ## 2  
@@ -530,7 +532,7 @@ Do not fight him in any expidonsan areas...
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Author: jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 1  
 7 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 10 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  150HP  
@@ -869,6 +871,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Infected Silvester  
@@ -877,7 +880,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 NPC Authors: Artvin, Crust  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 ## 2  
@@ -1110,7 +1113,7 @@ Do not fight him in any expidonsan areas...
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Author: jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 1  
 7 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 10 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  150HP  
@@ -1435,7 +1438,7 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Authors: Artvin, Batfoxkid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
 ## 2  
@@ -1736,6 +1739,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Infected Silvester  
@@ -1744,7 +1748,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 NPC Authors: Artvin, Crust  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 ## 2  
@@ -1977,7 +1981,7 @@ Do not fight him in any expidonsan areas...
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Author: jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 1  
 7 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 10 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  150HP  
@@ -2302,7 +2306,7 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Authors: Artvin, Batfoxkid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
 ## 2  
@@ -2590,7 +2594,7 @@ NPC Authors: Artvin, Batfoxkid, Crust
 Format Author: Artvin  
 Raid Author: Artvin  
 Item on win: Medieval Crown  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
 ## 1  
 10 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  400HP  
 ## 2  
@@ -2799,6 +2803,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Infected Silvester  
@@ -2807,7 +2812,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 NPC Authors: Artvin, Crust  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 ## 2  
@@ -3040,7 +3045,7 @@ Do not fight him in any expidonsan areas...
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Author: jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 1  
 7 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 10 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  150HP  
@@ -3365,7 +3370,7 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Authors: Artvin, Batfoxkid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
 ## 2  
@@ -3653,7 +3658,7 @@ NPC Authors: Artvin, Batfoxkid, Crust
 Format Author: Artvin  
 Raid Author: Artvin  
 Item on win: Medieval Crown  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
 ## 1  
 10 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  400HP  
 ## 2  
@@ -3848,7 +3853,7 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 NPC Author: Artvin  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
 ## 1  
 15 <img src="repo_img/heavy_shotgun.png" width="16"/>  [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  350HP  
 ## 2  
@@ -4077,6 +4082,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Infected Silvester  
@@ -4085,7 +4091,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 NPC Authors: Artvin, Crust  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 ## 2  
@@ -4318,7 +4324,7 @@ Do not fight him in any expidonsan areas...
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Author: jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 1  
 7 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 10 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  150HP  
@@ -4643,7 +4649,7 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Authors: Artvin, Batfoxkid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
 ## 2  
@@ -4931,7 +4937,7 @@ NPC Authors: Artvin, Batfoxkid, Crust
 Format Author: Artvin  
 Raid Author: Artvin  
 Item on win: Medieval Crown  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
 ## 1  
 10 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  400HP  
 ## 2  
@@ -5126,7 +5132,7 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 NPC Author: Artvin  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
 ## 1  
 15 <img src="repo_img/heavy_shotgun.png" width="16"/>  [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  350HP  
 ## 2  
@@ -5341,7 +5347,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 NPC Authors: Artvin, Batfoxkid, Crust  
 Format Author: Batfoxkid  
 Raid Authors: Artvin, Batfoxkid, jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
 ## 1  
 10 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
 ## 2  
@@ -5636,6 +5642,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Infected Silvester  
@@ -5644,7 +5651,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 NPC Authors: Artvin, Crust  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 ## 2  
@@ -5877,7 +5884,7 @@ Do not fight him in any expidonsan areas...
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Author: jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 1  
 7 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 10 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  150HP  
@@ -6202,7 +6209,7 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Authors: Artvin, Batfoxkid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
 ## 2  
@@ -6490,7 +6497,7 @@ NPC Authors: Artvin, Batfoxkid, Crust
 Format Author: Artvin  
 Raid Author: Artvin  
 Item on win: Medieval Crown  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
 ## 1  
 10 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  400HP  
 ## 2  
@@ -6685,7 +6692,7 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 NPC Author: Artvin  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
 ## 1  
 15 <img src="repo_img/heavy_shotgun.png" width="16"/>  [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  350HP  
 ## 2  
@@ -6900,7 +6907,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 NPC Authors: Artvin, Batfoxkid, Crust  
 Format Author: Batfoxkid  
 Raid Authors: Artvin, Batfoxkid, jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
 ## 1  
 10 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
 ## 2  
@@ -7181,7 +7188,7 @@ always 1 <img src="./builtin_img/missing.png" width="16"/>  ?????????????  70000
 NPC Authors: Artvin, BeepG, Batfoxkid  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
 ## 1  
 8 <img src="repo_img/mark_sniper_r1.png" width="16"/>  [Irani](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani)  600HP  
 12 <img src="repo_img/spy.png" width="16"/>  [Cambino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cambino)  750HP  
@@ -7429,6 +7436,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Infected Silvester  
@@ -7437,7 +7445,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 NPC Authors: Artvin, Crust  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 ## 2  
@@ -7670,7 +7678,7 @@ Do not fight him in any expidonsan areas...
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Author: jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 1  
 7 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 10 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  150HP  
@@ -7995,7 +8003,7 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Authors: Artvin, Batfoxkid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
 ## 2  
@@ -8283,7 +8291,7 @@ NPC Authors: Artvin, Batfoxkid, Crust
 Format Author: Artvin  
 Raid Author: Artvin  
 Item on win: Medieval Crown  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
 ## 1  
 10 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  400HP  
 ## 2  
@@ -8478,7 +8486,7 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 NPC Author: Artvin  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
 ## 1  
 15 <img src="repo_img/heavy_shotgun.png" width="16"/>  [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  350HP  
 ## 2  
@@ -8693,7 +8701,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 NPC Authors: Artvin, Batfoxkid, Crust  
 Format Author: Batfoxkid  
 Raid Authors: Artvin, Batfoxkid, jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
 ## 1  
 10 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
 ## 2  
@@ -8974,7 +8982,7 @@ always 1 <img src="./builtin_img/missing.png" width="16"/>  ?????????????  70000
 NPC Authors: Artvin, BeepG, Batfoxkid  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
 ## 1  
 8 <img src="repo_img/mark_sniper_r1.png" width="16"/>  [Irani](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani)  600HP  
 12 <img src="repo_img/spy.png" width="16"/>  [Cambino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cambino)  750HP  
@@ -9208,7 +9216,7 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 NPC Authors: BeepG, Baka, Crust  
 Format Authors: BeepG, Baka  
 Raid Authors: Baka, Artvin, BeepG  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
 ## 1  
 Wave cash: $300  
 always 1 <img src="repo_img/captino_agentus.png" width="16"/>  Captino Menius  2000HP  
@@ -9614,6 +9622,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Infected Silvester  
@@ -9622,7 +9631,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 NPC Authors: Artvin, Crust  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 ## 2  
@@ -9855,7 +9864,7 @@ Do not fight him in any expidonsan areas...
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Author: jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 1  
 7 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 10 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  150HP  
@@ -10180,7 +10189,7 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Authors: Artvin, Batfoxkid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
 ## 2  
@@ -10468,7 +10477,7 @@ NPC Authors: Artvin, Batfoxkid, Crust
 Format Author: Artvin  
 Raid Author: Artvin  
 Item on win: Medieval Crown  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
 ## 1  
 10 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  400HP  
 ## 2  
@@ -10663,7 +10672,7 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 NPC Author: Artvin  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
 ## 1  
 15 <img src="repo_img/heavy_shotgun.png" width="16"/>  [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  350HP  
 ## 2  
@@ -10878,7 +10887,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 NPC Authors: Artvin, Batfoxkid, Crust  
 Format Author: Batfoxkid  
 Raid Authors: Artvin, Batfoxkid, jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
 ## 1  
 10 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
 ## 2  
@@ -11159,7 +11168,7 @@ always 1 <img src="./builtin_img/missing.png" width="16"/>  ?????????????  70000
 NPC Authors: Artvin, BeepG, Batfoxkid  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
 ## 1  
 8 <img src="repo_img/mark_sniper_r1.png" width="16"/>  [Irani](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani)  600HP  
 12 <img src="repo_img/spy.png" width="16"/>  [Cambino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cambino)  750HP  
@@ -11393,7 +11402,7 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 NPC Authors: BeepG, Baka, Crust  
 Format Authors: BeepG, Baka  
 Raid Authors: Baka, Artvin, BeepG  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
 ## 1  
 Wave cash: $300  
 always 1 <img src="repo_img/captino_agentus.png" width="16"/>  Captino Menius  2000HP  
@@ -11785,7 +11794,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 NPC Authors: eno, wo, Artvin, BeepG  
 Format Author: eno  
 Raid Authors: eno, wo, Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Technical Difficulties by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/technicaldifficulties.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Technical Difficulties by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/technicaldifficulties.mp3)  
 ## 1  
 15 <img src="repo_img/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  500HP  
 always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
@@ -12092,6 +12101,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Infected Silvester  
@@ -12100,7 +12110,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 NPC Authors: Artvin, Crust  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 ## 2  
@@ -12333,7 +12343,7 @@ Do not fight him in any expidonsan areas...
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Author: jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 1  
 7 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 10 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  150HP  
@@ -12658,7 +12668,7 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Authors: Artvin, Batfoxkid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
 ## 2  
@@ -12946,7 +12956,7 @@ NPC Authors: Artvin, Batfoxkid, Crust
 Format Author: Artvin  
 Raid Author: Artvin  
 Item on win: Medieval Crown  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
 ## 1  
 10 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  400HP  
 ## 2  
@@ -13141,7 +13151,7 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 NPC Author: Artvin  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
 ## 1  
 15 <img src="repo_img/heavy_shotgun.png" width="16"/>  [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  350HP  
 ## 2  
@@ -13356,7 +13366,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 NPC Authors: Artvin, Batfoxkid, Crust  
 Format Author: Batfoxkid  
 Raid Authors: Artvin, Batfoxkid, jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
 ## 1  
 10 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
 ## 2  
@@ -13637,7 +13647,7 @@ always 1 <img src="./builtin_img/missing.png" width="16"/>  ?????????????  70000
 NPC Authors: Artvin, BeepG, Batfoxkid  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
 ## 1  
 8 <img src="repo_img/mark_sniper_r1.png" width="16"/>  [Irani](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani)  600HP  
 12 <img src="repo_img/spy.png" width="16"/>  [Cambino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cambino)  750HP  
@@ -13871,7 +13881,7 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 NPC Authors: BeepG, Baka, Crust  
 Format Authors: BeepG, Baka  
 Raid Authors: Baka, Artvin, BeepG  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
 ## 1  
 Wave cash: $300  
 always 1 <img src="repo_img/captino_agentus.png" width="16"/>  Captino Menius  2000HP  
@@ -14263,7 +14273,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 NPC Authors: eno, wo, Artvin, BeepG  
 Format Author: eno  
 Raid Authors: eno, wo, Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Technical Difficulties by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/technicaldifficulties.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Technical Difficulties by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/technicaldifficulties.mp3)  
 ## 1  
 15 <img src="repo_img/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  500HP  
 always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
@@ -14556,7 +14566,7 @@ Lore order: (8) A certain individual has taken an interest in your group
 NPC Author: jDavid  
 Format Author: jDavid  
 Raid Author: jDavid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** The Eternal City (Commission) by Nick Nuwe [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/ruina/ruina_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> The Eternal City (Commission) by Nick Nuwe [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/ruina/ruina_setup.mp3)  
 ## 1  
 12 <img src="repo_img/magia.png" width="16"/>  [Magia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magia)  400HP  
 16 <img src="repo_img/swordsman.png" width="16"/>  [Lanius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lanius)  1000HP  
@@ -14878,6 +14888,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Infected Silvester  
@@ -14886,7 +14897,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 NPC Authors: Artvin, Crust  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 ## 2  
@@ -15119,7 +15130,7 @@ Do not fight him in any expidonsan areas...
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Author: jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 1  
 7 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 10 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  150HP  
@@ -15444,7 +15455,7 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Authors: Artvin, Batfoxkid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
 ## 2  
@@ -15732,7 +15743,7 @@ NPC Authors: Artvin, Batfoxkid, Crust
 Format Author: Artvin  
 Raid Author: Artvin  
 Item on win: Medieval Crown  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
 ## 1  
 10 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  400HP  
 ## 2  
@@ -15927,7 +15938,7 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 NPC Author: Artvin  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
 ## 1  
 15 <img src="repo_img/heavy_shotgun.png" width="16"/>  [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  350HP  
 ## 2  
@@ -16142,7 +16153,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 NPC Authors: Artvin, Batfoxkid, Crust  
 Format Author: Batfoxkid  
 Raid Authors: Artvin, Batfoxkid, jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
 ## 1  
 10 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
 ## 2  
@@ -16423,7 +16434,7 @@ always 1 <img src="./builtin_img/missing.png" width="16"/>  ?????????????  70000
 NPC Authors: Artvin, BeepG, Batfoxkid  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
 ## 1  
 8 <img src="repo_img/mark_sniper_r1.png" width="16"/>  [Irani](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani)  600HP  
 12 <img src="repo_img/spy.png" width="16"/>  [Cambino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cambino)  750HP  
@@ -16657,7 +16668,7 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 NPC Authors: BeepG, Baka, Crust  
 Format Authors: BeepG, Baka  
 Raid Authors: Baka, Artvin, BeepG  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
 ## 1  
 Wave cash: $300  
 always 1 <img src="repo_img/captino_agentus.png" width="16"/>  Captino Menius  2000HP  
@@ -17049,7 +17060,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 NPC Authors: eno, wo, Artvin, BeepG  
 Format Author: eno  
 Raid Authors: eno, wo, Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Technical Difficulties by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/technicaldifficulties.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Technical Difficulties by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/technicaldifficulties.mp3)  
 ## 1  
 15 <img src="repo_img/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  500HP  
 always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
@@ -17342,7 +17353,7 @@ Lore order: (8) A certain individual has taken an interest in your group
 NPC Author: jDavid  
 Format Author: jDavid  
 Raid Author: jDavid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** The Eternal City (Commission) by Nick Nuwe [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/ruina/ruina_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> The Eternal City (Commission) by Nick Nuwe [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/ruina/ruina_setup.mp3)  
 ## 1  
 12 <img src="repo_img/magia.png" width="16"/>  [Magia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magia)  400HP  
 16 <img src="repo_img/swordsman.png" width="16"/>  [Lanius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lanius)  1000HP  
@@ -17650,7 +17661,7 @@ Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a
 NPC Authors: Artvin, Polaric  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Suipelagic - Utero by RENREN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/void_wave/setup_void_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Suipelagic - Utero by RENREN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/void_wave/setup_void_1.mp3)  
 ## 1  
 always 1 <img src="repo_img/kahmlstein.png" width="16"/>  Kahmlstein  2000HP  
 8 <img src="repo_img/scout.png" width="16"/>  [Ealing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing)  550HP  
@@ -17901,6 +17912,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Infected Silvester  
@@ -17909,7 +17921,7 @@ Lore order: (1) ''Silvester'' Is infected with the xeno virus, his gear prevents
 NPC Authors: Artvin, Crust  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Nighttime by Jeff Whitcher [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/fusion_raid/setup_silvester_1.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 ## 2  
@@ -18142,7 +18154,7 @@ Do not fight him in any expidonsan areas...
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Author: jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 1  
 7 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  300HP  
 10 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  150HP  
@@ -18467,7 +18479,7 @@ Lore order: (3) You trying to find out what xeno is... Silvester and waldch are 
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: jDeivid  
 Raid Authors: Artvin, Batfoxkid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 1  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
 ## 2  
@@ -18755,7 +18767,7 @@ NPC Authors: Artvin, Batfoxkid, Crust
 Format Author: Artvin  
 Raid Author: Artvin  
 Item on win: Medieval Crown  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
 ## 1  
 10 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  400HP  
 ## 2  
@@ -18950,7 +18962,7 @@ Lore order: (5) The scouting party operative, you harmed Silvester and Waldch, b
 NPC Author: Artvin  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
 ## 1  
 15 <img src="repo_img/heavy_shotgun.png" width="16"/>  [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  350HP  
 ## 2  
@@ -19165,7 +19177,7 @@ Lore order: (6) Invade the seaborn and kill them off while Alaxios distracts the
 NPC Authors: Artvin, Batfoxkid, Crust  
 Format Author: Batfoxkid  
 Raid Authors: Artvin, Batfoxkid, jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
 ## 1  
 10 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
 ## 2  
@@ -19446,7 +19458,7 @@ always 1 <img src="./builtin_img/missing.png" width="16"/>  ?????????????  70000
 NPC Authors: Artvin, BeepG, Batfoxkid  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
 ## 1  
 8 <img src="repo_img/mark_sniper_r1.png" width="16"/>  [Irani](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani)  600HP  
 12 <img src="repo_img/spy.png" width="16"/>  [Cambino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cambino)  750HP  
@@ -19680,7 +19692,7 @@ Lore order: (11) You are asked by Sensal to visit Ziberia where it is currently 
 NPC Authors: BeepG, Baka, Crust  
 Format Authors: BeepG, Baka  
 Raid Authors: Baka, Artvin, BeepG  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
 ## 1  
 Wave cash: $300  
 always 1 <img src="repo_img/captino_agentus.png" width="16"/>  Captino Menius  2000HP  
@@ -20072,7 +20084,7 @@ Lore order: (10) After construction and zilius's attack, Izan sends you to an ol
 NPC Authors: eno, wo, Artvin, BeepG  
 Format Author: eno  
 Raid Authors: eno, wo, Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Technical Difficulties by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/technicaldifficulties.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Technical Difficulties by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/technicaldifficulties.mp3)  
 ## 1  
 15 <img src="repo_img/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  500HP  
 always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
@@ -20365,7 +20377,7 @@ Lore order: (8) A certain individual has taken an interest in your group
 NPC Author: jDavid  
 Format Author: jDavid  
 Raid Author: jDavid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** The Eternal City (Commission) by Nick Nuwe [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/ruina/ruina_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> The Eternal City (Commission) by Nick Nuwe [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/ruina/ruina_setup.mp3)  
 ## 1  
 12 <img src="repo_img/magia.png" width="16"/>  [Magia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magia)  400HP  
 16 <img src="repo_img/swordsman.png" width="16"/>  [Lanius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lanius)  1000HP  
@@ -20673,7 +20685,7 @@ Lore order: (9) Directly after you release the void in Rogue 2. Creatures from a
 NPC Authors: Artvin, Polaric  
 Format Author: Artvin  
 Raid Author: Artvin  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Suipelagic - Utero by RENREN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/void_wave/setup_void_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Suipelagic - Utero by RENREN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/void_wave/setup_void_1.mp3)  
 ## 1  
 always 1 <img src="repo_img/kahmlstein.png" width="16"/>  Kahmlstein  2000HP  
 8 <img src="repo_img/scout.png" width="16"/>  [Ealing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing)  550HP  
@@ -20910,7 +20922,7 @@ Lore order: (7) Chaos has afflicted many cities, His group is ready to serve you
 NPC Authors: Artvin, Batfoxkid, Polaric  
 Format Authors: Artvin, Batfoxkid  
 Raid Authors: Artvin, Batfoxkid, Polaric  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Lets Waste Some Money by REN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/internius/setup_interitus_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Lets Waste Some Money by REN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/internius/setup_interitus_1.mp3)  
 ## 1  
 5 <img src="repo_img/scout_bat.png" width="16"/>  [Ahim](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ahim)  550HP  
 11 <img src="repo_img/militia.png" width="16"/>  [Atilla](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-atilla)  700HP  

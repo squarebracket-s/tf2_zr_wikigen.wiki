@@ -4,6 +4,7 @@ Starting cash: $700
 NPC Authors: eno, Unknown(fish), Crust  
 Format Authors: eno, Unknown(fish)  
 Raid Authors: eno, Unknown(fish)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> vo/null.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 ## 1  
 Wave XP: 10  
 Wave cash: $300  

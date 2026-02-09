@@ -16,6 +16,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Default  
@@ -185,7 +186,7 @@ Blitzkrieg sends his army to attack you. Blitz itself does not see you worthy en
 NPC Authors: Artvin, jDeivid, Crust  
 Format Author: SuperGamer  
 Item on win: Dropped Secret Letter  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pony Island Soundtrack - Enter Pony by Jonah Senze [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/altwaves_and_blitzkrieg/music/setup_blitz_1.mp3)  
 ## 1  
 Wave XP: 75  
 Wave cash: $1000  
@@ -356,7 +357,7 @@ After defeating Blitzkrieg, we start an infection we last saw in Rogue 1, the Xe
 NPC Authors: Artvin, Crust  
 Format Authors: Batfoxkid, SuperGamer  
 Item on win: Xeno Virus Sample  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 1  
 Wave XP: 125  
 Wave cash: $1000  
@@ -533,7 +534,7 @@ While Alaxios is away talking with Sensal, he tells his army to come to you. The
 NPC Authors: Artvin, Batfoxkid, Crust  
 Format Author: SuperGamer  
 Item on win: Son of Osiris’s Gift  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Age Of Empires Menu Song by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/setup_alaxios_1.mp3)  
 ## 1  
 Wave XP: 75  
 Wave cash: $1000  
@@ -695,7 +696,7 @@ While you're wandering around, while Koshi and Zeina make their simulation to pr
 NPC Author: Artvin  
 Format Author: SuperGamer  
 Item on win: Broken Expidonsan Tech  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Reasoner & Bjra - Diffuse It by Xmillsa [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/expidonsa_setup.mp3)  
 ## 1  
 Wave XP: 75  
 Wave cash: $1000  
@@ -914,7 +915,7 @@ You head to W.F.'s Outpost, after seeing his elite soldiers infected by Xeno, to
 NPC Authors: Artvin, Batfoxkid  
 Format Authors: Batfoxkid, SuperGamer  
 Item on win: Iberia's Last Hope  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Resonance by Olga Ts. [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/seaborn/sys_rglk2whisperdistort.mp3)  
 ## 1  
 Wave XP: 125  
 Wave cash: $1000  
@@ -1136,7 +1137,7 @@ Iberia and expidonsa, but mainly Iberia, Come back to us for more training. But 
 NPC Authors: Artvin, BeepG, Batfoxkid  
 Format Author: SuperGamer  
 Item on win: Iberian Badge of Honor  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Inner Fire by Goukisan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/iberia_setup_1.mp3)  
 ## 1  
 Wave XP: 75  
 Wave cash: $1000  
@@ -1321,7 +1322,7 @@ Before Bob the First comes to us for help in Rogue 2, we come across a Victoria 
 NPC Authors: BeepG, Baka, Crust  
 Format Author: SuperGamer  
 Item on win: Avangard's Processing Core-B  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Vector Breakthrough Lobby Theme by Monster Siren Records [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/victoria_1/wave_setup.mp3)  
 ## 1  
 Wave XP: 75  
 Wave cash: $1000  
@@ -1543,7 +1544,7 @@ You find yourself on the outskirts of an old facility. The inhabitants see you a
 NPC Authors: eno, wo, Artvin, BeepG  
 Format Author: SuperGamer  
 Item on win: Collector’s Backpack  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Technical Difficulties by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/technicaldifficulties.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Technical Difficulties by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/technicaldifficulties.mp3)  
 ## 1  
 Wave XP: 75  
 Wave cash: $1000  
@@ -1761,7 +1762,7 @@ After finishing the Umbral Incursion simulation, Twirl decides to send her army 
 NPC Author: jDavid  
 Format Author: SuperGamer  
 Item on win: Ruianian Necklace  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** The Eternal City (Commission) by Nick Nuwe [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/ruina/ruina_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> The Eternal City (Commission) by Nick Nuwe [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/ruina/ruina_setup.mp3)  
 ## 1  
 Wave XP: 75  
 Wave cash: $1000  
@@ -1936,7 +1937,7 @@ One of many void outbreaks. Luckily, we were nearby to help out.
 NPC Authors: Artvin, Polaric  
 Format Author: SuperGamer  
 Item on win: Major Voided’s Hat  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Suipelagic - Utero by RENREN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/void_wave/setup_void_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Suipelagic - Utero by RENREN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/void_wave/setup_void_1.mp3)  
 ## 1  
 Wave XP: 75  
 Wave cash: $1000  
@@ -2152,7 +2153,7 @@ After Kahml sees that we beat his clone in Rogue 1, Kahml decides to send part o
 NPC Authors: Artvin, Batfoxkid, Polaric  
 Format Author: SuperGamer  
 Item on win: Ancient Demon Horn  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Lets Waste Some Money by REN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/internius/setup_interitus_1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Lets Waste Some Money by REN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/internius/setup_interitus_1.mp3)  
 ## 1  
 Wave XP: 200  
 Wave cash: $1000  
@@ -2329,7 +2330,7 @@ Before regrouping with Bob and Twirl in Rogue 3, a rift opens before us, releasi
 NPC Authors: Artvin, Batfoxkid, Polaric  
 Format Author: SuperGamer  
 Item on win: Warped Crystal  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** Silverfrost Frontier by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Silverfrost Frontier by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme1.mp3)  
 ## 1  
 Wave XP: 75  
 Wave cash: $1100  
@@ -2659,6 +2660,14 @@ enemies deal 12％ more damage, have 30％ more HP and are 3％ faster.
 Minimum level: 750.0  
 You killed them all, and now, you will pay the price.  
 Every enemy is a spirit, and they deal 5％ extra damage.  
+# Prefixes Galore  
+[Back to top](#modifiers)  
+Minimum level: 2000.0  
+Prepare for aboslute hell!  
+Enemies have a chance to obtain prefixes, if they do, they gain massive buffs aswell.  
+Bosses and raids gain prefixes guranteed but arent extra buffed  
+Raids have infinite time.  
+Prefixes can stack.  
 # Secondary Mercs  
 [Back to top](#modifiers)  
 Minimum level: 2000.0  

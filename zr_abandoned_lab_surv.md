@@ -5,6 +5,7 @@ Starting cash: $700
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Sea Monster Annihilation ⚠  
@@ -12,7 +13,7 @@ If the sea creatues ever attacked here.... then.. something went MAJORILY wrong.
 NPC Authors: Artvin, Batfoxkid, Crust  
 Format Author: Batfoxkid  
 Raid Authors: Artvin, Batfoxkid, jDeivid  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** newhope01 by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/seaborn_lab_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> newhope01 by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/seaborn_lab_setup.mp3)  
 ## 1  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> bat Mudrock by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/seaborn_lab_1.mp3)  
 10 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  420HP  
@@ -325,7 +326,7 @@ NPC Authors: Artvin, jDeivid, Crust
 Format Authors: Artvin, jDeivid  
 Raid Authors: Artvin, Batfoxkid, MetaBee  
 Item on win: Xeno Virus Vial  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> POSTAL Redux Rampage OST - Results by Kurt Willoughby [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_setup.mp3)  
 ## 1  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/outside\_wasteland.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/outside_wasteland.mp3)  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  400HP  
@@ -715,6 +716,14 @@ enemies deal 12％ more damage, have 30％ more HP and are 3％ faster.
 Minimum level: 750.0  
 You killed them all, and now, you will pay the price.  
 Every enemy is a spirit, and they deal 5％ extra damage.  
+# Prefixes Galore  
+[Back to top](#modifiers)  
+Minimum level: 2000.0  
+Prepare for aboslute hell!  
+Enemies have a chance to obtain prefixes, if they do, they gain massive buffs aswell.  
+Bosses and raids gain prefixes guranteed but arent extra buffed  
+Raids have infinite time.  
+Prefixes can stack.  
 # Secondary Mercs  
 [Back to top](#modifiers)  
 Minimum level: 2000.0  

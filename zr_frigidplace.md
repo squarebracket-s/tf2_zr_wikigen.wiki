@@ -1,11 +1,12 @@
 Starting cash: $2500  
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Survival  
 No shitcading, guys.  
-<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> **Setup:** I don't fucking know by it's from Zombie Survival [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/beats/defaultzombiev2/1.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> I don't fucking know by it's from Zombie Survival [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/beats/defaultzombiev2/1.mp3)  
 ## 1  
 Wave XP: 25  
 Wave cash: $3000  
@@ -72,6 +73,14 @@ Minimum level: 500.0
 You came too late, chaos took its full effect...  
 Waves spawn 25％ more enemies, spawn 20％ faster, and 10％ more zombies are alive at once.  
 enemies deal 12％ more damage, have 30％ more HP and are 3％ faster.  
+# Prefixes Galore  
+[Back to top](#modifiers)  
+Minimum level: 2000.0  
+Prepare for aboslute hell!  
+Enemies have a chance to obtain prefixes, if they do, they gain massive buffs aswell.  
+Bosses and raids gain prefixes guranteed but arent extra buffed  
+Raids have infinite time.  
+Prefixes can stack.  
 # Secondary Mercs  
 [Back to top](#modifiers)  
 Minimum level: 2000.0  

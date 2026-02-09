@@ -1,6 +1,7 @@
 Starting cash: $700  
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Respawn  
@@ -431,6 +432,14 @@ Minimum level: 500.0
 You came too late, chaos took its full effect...  
 Waves spawn 25％ more enemies, spawn 20％ faster, and 10％ more zombies are alive at once.  
 enemies deal 12％ more damage, have 30％ more HP and are 3％ faster.  
+# Prefixes Galore  
+[Back to top](#modifiers)  
+Minimum level: 2000.0  
+Prepare for aboslute hell!  
+Enemies have a chance to obtain prefixes, if they do, they gain massive buffs aswell.  
+Bosses and raids gain prefixes guranteed but arent extra buffed  
+Raids have infinite time.  
+Prefixes can stack.  
 # Secondary Mercs  
 [Back to top](#modifiers)  
 Minimum level: 2000.0  

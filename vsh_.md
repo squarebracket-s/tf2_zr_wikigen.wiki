@@ -2,6 +2,7 @@ Starting cash: $85000
 # Modifiers  
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
+- [Prefixes Galore](#prefixes-galore)  
 - [Turbulance](#turbulance)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
@@ -30,6 +31,14 @@ enemies deal 12％ more damage, have 30％ more HP and are 3％ faster.
 Minimum level: 750.0  
 You killed them all, and now, you will pay the price.  
 Every enemy is a spirit, and they deal 5％ extra damage.  
+# Prefixes Galore  
+[Back to top](#modifiers)  
+Minimum level: 2000.0  
+Prepare for aboslute hell!  
+Enemies have a chance to obtain prefixes, if they do, they gain massive buffs aswell.  
+Bosses and raids gain prefixes guranteed but arent extra buffed  
+Raids have infinite time.  
+Prefixes can stack.  
 # Turbulance  
 [Back to top](#modifiers)  
 Minimum level: 2000.0  
