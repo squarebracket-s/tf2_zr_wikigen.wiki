@@ -6,14 +6,6 @@ Starting cash: $2500
 - [Old Times](#old-times)  
 # Survival  
 No shitcading, guys.  
-Starting cash: $2500  
-# Modifiers  
-- [Chaos Intrusion](#chaos-intrusion)  
-- [Prefixes Galore](#prefixes-galore)  
-- [Secondary Mercs](#secondary-mercs)  
-- [Old Times](#old-times)  
-# Survival  
-No shitcading, guys.  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> I don't fucking know by it's from Zombie Survival [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/beats/defaultzombiev2/1.mp3)  
 ## 1  
 Wave XP: 25  
