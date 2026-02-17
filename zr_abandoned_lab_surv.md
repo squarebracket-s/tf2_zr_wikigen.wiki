@@ -6,6 +6,7 @@ Starting cash: $700
 - [Chaos Intrusion](#chaos-intrusion)  
 - [Paranormal Activity](#paranormal-activity)  
 - [Prefixes Galore](#prefixes-galore)  
+- [One Stand](#one-stand)  
 - [Secondary Mercs](#secondary-mercs)  
 - [Old Times](#old-times)  
 # Sea Monster Annihilation ⚠  
@@ -724,6 +725,13 @@ Enemies have a chance to obtain prefixes, if they do, they gain massive buffs as
 Bosses and raids gain prefixes guranteed but arent extra buffed  
 Raids have infinite time.  
 Prefixes can stack.  
+# One Stand  
+[Back to top](#modifiers)  
+Minimum level: 2000.0  
+Its all or nothing!  
+Bosses are nerfed by 20％  
+You gain 1 more down  
+You do not get revived if its not a setup, and raids do not revive anymore.  
 # Secondary Mercs  
 [Back to top](#modifiers)  
 Minimum level: 2000.0  
