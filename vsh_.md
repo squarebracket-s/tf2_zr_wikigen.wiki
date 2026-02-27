@@ -9,18 +9,18 @@ Starting cash: $85000
 - [Old Times](#old-times)  
 # Gladiator Arena  
 fight 10 random raids to win  
-Format Author: Artvin  
+Format by: Artvin  
 ## 1  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3500000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3600000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3700000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3800000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3900000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4000000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4100000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4200000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4300000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4500000HP Miniboss  
+ always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3500000HP Miniboss  
+ always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3600000HP Miniboss  
+ always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3700000HP Miniboss  
+ always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3800000HP Miniboss  
+ always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3900000HP Miniboss  
+ always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4000000HP Miniboss  
+ always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4100000HP Miniboss  
+ always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4200000HP Miniboss  
+ always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4300000HP Miniboss  
+ always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4500000HP Miniboss  
 # Chaos Intrusion  
 [Back to top](#modifiers)  
 Minimum level: 500.0  
@@ -44,7 +44,7 @@ Prefixes can stack.
 [Back to top](#modifiers)  
 Minimum level: 2000.0  
 Its all or nothing!  
-Bosses are nerfed by 20％  
+Raids and bosses are nerfed by 10％  
 You gain 1 more down  
 You do not get revived if its not a setup, and raids do not revive anymore.  
 # Turbulance  

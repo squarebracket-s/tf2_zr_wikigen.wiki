@@ -16,6 +16,7 @@
 - [zr_xfactor](zr_xfactor)  
 - [zr_tankplayground](zr_tankplayground)  
 - [vsh_](vsh_)  
+- [zr_bettingwars](zr_bettingwars)  
 - [zr_abandoned_lab_surv](zr_abandoned_lab_surv)  
 - [zr_frigidplace](zr_frigidplace)  
 - [zr_respawn](zr_respawn)  
