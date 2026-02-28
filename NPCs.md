@@ -69,17 +69,17 @@ _npc_combine_soldier_shotgun_
 Default health: 650HP  
 -Deals only Ranged damage  
 -Very Fast  
-# <img src="./builtin_img/missing.png" width="32"/> W.F. Swordsman  
+# <img src="./premedia_icons/demoknight.png" width="32"/> W.F. Swordsman  
 _npc_combine_soldier_swordsman_  
 Default health: 1500HP  
 Combine imbued with Knightly powers.  
 -Performs pulse attack, gives resistance during usage.  
-# <img src="./builtin_img/missing.png" width="32"/> W.F. DDT  
+# <img src="./premedia_icons/demoknight.png" width="32"/> W.F. DDT  
 _npc_combine_soldier_swordsman_ddt_  
 Default health: 1250HP  
 Robot Build by W.F. against all.  
 -Very Fast  
-# <img src="./builtin_img/missing.png" width="32"/> W.F. Giant Swordsman  
+# <img src="./premedia_icons/demoknight.png" width="32"/> W.F. Giant Swordsman  
 _npc_combine_soldier_giant_swordsman_  
 Default health: 5000HP  
 Flags: Miniboss  
@@ -103,33 +103,33 @@ Default health: 35000HP
 One of many ''overlords''  
 -Performs pulse attack, gives resistance during usage.  
 -Rages with cooldown: Damage, attackspeed, resistance.  
-# <img src="./builtin_img/missing.png" width="32"/> Scout Assaulter  
+# <img src="./premedia_icons/scout_bat.png" width="32"/> Scout Assaulter  
 _npc_zombie_scout_grave_  
 Default health: 1250HP  
 Zombified Scout who is fast and attacks quickly too.  
 -Very Fast  
-# <img src="./builtin_img/missing.png" width="32"/> Engineer Deconstructor  
+# <img src="./premedia_icons/engineer.png" width="32"/> Engineer Deconstructor  
 _npc_zombie_engineer_grave_  
 Default health: 2500HP  
 This zombie will deal heavy bonus damage to any building.  
 -High damage to buildings  
-# <img src="./builtin_img/missing.png" width="32"/> Flying Armor  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Flying Armor  
 _npc_flying_armor_  
 Default health: 2000HP  
 Mysterious flying magical armor.  
 -On death, splits into smaller pieces.  
-# <img src="./builtin_img/missing.png" width="32"/> Heavy Brawler  
+# <img src="./premedia_icons/heavy_champ.png" width="32"/> Heavy Brawler  
 _npc_zombie_heavy_grave_  
 Default health: 5000HP  
 Heavy's are boosted in power by the infection.  
 Their pure power is incredible.  
 -No Special Abilities.  
-# <img src="./builtin_img/missing.png" width="32"/> Kamikaze Demo  
+# <img src="./premedia_icons/demo.png" width="32"/> Kamikaze Demo  
 _npc_kamikaze_demo_  
 Default health: 700HP  
 Very Fast, Very high damage, but low health zombies  
 -On death, explodes.  
-# <img src="./builtin_img/missing.png" width="32"/> Medic Supporter  
+# <img src="./premedia_icons/medic.png" width="32"/> Medic Supporter  
 _npc_medic_healer_  
 Default health: 3500HP  
 This medic will heal any zombie near it.  
@@ -137,40 +137,40 @@ This medic will heal any zombie near it.
 -Enrages on Patient death.  
 -Enrage: No longer heals, instead attacks.  
 -Heals one ally when not enraged.  
-# <img src="./builtin_img/missing.png" width="32"/> Giant Heavy Brawler  
+# <img src="./premedia_icons/heavy_champ.png" width="32"/> Giant Heavy Brawler  
 _npc_zombie_heavy_giant_grave_  
 Default health: 15000HP  
 Flags: Miniboss  
 Giant Brawlers, Massive meat to attack.  
 -No Special Abilities.  
-# <img src="./builtin_img/missing.png" width="32"/> Soldier Giant Summoner  
+# <img src="./premedia_icons/soldier_libertylauncher.png" width="32"/> Soldier Giant Summoner  
 _npc_zombie_soldier_giant_grave_  
 Default health: 200000HP  
 This is another boss Zombie, He spawns rockets and shoots them at you.  
 -When hurt enough at threshholds, summons minions.  
 -If he cant summon, gains temp resistance instead.  
-# <img src="./builtin_img/missing.png" width="32"/> Spy Thief  
+# <img src="./premedia_icons/spy.png" width="32"/> Spy Thief  
 _npc_spy_thief_  
 Default health: 7500HP  
 The infection seems to be boosting the powers of spies specifically.  
 -No Special Abilities.  
-# <img src="./builtin_img/missing.png" width="32"/> Spy Trickstabber  
+# <img src="./premedia_icons/spy.png" width="32"/> Spy Trickstabber  
 _npc_spy_trickstabber_  
 Default health: 6000HP  
 They backstab you no matter what. You cannot outturn the backstabbing.  
 -More Range.  
-# <img src="./builtin_img/missing.png" width="32"/> Demoknight Main  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Demoknight Main  
 _npc_zombie_demo_main_  
 Default health: 12500HP  
 A knight with a habit of jumping.  
 -Jumps at you when far away.  
-# <img src="./builtin_img/missing.png" width="32"/> Sniper Main  
+# <img src="./premedia_icons/sniper.png" width="32"/> Sniper Main  
 _npc_sniper_main_  
 Default health: 20000HP  
 These snipers lost their function to snipe you.  
 -Ranged attack untill enraged  
 -Enrages when half health.  
-# <img src="./builtin_img/missing.png" width="32"/> Half Cloaked Spy  
+# <img src="./premedia_icons/spy.png" width="32"/> Half Cloaked Spy  
 _npc_spy_half_cloacked_main_  
 Default health: 18000HP  
 The infection broke the cloak and thus transformed them into skeletons as the rest is invis.  
@@ -182,7 +182,7 @@ Default health: 25000HP
 The Strongest Zombie that exists without any Modifications.  
 Medics pure rage caused this with the infection.  
 -No special abilities  
-# <img src="./builtin_img/missing.png" width="32"/> Giant Pyro Main  
+# <img src="./premedia_icons/pyro.png" width="32"/> Giant Pyro Main  
 _npc_zombie_pyro_giant_main_  
 Default health: 75000HP  
 Flags: Miniboss  
@@ -213,25 +213,25 @@ _npc_alt_combine_soldier_mage_
 Default health: 200HP  
 Combines that have the ability to wield magic.  
 The infection seems to alter their mindset...  
-# <img src="./builtin_img/missing.png" width="32"/> Sniper Railgunner  
+# <img src="./premedia_icons/sniper.png" width="32"/> Sniper Railgunner  
 _npc_alt_sniper_railgunner_  
 Default health: 12500HP  
 A sniper who pesters you from a far  
 The coward, he runs away too  
 Shoots a charged attack after a few shots.  
-# <img src="./builtin_img/missing.png" width="32"/> Mecha Scout  
+# <img src="./premedia_icons/scout.png" width="32"/> Mecha Scout  
 _npc_alt_mecha_scout_  
 Default health: 1250HP  
 A rouge mechanical scout, a part of the ''Last Hope'' project  
-# <img src="./builtin_img/missing.png" width="32"/> Mecha Engineer  
+# <img src="./premedia_icons/engineer.png" width="32"/> Mecha Engineer  
 _npc_alt_mecha_engineer_  
 Default health: 2500HP  
 A rouge mechanical engineer, a part of the ''Last Hope'' project  
-# <img src="./builtin_img/missing.png" width="32"/> Mecha Heavy  
+# <img src="./premedia_icons/heavy.png" width="32"/> Mecha Heavy  
 _npc_alt_mecha_heavy_  
 Default health: 5000HP  
 A rouge mechanical heavy, a part of the ''Last Hope'' project  
-# <img src="./builtin_img/missing.png" width="32"/> Mecha Soldier Barrager  
+# <img src="./premedia_icons/soldier.png" width="32"/> Mecha Soldier Barrager  
 _npc_alt_mecha_soldier_barrager_  
 Default health: 2000HP  
 Loads a bunch of rockets and then attacks you.  
@@ -240,7 +240,7 @@ _npc_alt_medic_berserker_
 Default health: 25000HP  
 They seem to feed off of blood.   
 The lower health he has, the deadlier he becomes.  
-# <img src="./builtin_img/missing.png" width="32"/> Medic Constructor  
+# <img src="./premedia_icons/medic.png" width="32"/> Medic Constructor  
 _npc_alt_medic_healer_3_  
 Default health: 3500HP  
 A rouge mechanical medic constructor, a part of the ''Last Hope'' project  
@@ -253,12 +253,12 @@ A medic mage who decided to pay attention in magic class
 Being close to this mage may not be healthy...  
 Uses a close range energy burst  
 And uses a close range magic ion burst  
-# <img src="./builtin_img/missing.png" width="32"/> Mecha Giant Heavy  
+# <img src="./premedia_icons/heavy.png" width="32"/> Mecha Giant Heavy  
 _npc_alt_mecha_heavy_giant_  
 Default health: 15000HP  
 Flags: Miniboss  
 A rouge giant mechanical heavy, a part of the ''Last Hope'' project  
-# <img src="./builtin_img/missing.png" width="32"/> Medic Charger  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Medic Charger  
 _npc_alt_medic_charger_  
 Default health: 13500HP  
 A charging jumping Strong Medic Warrior.  
@@ -287,7 +287,7 @@ _npc_alt_combine_soldier_deutsch_ritter_
 Default health: 90000HP  
 A derivitive of the Deutch ritters  
 These knights decided to study magic while also studying to become a knight  
-# <img src="./builtin_img/missing.png" width="32"/> Mecha Giant Pyro  
+# <img src="./premedia_icons/pyro.png" width="32"/> Mecha Giant Pyro  
 _npc_alt_mecha_pyro_giant_  
 Default health: 75000HP  
 Flags: Miniboss  
@@ -363,16 +363,16 @@ All their abilities have been enhanced by the Xeno infection.
 _npc_xeno_combine_soldier_shotgun_  
 Default health: 800HP  
 Faster and more deadly Shotgunners, they also attack 2x as fast as normal.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Swordsman  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Xeno Swordsman  
 _npc_xeno_combine_soldier_swordsman_  
 Default health: 1750HP  
 The xeno infection even was able to infect roman powers.  
 Pulse attack resistance still applies.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno DDT  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Xeno DDT  
 _npc_xeno_combine_soldier_swordsman_ddt_  
 Default health: 1250HP  
 They gained cloak abilities, once hurt they will go almost invis for a short time.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Giant Swordsman  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Xeno Giant Swordsman  
 _npc_xeno_combine_soldier_giant_swordsman_  
 Default health: 5000HP  
 Flags: Miniboss  
@@ -394,71 +394,71 @@ Default health: 35000HP
 The overlord got faster, his pulse attack combos you in the air and glitches you around, and he rages 2x as fast.  
 Pulse attack resistance still applies.  
  Rage reisstance is high.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Infected Lab Doctor  
+# <img src="./premedia_icons/scout_stun_armored.png" width="32"/> Xeno Infected Lab Doctor  
 _npc_xeno_infected_lab_doctor_  
 Default health: 10000HP  
 A doctor trying to cure the xeno virus in the lab, failed and got infected himself.  
 -Each hit they take increases their resitance, up to a limit.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Scout Assaulter  
+# <img src="./premedia_icons/scout_bat.png" width="32"/> Xeno Scout Assaulter  
 _npc_xeno_zombie_scout_grave_  
 Default health: 1500HP  
 Hurting these will cause scouts to go at insane speeds.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Engineer Deconstructor  
+# <img src="./premedia_icons/engineer.png" width="32"/> Xeno Engineer Deconstructor  
 _npc_xeno_zombie_engineer_grave_  
 Default health: 3000HP  
 Their damage towards buildings got increased by 3x times or more.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Flying Armor  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Xeno Flying Armor  
 _npc_xeno_flying_armor_  
 Default health: 2000HP  
 Their splitting abilities have doubled, they now will spawn 2 minions instead of one.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Heavy Brawler  
+# <img src="./premedia_icons/heavy_champ.png" width="32"/> Xeno Heavy Brawler  
 _npc_xeno_zombie_heavy_grave_  
 Default health: 6500HP  
 These heavies gain even stronger muscles due to the xeno radiation.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Kamikaze Demo  
+# <img src="./premedia_icons/demo.png" width="32"/> Xeno Kamikaze Demo  
 _npc_xeno_kamikaze_demo_  
 Default health: 700HP  
 Do not let these mutants touch your barricades.  
 At all.  
 Explodes on death.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Medic Supporter  
+# <img src="./premedia_icons/medic.png" width="32"/> Xeno Medic Supporter  
 _npc_xeno_medic_healer_  
 Default health: 4500HP  
 They heal twice as fast due to xeno compatability.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Giant Heavy Brawler  
+# <img src="./premedia_icons/heavy_champ.png" width="32"/> Xeno Giant Heavy Brawler  
 _npc_xeno_zombie_heavy_giant_grave_  
 Default health: 15000HP  
 Flags: Miniboss  
 The giants have heavily mutated, when dying they will split into the smaller ones.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Soldier Giant Summoner  
+# <img src="./premedia_icons/soldier_libertylauncher.png" width="32"/> Xeno Soldier Giant Summoner  
 _npc_xeno_zombie_soldier_giant_grave_  
 Default health: 200000HP  
 Shoots rockets every second it can, prepare for a barrage of rockets comming your way.  
 (can be silenced but once unsilenced, will release all summons at once)  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Acclaimed Swordsman  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Xeno Acclaimed Swordsman  
 _npc_xeno_acclaimed_swordsman_  
 Default health: 200000HP  
 Whiteflower’s most prestigious swordman, now infected by the xeno virus.   
 -When first hit, will take no damage for a few seconds.   
 -Performs a barrage of pulse attack, gives resistance during usage.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Spy Thief  
+# <img src="./premedia_icons/spy.png" width="32"/> Xeno Spy Thief  
 _npc_xeno_spy_thief_  
 Default health: 8500HP  
 Xeno infection seems to have little effect on spy enemies, why so?  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Spy Trickstabber  
+# <img src="./premedia_icons/spy.png" width="32"/> Xeno Spy Trickstabber  
 _npc_xeno_spy_trickstabber_  
 Default health: 7000HP  
 Again almost no change.  
 This is suspicious.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Demoknight Main  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Xeno Demoknight Main  
 _npc_xeno_zombie_demo_main_  
 Default health: 13500HP  
 They Jump twice as much and hurt twice as hard.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Sniper Main  
+# <img src="./premedia_icons/sniper.png" width="32"/> Xeno Sniper Main  
 _npc_xeno_sniper_main_  
 Default health: 22500HP  
 Hurting them at all causes them to instantly wield their melee.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Half Cloaked Spy  
+# <img src="./premedia_icons/spy.png" width="32"/> Xeno Half Cloaked Spy  
 _npc_xeno_spy_half_cloacked_main_  
 Default health: 20000HP  
 Not even recolour, do spies have a special interaction with the xeno virus?  
@@ -467,7 +467,7 @@ _npc_xeno_medic_main_
 Default health: 25000HP  
 Absolute crazed battle monsters. Once hurt they will go at RAPID speeds and attack VERY fast.  
 If not carefull, they will wipe you out in mere moments.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Giant Pyro Main  
+# <img src="./premedia_icons/pyro.png" width="32"/> Xeno Giant Pyro Main  
 _npc_xeno_zombie_pyro_giant_main_  
 Default health: 85000HP  
 Flags: Miniboss  
@@ -476,7 +476,7 @@ Stronger, faster, hits harder.
 _npc_xeno_combine_soldier_deutsch_ritter_  
 Default health: 110000HP  
 Infected, the german Knights become even more powerfull.  
-# <img src="./builtin_img/missing.png" width="32"/> Ouroboros Ekas  
+# <img src="./premedia_icons/medic.png" width="32"/> Ouroboros Ekas  
 _npc_xeno_robot_  
 Default health: 900000HP  
 Buffs all enemies on the field massively, if its the last one alive, it gains 5x speed, 2x res.  
@@ -505,15 +505,15 @@ _npc_medival_spearmen_
 Default health: 400HP  
 A fast, fast attacking, high range, but low health and damage enemy. They can quickly storm, surround and kill you.  
 Stacks a debuff, read debuff for more info.  
-# <img src="./builtin_img/missing.png" width="32"/> Archer  
+# <img src="./premedia_icons/sniper_bow.png" width="32"/> Archer  
 _npc_medival_archer_  
 Default health: 400HP  
 A simple archer, capeable of fiering arrows at you.  
-# <img src="./builtin_img/missing.png" width="32"/> Skirmisher  
+# <img src="./premedia_icons/scout_stun_armored.png" width="32"/> Skirmisher  
 _npc_medival_skirmisher_  
 Default health: 400HP  
 A throwing spearmen, has insane ranged resistance, better attack it with melee.  
-# <img src="./builtin_img/missing.png" width="32"/> Medieval Scout  
+# <img src="./premedia_icons/scout.png" width="32"/> Medieval Scout  
 _npc_medival_scout_  
 Default health: 500HP  
 Very quick and ranged reistant.  
@@ -525,7 +525,7 @@ An Upgraded militia, with better gear.
 _npc_medival_crossbow_  
 Default health: 900HP  
 Predicts your movement with his arrows  
-# <img src="./builtin_img/missing.png" width="32"/> Eagle Scout  
+# <img src="./premedia_icons/scout.png" width="32"/> Eagle Scout  
 _npc_medival_eagle_scout_  
 Default health: 600HP  
 A fast aglie scout, similair to an eagle.  
@@ -534,11 +534,11 @@ Weak to melee and resistant to ranged attacks.
 _npc_medival_construct_  
 Default health: 20000HP  
 A giant Mythical creature, it will consume buildings at rapid paces and heal itself off them.  
-# <img src="./builtin_img/missing.png" width="32"/> Long Swordsman  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Long Swordsman  
 _npc_medival_swordsman_  
 Default health: 2000HP  
 Further upgrades for milita  
-# <img src="./builtin_img/missing.png" width="32"/> Elite Skirmisher  
+# <img src="./premedia_icons/scout_stun_armored.png" width="32"/> Elite Skirmisher  
 _npc_medival_elite_skirmisher_  
 Default health: 2000HP  
 An elite variant of the skirmisher, even more deadly!  
@@ -546,19 +546,19 @@ An elite variant of the skirmisher, even more deadly!
 _npc_medival_pikeman_  
 Default health: 2500HP  
 Stronger Spearman, deals 2x dmg to enemies that mounted a building  
-# <img src="./builtin_img/missing.png" width="32"/> Light Cavalry  
+# <img src="./premedia_icons/scout.png" width="32"/> Light Cavalry  
 _npc_medival_light_cav_  
 Default health: 1500HP  
 Upgraded Ridden Scout.  
-# <img src="./builtin_img/missing.png" width="32"/> Eagle Warrior  
+# <img src="./premedia_icons/scout.png" width="32"/> Eagle Warrior  
 _npc_medival_eagle_warrior_  
 Default health: 1200HP  
 High speed, and range resistant.  
-# <img src="./builtin_img/missing.png" width="32"/> Knight  
+# <img src="./premedia_icons/scout_giant_fast.png" width="32"/> Knight  
 _npc_medival_knight_  
 Default health: 5000HP  
 Has high health but is slower then average cav.  
-# <img src="./builtin_img/missing.png" width="32"/> Samurai  
+# <img src="./premedia_icons/demoknight_samurai.png" width="32"/> Samurai  
 _npc_medival_samurai_  
 Default health: 25000HP  
 A combine who adopted an acient way of battle, highly deadly.  
@@ -578,7 +578,7 @@ _npc_medival_crossbow_giant_
 Default health: 20000HP  
 Flags: Miniboss  
 Deals extreme damage and attackspeed, but is very slow.  
-# <img src="./builtin_img/missing.png" width="32"/> Medieval Brawler  
+# <img src="./premedia_icons/heavy_champ.png" width="32"/> Medieval Brawler  
 _npc_medival_brawler_  
 Default health: 4500HP  
 Shows up shortly, deals high fast melee punches.  
@@ -586,7 +586,7 @@ Shows up shortly, deals high fast melee punches.
 _npc_medival_monk_  
 Default health: 75000HP  
 Heals allies instantly in his damage radius instantly to full.  
-# <img src="./builtin_img/missing.png" width="32"/> Hand Cannoneer  
+# <img src="./premedia_icons/scout_fan.png" width="32"/> Hand Cannoneer  
 _npc_medival_handcannoneer_  
 Default health: 12500HP  
 Deals high damage but cant predict you  
@@ -594,25 +594,25 @@ Deals high damage but cant predict you
 _npc_medival_twohanded_swordsman_  
 Default health: 8000HP  
 Further upgrades for milita  
-# <img src="./builtin_img/missing.png" width="32"/> Medieval Longbowmen  
+# <img src="./premedia_icons/sniper_bow.png" width="32"/> Medieval Longbowmen  
 _npc_medival_longbowmen_  
 Default health: 12500HP  
 Longrange, high damage archers.  
-# <img src="./builtin_img/missing.png" width="32"/> Hussar  
+# <img src="./premedia_icons/soldier_backup.png" width="32"/> Hussar  
 _npc_medival_hussar_  
 Default health: 75000HP  
 Buffs allies around it, and protects allies, take out asap.  
 Buffs give 10％ more dmg and resistance.  
-# <img src="./builtin_img/missing.png" width="32"/> Cavalary  
+# <img src="./premedia_icons/scout.png" width="32"/> Cavalary  
 _npc_medival_cavalary_  
 Default health: 12500HP  
 A more tough knight.  
-# <img src="./builtin_img/missing.png" width="32"/> Trebuchet  
+# <img src="./premedia_icons/soldier_spammer.png" width="32"/> Trebuchet  
 _npc_medival_trebuchet_  
 Default health: 5000HP  
 Deals extreme damage to buildings and players, but is unmoving.  
 Do not let it hit its attacks, it will instantly devistate anything.  
-# <img src="./builtin_img/missing.png" width="32"/> Giant Eagle Warrior  
+# <img src="./premedia_icons/scout_giant_fast.png" width="32"/> Giant Eagle Warrior  
 _npc_medival_eagle_giant_  
 Default health: 12000HP  
 Flags: Miniboss  
@@ -630,15 +630,15 @@ Final upgrade line to the spearmen.
 _npc_medival_arbalest_  
 Default health: 5000HP  
 Short range, faster attacking high damage archers.  
-# <img src="./builtin_img/missing.png" width="32"/> Mounted Archer  
+# <img src="./premedia_icons/scout.png" width="32"/> Mounted Archer  
 _npc_medival_riddenarcher_  
 Default health: 6500HP  
 an archer on a horse, fast and hard to run from.  
-# <img src="./builtin_img/missing.png" width="32"/> Champion  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Champion  
 _npc_medival_champion_  
 Default health: 25000HP  
 Strongest of the milita lines, usually used for elite fighting arenas.  
-# <img src="./builtin_img/missing.png" width="32"/> Paladin  
+# <img src="./premedia_icons/scout_giant_fast.png" width="32"/> Paladin  
 _npc_medival_paladin_  
 Default health: 30000HP  
 A more tough Cavalary.  
@@ -656,24 +656,24 @@ Chain lighting will damage all allies around you, the more it chains, the more d
 _npc_medival_villager_  
 Default health: Miniboss health scaling (Base 50.0HP)  
 A villager who somehow made it into modern times, he builds a village that constantly spawns warrior's akin to its own era.  
-# <img src="./builtin_img/missing.png" width="32"/> Benera  
+# <img src="./premedia_icons/heavy_shotgun.png" width="32"/> Benera  
 _npc_benera_  
 Default health: 350HP  
 An expidonsan with a shotgun.  
-# <img src="./builtin_img/missing.png" width="32"/> Pental  
+# <img src="./premedia_icons/scout.png" width="32"/> Pental  
 _npc_pental_  
 Default health: 500HP  
 a lightsaber, its dangerous.  
-# <img src="./builtin_img/missing.png" width="32"/> Selfam Ire  
+# <img src="./premedia_icons/demoknight_samurai.png" width="32"/> Selfam Ire  
 _npc_selfam_ire_  
 Default health: 550HP  
 Gains high speeds upon getting close to an enemy.  
-# <img src="./builtin_img/missing.png" width="32"/> Diversionistico  
+# <img src="./premedia_icons/spy.png" width="32"/> Diversionistico  
 _npc_diversionistico_  
 Default health: 750HP  
 Flags: <mark>Support</mark>  
 An enemy that comes from time to time, Will try to backstab you. (Backstabbing can be silenced)  
-# <img src="./builtin_img/missing.png" width="32"/> Defanda  
+# <img src="./premedia_icons/medic.png" width="32"/> Defanda  
 _npc_defanda_  
 Default health: 1250HP  
 A heavy tank, heals all allied around itself when hitting an enemy.  
@@ -681,7 +681,7 @@ A heavy tank, heals all allied around itself when hitting an enemy.
 _npc_benera_pistoleer_  
 Default health: 600HP  
 A easily dodgeable laser, but not so easily dodgeable with everything else going on.  
-# <img src="./builtin_img/missing.png" width="32"/> Vaus Magica  
+# <img src="./premedia_icons/scout_stun_armored.png" width="32"/> Vaus Magica  
 _npc_vaus_magica_  
 Default health: 5000HP  
 Grants a shield to all allied around it.  
@@ -696,7 +696,7 @@ _npc_sergeant_ideal_
 Default health: 25000HP  
 A sergeant who will protect his comerades at the cost of his own life.  
 His shield will guard any ally around himself and take the damage instead.  
-# <img src="./builtin_img/missing.png" width="32"/> Siccerino  
+# <img src="./premedia_icons/scout.png" width="32"/> Siccerino  
 _npc_siccerino_  
 Default health: 1250HP  
 A trained pental.  
@@ -704,12 +704,12 @@ A trained pental.
 _npc_rifal_manu_  
 Default health: 1000HP  
 A rifle holder, it deals high ranged damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Protecta  
+# <img src="./premedia_icons/medic.png" width="32"/> Protecta  
 _npc_protecta_  
 Default health: 2500HP  
 A heavy tank, heals all allied around itself when hitting an enemy.  
 Heals on death aswell.  
-# <img src="./builtin_img/missing.png" width="32"/> Enega Kapus  
+# <img src="./premedia_icons/scout_stun_armored.png" width="32"/> Enega Kapus  
 _npc_enegakapus_  
 Default health: 1500HP  
 A cyborg with a heavy shield that destoys most projectiles and bullets and has heavy ranged resistance.  
@@ -718,12 +718,12 @@ A cyborg with a heavy shield that destoys most projectiles and bullets and has h
 _npc_sniponeer_  
 Default health: 1000HP  
 A far ranged and better version of the pistoleers' their delay upon hurting is also less.  
-# <img src="./builtin_img/missing.png" width="32"/> Ega Bunar  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Ega Bunar  
 _npc_ega_bunar_  
 Default health: 1500HP  
 An enemy with heavy armor, although when it breaks they lose all their speed.  
 Melee deals 2x as much damage to the armor.  
-# <img src="./builtin_img/missing.png" width="32"/> Soldine Prototype  
+# <img src="./premedia_icons/soldier_crit.png" width="32"/> Soldine Prototype  
 _npc_soldine_prototype_  
 Default health: 7500HP  
 Flags: Miniboss  
@@ -736,30 +736,30 @@ Re-created by Sensal on his way to you.
 Can rocketjump  
 Fires rockets  
 Can melee attack with a cooldown, this melee deals heavy damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Dual Rea  
+# <img src="./premedia_icons/scout.png" width="32"/> Dual Rea  
 _npc_dualrea_  
 Default health: 3500HP  
 an elite version of the pentals.  
-# <img src="./builtin_img/missing.png" width="32"/> Vaus Techicus  
+# <img src="./premedia_icons/scout_stun_armored.png" width="32"/> Vaus Techicus  
 _npc_vaus_techicus_  
 Default health: 20000HP  
 A better version of the vaus magica's, grants more shield stacks.  
-# <img src="./builtin_img/missing.png" width="32"/> Guardus  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Guardus  
 _npc_guardus_  
 Default health: 20000HP  
 Flags: Miniboss  
 A heavy tank, heals all allied around itself when hitting an enemy.  
 Heals on death aswell.  
 Much stronger.  
-# <img src="./builtin_img/missing.png" width="32"/> Minigun Assisa  
+# <img src="./premedia_icons/heavy.png" width="32"/> Minigun Assisa  
 _npc_minigun_assisa_  
 Default health: 10000HP  
 A minigun maniac, he will shred anything.  
-# <img src="./builtin_img/missing.png" width="32"/> Helena  
+# <img src="./premedia_icons/medic.png" width="32"/> Helena  
 _npc_helena_  
 Default health: 5500HP  
 A field medic that enrages when its patient dies, or you get too close to it.  
-# <img src="./builtin_img/missing.png" width="32"/> Ignitus  
+# <img src="./premedia_icons/pyro.png" width="32"/> Ignitus  
 _npc_ignitus_  
 Default health: 27500HP  
 Flags: Miniboss  
@@ -769,7 +769,7 @@ _npc_captino_agentus_
 Default health: 750HP  
 A captain of the scouting party, he teleports and backstabs, once teleporting he will call reinforcements inform of diversionisticos.  
 (Backstab can be silenced)  
-# <img src="./builtin_img/missing.png" width="32"/> Erasus  
+# <img src="./premedia_icons/scout.png" width="32"/> Erasus  
 _npc_erasus_  
 Default health: 10000HP  
 The best of the best of pantals.  
@@ -777,7 +777,7 @@ The best of the best of pantals.
 _npc_speedus_adivus_  
 Default health: 20000HP  
 A high speed saber-ist.  
-# <img src="./builtin_img/missing.png" width="32"/> Giant Tankus  
+# <img src="./premedia_icons/heavy_steelfist.png" width="32"/> Giant Tankus  
 _npc_gianttankus_  
 Default health: 85000HP  
 Flags: Miniboss  
@@ -788,19 +788,19 @@ Default health: 500000HP
 Sub leader of the scouting party.  
 Has heavy damage and high health,once losing half his health he gains immensive speed and armor, break the armor to get rid of the effects.  
 Melee deals 1.4x as much damage to the armor.  
-# <img src="./builtin_img/missing.png" width="32"/> Eirasus  
+# <img src="./premedia_icons/scout.png" width="32"/> Eirasus  
 _npc_eirasus_  
 Default health: 10000HP  
 Similar to an Erasus.  
 -Spawns with shields.  
 -Gains the 'Angered expidonsan' buff once its shield breaks.  
-# <img src="./builtin_img/missing.png" width="32"/> Flaigus  
+# <img src="./premedia_icons/scout.png" width="32"/> Flaigus  
 _npc_flaigus_  
 Default health: 10000HP  
 Similar to an Dual-Rea.   
 -Spawns with shields.  
 -Will Fly towards you once every so often.  
-# <img src="./builtin_img/missing.png" width="32"/> Cuttus Siccino  
+# <img src="./premedia_icons/scout.png" width="32"/> Cuttus Siccino  
 _npc_cuttus_siccino_  
 Default health: 1250HP  
 A medic with a pair of energy siccors.   
@@ -817,34 +817,34 @@ Default health: 20000HP
 A extremely speedy scout.   
 -Will survive certain death for 0.5 seconds.   
 -Once it Reaches 1 hp, it will teleport behind the attacker.  
-# <img src="./builtin_img/missing.png" width="32"/> Vaus Shaldus  
+# <img src="./premedia_icons/scout_stun_armored.png" width="32"/> Vaus Shaldus  
 _npc_vaus_shaldus_  
 Default health: 20000HP  
 Similar to Vaus Techicus.  
 -Follows an ally and gives them a shield, taking the ally's speed and becoming 10% faster.  
-# <img src="./builtin_img/missing.png" width="32"/> Selfam Scythus  
+# <img src="./premedia_icons/demoknight_samurai.png" width="32"/> Selfam Scythus  
 _npc_selfam_scythus_  
 Default health: 550HP  
   
-# <img src="./builtin_img/missing.png" width="32"/> Diversionistico Elitus  
+# <img src="./premedia_icons/spy.png" width="32"/> Diversionistico Elitus  
 _npc_diversionistico_elitus_  
 Default health: 750HP  
 Flags: <mark>Support</mark>  
   
-# <img src="./builtin_img/missing.png" width="32"/> Hia Expidonsan Rejuvinator  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Hia Expidonsan Rejuvinator  
 _npc_hia_rejuvinator_  
 Default health: 50000HP  
 Flags: Miniboss  
 Very fast medic that spawns with shields.  
 -When shield is broken, their lose alot of their speed.  
 -When they heal an ally they give the 'Rejuvinator' Buff.  
-# <img src="./builtin_img/missing.png" width="32"/> Haltera  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Haltera  
 _npc_haltera_  
 Default health: 20000HP  
 Flags: Miniboss  
 Similar to a Guardus  
 -Once below half HP, gains 2x attackspeed but loses half their damage, healing is unchanged  
-# <img src="./builtin_img/missing.png" width="32"/> Biggun Assisa  
+# <img src="./premedia_icons/heavy.png" width="32"/> Biggun Assisa  
 _npc_biggun_assisa_  
 Default health: 10000HP  
 Similar to a Minigun Assisa  
@@ -1154,7 +1154,7 @@ Flags: Normal, Miniboss
 Seaborn tasked with exploring evolutionary pathways, its fractals mapping out dead ends so that we many can stay on the right path.  
 - Spawns a Pathshaper Fractal after several attacks and damage taken  
 - On death, kills all Pathshaper Fractals.  
-# <img src="./builtin_img/missing.png" width="32"/> Merlton  
+# <img src="./premedia_icons/tank.png" width="32"/> Merlton  
 _npc_merlton_boss_  
 Default health: 25000HP  
 A robot that gained powers from the Seaborn infection. Seemingly hasn't been corrupted by it though.  
@@ -1165,25 +1165,25 @@ Will become enraged if it has no one left to look after.
 _npc_irani_  
 Default health: 600HP  
 Marks an enemy on hit. Deals no melee knockback  
-# <img src="./builtin_img/missing.png" width="32"/> Cambino  
+# <img src="./premedia_icons/spy.png" width="32"/> Cambino  
 _npc_cambino_  
 Default health: 750HP  
 If its with melee, attacks with a gun 3 times. Deals no melee knockback  
-# <img src="./builtin_img/missing.png" width="32"/> Ginus  
+# <img src="./premedia_icons/sniper.png" width="32"/> Ginus  
 _npc_ginus_  
 Default health: 1000HP  
 Shoots with 1 bullet, then melees.  
 If enemy is marked, has better aim.  
-# <img src="./builtin_img/missing.png" width="32"/> Kinat  
+# <img src="./premedia_icons/heavy_deflector.png" width="32"/> Kinat  
 _npc_kinat_  
 Default health: 1000HP  
 Deletes 1 projectile from the air with its bullet, if a player is too close, shoots them instead.  
 If enemy is marked, gains bullet on melee hit.  
-# <img src="./builtin_img/missing.png" width="32"/> Beacon Constructor  
+# <img src="./premedia_icons/engineer.png" width="32"/> Beacon Constructor  
 _npc_beacon_constructor_  
 Default health: 600HP  
 Places Beacons if close enough, has 50％ resistance and reduced speed while it carries one.  
-# <img src="./builtin_img/missing.png" width="32"/> Victorian  
+# <img src="./premedia_icons/soldier_crit.png" width="32"/> Victorian  
 _npc_victorian_  
 Default health: 1500HP  
 If the ceiling is high enough, shoots a high damage arcing mortar shot.  
@@ -1199,7 +1199,7 @@ _npc_speedus_initus_
 Default health: 500HP  
 Very fast, if it hits a melee attack, teleports behind target with a CD.  
 If enemy is marked, CD is reduced.  
-# <img src="./builtin_img/missing.png" width="32"/> Anania  
+# <img src="./premedia_icons/heavy_steelfist.png" width="32"/> Anania  
 _npc_anania_  
 Default health: 3500HP  
 Flags: Miniboss  
@@ -1214,20 +1214,20 @@ If enemy is marked, shoots 3x faster.
 _npc_vivintu_  
 Default health: 2000HP  
 Marks an enemy on hit. Deals no melee knockback  
-# <img src="./builtin_img/missing.png" width="32"/> Kumbai  
+# <img src="./premedia_icons/spy.png" width="32"/> Kumbai  
 _npc_kumbai_  
 Default health: 2500HP  
 If its with melee, attacks with a gun 3 times, backs off if enemy is too close while shooting. Deals no melee knockback  
-# <img src="./builtin_img/missing.png" width="32"/> Cenula  
+# <img src="./premedia_icons/sniper.png" width="32"/> Cenula  
 _npc_cenula_  
 Default health: 2000HP  
 Shoots with 2 bullets, then melees.  
 If enemy is marked, has better aim.  
-# <img src="./builtin_img/missing.png" width="32"/> Sea-Xploder  
+# <img src="./premedia_icons/demo.png" width="32"/> Sea-Xploder  
 _npc_sea_xploder_  
 Default health: 3500HP  
 Shoots a delayed C4, If enemy is killed, C4 despawns.  
-# <img src="./builtin_img/missing.png" width="32"/> Morato  
+# <img src="./premedia_icons/soldier_crit.png" width="32"/> Morato  
 _npc_iberia_morato_  
 Default health: 3000HP  
 If the ceiling is high enough, shoots a high damage arcing mortar shot.  
@@ -1237,29 +1237,29 @@ _npc_speedus_instantus_
 Default health: 1500HP  
 Very fast, if it hits a melee attack, teleports behind target with a CD.  
 If enemy is marked, CD is reduced.  
-# <img src="./builtin_img/missing.png" width="32"/> Combastia  
+# <img src="./premedia_icons/heavy_urgent.png" width="32"/> Combastia  
 _npc_combastia_  
 Default health: 9000HP  
 Flags: Miniboss  
 Buffs allies once it screams  
 Immune to most bleeds and fire.  
-# <img src="./builtin_img/missing.png" width="32"/> Anti Sea Robot  
+# <img src="./premedia_icons/tank.png" width="32"/> Anti Sea Robot  
 _npc_anti_sea_robot_  
 Default health: 3500HP  
 Flags: Miniboss  
 Deals immensive damage and takes 2x Melee dmg  
 Takes 0 dmg outside of its red radius.  
-# <img src="./builtin_img/missing.png" width="32"/> Destructius  
+# <img src="./premedia_icons/sentry_buster.png" width="32"/> Destructius  
 _npc_destructius_  
 Default health: 6000HP  
 Flags: <mark>Support</mark>  
 Foccuses buildings and deals massive damage to them.  
-# <img src="./builtin_img/missing.png" width="32"/> Ibira Kinat  
+# <img src="./premedia_icons/scout.png" width="32"/> Ibira Kinat  
 _npc_elite_kinat_  
 Default health: 6500HP  
 Deletes 1 projectile from the air with its bullet, if a player is too close, shoots them instead, Has 2 bullets instead.  
 If enemy is marked, gains bullet on melee hit.  
-# <img src="./builtin_img/missing.png" width="32"/> Sentinel  
+# <img src="./premedia_icons/soldier_backup.png" width="32"/> Sentinel  
 _npc_sentinel_  
 Default health: 15000HP  
 Flags: Support  
@@ -1269,12 +1269,12 @@ _npc_speedus_itus_
 Default health: 4000HP  
 Very fast, if it hits a melee attack, teleports behind target with a CD.  
 If enemy is marked, CD is reduced.  
-# <img src="./builtin_img/missing.png" width="32"/> Murdarato  
+# <img src="./premedia_icons/soldier_crit.png" width="32"/> Murdarato  
 _npc_murdarato_  
 Default health: 7500HP  
 If the ceiling is high enough, shoots a high damage arcing mortar shot.  
 If ceiling is low, then shoots a lower damage slow rocket.  
-# <img src="./builtin_img/missing.png" width="32"/> Ironborus  
+# <img src="./premedia_icons/heavy_chief.png" width="32"/> Ironborus  
 _npc_ironborus_  
 Default health: 8000HP  
 Flags: Miniboss  
@@ -1304,7 +1304,7 @@ _npc_runaka_
 Default health: 100000HP  
 Flags: Miniboss  
 Gives armor to all allies near it if it hits something, reduced if its an ubered enemy or a building.  
-# <img src="./builtin_img/missing.png" width="32"/> Sea Dryer  
+# <img src="./premedia_icons/demo.png" width="32"/> Sea Dryer  
 _npc_sea_dryer_  
 Default health: 12000HP  
 Shoots a delayed C4, If enemy is killed, C4 despawns.  
@@ -1315,7 +1315,7 @@ If its knife is burning, next melee hit launches you up and marks you.
 If enemy is marked, gains more ammo aswell.  
 If enemy is marked, shoots 3x faster.  
 Can activate judgement of iberia if close to enemies with a cooldown.  
-# <img src="./builtin_img/missing.png" width="32"/> Batter  
+# <img src="./premedia_icons/scout_bat.png" width="32"/> Batter  
 _npc_batter_  
 Default health: 750HP  
 Basic melee unit of Leatherboots Scoutsquad.  
@@ -1393,7 +1393,7 @@ Default health: 1750HP
 Ranged unit of Irongate Defense Units. Has decent health and fires shotgun rapidly.   
  Reloads deadly ammunition when he recieves a direct operation order   
 (When signalled) Applies bleed on target  
-# <img src="./builtin_img/missing.png" width="32"/> Raider  
+# <img src="./premedia_icons/soldier_crit.png" width="32"/> Raider  
 _npc_raider_  
 Default health: 2250HP  
 Ranged robotic unit of Irongate Defense Units. It fires strong but slow plasma projectile.   
@@ -1460,7 +1460,7 @@ Elite mechanists who rides the Ironshield Mecha. It will ride Ironshield after f
 _npc_basebreaker_  
 Default health: 4500HP  
   
-# <img src="./builtin_img/missing.png" width="32"/> Scorcher  
+# <img src="./premedia_icons/pyro.png" width="32"/> Scorcher  
 _npc_scorcher_  
 Default health: 6300HP  
 Ranged unit with flamethrower in Stormtrooper team.   
@@ -1603,7 +1603,7 @@ Elite Vehicle of Brassbunker Special Force. Slow and powerful unit that fires a 
 However, it turns slowly and moves slowly   
 Upon death, it releases the squad it was carrying with   
  (When signalled) projecticle speed increased  
-# <img src="./builtin_img/missing.png" width="32"/> Irritated Person  
+# <img src="./premedia_icons/heavy_urgent.png" width="32"/> Irritated Person  
 _npc_irritated_person_  
 Default health: 60000HP  
 Each 3rd attack gives a small resistance buff upto 75％.  
@@ -1623,36 +1623,36 @@ Giant radiotower that receives a signal and spreads it to other places via signa
 Since radiotower is crucial for transmission, Victorians will do everything to preotect it   
 WHile the Radiotower is alive, endless waves of enemies will appear and all enemies existing in the map will receive signal buff   
 When below half health, summons radio repair and guard to protect and heal  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Combatant  
+# <img src="./premedia_icons/scout.png" width="32"/> Aperture Combatant  
 _npc_aperture_combatant_  
 Default health: 700HP  
 Bludgeons you with his bat, every successful hit increases his attack speed.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Shotgunner  
+# <img src="./premedia_icons/engineer.png" width="32"/> Aperture Shotgunner  
 _npc_aperture_shotgunner_  
 Default health: 700HP  
 Fires a few shots before inexplicably exploding.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Huntsman  
+# <img src="./premedia_icons/sniper_bow.png" width="32"/> Aperture Huntsman  
 _npc_aperture_huntsman_  
 Default health: 700HP  
 Shoots arrows that inflict bleed.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Jumper  
+# <img src="./premedia_icons/soldier.png" width="32"/> Aperture Jumper  
 _npc_aperture_jumper_  
 Default health: 700HP  
 Attempts to jump over barricades, every jump increases his damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Sniper  
+# <img src="./premedia_icons/sniper.png" width="32"/> Aperture Sniper  
 _npc_aperture_sniper_  
 Default health: 4000HP  
 Flags: Support  
 Spawns in silently and shoots you from a lengthy distance.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Specialist  
+# <img src="./premedia_icons/spy.png" width="32"/> Aperture Specialist  
 _npc_aperture_specialist_  
 Default health: 6500HP  
 Fires one bullet that debuffs, switches to melee afterwards.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Phaser  
+# <img src="./premedia_icons/spy.png" width="32"/> Aperture Phaser  
 _npc_aperture_phaser_  
 Default health: 700HP  
 Phases through barricades, dealing damage in the process.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Halter  
+# <img src="./premedia_icons/scout_stun_armored.png" width="32"/> Aperture Halter  
 _npc_aperture_halter_  
 Default health: 7500HP  
 Flags: Miniboss  
@@ -1664,58 +1664,58 @@ So this is where all of those Grigori copies are coming from...
 Annabelle is replaced with a Boomstick.  
 Ion Cannon now heals allies.  
 Has a shield that activates passively.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Devastator  
+# <img src="./premedia_icons/demo.png" width="32"/> Aperture Devastator  
 _npc_aperture_devastator_  
 Default health: 700HP  
 Fires 2 pills in rapid succession.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Combatant V2  
+# <img src="./premedia_icons/scout.png" width="32"/> Aperture Combatant V2  
 _npc_aperture_combatant_v2_  
 Default health: 700HP  
 Bludgeons you with his bat, every successful hit increases his attack speed.  
 Upgraded version of Aperture Combatant.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Repulsor  
+# <img src="./premedia_icons/scout_fan.png" width="32"/> Aperture Repulsor  
 _npc_aperture_repulsor_  
 Default health: 700HP  
 Knocks you back by shooting at you.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Jumper V2  
+# <img src="./premedia_icons/soldier.png" width="32"/> Aperture Jumper V2  
 _npc_aperture_jumper_v2_  
 Default health: 700HP  
 Attempts to jump over barricades, every jump increases his damage.  
 Upgraded version of Aperture Jumper.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Huntsman V2  
+# <img src="./premedia_icons/sniper_bow.png" width="32"/> Aperture Huntsman V2  
 _npc_aperture_huntsman_v2_  
 Default health: 700HP  
 Shoots arrows that inflict bleed.  
 Upgraded version of Aperture Huntsman.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Demolisher  
+# <img src="./premedia_icons/soldier.png" width="32"/> Aperture Demolisher  
 _npc_aperture_demolisher_  
 Default health: 700HP  
 Fires an extremely slow rocket that deals ludicrous damage to barricades.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Shotgunner V2  
+# <img src="./premedia_icons/engineer.png" width="32"/> Aperture Shotgunner V2  
 _npc_aperture_shotgunner_v2_  
 Default health: 700HP  
 Fires a few quick shots before inexplicably exploding.  
 Upgraded version of Aperture Shotgunner.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Supporter  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Aperture Supporter  
 _npc_aperture_supporter_  
 Default health: 30000HP  
 Heals allies, after a few seconds of healing, he can grant übercharge.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Minigunner  
+# <img src="./premedia_icons/heavy.png" width="32"/> Aperture Minigunner  
 _npc_aperture_minigunner_  
 Default health: 10000HP  
 Slows you down for a very brief moment with his minigun.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Phaser V2  
+# <img src="./premedia_icons/spy.png" width="32"/> Aperture Phaser V2  
 _npc_aperture_phaser_v2_  
 Default health: 700HP  
 Phases through barricades and players, dealing damage in the process.  
 Upgraded version of Aperture Phaser.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Sniper V2  
+# <img src="./premedia_icons/sniper.png" width="32"/> Aperture Sniper V2  
 _npc_aperture_sniper_v2_  
 Default health: 4000HP  
 Flags: Support  
 Spawns in silently and shoots you from a lengthy distance, the laser is more translucent.  
 Upgraded version of Aperture Sniper.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Specialist V2  
+# <img src="./premedia_icons/spy.png" width="32"/> Aperture Specialist V2  
 _npc_aperture_specialist_v2_  
 Default health: 6500HP  
 Fires one bullet that debuffs, switches to melee afterwards.  
@@ -1725,7 +1725,7 @@ _npc_aperture_suppressor_
 Default health: 3000HP  
 Flags: Miniboss  
 Gains a temporary speed and damage boost after taking damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Builder  
+# <img src="./premedia_icons/engineer.png" width="32"/> Aperture Builder  
 _npc_aperture_builder_  
 Default health: 700HP  
 Flags: <mark>Support</mark>  
@@ -1735,68 +1735,68 @@ _npc_aperture_exterminator_
 Default health: 700HP  
 Big robot. Very slow, wields a gigantic sword which allows him to hit you from afar.  
  Deals true damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Perfected Aperture Combatant  
+# <img src="./premedia_icons/scout.png" width="32"/> Perfected Aperture Combatant  
 _npc_aperture_combatant_perfected_  
 Default health: 700HP  
 Bludgeons you with his bat, every successful hit increases his attack speed.  
 Perfected version of Aperture Combatant.  
-# <img src="./builtin_img/missing.png" width="32"/> Perfected Aperture Shotgunner  
+# <img src="./premedia_icons/engineer.png" width="32"/> Perfected Aperture Shotgunner  
 _npc_aperture_shotgunner_perfected_  
 Default health: 700HP  
 Fires a few quick shots before inexplicably exploding.  
 Perfected version of Aperture Shotgunner.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Repulsor V2  
+# <img src="./premedia_icons/scout.png" width="32"/> Aperture Repulsor V2  
 _npc_aperture_repulsor_v2_  
 Default health: 700HP  
 Knocks you back by shooting at you.  
 Upgraded version of Aperture Repulsor.  
-# <img src="./builtin_img/missing.png" width="32"/> Perfected Aperture Huntsman  
+# <img src="./premedia_icons/sniper_bow.png" width="32"/> Perfected Aperture Huntsman  
 _npc_aperture_huntsman_perfected_  
 Default health: 700HP  
 Shoots predictive arrows that inflict bleed and burn.  
 Perfected version of Aperture Huntsman.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Demolisher V2  
+# <img src="./premedia_icons/soldier.png" width="32"/> Aperture Demolisher V2  
 _npc_aperture_demolisher_v2_  
 Default health: 700HP  
 Fires an extremely slow rocket that deals ludicrous damage to barricades.  
 Upgraded version of Aperture Demolisher.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Devastator V2  
+# <img src="./premedia_icons/demo.png" width="32"/> Aperture Devastator V2  
 _npc_aperture_devastator_v2_  
 Default health: 700HP  
 Fires 3 pills in rapid succession.  
 Upgraded version of Aperture Devastator.  
-# <img src="./builtin_img/missing.png" width="32"/> Perfected Aperture Jumper  
+# <img src="./premedia_icons/soldier.png" width="32"/> Perfected Aperture Jumper  
 _npc_aperture_jumper_perfected_  
 Default health: 700HP  
 Attempts to jump over barricades, every jump increases his damage.  
 Perfected version of Aperture Jumper.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Minigunner V2  
+# <img src="./premedia_icons/heavy.png" width="32"/> Aperture Minigunner V2  
 _npc_aperture_minigunner_v2_  
 Default health: 10000HP  
 Moves quietly and fast with his minigun.  
 Upgraded version of Aperture Minigunner.  
-# <img src="./builtin_img/missing.png" width="32"/> Perfected Aperture Specialist  
+# <img src="./premedia_icons/spy.png" width="32"/> Perfected Aperture Specialist  
 _npc_aperture_specialist_perfected_  
 Default health: 6500HP  
 Fires one bullet that debuffs, switches to melee afterwards.  
 Perfected version of Aperture Specialist.  
-# <img src="./builtin_img/missing.png" width="32"/> Perfected Aperture Phaser  
+# <img src="./premedia_icons/spy.png" width="32"/> Perfected Aperture Phaser  
 _npc_aperture_phaser_perfected_  
 Default health: 700HP  
 Phases through barricades and players, dealing damage in the process.  
 Perfected version of Aperture Phaser.  
-# <img src="./builtin_img/missing.png" width="32"/> Perfected Aperture Sniper  
+# <img src="./premedia_icons/sniper.png" width="32"/> Perfected Aperture Sniper  
 _npc_aperture_sniper_perfected_  
 Default health: 4000HP  
 Flags: Support  
 Spawns in silently and shoots you from a lengthy distance, the laser is nigh invisible unless paying close attention.  
 Perfected version of Aperture Sniper.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Supporter V2  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Aperture Supporter V2  
 _npc_aperture_supporter_v2_  
 Default health: 30000HP  
 Heals allies, after a few seconds of healing, he can grant overclock.  
 Upgraded version of Aperture Supporter.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Container  
+# <img src="./premedia_icons/pyro.png" width="32"/> Aperture Container  
 _npc_aperture_container_  
 Default health: 700HP  
 On death, applies a random buff to allies close to his vicinity.  
@@ -1805,47 +1805,47 @@ _npc_aperture_fueler_
 Default health: 20000HP  
 Flags: Miniboss  
 Creates a ring of fire whenever attacking with melee, pushes enemies back with it as well.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Spokesman  
+# <img src="./premedia_icons/spy.png" width="32"/> Aperture Spokesman  
 _npc_aperture_spokesman_  
 Default health: 700HP  
 The man who speaks for the people.  
 Grants Dimensional Turbulance buff to bosses.  
 If left alive for last, he'll get increased resistances and buffs.  
-# <img src="./builtin_img/missing.png" width="32"/> Perfected Aperture Repulsor  
+# <img src="./premedia_icons/scout.png" width="32"/> Perfected Aperture Repulsor  
 _npc_aperture_repulsor_perfected_  
 Default health: 700HP  
 Knocks you and himself back by shooting at you.  
 Perfected version of Aperture Repulsor.  
-# <img src="./builtin_img/missing.png" width="32"/> Perfected Aperture Demolisher  
+# <img src="./premedia_icons/soldier.png" width="32"/> Perfected Aperture Demolisher  
 _npc_aperture_demolisher_perfected_  
 Default health: 700HP  
 Fires an extremely slow rocket that deals ludicrous damage to barricades.  
 Perfected version of Aperture Demolisher.  
-# <img src="./builtin_img/missing.png" width="32"/> Perfected Aperture Devastator  
+# <img src="./premedia_icons/demo.png" width="32"/> Perfected Aperture Devastator  
 _npc_aperture_devastator_perfected_  
 Default health: 700HP  
 Fires 4 pills in rapid succession.  
 Perfected version of Aperture Devastator.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Traveller  
+# <img src="./premedia_icons/engineer.png" width="32"/> Aperture Traveller  
 _npc_aperture_traveller_  
 Default health: 6500HP  
 Fires a projectile, if it hits, he'll teleport behind the target that got hit.  
-# <img src="./builtin_img/missing.png" width="32"/> Perfected Aperture Minigunner  
+# <img src="./premedia_icons/heavy.png" width="32"/> Perfected Aperture Minigunner  
 _npc_aperture_minigunner_perfected_  
 Default health: 10000HP  
 Slow but loud as shit, deals an enormous amount of damage with his minigun.  
 Perfected version of Aperture Minigunner.  
-# <img src="./builtin_img/missing.png" width="32"/> Perfected Aperture Supporter  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Perfected Aperture Supporter  
 _npc_aperture_supporter_perfected_  
 Default health: 30000HP  
 Heals allies, grants armor by healing.  
 Perfected version of Aperture Supporter.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Collector  
+# <img src="./premedia_icons/heavy_steelfist.png" width="32"/> Aperture Collector  
 _npc_aperture_collector_  
 Default health: 10000HP  
 Flags: Miniboss  
 Gets increased resistance and damage by allies dying around him.  
-# <img src="./builtin_img/missing.png" width="32"/> Aperture Researcher  
+# <img src="./premedia_icons/medic.png" width="32"/> Aperture Researcher  
 _npc_aperture_researcher_  
 Default health: 700HP  
 Both an ally and an enemy, this researcher simply wants to get out.  
@@ -1862,58 +1862,58 @@ Default health: 1250HP
 A Simple Warrior of the Ruanians  
 Funnily enough, even though they prefer magic, it seems that warriors are neccecary no matter the culture...  
 Battery: boosts the speed of friendly melee units  
-# <img src="./builtin_img/missing.png" width="32"/> Aether  
+# <img src="./premedia_icons/sniper_bow_multi.png" width="32"/> Aether  
 _npc_ruina_aether_  
 Default health: 1250HP  
 A long ranged sniper that casts spells from a far.  
 This npc likes to group up with other long range support npc's  
-# <img src="./builtin_img/missing.png" width="32"/> Daedalus  
+# <img src="./premedia_icons/soldier_buff.png" width="32"/> Daedalus  
 _npc_ruina_daedalus_  
 Default health: 1250HP  
 Flags: Support  
 Gives a shield to nearbly ruina alies  
-# <img src="./builtin_img/missing.png" width="32"/> Europa  
+# <img src="./premedia_icons/scout_stun.png" width="32"/> Europa  
 _npc_ruina_europa_  
 Default health: 1250HP  
 This npc sits from a far summoning brainless drones  
 Battery: Summons itself  
 Master: Low priority, commands ranged npc's  
-# <img src="./builtin_img/missing.png" width="32"/> Helia  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Helia  
 _npc_ruina_helia_  
 Default health: 1250HP  
 This npc stays at a distance from the main fight.  
 Any npc's within range of it are healed passively  
 Battery: Heals a group of npc's regardless of range  
-# <img src="./builtin_img/missing.png" width="32"/> Laz  
+# <img src="./premedia_icons/demo.png" width="32"/> Laz  
 _npc_ruina_laz_  
 Default health: 1250HP  
 A magical laser wielding mage  
 Its laser acts moreso like a rocket with slight homing  
 Remember that when trying to dodge!  
-# <img src="./builtin_img/missing.png" width="32"/> Astria  
+# <img src="./premedia_icons/scout_jumping.png" width="32"/> Astria  
 _npc_ruina_astria_  
 Default health: 1250HP  
 Flags: Support  
 A slow npc that boosts the speed of nearby melee npc's  
 Battery: When battery is nearly charged npc's rally around this npc, once fully charged he teleports them to the masters target  
 Master: Commands Melee Npc's...  
-# <img src="./builtin_img/missing.png" width="32"/> Ruriana  
+# <img src="./premedia_icons/demoknight_samurai.png" width="32"/> Ruriana  
 _npc_ruina_ruriana_  
 Default health: 25000HP  
 A more powerful Lanius, additionally lacks the ability to teleport on its own, and lacks the speed buffing abilitity  
 However, damage taken in the last 5 seconds gets converted into AOE healing with a 2 dmg to 1 healing ratio  
 The healing cap is 10％ of the npc's health  
-# <img src="./builtin_img/missing.png" width="32"/> Malius  
+# <img src="./premedia_icons/engineer.png" width="32"/> Malius  
 _npc_ruina_malius_  
 Default health: 1250HP  
 Has the ability to boost nearby npc's battery  
 Its best to take these out first...  
-# <img src="./builtin_img/missing.png" width="32"/> Valiant  
+# <img src="./premedia_icons/engineer.png" width="32"/> Valiant  
 _npc_ruina_valiant_  
 Default health: 1250HP  
 Flags: Miniboss, Crits  
 An engineer that builds Magia anchors, apart from that, not very special  
-# <img src="./builtin_img/missing.png" width="32"/> Adiantum  
+# <img src="./premedia_icons/scout_stun_armored.png" width="32"/> Adiantum  
 _npc_ruina_adiantum_  
 Default health: 13500HP  
 Flags: Miniboss, Crits  
@@ -1939,39 +1939,39 @@ _npc_ruina_laniun_
 Default health: 1250HP  
 A stronger variant of Lanius  
 However, anything inbetween where it teleported takes a bit of damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Aetheria  
+# <img src="./premedia_icons/sniper_bow_multi.png" width="32"/> Aetheria  
 _npc_ruina_aetheria_  
 Default health: 1250HP  
 Now wields a bow.  
-# <img src="./builtin_img/missing.png" width="32"/> Draedon  
+# <img src="./premedia_icons/soldier_buff.png" width="32"/> Draedon  
 _npc_ruina_draedon_  
 Default health: 1250HP  
 Flags: Support  
 A stronger Daedalus  
 thats it, oh also it holds a magic gun instead of a magic dumpster device  
-# <img src="./builtin_img/missing.png" width="32"/> Europis  
+# <img src="./premedia_icons/scout_stun.png" width="32"/> Europis  
 _npc_ruina_europis_  
 Default health: 1250HP  
 A stronger Europa, can summon Laz and Magia alonside its drones randomly  
 It also weilds a pizza cutter as its magic weapon!  
-# <img src="./builtin_img/missing.png" width="32"/> Heliara  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Heliara  
 _npc_ruina_heliara_  
 Default health: 1250HP  
 A stronger Helia  
-# <img src="./builtin_img/missing.png" width="32"/> Lazius  
+# <img src="./premedia_icons/sentry_buster.png" width="32"/> Lazius  
 _npc_ruina_lazius_  
 Default health: 1250HP  
 A stronger Laz, additionally it has the ability to fire an EVEN STRONGER laser!!! As its battery.  
-# <img src="./builtin_img/missing.png" width="32"/> Astriana  
+# <img src="./premedia_icons/scout_jumping.png" width="32"/> Astriana  
 _npc_ruina_astriana_  
 Default health: 1250HP  
 Flags: Support  
 Stronger variant  
-# <img src="./builtin_img/missing.png" width="32"/> Ruianus  
+# <img src="./premedia_icons/demoknight_samurai.png" width="32"/> Ruianus  
 _npc_ruina_ruianus_  
 Default health: 25000HP  
 Stronger Variant  
-# <img src="./builtin_img/missing.png" width="32"/> Maliana  
+# <img src="./premedia_icons/engineer.png" width="32"/> Maliana  
 _npc_ruina_maliana_  
 Default health: 1250HP  
 While it is standing still it creates an aura that makes nearby Ruina npc's batteries charge faster  
@@ -1994,21 +1994,21 @@ A stronger Variant
 _npc_ruina_loonaris_  
 Default health: 1250HP  
 A stronger Variant  
-# <img src="./builtin_img/missing.png" width="32"/> Aetherium  
+# <img src="./premedia_icons/sniper_bow_multi.png" width="32"/> Aetherium  
 _npc_ruina_aetherium_  
 Default health: 1250HP  
 A stronger variant, its battery allows it to fire a powerfull laser.  
 Caution is advised  
-# <img src="./builtin_img/missing.png" width="32"/> Draeonis  
+# <img src="./premedia_icons/soldier_buff.png" width="32"/> Draeonis  
 _npc_ruina_draeonis_  
 Default health: 1250HP  
 Flags:   
 Stronger variant  
-# <img src="./builtin_img/missing.png" width="32"/> Eurainis  
+# <img src="./premedia_icons/scout_stun.png" width="32"/> Eurainis  
 _npc_ruina_eurainis_  
 Default health: 1250HP  
 Stronger variant, alongside that it creates a powerfull buff field after duplicating itself  
-# <img src="./builtin_img/missing.png" width="32"/> Heliaris  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Heliaris  
 _npc_ruina_heliaris_  
 Default health: 1250HP  
 A stronger Variant  
@@ -2016,16 +2016,16 @@ A stronger Variant
 _npc_ruina_lazines_  
 Default health: 1250HP  
 A stronger variant  
-# <img src="./builtin_img/missing.png" width="32"/> Astrianis  
+# <img src="./premedia_icons/scout_jumping.png" width="32"/> Astrianis  
 _npc_ruina_astrianis_  
 Default health: 1250HP  
 Flags: Support  
 A stronger Variant  
-# <img src="./builtin_img/missing.png" width="32"/> Malianium  
+# <img src="./premedia_icons/engineer.png" width="32"/> Malianium  
 _npc_ruina_malianium_  
 Default health: 1250HP  
 Stronger variant  
-# <img src="./builtin_img/missing.png" width="32"/> Rulius  
+# <img src="./premedia_icons/demoknight_samurai.png" width="32"/> Rulius  
 _npc_ruina_rulius_  
 Default health: 25000HP  
 Alongside what the previous one was capable of but stronger  
@@ -2047,23 +2047,23 @@ _npc_ruina_loonarionus_
 Default health: 1250HP  
 Is a stronger variant  
 Additionally, can heal other nearby lanius type npc's whenever it teleports or activates its battery.  
-# <img src="./builtin_img/missing.png" width="32"/> Aetherianus  
+# <img src="./premedia_icons/sniper_bow_multi.png" width="32"/> Aetherianus  
 _npc_ruina_aetherianus_  
 Default health: 1250HP  
 Is a stronger variant  
 In addition it buffs the damage of other neavy aether class npc's  
-# <img src="./builtin_img/missing.png" width="32"/> Draconia  
+# <img src="./premedia_icons/soldier_buff.png" width="32"/> Draconia  
 _npc_ruina_draconia_  
 Default health: 1250HP  
 Flags: Support  
 Is a stronger variant  
 In addition, it can refresh ANY shields, regardless of cooldowns  
 Eliminate as soon as possible  
-# <img src="./builtin_img/missing.png" width="32"/> Euranionis  
+# <img src="./premedia_icons/scout_stun.png" width="32"/> Euranionis  
 _npc_ruina_euranionis_  
 Default health: 1250HP  
 Is a stronger variant  
-# <img src="./builtin_img/missing.png" width="32"/> Heliarionus  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Heliarionus  
 _npc_ruina_heliarionus_  
 Default health: 1250HP  
 Is a stronger variant  
@@ -2072,16 +2072,16 @@ Additionally gives a 50% dmg bonus to nearby npc's, self not included
 _npc_ruina_lazurus_  
 Default health: 1250HP  
 Is a stronger variant  
-# <img src="./builtin_img/missing.png" width="32"/> Astrianious  
+# <img src="./premedia_icons/scout_jumping.png" width="32"/> Astrianious  
 _npc_ruina_astrianious_  
 Default health: 1250HP  
 Flags: Support  
 Is a stronger variant  
-# <img src="./builtin_img/missing.png" width="32"/> Malianius  
+# <img src="./premedia_icons/engineer.png" width="32"/> Malianius  
 _npc_ruina_malianius_  
 Default health: 1250HP  
 A stronger Variant  
-# <img src="./builtin_img/missing.png" width="32"/> Rulianius  
+# <img src="./premedia_icons/demoknight_samurai.png" width="32"/> Rulianius  
 _npc_ruina_rulianius_  
 Default health: 25000HP  
 A stronger variant  
@@ -2093,22 +2093,22 @@ Flags: Miniboss, Crits
 Highly dangerous upclose  
 Only has short range attacks  
 Also poses a powerfull particle accelerator, you can tell when its ready due to the particle effect on his hand  
-# <img src="./builtin_img/missing.png" width="32"/> Ealing  
+# <img src="./premedia_icons/scout.png" width="32"/> Ealing  
 _npc_ealing_  
 Default health: 550HP  
 Void Spawn.  
 Bleeds on hit.  
-# <img src="./builtin_img/missing.png" width="32"/> Framing Voider  
+# <img src="./premedia_icons/soldier.png" width="32"/> Framing Voider  
 _npc_framing_voider_  
 Default health: 1000HP  
 Void Spawn.  
 Buffs enemies around itself on death.  
-# <img src="./builtin_img/missing.png" width="32"/> Void Infestor  
+# <img src="./premedia_icons/sentry_buster.png" width="32"/> Void Infestor  
 _npc_void_infestor_  
 Default health: 700HP  
 Void Spawn.  
 When dead, spreads void onto the floor, This void spreads at all times and cannot be halted.  
-# <img src="./builtin_img/missing.png" width="32"/> Mutating Blob  
+# <img src="./premedia_icons/teleporter.png" width="32"/> Mutating Blob  
 _npc_mutating_blob_  
 Default health: 700HP  
 Void Spawn.  
@@ -2119,22 +2119,22 @@ Default health: 700HP
 Flags: Miniboss  
 Summons near enemies, stays for 2 waves and spreads void where it stands.  
 It also acts as a spawnpoint for enemies aswell.  
-# <img src="./builtin_img/missing.png" width="32"/> Void Spreader  
+# <img src="./premedia_icons/demo.png" width="32"/> Void Spreader  
 _npc_void_spreader_  
 Default health: 1000HP  
 Void Spawn.  
 Deals immensive void damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Void Carrier  
+# <img src="./premedia_icons/heavy_gru.png" width="32"/> Void Carrier  
 _npc_void_carrier_  
 Default health: 2000HP  
 Void Spawn.  
 Goes to 1 ally, picks them up and throws them at a player.  
-# <img src="./builtin_img/missing.png" width="32"/> Voided Hard Crust  
+# <img src="./premedia_icons/heavy_steelfist.png" width="32"/> Voided Hard Crust  
 _npc_void_crust_  
 Default health: 1500HP  
 Void Spawn.  
 Has Hard flat resistance, attack with high damage single target weapons.  
-# <img src="./builtin_img/missing.png" width="32"/> Growing Exat  
+# <img src="./premedia_icons/scout_bat.png" width="32"/> Growing Exat  
 _npc_growing_exat_  
 Default health: 2000HP  
 Flags: Miniboss  
@@ -2150,35 +2150,35 @@ Is extra buffed in void terretory, deals immensive void damage.
 _npc_blood_pollutor_  
 Default health: 1350HP  
 Deals heavy bleed on hit.  
-# <img src="./builtin_img/missing.png" width="32"/> Enframed Voider  
+# <img src="./premedia_icons/soldier.png" width="32"/> Enframed Voider  
 _npc_enframed_voider_  
 Default health: 1500HP  
 Their intelligence grows.  
 Buffs enemies on death.  
-# <img src="./builtin_img/missing.png" width="32"/> Voided Diversionistico  
+# <img src="./premedia_icons/spy.png" width="32"/> Voided Diversionistico  
 _npc_voided_diversionistico_  
 Default health: 750HP  
 Flags: <mark>Support</mark>  
 Elite forces, taken by the void.  
 Acts equal to normal ones, but they are slower , visible from longer ranges and deal void damage aswell.  
-# <img src="./builtin_img/missing.png" width="32"/> Hosting Blob  
+# <img src="./premedia_icons/teleporter.png" width="32"/> Hosting Blob  
 _npc_hosting_blob_  
 Default health: 2200HP  
 On death, acts as 2 spawns.  
-# <img src="./builtin_img/missing.png" width="32"/> Void Sprayer  
+# <img src="./premedia_icons/demo.png" width="32"/> Void Sprayer  
 _npc_void_sprayer_  
 Default health: 1500HP  
 Jumps at you, and deals immensive void damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Void Particle  
+# <img src="./premedia_icons/sniper.png" width="32"/> Void Particle  
 _npc_void_particle_  
 Default health: 2000HP  
 Spreads void on death  
-# <img src="./builtin_img/missing.png" width="32"/> Voided Expidonsan Fortifier  
+# <img src="./premedia_icons/heavy_steelfist.png" width="32"/> Voided Expidonsan Fortifier  
 _npc_voided_expidonsan_fortifier_  
 Default health: 3000HP  
 An expidonsan fell against the void.  
 Has flat resistance, and gains a shield on spawn.  
-# <img src="./builtin_img/missing.png" width="32"/> Blobbing Monster  
+# <img src="./premedia_icons/heavy_champ.png" width="32"/> Blobbing Monster  
 _npc_blobbing_monster_  
 Default health: 8000HP  
 Flags: Miniboss  
@@ -2189,19 +2189,19 @@ Default health: 100000HP
 Flags: Miniboss  
 Teleports to a target they try to attack if they are in void terretory.  
 if they didnt attack for a while, then their next attack will make them rapdily attack.  
-# <img src="./builtin_img/missing.png" width="32"/> Voided Expidonsan Container  
+# <img src="./premedia_icons/engineer.png" width="32"/> Voided Expidonsan Container  
 _npc_void_expidonsan_container_  
 Default health: 3500HP  
 Deals immensive bleed damage on hit.  
-# <img src="./builtin_img/missing.png" width="32"/> Sacraficer  
+# <img src="./premedia_icons/soldier_backup.png" width="32"/> Sacraficer  
 _npc_void_sacraficer_  
 Default health: 4000HP  
 On death, buffs allies heavily.  
-# <img src="./builtin_img/missing.png" width="32"/> Void Mini-Gatekeeper  
+# <img src="./premedia_icons/teleporter.png" width="32"/> Void Mini-Gatekeeper  
 _npc_void_minigate_keeper_  
 Default health: 2500HP  
 Acts as 2 spawnpoints on death.  
-# <img src="./builtin_img/missing.png" width="32"/> Voiding Bedrock  
+# <img src="./premedia_icons/heavy_steelfist.png" width="32"/> Voiding Bedrock  
 _npc_voiding_bedrock_  
 Default health: 6500HP  
 Has heavy flat resistance.  
@@ -2210,43 +2210,43 @@ _npc_void_expidonsan_cleaner_
 Default health: 6000HP  
 Too many expidonsens fell to them.  
 Jumps at you, and deals immensive void damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Voided Expidonsan Rejuvinator  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Voided Expidonsan Rejuvinator  
 _npc_void_rejuvinator_  
 Default health: 50000HP  
 Flags: Miniboss  
 One of the finest expidonsan doctors fell to the void.  
 heals almost any ally instantly and overheals them, will try to heal every target (silence makes the heal 5x slower)  
 Has extreme speeds, will suicide if its alone.  
-# <img src="./builtin_img/missing.png" width="32"/> Heavy Perisher  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Heavy Perisher  
 _npc_heavy_perisher_  
 Default health: 15000HP  
 Flags: Miniboss  
 Grows with each hit received.  
-# <img src="./builtin_img/missing.png" width="32"/> Brooding Petra  
+# <img src="./premedia_icons/engineer.png" width="32"/> Brooding Petra  
 _npc_void_brooding_petra_  
 Default health: 450000HP  
 Flags: Miniboss  
 Spreads void whereever it walks.  
 Is very slow and spawns minions overtime.  
 Its suprisingly Extreamly light.  
-# <img src="./builtin_img/missing.png" width="32"/> Kunul  
+# <img src="./premedia_icons/engineer.png" width="32"/> Kunul  
 _npc_void_kunul_  
 Default health: 9000HP  
 Deals extreme bleed damage on hit.  
-# <img src="./builtin_img/missing.png" width="32"/> Voided Erasus  
+# <img src="./premedia_icons/scout.png" width="32"/> Voided Erasus  
 _npc_void_erasus_  
 Default health: 12500HP  
 Fallen. to the void.  
-# <img src="./builtin_img/missing.png" width="32"/> Void's Offspring  
+# <img src="./premedia_icons/soldier.png" width="32"/> Void's Offspring  
 _npc_voids_offspring_  
 Default health: 10000HP  
 Buffs all void entities on death.  
-# <img src="./builtin_img/missing.png" width="32"/> Total Growth  
+# <img src="./premedia_icons/soldier_conch.png" width="32"/> Total Growth  
 _npc_void_total_growth_  
 Default health: 65000HP  
 Flags: Miniboss  
 Grows with each hit it receives.  
-# <img src="./builtin_img/missing.png" width="32"/> Major Voided  
+# <img src="./premedia_icons/soldier_major_crits.png" width="32"/> Major Voided  
 _npc_majorvoided_  
 Default health: 300000HP  
 A taken over giant machine by the Void.  
@@ -2255,7 +2255,7 @@ A taken over giant machine by the Void.
 - Attacks deal AOE and inflict Void elemental damage  
 - Gains resistance when damage is taken  
 - On death, deals AOE damage and summons Speechless  
-# <img src="./builtin_img/missing.png" width="32"/> Ahim  
+# <img src="./premedia_icons/scout_bat.png" width="32"/> Ahim  
 _npc_ahim_  
 Default health: 550HP  
 A scout that has a cleaver to throw at enemies.   
@@ -2266,23 +2266,23 @@ _npc_atilla_
 Default health: 700HP  
 A spy that deals low damage but inflicts bleed.   
 -Attacks afflict bleed on hit.  
-# <img src="./builtin_img/missing.png" width="32"/> Qanaas  
+# <img src="./premedia_icons/sniper.png" width="32"/> Qanaas  
 _npc_qanaas_  
 Default health: 550HP  
 Flags: Support  
 A sniper that spawns randomly around the map.  
 Their aim isnt good so dodging is easy.  
 Deals immensive damage to barricades.  
-# <img src="./builtin_img/missing.png" width="32"/> Inabdil  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Inabdil  
 _npc_inabdil_  
 Default health: 1250HP  
 Ramps up speed over time, at max speed it gains massive damage and resistance, and its sword glows gold, when it melee's, missing or not itll lose this bonus, deals chaos damage if charged.  
-# <img src="./builtin_img/missing.png" width="32"/> Sakratan  
+# <img src="./premedia_icons/demo.png" width="32"/> Sakratan  
 _npc_sakratan_  
 Default health: 550HP  
 A demo with hits that apply chaos.   
 - Attacks inflict Chaos elemental damage.   
-# <img src="./builtin_img/missing.png" width="32"/> Khazaan  
+# <img src="./premedia_icons/heavy_champ.png" width="32"/> Khazaan  
 _npc_khazaan_  
 Default health: 900HP  
 Each 3rd melee attack that hits will give him 50％ more resistance upto 75％ at max.  
@@ -2298,14 +2298,14 @@ Default health: 3000HP
 Flags: Miniboss  
 When taking damage, depending onthe damage he will heal 3 allies around himself.  
 If they receive enough overheal, they will receive a permanent buff.  
-# <img src="./builtin_img/missing.png" width="32"/> Ancient Demon  
+# <img src="./premedia_icons/spy.png" width="32"/> Ancient Demon  
 _npc_ancient_demon_  
 Default health: 15000HP  
 Each time an enemy dies around them they gain HP, damage, resistance and a speed buff.  
 This also spawns a weaker smaller version of them randmly around the map.  
 Buffs stack infinitly.  
 Deals chaos damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Frost Hunter  
+# <img src="./premedia_icons/scout_fan.png" width="32"/> Frost Hunter  
 _npc_frost_hunter_  
 Default health: 1000HP  
 A scout that finally uses his scattergun, shortly.   
@@ -2315,12 +2315,12 @@ A scout that finally uses his scattergun, shortly.
 _npc_airborn_explorer_  
 Default health: 2500HP  
 Can jump and while midair they gain 3x damage, 3x range, and take 2x ranged damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Winter Sniper  
+# <img src="./premedia_icons/sniper.png" width="32"/> Winter Sniper  
 _npc_winter_sniper_  
 Default health: 1500HP  
 Flags: Support  
 A stronger Ziberian sniper which deals massive chaos damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Snowey Gunner  
+# <img src="./premedia_icons/heavy_shotgun.png" width="32"/> Snowey Gunner  
 _npc_snowey_gunner_  
 Default health: 2000HP  
 Tries to kite you, and has great health and ranged damage.  
@@ -2338,7 +2338,7 @@ A sniper that gains the interest of skinning his enemies.
 -Heals all allies around himself.   
 -Deals only ranged damage.   
 -Throws knives at enemies.  
-# <img src="./builtin_img/missing.png" width="32"/> Ziberian Miner  
+# <img src="./premedia_icons/engineer.png" width="32"/> Ziberian Miner  
 _npc_ziberian_miner_  
 Default health: 2000HP  
 A engineer back from the mines to destroy your buildings.   
@@ -2352,40 +2352,40 @@ When taking damage, depending on the damage he will heal 3 allies around himself
 If they receive enough overheal, they will receive a permanent buff.  
 Gives himself a shield sometimes on hit, and shields allies on hit aswell.  
 Deals huge chaos damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Ransacker  
+# <img src="./premedia_icons/scout_bat.png" width="32"/> Ransacker  
 _npc_ransacker_  
 Default health: 5000HP  
 Just a stronger version of Ahim.   
 -Has a ranged attack. n\-Throws a cleaver at the first enemy that's in their range.  
-# <img src="./builtin_img/missing.png" width="32"/> Hitman  
+# <img src="./premedia_icons/spy.png" width="32"/> Hitman  
 _npc_hitman_  
 Default health: 3000HP  
 A speedy spy that's a ''glass-cannon'' type of enemy.   
 -VERY fast.   
 -Dodges every second attack.   
-# <img src="./builtin_img/missing.png" width="32"/> Runover  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Runover  
 _npc_runover_  
 Default health: 17500HP  
 Ramps up speed over time, at max speed it gains massive damage and resistance, and its sword glows gold, when it melee's, missing or not itll lose this bonus, deals chaos damage if charged.  
-# <img src="./builtin_img/missing.png" width="32"/> Anarchist Enforcer  
+# <img src="./premedia_icons/sniper.png" width="32"/> Anarchist Enforcer  
 _npc_enforcer_  
 Default health: 4000HP  
 Flags: Support  
 A sniper that deals huge damage and gives bleed.  
-# <img src="./builtin_img/missing.png" width="32"/> Braindead  
+# <img src="./premedia_icons/soldier.png" width="32"/> Braindead  
 _npc_braindead_  
 Default health: 7000HP  
 Shoots 10 shots very fast with high damage, and then reloads for a long time.  
-# <img src="./builtin_img/missing.png" width="32"/> Absolute Incinirator  
+# <img src="./premedia_icons/heavy_shotgun.png" width="32"/> Absolute Incinirator  
 _npc_absolute_incinirator_  
 Default health: 7000HP  
 An enemy that kites you and also burns you with his ''shotgun''.  
-# <img src="./builtin_img/missing.png" width="32"/> Mad Doctor  
+# <img src="./premedia_icons/medic.png" width="32"/> Mad Doctor  
 _npc_mad_doctor_  
 Default health: 12000HP  
 attacks very very fast and each 3rd attack gives it resistance and a big attack cooldown to itself.  
 Each ATTACK not based on damage heals allies around themselves simular to rajul or arctic mage.  
-# <img src="./builtin_img/missing.png" width="32"/> Behemoth  
+# <img src="./premedia_icons/heavy_chief.png" width="32"/> Behemoth  
 _npc_behemoth_  
 Default health: 60000HP  
 Flags: Miniboss  
@@ -2423,7 +2423,7 @@ _npc_chaos_swordsman_
 Default health: 1500HP  
 Whiteflower’s most prestigious swordman, now afflicted by chaos.   
 -Performs a barrage of pulse attacks, gaining resistance during usage, and teleporting behind any player hit.  
-# <img src="./builtin_img/missing.png" width="32"/> Chaos Evil Demon  
+# <img src="./premedia_icons/spy.png" width="32"/> Chaos Evil Demon  
 _npc_chaos_evil_demon_  
 Default health: 15000HP  
   
@@ -2467,7 +2467,7 @@ _npc_umbral_refract_
 Default health: 22500HP  
 A fierce Umbral, ready to fight to the bitter end.   
 When hurt, leaps and fires an exploding laser at the attacker.  
-# <img src="./builtin_img/missing.png" width="32"/> Major Steam  
+# <img src="./premedia_icons/soldier_major_crits.png" width="32"/> Major Steam  
 _npc_majorsteam_  
 Default health: 300000HP  
 A giant steampunk soldier which reloads while not firing.  
@@ -2485,12 +2485,12 @@ Flags: Miniboss, Crits
 An Expidonsan warrior, infected. He Gets stronger everytime he comes back.  
 Can you cure him?  
 His ground slam (can be silenced).  
-# <img src="./builtin_img/missing.png" width="32"/> Soldier Rocketeer  
+# <img src="./premedia_icons/soldier.png" width="32"/> Soldier Rocketeer  
 _npc_zombie_soldier_grave_  
 Default health: 2000HP  
 These soldiers seem to have retained the ability to shoot.  
 -Has a ranged attack.  
-# <img src="./builtin_img/missing.png" width="32"/> Spy Facestabber  
+# <img src="./premedia_icons/spy.png" width="32"/> Spy Facestabber  
 _npc_zombie_spy_grave_  
 Default health: 4000HP  
 These spies wont even try to backstab you and outright go for your forehead.  
@@ -2501,12 +2501,12 @@ Default health: 25000HP
 A supreme being of rockets, capable of outputing extremely high damage, its also said he owns his own personal army. He posses's multiple lives, usually melee is a death sentance.  
 Teleport and dash during moonlight (can be silenced).  
 Do not fight him in any expidonsan areas...  
-# <img src="./builtin_img/missing.png" width="32"/> Soldier Barrager  
+# <img src="./premedia_icons/soldier.png" width="32"/> Soldier Barrager  
 _npc_alt_soldier_barrager_  
 Default health: 2000HP  
 A Soldier who is somewhat inteligent  
 He runs away when his clip is empty and has the ability to load multiple rockets  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Soldier Minion  
+# <img src="./premedia_icons/soldier.png" width="32"/> Xeno Soldier Minion  
 _npc_xeno_zombie_soldier_minion_grave_  
 Default health: 10HP  
 Xeno Soldier Minion  
@@ -2517,12 +2517,12 @@ Flags: Miniboss, Crits
 The superpowered warrior returns but something is up. You cured him yes?  
 He brought along a friend this time to help.  
 Laser resistance (can be silenced).  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Soldier Rocketeer  
+# <img src="./premedia_icons/soldier.png" width="32"/> Xeno Soldier Rocketeer  
 _npc_xeno_zombie_soldier_grave_  
 Default health: 3000HP  
 They shoot faster and have more health.  
 They predict your movement aswell.  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Spy Facestabber  
+# <img src="./premedia_icons/spy.png" width="32"/> Xeno Spy Facestabber  
 _npc_xeno_zombie_spy_grave_  
 Default health: 5000HP  
 Spy facestabbers are unaffected mostly.  
@@ -2544,7 +2544,7 @@ Flags: Miniboss, Crits
 Summons his army, each time he comes back he gains extra abilities.  
 Kill his army before him, otherwise he will revive and spawn more.  
 Can buff his allies with a buff after wave 30 (Silence decreases battle cry buff on himself in half).  
-# <img src="./builtin_img/missing.png" width="32"/> Medieval Elite Longbowmen  
+# <img src="./premedia_icons/sniper_bow_multi.png" width="32"/> Medieval Elite Longbowmen  
 _npc_medival_elite_longbowmen_  
 Default health: 17500HP  
 Upgraded longbowmen.  
@@ -2682,7 +2682,7 @@ The ruler of Ruina
 It is advidsable not to group up aggainst her  
 If 4 or more people are near her, she has the ability to teleport  
 In addition, on wave 60, walk in a circle to avoid her Ion spam attack.  
-# <img src="./builtin_img/missing.png" width="32"/> Dronianis  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Dronianis  
 _npc_ruina_dronianis_  
 Default health: 1250HP  
 Is a stronger variant  
@@ -2726,20 +2726,20 @@ Has a great arsenal of weapons.
 Heals when low enough and gains massive power everytime he has his fists out.  
 Finish the fight fast before he becomes too strong.  
 (Silence)Decreases his healing abit  
-# <img src="./builtin_img/missing.png" width="32"/> Perro  
+# <img src="./premedia_icons/soldier.png" width="32"/> Perro  
 _npc_perro_  
 Default health: 70000HP  
 A soldier that gets faster and deals more damage with less health.  
 - Increases damage and speed as health decreases, up to x4  
 - In Red Moon, cap is increased to x8  
-# <img src="./builtin_img/missing.png" width="32"/> Cautus  
+# <img src="./premedia_icons/scout_jumping.png" width="32"/> Cautus  
 _npc_cautus_  
 Default health: 20000HP  
 A spy that jumps around often.  
 - Periodically jumps at targets  
 - Able to backstab, dealing increased damage  
 - In Red Moon, attacks always backstab  
-# <img src="./builtin_img/missing.png" width="32"/> Archosauria  
+# <img src="./premedia_icons/sniper_sydneysleeper.png" width="32"/> Archosauria  
 _npc_archosauria_  
 Default health: 20000HP  
 Flags: Support  
@@ -2748,19 +2748,19 @@ A hunter sniper with silent and deadly toxicants.
 - Attacks inflict Chaos elemental damage  
 - Attacks inflict a debuff that increases damage taken  
 - In Red Moon, increases elemental damage and debuff duration  
-# <img src="./builtin_img/missing.png" width="32"/> Aegir  
+# <img src="./premedia_icons/pyro.png" width="32"/> Aegir  
 _npc_aegir_  
 Default health: 35000HP  
 A pyro that deals a large amount of extra damage to targets under the effects of Chaos or Jarate.  
 - Deals increased damage targets with elemental damage or certain debuffs  
 - In Red Moon, this trait is increased  
-# <img src="./builtin_img/missing.png" width="32"/> Ursus  
+# <img src="./premedia_icons/heavy_champ.png" width="32"/> Ursus  
 _npc_ursus_  
 Default health: 80000HP  
 A heavy with hits that debuff a large amount of Chaos.  
 - Attacks inflict Chaos elemental damage  
 - In Red Moon, increased elemental damage and damage against buildings  
-# <img src="./builtin_img/missing.png" width="32"/> Liberi  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Liberi  
 _npc_liberi_  
 Default health: 35000HP  
 A medic that provides invulnerability to an ally.  
@@ -2768,13 +2768,13 @@ A medic that provides invulnerability to an ally.
 - Grants invulnerability, shields, damage, attack speed, and resistance to it's nearby allies  
 - Heals target allies over max health, granting permanent buffs when over x1.5 health  
 - In Red Moon, increased buff duration and movement speed  
-# <img src="./builtin_img/missing.png" width="32"/> Aslan  
+# <img src="./premedia_icons/scout_stun.png" width="32"/> Aslan  
 _npc_aslan_  
 Default health: 25000HP  
 A fast scout that can pin players in place.  
 - Attacks inflict a debuff that decreases movement speed  
 - In Red Moon, attacks instead stun the target  
-# <img src="./builtin_img/missing.png" width="32"/> Caprinae  
+# <img src="./premedia_icons/demo.png" width="32"/> Caprinae  
 _npc_caprinae_  
 Default health: 175000HP  
 Flags: Miniboss  
@@ -2867,7 +2867,7 @@ _npc_baby_
 Default health: 300HP  
 An annoying little baby.   
 -Kills itself on contact, dealing damage  
-# <img src="./builtin_img/missing.png" width="32"/> Xeno Malfunctioning Robot  
+# <img src="./premedia_icons/heavy.png" width="32"/> Xeno Malfunctioning Robot  
 _npc_xenomalf_robot_  
 Default health: 30000HP  
 Flags: Miniboss, Crits  
@@ -2908,23 +2908,23 @@ Tower defense objective, defend it, if it dies you lose!
 _npc_bloon_  
 Default health: dynamicHP  
 Default Bloon, pop it.  
-# <img src="./builtin_img/missing.png" width="32"/> Massive Ornery Air Blimp  
+# <img src="./premedia_icons/special_blimp.png" width="32"/> Massive Ornery Air Blimp  
 _npc_moab_  
 Default health: dynamicHP  
 A Moab with high health.  
-# <img src="./builtin_img/missing.png" width="32"/> Brutal Floating Behemoth  
+# <img src="./premedia_icons/special_blimp.png" width="32"/> Brutal Floating Behemoth  
 _npc_bfb_  
 Default health: dynamicHP  
 BFB, splits into multiple MOABS.  
-# <img src="./builtin_img/missing.png" width="32"/> Zeppelin of Mighty Gargantuaness  
+# <img src="./premedia_icons/special_blimp.png" width="32"/> Zeppelin of Mighty Gargantuaness  
 _npc_zomg_  
 Default health: dynamicHP  
 ZOMG, huge and devastates buildings, but slow.  
-# <img src="./builtin_img/missing.png" width="32"/> Dark Dirigible Titan  
+# <img src="./premedia_icons/special_blimp.png" width="32"/> Dark Dirigible Titan  
 _npc_ddt_  
 Default health: dynamicHP  
 a DDT. Invis and having heavy resistances to most damage types.  
-# <img src="./builtin_img/missing.png" width="32"/> Big Airship of Doom  
+# <img src="./premedia_icons/special_blimp.png" width="32"/> Big Airship of Doom  
 _npc_bad_  
 Default health: dynamicHP  
 The Biggest of all Blimps! (for now...)  
@@ -2936,21 +2936,21 @@ A Harmless rockslime.
 -Jumps at you if close enough  
 -Spins to deal AOE damage if close  
 -Splits apart into 3 once on death  
-# <img src="./builtin_img/missing.png" width="32"/> Calcium Criminal  
+# <img src="./premedia_icons/pyro.png" width="32"/> Calcium Criminal  
 _npc_criminal_  
 Default health: 900HP  
 • Permanently transforms into a random Mob skeleton when buffed.  
    
   
 Organized crime nearly always ends in a terrible death. Just ask this guy, he didn't even last a week!  
-# <img src="./builtin_img/missing.png" width="32"/> Unpleasant Peasant  
+# <img src="./premedia_icons/pyro.png" width="32"/> Unpleasant Peasant  
 _npc_peasant_  
 Default health: 900HP  
 • Permanently transforms into a random medieval skeleton when buffed.  
    
   
 The humble peasant, a hard worker who loves his crops, loves his family, hates the plague, simple as.  
-# <img src="./builtin_img/missing.png" width="32"/> Swashbuckler Skelebones  
+# <img src="./premedia_icons/pyro.png" width="32"/> Swashbuckler Skelebones  
 _npc_flintlock_  
 Buffed&&!randomlybuffed: 4500HPDefault: 900HP• Transforms into Deadeye when buffed.  
 • Approaches their target, then stops and unloads their entire clip when close enough.  
@@ -2969,7 +2969,7 @@ Extreme skill with their crossbow, but weak to melee
 -Arrows predict your movement  
 -Surrounds and strafes around target  
 -Dealing enough melee damage in 1 hit will disarm them.  
-# <img src="./builtin_img/missing.png" width="32"/> Undead Deckhand  
+# <img src="./premedia_icons/pyro.png" width="32"/> Undead Deckhand  
 _npc_undeaddeckhand_  
 Default health: 900HP  
 • Permanently transforms into a random pirate skeleton when buffed.  
@@ -2989,7 +2989,7 @@ Default health: 1000HP
 _npc_packapunch_  
 Default health: ?  
   
-# <img src="./builtin_img/missing.png" width="32"/> Rattler  
+# <img src="./premedia_icons/pyro.png" width="32"/> Rattler  
 _npc_rattler_  
 Buffed&&!randomlybuffed: 4500HPDefault: 900HP• Transforms into Hollow Hitman when buffed.  
 • Runs to the nearest target, then stops and unloads his entire clip on them when close enough.  
@@ -3015,7 +3015,7 @@ Default health: 1000HP
 -Deals high melee damage and deals 3x damage once the debuff maxes out  
 -Applies 2 spearmen debuff each hit  
 -Will try to surround you at all times  
-# <img src="./builtin_img/missing.png" width="32"/> Brigadier Bones  
+# <img src="./premedia_icons/demo.png" width="32"/> Brigadier Bones  
 _npc_buccaneerbones_  
 Buffed&&!randomlybuffed: 30000HPDefault: 1000HP• Transforms into Boner Bomber when buffed.  
 • Fires explosive cannonballs from a distance.  
@@ -3025,14 +3025,14 @@ Buffed&&!randomlybuffed: 30000HPDefault: 1000HP• Transforms into Boner Bomber 
   
 Despite the ''crazy barbarian'' image he projects in battle, Faux-Beard is a shockingly talented inventor.  
 It takes ingenuity to make a literal handcannon that can be wielded by a skeleton WITHOUT blowing them to bits.  
-# <img src="./builtin_img/missing.png" width="32"/> Giant Armored Medibot  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Giant Armored Medibot  
 _npc_giant_armored_medic_  
 Default health: 50000HP  
 Flags: Miniboss  
 A Giant support unit of Victorian Chemical Platoon designed only for defense   
  its patient receives massive buff and never dies unless oneshot   
 It moves very slowly  
-# <img src="./builtin_img/missing.png" width="32"/> Skeletal Squire  
+# <img src="./premedia_icons/pyro.png" width="32"/> Skeletal Squire  
 _npc_skeletalsquire_  
 Buffed&&!randomlybuffed: 40000HPDefault: 20000HP• Transforms into Knightmare when buffed.  
    
@@ -3046,7 +3046,7 @@ Default health: 7500HP
 A Chemical expert of Victorian Chemical Platoon   
  Always head all of its elemental damage taken   
  fire bullets coated with armor corrosion liquid  
-# <img src="./builtin_img/missing.png" width="32"/> Spelleton  
+# <img src="./premedia_icons/pyro.png" width="32"/> Spelleton  
 _npc_archmage_  
 Buffed&&!randomlybuffed: 4500HPDefault: 900HP• Transforms into Alakablaster when buffed.  
 • Casts small fireballs from a distance.  
@@ -3077,7 +3077,7 @@ A hired hitman merc, number assosiation unknown.
 -Phases through everything  
 -Has challanger buff  
 -Shoots his gun once which if hitting, deals a stacking fear debuff.  
-# <img src="./builtin_img/missing.png" width="32"/> Contracted Motivator  
+# <img src="./premedia_icons/soldier_backup.png" width="32"/> Contracted Motivator  
 _npc_contracted_motivator_  
 Default health: 1000HP  
 A great motivator to any army  
@@ -3118,7 +3118,7 @@ A 'crab' that tries to latch onto your head, very fast and annoying.
 _npc_poisonheadcrab_  
 Default health: 200HP  
 Yet another crab that tries to latch onto your head, inflicts bleed on hit.  
-# <img src="./builtin_img/missing.png" width="32"/> Petrisis' Baron  
+# <img src="./premedia_icons/tank.png" width="32"/> Petrisis' Baron  
 _npc_petrisisbaron_  
 Default health: 1000HP  
 Flags: Miniboss, Crits  
@@ -3127,7 +3127,7 @@ It's neverending hunger works very well against barricades. The ability to regen
 _npc_zmain_poisonzombie_  
 Default health: 5000HP  
   
-# <img src="./builtin_img/missing.png" width="32"/> Sphynx  
+# <img src="./premedia_icons/medic.png" width="32"/> Sphynx  
 _npc_sphynx_  
 Default health: 1000HP  
 Flags: Miniboss, Crits  

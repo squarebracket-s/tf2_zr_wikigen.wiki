@@ -43,7 +43,7 @@ Setup time: 59s
 Wave XP: 25  
 Wave cash: $3000  
 Setup time: 59s   
- always 1 <img src="./builtin_img/missing.png" width="16"/>  [Petrisis' Baron](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-petrisis-baron)  300000HP Miniboss Crits  
+ always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Petrisis' Baron](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-petrisis-baron)  300000HP Miniboss Crits  
  2000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  9500HP  
  500 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Z-Main Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-poison-zombie)  9500HP  
  500 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  9500HP  
@@ -54,7 +54,7 @@ Setup time: 59s
 Wave XP: 25  
 Wave cash: $3000  
 Setup time: 59s   
- always 1 <img src="./builtin_img/missing.png" width="16"/>  [Sphynx](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sphynx)  450000HP Miniboss Crits  
+ always 1 <img src="./premedia_icons/medic.png" width="16"/>  [Sphynx](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sphynx)  450000HP Miniboss Crits  
  1000 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  5000HP  
  1000 <img src="./builtin_img/missing.png" width="16"/>  [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  5000HP  
  1000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Z-Main Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-poison-zombie)  5000HP  

@@ -40,7 +40,7 @@ Setup time: 30s
 ## 6  
 Wave XP: 25  
 Wave cash: $250  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  250HP  
+ 20 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  250HP  
 ## 7  
 Wave XP: 20  
 Wave cash: $200  
@@ -50,14 +50,14 @@ Wave cash: $200
 ## 8  
 Wave XP: 30  
 Wave cash: $500  
- always 1 <img src="./builtin_img/missing.png" width="16"/>  [Sphynx](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sphynx)  30000HP Miniboss Crits  
+ always 1 <img src="./premedia_icons/medic.png" width="16"/>  [Sphynx](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sphynx)  30000HP Miniboss Crits  
  5 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  10000HP  
 ## 9  
 Wave XP: 30  
 Wave cash: $200  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  1500HP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  1500HP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Petrisis' Baron](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-petrisis-baron)  1500HP Miniboss Crits  
+ 1 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  1500HP  
+ 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  1500HP  
+ 2 <img src="./premedia_icons/tank.png" width="16"/>  [Petrisis' Baron](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-petrisis-baron)  1500HP Miniboss Crits  
 ## 10  
 Wave XP: 30  
 Wave cash: $600  
@@ -94,12 +94,12 @@ Wave cash: $1250
 Setup time: 30s   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> READY OR NOT by Key After Key [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aprilfools/wave_15_shitpost.mp3)  
  always 1 <img src="repo_img/orangeheavysoul.png" width="16"/>  [Orange Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-orange-heavy)  1000000000000HP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Mecha Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-scout)  3000HP  
+ 20 <img src="./premedia_icons/scout.png" width="16"/>  [Mecha Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-scout)  3000HP  
  10 <img src="repo_img/ds_scout.png" width="16"/>  [Seaborn Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-scout)  3000HP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scout-assaulter)  3000HP  
+ 20 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scout-assaulter)  3000HP  
  20 <img src="repo_img/pistoleer.png" width="16"/>  [Pistoleer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pistoleer)  3000HP  
  20 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Initus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-initus)  3000HP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  3000HP  
+ 20 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  3000HP  
  always 1 <img src="repo_img/kevinmery.png" width="16"/>  [kevinmery2009](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kevinmery2009)  250000HP  
 ## 16  
 Wave XP: 25  
@@ -117,7 +117,7 @@ Wave XP: 50
 Wave cash: $500  
  15 <img src="repo_img/crazylady.png" width="16"/>  [Crazy Lady](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crazy-lady)  3000HP  
  15 <img src="repo_img/victoria_taser.png" width="16"/>  [Victoria Taser](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-taser)  3000HP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Aslan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aslan)  3000HP  
+ 20 <img src="./premedia_icons/scout_stun.png" width="16"/>  [Aslan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aslan)  3000HP  
 ## 19  
 Wave XP: 25  
 Wave cash: $300  
@@ -177,7 +177,7 @@ Wave cash: $555
 Wave XP: 25  
 Wave cash: $444  
  always 1 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  100000HP  
- always 1 <img src="./builtin_img/missing.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  10000HP Miniboss  
+ always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  10000HP Miniboss  
 ## 29  
 Wave XP: 25  
 Wave cash: $5000  

@@ -236,7 +236,7 @@ Wave XP: 10
 Wave cash: $261  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup8.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 41  
 Wave XP: 10  
 Wave cash: $1091  
@@ -295,7 +295,7 @@ Setup time: 30s
  20 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  8 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  20 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 51  
 Wave XP: 10  
 Wave cash: $512  
@@ -306,38 +306,38 @@ Wave XP: 10
 Wave cash: $759  
  25 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  10 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 53  
 Wave XP: 10  
 Wave cash: $424  
  80 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 54  
 Wave XP: 10  
 Wave cash: $1061  
  35 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 55  
 Wave XP: 10  
 Wave cash: $1202  
  45 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 56  
 Wave XP: 10  
 Wave cash: $605  
  40 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 57  
 Wave XP: 10  
 Wave cash: $890  
  40 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 58  
 Wave XP: 10  
 Wave cash: $1109  
  15 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  10 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 5 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 59  
 Wave XP: 10  
 Wave cash: $1040  
@@ -350,20 +350,20 @@ Wave cash: $421
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup25.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup26.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 61  
 Wave XP: 20  
 Wave cash: $552  
 Setup time: 30s   
  150 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 5 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 62  
 Wave XP: 20  
 Wave cash: $628  
  250 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  15 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 5 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 63  
 Wave XP: 20  
 Wave cash: $1348  
@@ -372,31 +372,31 @@ Wave cash: $1348
 ## 64  
 Wave XP: 20  
 Wave cash: $359  
- 6 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 6 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 65  
 Wave XP: 20  
 Wave cash: $1470  
  100 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  70 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  50 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 66  
 Wave XP: 20  
 Wave cash: $436  
- 8 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 8 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 67  
 Wave XP: 20  
 Wave cash: $445  
  8 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 8 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 8 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 68  
 Wave XP: 20  
 Wave cash: $322  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 69  
 Wave XP: 20  
 Wave cash: $627  
@@ -409,36 +409,36 @@ Wave cash: $1242
 Setup time: 30s   
  120 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  200 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 71  
 Wave XP: 20  
 Wave cash: $683  
  30 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 10 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 72  
 Wave XP: 20  
 Wave cash: $683  
  38 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 73  
 Wave XP: 20  
 Wave cash: $627  
- 8 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 8 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 74  
 Wave XP: 20  
 Wave cash: $1453  
  50 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  60 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  25 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 75  
 Wave XP: 20  
 Wave cash: $1263  
  14 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  14 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 7 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 7 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 76  
 Wave XP: 20  
 Wave cash: $588  
@@ -446,8 +446,8 @@ Wave cash: $588
 ## 77  
 Wave XP: 20  
 Wave cash: $1199  
- 11 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 11 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 5 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 78  
 Wave XP: 20  
 Wave cash: $2360  
@@ -455,125 +455,125 @@ Wave cash: $2360
  150 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  75 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  72 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 79  
 Wave XP: 20  
 Wave cash: $3283  
  500 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 80  
 Wave XP: 40  
 Wave cash: $628  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup4.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 81  
 Wave XP: 40  
 Wave cash: $2611  
 Setup time: 30s   
- 17 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 17 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 82  
 Wave XP: 40  
 Wave cash: $2305  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 10 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 5 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 83  
 Wave XP: 40  
 Wave cash: $2302  
  40 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  40 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  40 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 30 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 30 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 84  
 Wave XP: 40  
 Wave cash: $3448  
- 50 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 50 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 10 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 85  
 Wave XP: 40  
 Wave cash: $1239  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 86  
 Wave XP: 40  
 Wave cash: $781  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 5 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 87  
 Wave XP: 40  
 Wave cash: $2459  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 88  
 Wave XP: 40  
 Wave cash: $3145  
- 18 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 8 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 18 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 8 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 89  
 Wave XP: 40  
 Wave cash: $2001  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 8 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 20 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 8 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 90  
 Wave XP: 80  
 Wave cash: $168  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup9.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
  50 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
 ## 91  
 Wave XP: 80  
 Wave cash: $4019  
 Setup time: 30s   
  100 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 20 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 92  
 Wave XP: 80  
 Wave cash: $4365  
- 50 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 50 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 93  
 Wave XP: 80  
 Wave cash: $1773  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 6 <img src="./builtin_img/missing.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
+ 10 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 6 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
 ## 94  
 Wave XP: 80  
 Wave cash: $7492  
- 25 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 6 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 25 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 6 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 95  
 Wave XP: 80  
 Wave cash: $3543  
  500 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  250 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 50 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 30 <img src="./builtin_img/missing.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
+ 50 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 30 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
 ## 96  
 Wave XP: 80  
 Wave cash: $9779  
- 40 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 30 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 6 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 40 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 30 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 6 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 97  
 Wave XP: 80  
 Wave cash: $1239  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 98  
 Wave XP: 80  
 Wave cash: $9476  
- 30 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 8 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 30 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 8 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 99  
 Wave XP: 80  
 Wave cash: $2628  
- 60 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 9 <img src="./builtin_img/missing.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
+ 60 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 9 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
 ## 100  
 Wave XP: 160  
 Wave cash: $1355  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup18.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Big Airship of Doom](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-big-airship-of-doom)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Big Airship of Doom](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-big-airship-of-doom)  dynamicHP  
 # Alt Bloons TD  
   
 NPCs by: Batfoxkid, Crust  
@@ -813,7 +813,7 @@ Wave XP: 12
 Wave cash: $260  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup8.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 41  
 Wave XP: 12  
 Wave cash: $1206  
@@ -828,7 +828,7 @@ Wave cash: $329
 Wave XP: 12  
 Wave cash: $688  
  10 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 44  
 Wave XP: 12  
 Wave cash: $647  
@@ -849,7 +849,7 @@ Wave cash: $453
 Wave XP: 12  
 Wave cash: $820  
  70 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 48  
 Wave XP: 12  
 Wave cash: $994  
@@ -870,8 +870,8 @@ Wave XP: 12
 Wave cash: $1310  
 Setup time: 30s   
  8 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 51  
 Wave XP: 12  
 Wave cash: $798  
@@ -883,42 +883,42 @@ Wave cash: $915
  35 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  5 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  5 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 53  
 Wave XP: 12  
 Wave cash: $512  
  60 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 54  
 Wave XP: 12  
 Wave cash: $650  
  35 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 55  
 Wave XP: 12  
 Wave cash: $1421  
  20 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  25 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 56  
 Wave XP: 12  
 Wave cash: $665  
  40 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 5 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 57  
 Wave XP: 12  
 Wave cash: $1244  
  25 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 58  
 Wave XP: 12  
 Wave cash: $1625  
  15 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  10 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 10 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 59  
 Wave XP: 12  
 Wave cash: $1136  
@@ -931,56 +931,56 @@ Wave cash: $421
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup25.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup26.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 61  
 Wave XP: 24  
 Wave cash: $801  
 Setup time: 30s   
  57 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  8 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 15 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 62  
 Wave XP: 24  
 Wave cash: $886  
  125 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  15 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 5 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 63  
 Wave XP: 24  
 Wave cash: $1317  
  40 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  30 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  40 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 5 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 64  
 Wave XP: 24  
 Wave cash: $616  
- 6 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 6 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 65  
 Wave XP: 24  
 Wave cash: $1458  
  70 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  50 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 66  
 Wave XP: 24  
 Wave cash: $769  
- 6 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 6 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 67  
 Wave XP: 24  
 Wave cash: $655  
  20 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 6 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 6 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 68  
 Wave XP: 24  
 Wave cash: $389  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 69  
 Wave XP: 24  
 Wave cash: $647  
@@ -992,46 +992,46 @@ Wave XP: 24
 Wave cash: $1254  
 Setup time: 30s   
  100 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 6 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 6 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 71  
 Wave XP: 24  
 Wave cash: $751  
  30 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 10 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 72  
 Wave XP: 24  
 Wave cash: $752  
  38 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 73  
 Wave XP: 24  
 Wave cash: $697  
- 8 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 8 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 74  
 Wave XP: 24  
 Wave cash: $587  
  50 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  25 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 75  
 Wave XP: 24  
 Wave cash: $1607  
  50 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  14 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 76  
 Wave XP: 24  
 Wave cash: $1613  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 10 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 77  
 Wave XP: 24  
 Wave cash: $1270  
- 11 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 11 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 5 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 78  
 Wave XP: 24  
 Wave cash: $1928  
@@ -1039,130 +1039,130 @@ Wave cash: $1928
  80 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  60 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  72 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 79  
 Wave XP: 24  
 Wave cash: $3660  
  250 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 80  
 Wave XP: 48  
 Wave cash: $1310  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup4.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 81  
 Wave XP: 48  
 Wave cash: $3140  
 Setup time: 30s   
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 20 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 15 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 82  
 Wave XP: 48  
 Wave cash: $4209  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 8 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 15 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 8 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 83  
 Wave XP: 48  
 Wave cash: $1993  
  40 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  40 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
  40 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 20 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
 ## 84  
 Wave XP: 48  
 Wave cash: $4285  
- 50 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 50 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 15 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 85  
 Wave XP: 48  
 Wave cash: $1992  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 86  
 Wave XP: 48  
 Wave cash: $1406  
- 8 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 8 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 87  
 Wave XP: 48  
 Wave cash: $3238  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 5 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 88  
 Wave XP: 48  
 Wave cash: $2704  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 12 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
+ 15 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 12 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 3 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
 ## 89  
 Wave XP: 48  
 Wave cash: $2590  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 12 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 15 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 12 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 90  
 Wave XP: 96  
 Wave cash: $818  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup9.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
  50 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
 ## 91  
 Wave XP: 96  
 Wave cash: $3428  
 Setup time: 30s   
  100 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 15 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
 ## 92  
 Wave XP: 96  
 Wave cash: $4690  
- 50 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
+ 50 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 4 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
 ## 93  
 Wave XP: 96  
 Wave cash: $3502  
- 17 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 7 <img src="./builtin_img/missing.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
+ 17 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 7 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
 ## 94  
 Wave XP: 96  
 Wave cash: $8887  
- 25 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 8 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 25 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 8 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 95  
 Wave XP: 96  
 Wave cash: $2781  
  250 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
- 30 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 30 <img src="./builtin_img/missing.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
+ 30 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 30 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
 ## 96  
 Wave XP: 96  
 Wave cash: $11101  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 11 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
+ 20 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 20 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 11 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 10 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
 ## 97  
 Wave XP: 96  
 Wave cash: $1722  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
- 8 <img src="./builtin_img/missing.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
+ 2 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 8 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
 ## 98  
 Wave XP: 96  
 Wave cash: $9959  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
- 11 <img src="./builtin_img/missing.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
+ 20 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Brutal Floating Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brutal-floating-behemoth)  dynamicHP  
+ 11 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Zeppelin of Mighty Gargantuaness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zeppelin-of-mighty-gargantuaness)  dynamicHP  
 ## 99  
 Wave XP: 96  
 Wave cash: $3019  
- 30 <img src="./builtin_img/missing.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
- 9 <img src="./builtin_img/missing.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Big Airship of Doom](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-big-airship-of-doom)  dynamicHP  
+ 30 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Massive Ornery Air Blimp](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-massive-ornery-air-blimp)  dynamicHP  
+ 9 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Dark Dirigible Titan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dark-dirigible-titan)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Big Airship of Doom](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-big-airship-of-doom)  dynamicHP  
 ## 100  
 Wave XP: 160  
 Wave cash: $1535  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup18.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Big Airship of Doom](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-big-airship-of-doom)  dynamicHP  
+ 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  [Big Airship of Doom](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-big-airship-of-doom)  dynamicHP  
 # Chaos Intrusion  
 [Back to top](#modifiers)  
 Minimum level: 500.0  

@@ -345,12 +345,12 @@ Item on win: Xeno Virus Vial
  6 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-headcrab-zombie)  600HP  
  4 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-torsoless-headcrab-zombie)  400HP  
  3 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-poison-zombie)  1000HP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
+ 1 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
  3 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Xeno Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-fast-zombie)  600HP  
 ## 5  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/outside\_wasteland.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/outside_wasteland.mp3)  
  3 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Xeno Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-giant-poison-zombie)  4500HP Miniboss  
- 9 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  500HP  
+ 9 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  500HP  
 ## 6  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/outside\_wasteland.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/outside_wasteland.mp3)  
  3 <img src="repo_img/combine_pistol.png" width="16"/>  [Xeno Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-cop)  500HP  
@@ -374,7 +374,7 @@ Item on win: Xeno Virus Vial
  5 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Xeno Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-fast-zombie)  400HP  
 ## 9  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/outside\_wasteland.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/outside_wasteland.mp3)  
- always 1 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Minion](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-minion)  5000HP  
+ always 1 <img src="./premedia_icons/soldier.png" width="16"/>  [Xeno Soldier Minion](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-minion)  5000HP  
  15 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Xeno Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-fast-zombie)  1000HP  
 ## 10  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Xenostate by Universe - Tyeski [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_shared_bossmusic.mp3)  
@@ -384,7 +384,7 @@ Item on win: Xeno Virus Vial
  15 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Xeno Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-fast-zombie)  400HP  
  4 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Xeno Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-giant-poison-zombie)  4500HP Miniboss  
  1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  15000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  1200HP  
+ 10 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  1200HP  
  1 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  5000HP  
  always 1 <img src="repo_img/silvester_raid.png" width="16"/>  [Silvester](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-silvester)  30000HP Miniboss Crits  
 ## 11  
@@ -407,11 +407,11 @@ Setup time: 1m
  5 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  1600HP  
 ## 15  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/outside\_wasteland.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/outside_wasteland.mp3)  
- 7 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  11250HP Miniboss  
- 7 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  1250HP  
+ 7 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  11250HP Miniboss  
+ 7 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  1250HP  
 ## 16  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/outside\_wasteland.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/outside_wasteland.mp3)  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
+ 10 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
  15 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  1600HP  
 ## 17  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/outside\_wasteland.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/outside_wasteland.mp3)  
@@ -419,25 +419,25 @@ Setup time: 1m
  5 <img src="repo_img/combine_smg.png" width="16"/>  [Xeno Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-raider)  900HP  
  5 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  1500HP  
  5 <img src="repo_img/combine_shotgun.png" width="16"/>  [Xeno Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-shotgunner)  750HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  9000HP Miniboss  
+ 5 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  9000HP Miniboss  
  3 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Xeno Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-giant-poison-zombie)  10000HP Miniboss  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-swordsman)  3500HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
+ 10 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-swordsman)  3500HP  
+ 5 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
  5 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  1750HP  
 ## 18  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/outside\_wasteland.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/outside_wasteland.mp3)  
- 25 <img src="./builtin_img/missing.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  25000HP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-swordsman)  1750HP  
+ 25 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
+ 1 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  25000HP  
+ 20 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-swordsman)  1750HP  
 ## 19  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/outside\_wasteland.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/outside_wasteland.mp3)  
  2 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  40000HP Miniboss  
- 8 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  11250HP Miniboss  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-swordsman)  1750HP  
- 25 <img src="./builtin_img/missing.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
+ 8 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  11250HP Miniboss  
+ 20 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-swordsman)  1750HP  
+ 25 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
  2 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Xeno Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-giant-poison-zombie)  10000HP Miniboss  
  1 <img src="repo_img/combine_pistol.png" width="16"/>  [Xeno Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-cop)  20000HP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  3500HP  
+ 1 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  3500HP  
  10 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  1750HP  
 ## 20  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Xenostate by Universe - Tyeski [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_shared_bossmusic.mp3)  
@@ -445,145 +445,145 @@ Setup time: 1m
  5 <img src="repo_img/combine_smg.png" width="16"/>  [Xeno Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-raider)  800HP  
  5 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  1500HP  
  5 <img src="repo_img/combine_shotgun.png" width="16"/>  [Xeno Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-shotgunner)  750HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  9000HP Miniboss  
+ 5 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  9000HP Miniboss  
  1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  17500HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-swordsman)  1750HP  
+ 10 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-swordsman)  1750HP  
  15 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  1500HP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  2500HP  
+ 2 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  2500HP  
  15 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  1750HP  
  2 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  30000HP Miniboss  
- 7 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  1250HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
+ 7 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  1250HP  
+ 5 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
  1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  50000HP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  50000HP  
+ 1 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  50000HP  
  always 1 <img src="repo_img/silvester_raid.png" width="16"/>  [Silvester](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-silvester)  150000HP Miniboss Crits  
 ## 21  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Setup time: 1m   
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  1500HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-engineer-deconstructor)  3000HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  3000HP  
+ 5 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  1500HP  
+ 5 <img src="./premedia_icons/engineer.png" width="16"/>  [Xeno Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-engineer-deconstructor)  3000HP  
+ 5 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  3000HP  
  1 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  75000HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  5000HP  
+ 5 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  5000HP  
 ## 22  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
- 7 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-engineer-deconstructor)  3000HP  
+ 7 <img src="./premedia_icons/engineer.png" width="16"/>  [Xeno Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-engineer-deconstructor)  3000HP  
  30 <img src="repo_img/combine_pistol.png" width="16"/>  [Xeno Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-cop)  3000HP  
- 7 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  3000HP  
- 7 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4500HP  
+ 7 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  3000HP  
+ 7 <img src="./premedia_icons/soldier.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4500HP  
 ## 23  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  6000HP  
+ 15 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  6000HP  
  10 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  25000HP Miniboss  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  4500HP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  1250HP  
+ 10 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  4500HP  
+ 20 <img src="./premedia_icons/demo.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  1250HP  
 ## 24  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  1500HP  
- 7 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-engineer-deconstructor)  3000HP  
+ 10 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  1500HP  
+ 7 <img src="./premedia_icons/engineer.png" width="16"/>  [Xeno Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-engineer-deconstructor)  3000HP  
  1 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Xeno Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-giant-poison-zombie)  10000HP Miniboss  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  35000HP  
- 30 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Spy Facestabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-facestabber)  4500HP  
- 7 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  3000HP  
- 7 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  6000HP  
+ 1 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  35000HP  
+ 30 <img src="./premedia_icons/spy.png" width="16"/>  [Xeno Spy Facestabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-facestabber)  4500HP  
+ 7 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  3000HP  
+ 7 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  6000HP  
 ## 25  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  1500HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  3000HP  
+ 10 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  1500HP  
+ 10 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  3000HP  
  1 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  75000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  3000HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-heavy-brawler)  22500HP Miniboss  
+ 10 <img src="./premedia_icons/soldier.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  3000HP  
+ 5 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-heavy-brawler)  22500HP Miniboss  
 ## 26  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  3000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  3000HP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  10000HP Miniboss  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  40000HP  
- 25 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  1455HP  
+ 20 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  3000HP  
+ 10 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  3000HP  
+ 2 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  10000HP Miniboss  
+ 2 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  40000HP  
+ 25 <img src="./premedia_icons/demo.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  1455HP  
 ## 27  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4500HP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4000HP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  3000HP  
- 35 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  1455HP  
+ 10 <img src="./premedia_icons/soldier.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4000HP  
+ 10 <img src="./premedia_icons/soldier.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4500HP  
+ 15 <img src="./premedia_icons/soldier.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4000HP  
+ 15 <img src="./premedia_icons/soldier.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  3000HP  
+ 35 <img src="./premedia_icons/demo.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  1455HP  
 ## 28  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  37500HP Miniboss  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4000HP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  1455HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4500HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  3000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-heavy-brawler)  26250HP Miniboss  
+ 2 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  37500HP Miniboss  
+ 10 <img src="./premedia_icons/soldier.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4000HP  
+ 20 <img src="./premedia_icons/demo.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  1455HP  
+ 10 <img src="./premedia_icons/soldier.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4500HP  
+ 10 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  3000HP  
+ 10 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-heavy-brawler)  26250HP Miniboss  
 ## 29  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> vo/mvm\_mann\_up\_mode01.mp3 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
  10 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  30000HP Miniboss  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  9000HP  
+ 20 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  9000HP  
 ## 30  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Xenostate by Universe - Tyeski [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_shared_bossmusic.mp3)  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Spy Facestabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-facestabber)  5000HP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4000HP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  1455HP  
+ 20 <img src="./premedia_icons/spy.png" width="16"/>  [Xeno Spy Facestabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-facestabber)  5000HP  
+ 15 <img src="./premedia_icons/soldier.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  4000HP  
+ 15 <img src="./premedia_icons/demo.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  1455HP  
  2 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  25000HP  
  1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  35000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  3000HP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  4000HP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  1500HP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-heavy-brawler)  26250HP Miniboss  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-engineer-deconstructor)  3000HP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  5000HP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  225000HP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  50000HP  
+ 10 <img src="./premedia_icons/soldier.png" width="16"/>  [Xeno Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-rocketeer)  3000HP  
+ 15 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  4000HP  
+ 15 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  1500HP  
+ 15 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-heavy-brawler)  26250HP Miniboss  
+ 15 <img src="./premedia_icons/engineer.png" width="16"/>  [Xeno Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-engineer-deconstructor)  3000HP  
+ 15 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  5000HP  
+ 1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  225000HP  
+ 1 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  50000HP  
  always 1 <img src="repo_img/silvester_raid.png" width="16"/>  [Silvester](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-silvester)  650000HP Miniboss Crits  
 ## 31  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Setup time: 1m   
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Spy Thief](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-thief)  15000HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  17500HP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  15000HP  
+ 15 <img src="./premedia_icons/spy.png" width="16"/>  [Xeno Spy Thief](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-thief)  15000HP  
+ 5 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  17500HP  
+ 20 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  15000HP  
 ## 32  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
  5 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  120000HP  
  1 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Xeno Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fast-zombie)  30000HP  
 ## 33  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
- 12 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-demoknight-main)  16500HP  
- 12 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-sniper-main)  20000HP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  15000HP  
- 12 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Spy Trickstabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-trickstabber)  14000HP  
+ 12 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-demoknight-main)  16500HP  
+ 12 <img src="./premedia_icons/sniper.png" width="16"/>  [Xeno Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-sniper-main)  20000HP  
+ 15 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  15000HP  
+ 12 <img src="./premedia_icons/spy.png" width="16"/>  [Xeno Spy Trickstabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-trickstabber)  14000HP  
 ## 34  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-demoknight-main)  16500HP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  15000HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  50000HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  127500HP Miniboss  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Half Cloaked Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-half-cloaked-spy)  22000HP  
+ 20 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-demoknight-main)  16500HP  
+ 20 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  15000HP  
+ 5 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  50000HP  
+ 5 <img src="./premedia_icons/pyro.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  127500HP Miniboss  
+ 15 <img src="./premedia_icons/spy.png" width="16"/>  [Xeno Half Cloaked Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-half-cloaked-spy)  22000HP  
 ## 35  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
  5 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  85000HP  
  3 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  65000HP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  100000HP  
- 25 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  20000HP  
+ 1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  100000HP  
+ 25 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  20000HP  
 ## 36  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
  20 <img src="repo_img/medic_main.png" width="16"/>  [Xeno Battle Medic Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-battle-medic-main)  30000HP  
  15 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  110000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  16000HP  
- 30 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  3000HP  
+ 10 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  16000HP  
+ 30 <img src="./premedia_icons/demo.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  3000HP  
 ## 37  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Xenostate by Universe - Tyeski [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_shared_bossmusic.mp3)  
  always 1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  100000HP  
- 40 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  30000HP  
+ 40 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  30000HP  
 ## 38  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Xenostate by Universe - Tyeski [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_shared_bossmusic.mp3)  
  always 1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  120000HP  
- 60 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  40000HP  
+ 60 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  40000HP  
 ## 39  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Xenostate by Universe - Tyeski [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_shared_bossmusic.mp3)  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/wave\_music/wave\_60\_prepare.mp3 [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/wave_60_prepare.mp3)  
- always 1 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  100000HP  
- 30 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  40000HP  
+ always 1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  100000HP  
+ 30 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  40000HP  
 ## 40  
 Wave XP: 500  
 Setup time: 1m   
@@ -597,94 +597,94 @@ Setup time: 1m
  2 <img src="repo_img/combine_smg.png" width="16"/>  [Xeno Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-raider)  60000HP  
  2 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  60000HP  
  2 <img src="repo_img/combine_shotgun.png" width="16"/>  [Xeno Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-shotgunner)  60000HP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  187500HP Miniboss  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-swordsman)  90000HP  
+ 2 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  187500HP Miniboss  
+ 2 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-swordsman)  90000HP  
  2 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  60000HP  
  1 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  300000HP Miniboss  
  1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  300000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Spy Facestabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-facestabber)  35000HP  
- 30 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  6000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  35000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  35000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-heavy-brawler)  127500HP Miniboss  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-engineer-deconstructor)  35000HP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  175000HP  
+ 10 <img src="./premedia_icons/spy.png" width="16"/>  [Xeno Spy Facestabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-facestabber)  35000HP  
+ 30 <img src="./premedia_icons/demo.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  6000HP  
+ 10 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  35000HP  
+ 10 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  35000HP  
+ 10 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-heavy-brawler)  127500HP Miniboss  
+ 10 <img src="./premedia_icons/engineer.png" width="16"/>  [Xeno Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-engineer-deconstructor)  35000HP  
+ 1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  175000HP  
  10 <img src="repo_img/medic_main.png" width="16"/>  [Xeno Battle Medic Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-battle-medic-main)  35000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Spy Thief](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-thief)  35000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-demoknight-main)  35000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Half Cloaked Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-half-cloaked-spy)  35000HP  
- 7 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  127500HP Miniboss  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  35000HP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-sniper-main)  25000HP  
+ 10 <img src="./premedia_icons/spy.png" width="16"/>  [Xeno Spy Thief](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-thief)  35000HP  
+ 10 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-demoknight-main)  35000HP  
+ 10 <img src="./premedia_icons/spy.png" width="16"/>  [Xeno Half Cloaked Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-half-cloaked-spy)  35000HP  
+ 7 <img src="./premedia_icons/pyro.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  127500HP Miniboss  
+ 15 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  35000HP  
+ 20 <img src="./premedia_icons/sniper.png" width="16"/>  [Xeno Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-sniper-main)  25000HP  
  15 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  110000HP  
  1 <img src="repo_img/spy_x10_main.png" width="16"/>  [Xeno X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-x10-spy-main)  750000HP  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  100000HP  
+ 1 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  100000HP  
  always 1 <img src="repo_img/silvester_raid.png" width="16"/>  [Silvester](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-silvester)  2500000HP Miniboss Crits  
 ## 41  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> npc/fast\_zombie/fz\_alertfar1.wav <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
  10 <img src="repo_img/spy_x10_main.png" width="16"/>  [Xeno X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-x10-spy-main)  100000HP  
- 30 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  100000HP  
- 30 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  100000HP  
+ 30 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  100000HP  
+ 30 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  100000HP  
 ## 42  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  300000HP Miniboss  
- 50 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-sniper-main)  100000HP  
+ 20 <img src="./premedia_icons/pyro.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  300000HP Miniboss  
+ 50 <img src="./premedia_icons/sniper.png" width="16"/>  [Xeno Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-sniper-main)  100000HP  
  10 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  100000HP  
 ## 43  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
  10 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Xeno Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-headcrab-zombie)  125000HP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  120000HP  
+ 15 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  120000HP  
  2 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  100000HP  
 ## 44  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
  30 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  150000HP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  1000000HP  
+ 4 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  1000000HP  
 ## 45  
 Wave cash: $15000  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Xenostate by Universe - Tyeski [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_shared_bossmusic.mp3)  
  always 1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  2500000HP  
  always 1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  2000000HP  
- always 1 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  2000000HP  
+ always 1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  2000000HP  
  always 1 <img src="repo_img/spy_x10_main.png" width="16"/>  [Xeno X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-x10-spy-main)  1500000HP  
 ## 46  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Wave cash: $2500  
  20 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  150000HP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  100000HP  
+ 20 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  100000HP  
  25 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  100000HP  
 ## 47  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Wave cash: $2500  
- 23 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  250000HP Miniboss  
+ 23 <img src="./premedia_icons/pyro.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  250000HP Miniboss  
  10 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  500000HP  
 ## 48  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Wave cash: $3000  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  250000HP  
+ 15 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  250000HP  
  5 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  500000HP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  200000HP  
+ 15 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  200000HP  
  25 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  150000HP  
 ## 49  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Wave cash: $4000  
  15 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  750000HP  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  500000HP  
+ 15 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  500000HP  
 ## 50  
 Wave cash: $25000  
 Setup time: 1m   
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  500000HP  
+ 3 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  500000HP  
  always 1 <img src="repo_img/mrx.png" width="16"/>  [Vivithorn](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vivithorn)  15000000HP Miniboss Crits  
 ## 51  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Setup time: 1m   
 Wave cash: $3000  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  450000HP  
- 23 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  500000HP Miniboss  
- 15 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  300000HP  
- 2 <img src="./builtin_img/missing.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  1000000HP  
+ 15 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  450000HP  
+ 23 <img src="./premedia_icons/pyro.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  500000HP Miniboss  
+ 15 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  300000HP  
+ 2 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  1000000HP  
 ## 52  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombie\_riot/abandoned\_lab/music/inside\_lab.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/inside_lab.mp3)  
 Wave cash: $3000  
@@ -696,17 +696,17 @@ Wave cash: $3000
  15 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  1000000HP  
 ## 54  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Xenostate by Universe - Tyeski [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/xeno_raid/xeno_shared_bossmusic.mp3)  
- 13 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  600000HP  
+ 13 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  600000HP  
  8 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  300000HP  
- 8 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  400000HP  
+ 8 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  400000HP  
  8 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  1200000HP  
- 4 <img src="./builtin_img/missing.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  1500000HP  
+ 4 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  1500000HP  
  always 1 <img src="repo_img/heavy_champ_vac_blast.png" width="16"/>  [Xeno Lab Security](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-lab-security)  4000000HP Normal Miniboss  
- 3 <img src="./builtin_img/missing.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  1500000HP  
+ 3 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  1500000HP  
  7 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  1200000HP  
- 7 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  400000HP  
+ 7 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  400000HP  
  7 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  300000HP  
- 12 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  600000HP  
+ 12 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  600000HP  
 ## 55  
 Setup time: 1m   
 Wave XP: 1500  

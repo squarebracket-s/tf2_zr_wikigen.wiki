@@ -66,9 +66,9 @@ Setup time: 30s
 Wave XP: 20  
 Wave cash: $200  
 Setup time: 15s   
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-brawler)  2000HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  2000HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Mecha Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-heavy)  2000HP  
+ 5 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-brawler)  2000HP  
+ 5 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  2000HP  
+ 5 <img src="./premedia_icons/heavy.png" width="16"/>  [Mecha Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-heavy)  2000HP  
 ## 12  
 Wave XP: 20  
 Wave cash: $300  
@@ -78,13 +78,13 @@ Wave cash: $300
 Wave XP: 15  
 Wave cash: $150  
  2 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Arctic Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-arctic-mage)  2500HP Miniboss  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Snowey Gunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-snowey-gunner)  1500HP  
+ 20 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Snowey Gunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-snowey-gunner)  1500HP  
 ## 14  
 Wave XP: 15  
 Wave cash: $200  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-heavy-brawler)  20000HP Miniboss  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-heavy-brawler)  20000HP Miniboss  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Mecha Giant Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-giant-heavy)  20000HP Miniboss  
+ 1 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-heavy-brawler)  20000HP Miniboss  
+ 1 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-heavy-brawler)  20000HP Miniboss  
+ 1 <img src="./premedia_icons/heavy.png" width="16"/>  [Mecha Giant Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-giant-heavy)  20000HP Miniboss  
 ## 15  
 Wave XP: 50  
 Wave cash: $1250  
@@ -92,11 +92,11 @@ Setup time: 30s
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_song29.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_song31.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
  10 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Arctic Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-arctic-mage)  1200HP Miniboss  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Mecha Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-heavy)  750HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  750HP  
+ 10 <img src="./premedia_icons/heavy.png" width="16"/>  [Mecha Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-heavy)  750HP  
+ 10 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  750HP  
  10 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  500HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-brawler)  750HP  
- 50 <img src="./builtin_img/missing.png" width="16"/>  [Mecha Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-scout)  10HP  
+ 10 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-brawler)  750HP  
+ 50 <img src="./premedia_icons/scout.png" width="16"/>  [Mecha Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-scout)  10HP  
 ## 16  
 Wave XP: 25  
 Wave cash: $2000  
@@ -106,14 +106,14 @@ Setup time: 25s
 Wave XP: 25  
 Wave cash: $500  
 Setup time: 25s   
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Snowey Gunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-snowey-gunner)  3000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Absolute Incinirator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-absolute-incinirator)  3000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Minigun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-minigun-assisa)  3000HP  
+ 10 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Snowey Gunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-snowey-gunner)  3000HP  
+ 10 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Absolute Incinirator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-absolute-incinirator)  3000HP  
+ 10 <img src="./premedia_icons/heavy.png" width="16"/>  [Minigun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-minigun-assisa)  3000HP  
 ## 18  
 Wave XP: 50  
 Wave cash: $500  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Mecha Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-heavy)  3000HP  
- 20 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  3000HP  
+ 20 <img src="./premedia_icons/heavy.png" width="16"/>  [Mecha Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-heavy)  3000HP  
+ 20 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  3000HP  
  20 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  3000HP  
 ## 19  
 Wave XP: 25  
@@ -131,14 +131,14 @@ Wave XP: 25
 Wave cash: $700  
 Setup time: 15s   
  5 <img src="repo_img/teutons.png" width="16"/>  [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  5000HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  5000HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  5000HP  
+ 5 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  5000HP  
+ 5 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  5000HP  
 ## 22  
 Wave XP: 50  
 Wave cash: $500  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-demoknight-main)  5000HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Inabdil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inabdil)  3000HP  
- 5 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-demoknight-main)  5000HP  
+ 5 <img src="./premedia_icons/demoknight.png" width="16"/>  [Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-demoknight-main)  5000HP  
+ 5 <img src="./premedia_icons/demoknight.png" width="16"/>  [Inabdil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inabdil)  3000HP  
+ 5 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-demoknight-main)  5000HP  
 ## 23  
 Wave XP: 25  
 Wave cash: $500  
@@ -169,7 +169,7 @@ Wave cash: $800
 ## 28  
 Wave XP: 25  
 Wave cash: $700  
- 1 <img src="./builtin_img/missing.png" width="16"/>  [Mecha Engineer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-engineer)  50000HP  
+ 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Mecha Engineer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-engineer)  50000HP  
 ## 29  
 Wave XP: 25  
 Wave cash: $999  
@@ -206,7 +206,7 @@ Wave cash: $800
 ## 33  
 Wave XP: 50  
 Wave cash: $1042  
- 100 <img src="./builtin_img/missing.png" width="16"/>  [Medieval Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-brawler)  20000HP  
+ 100 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Medieval Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-brawler)  20000HP  
 ## 34  
 Wave XP: 50  
 Wave cash: $1337  
@@ -217,8 +217,8 @@ Wave XP: 50
 Wave cash: $2024  
 Setup time: 30s   
  15 <img src="repo_img/sniper_camper_1.png" width="16"/>  [Skin Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-skin-hunter)  20000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  15000HP  
- 10 <img src="./builtin_img/missing.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  15000HP  
+ 10 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  15000HP  
+ 10 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  15000HP  
 ## 36  
 Wave XP: 75  
 Wave cash: $1000  
@@ -236,7 +236,7 @@ Wave cash: $1000
 ## 39  
 Wave XP: 50  
 Wave cash: $1069  
- 100 <img src="./builtin_img/missing.png" width="16"/>  [Absolute Incinirator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-absolute-incinirator)  25000HP  
+ 100 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Absolute Incinirator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-absolute-incinirator)  25000HP  
 ## 40  
 Wave XP: 75  
 Wave cash: $1750  
