@@ -1,23 +1,23 @@
 **Available tags:** 
+ - #AoE  
  - #DoT  
- - #Survival  
- - #Brusts  
- - #DPS  
- - #Crowd-Control  
+ - #Defense  
  - #Cash-Recovery  
  - #AOE  
- - #Summon  
- - #AoE  
- - #Defense  
- - #Support  
- - #Debuff  
  - #Mobility  
- - #RNG  
- - #Fast-Recovery  
- - #Burst  
+ - #Survival  
+ - #DPS  
  - #Melee  
+ - #Burst  
+ - #Support  
  - #Knockback  
+ - #Debuff  
+ - #Summon  
+ - #Crowd-Control  
+ - #Brusts  
+ - #Fast-Recovery  
  - #Healing  
+ - #RNG  
 ## Weapons  
 ### Ranged Weapons  
 #### Grenade  
@@ -449,6 +449,14 @@ Your M1 CD will show you how long untill it will cool off again.
   
 **Paps**  
 [Super Star Shooter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Weapon_Paps#super-star-shooter-9ad2)  
+  #### Brick  
+#Burst  
+Author: Artvin  
+$25000  
+ - Throw bricks that can headshot enemies  
+ - On headshot, gain a tempomary buff that on bodyshots, deals headshot damage (This doesnt extend the buff)  
+ - This buff also increases attackspeed.  
+  
   ### Melee Weapons  
 #### Knife  
 #DPS #Burst #DoT  

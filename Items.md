@@ -33,6 +33,7 @@
     [Boomstick](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#boomstick)  
     [Heavy Particle Rifle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#heavy-particle-rifle)  
     [Star Shooter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#star-shooter)  
+    [Brick](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#brick)  
    Melee Weapons  
     [Knife](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#knife)  
     [Hammer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/Item_Data#hammer)  

@@ -3150,6 +3150,98 @@ _npc_wandering_spirit_
 Default health: Miniboss health scaling (Base 50.0HP)  
 Spirit that couldnt move on, free it.  
 Deals Massive damage, heals on attack, if it hits 4 players it splits apart.  
+# <img src="repo_img/kevinmery.png" width="32"/> kevinmery2009  
+_npc_kevinmery2009_  
+Default health: 700HP  
+  
+# <img src="repo_img/matrix_agent_thompson.png" width="32"/> Agent Thompson  
+_npc_agent_thompson_  
+Default health: 700HP  
+Flags: Miniboss, Crits  
+Independent Agent.  
+Appears to have the ability to teleport behind the enemy on hit.  
+# <img src="repo_img/matrix_twin.png" width="32"/> Twin No.  
+_npc_twins_  
+Default health: 700HP  
+We are getting aggravated.  
+Yes we are.  
+They share the same characteristics and skill sets.  
+Better focus on one of them to prevent them from fully healing back.  
+# <img src="repo_img/matrix_agent_johnson.png" width="32"/> Agent Johnson  
+_npc_agent_johnson_  
+Default health: 700HP  
+Independent Agent.  
+Adapts very fast to the type of damage he takes.  
+Better have a balanced team of melee and ranged users.  
+# <img src="repo_img/omega.png" width="32"/> Omega  
+_npc_omega_raid_  
+Default health: 1000000HP  
+Flags: Miniboss, Crits  
+He has come to save Bob from Whiteflower's Soldiers.  
+The unfortunate part? He thinks you're a part of them.  
+Despite performing hand-to-hand combat, he still keeps his trusty Rocket Launcher with him.  
+After enough hits, his hands will start generating enough energy to perform a powerful attack.  
+# <img src="./builtin_img/missing.png" width="32"/> Overlord The Last  
+_npc_overlord_rogue_  
+Default health: 100000HP  
+He thinks youre for his crown aswell...  
+His fire is global range and has a LOS check.  
+Stands when appearing for a while.  
+# <img src="./builtin_img/missing.png" width="32"/> Bladedance The Betrayed  
+_npc_bladedance_  
+Default health: 1500000HP  
+What can be as strong as Bob?  
+# <img src="repo_img/flowering_darkness.png" width="32"/> W.F. Flowering Darkness  
+_npc_whiteflower_flowering_darkness_  
+Default health: 300HP  
+Flags: Miniboss  
+Whiteflower's second in command.   
+-Fires 3 magic bolts, with 2 of them having homing.   
+-Spawns afterimages that shoot the 3 magic bolts.  
+# <img src="repo_img/whiteflower.png" width="32"/> Whiteflower The Traitor  
+_npc_whiteflower_boss_  
+Default health: 300HP  
+Flags: Miniboss, Crits  
+-Drops gernades that heal allies and hurts enemies in it range.  
+# <img src="repo_img/void_vhxis.png" width="32"/> Vhxis  
+_npc_vhxis_  
+Default health: 30000HP  
+Flags: Miniboss  
+The void keeper, killing him is not a good idea...  
+(Silence makes voidbuff weaker)  
+# <img src="repo_img/lelouch.png" width="32"/> Lelouch  
+_npc_lelouch_  
+Default health: 1250HP  
+Flags: Miniboss, Crits  
+  
+# <img src="repo_img/rbf_reila.png" width="32"/> Reila  
+_npc_boss_reila_  
+Default health: 3000HP  
+Flags: Miniboss, Crits  
+Former Almagest researcher, now trying to   
+close the rifts and contain the Void at all costs.   
+Controls the Construct while active, and permanently gains resistance whenever it is reset  
+# <img src="repo_img/rbf_jkei.png" width="32"/> Jkei  
+_npc_almagest_jkei_  
+Default health: 3000HP  
+Flags: Miniboss, Crits  
+Ruthless leader of the Almagest squad sent into the Curtain.   
+Their motives remain unclear.   
+Deals void damage, and summons drones to deal chaos damage.   
+After losing a certain amount of HP, becomes invulernerable until the current wave is defeated.  
+# <img src="repo_img/shadowingdarkness.png" width="32"/> Shadowing Darkness, The Ruler  
+_npc_shadowing_darkness_boss_  
+Default health: 300HP  
+Flags: Miniboss, Crits  
+Ruler of the Umbrals. Keeper of the Purgatory Throne. Culprit behind the Void outbreaks.   
+Trapped inside the Curtain, she lost her mind long ago.   
+She must be stopped at all costs.  
+She gives necrosis on most of her abilities.  
+# <img src="repo_img/zilius.png" width="32"/> Zilius  
+_npc_zilius_  
+Default health: 25000HP  
+Flags: Miniboss, Crits  
+  
 # <img src="repo_img/mb_guln.png" width="32"/> Guln the Fallen One  
 _npc_fallen_warrior_  
 Default health: Miniboss health scaling (Base 100.0HP)  
@@ -3207,10 +3299,6 @@ Default health: 550HP
 # <img src="repo_img/orangeheavysoul.png" width="32"/> Orange Heavy  
 _npc_orange_heavy_  
 Default health: 1000000000000HP  
-  
-# <img src="repo_img/kevinmery.png" width="32"/> kevinmery2009  
-_npc_kevinmery2009_  
-Default health: 700HP  
   
 # <img src="repo_img/blueheavysoul.png" width="32"/> Blue Heavy  
 _npc_blue_heavy_  
@@ -3321,12 +3409,6 @@ _npc_giant_knockout_
 Default health: 5000HP  
 Flags: Miniboss  
 Much more powerful than any regular Agents, humans are stronger than AI after-all...  
-# <img src="repo_img/matrix_agent_thompson.png" width="32"/> Agent Thompson  
-_npc_agent_thompson_  
-Default health: 700HP  
-Flags: Miniboss, Crits  
-Independent Agent.  
-Appears to have the ability to teleport behind the enemy on hit.  
 # <img src="repo_img/matrix_pyro_plague.png" width="32"/> Agent Tyler  
 _npc_agent_tyler_  
 Default health: 700HP  
@@ -3389,13 +3471,6 @@ Stronger variant of Agent Dave.
 -Has a ranged attack.   
 -Attacks inflict Corruption Debuff.   
 -Able to go into a reflecting state, turning himself green, and reflects damage taken back to the attacker.  
-# <img src="repo_img/matrix_twin.png" width="32"/> Twin No.  
-_npc_twins_  
-Default health: 700HP  
-We are getting aggravated.  
-Yes we are.  
-They share the same characteristics and skill sets.  
-Better focus on one of them to prevent them from fully healing back.  
 # <img src="repo_img/matrix_spy.png" width="32"/> Agent Chris  
 _npc_agent_chris_  
 Default health: 700HP  
@@ -3445,12 +3520,6 @@ Stronger variant of Agent Wayne.
 -Has a ranged attack.   
 -Attacks inflict Corruption Debuff.   
 -Able to go into a reflecting state, turning himself green, and reflects damage taken back to the attacker.  
-# <img src="repo_img/matrix_agent_johnson.png" width="32"/> Agent Johnson  
-_npc_agent_johnson_  
-Default health: 700HP  
-Independent Agent.  
-Adapts very fast to the type of damage he takes.  
-Better have a balanced team of melee and ranged users.  
 # <img src="repo_img/matrix_scout.png" width="32"/> Agent Todd  
 _npc_agent_todd_  
 Default health: 700HP  
@@ -3560,11 +3629,3 @@ This Knight does not belong here.
 A thick fog enters the room with the Knight.  
 The Knight applies 3 permanent buffs on every enemy.  
 Better not leave him as the last one alive...  
-# <img src="repo_img/omega.png" width="32"/> Omega  
-_npc_omega_raid_  
-Default health: 1000000HP  
-Flags: Miniboss, Crits  
-He has come to save Bob from Whiteflower's Soldiers.  
-The unfortunate part? He thinks you're a part of them.  
-Despite performing hand-to-hand combat, he still keeps his trusty Rocket Launcher with him.  
-After enough hits, his hands will start generating enough energy to perform a powerful attack.  
