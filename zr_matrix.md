@@ -68,7 +68,7 @@ Wave cash: $300
 Wave XP: 100  
 Wave cash: $1000  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Burly Brawl by Juno Reactor, Don Davis [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/matrix/burlybrawl.mp3)  
-always 1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-smith)  3000HP Miniboss Crits  
+always 1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-smith)  2500HP Miniboss Crits  
 15 <img src="repo_img/matrix_scout.png" width="16"/>  [Agent John](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-john)  700HP  
 15 <img src="repo_img/matrix_spy.png" width="16"/>  [Agent James](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-james)  700HP  
 15 <img src="repo_img/matrix_sniper_agility.png" width="16"/>  [Agent Chase](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-chase)  700HP  

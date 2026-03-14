@@ -701,7 +701,7 @@ Wave cash: $3000
 8 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  400000HP  
 8 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  1200000HP  
 4 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  1500000HP  
-always 1 <img src="repo_img/heavy_champ_vac_blast.png" width="16"/>  [Xeno Lab Security](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-lab-security)  4000000HP Normal Miniboss  
+always 1 <img src="repo_img/heavy_champ_vac_blast.png" width="16"/>  [Xeno Lab Security](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-lab-security)  1000000HP Normal Miniboss  
 3 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  1500000HP  
 7 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  1200000HP  
 7 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  400000HP  

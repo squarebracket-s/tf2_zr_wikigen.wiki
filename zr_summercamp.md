@@ -64,7 +64,7 @@ Wave cash: $600
 Setup time: 30s   
 always 1 <img src="repo_img/cyanheavysoul.png" width="16"/>  [Cyan Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cyan-heavy)  1000000000000HP  
 1 <img src="repo_img/kahmlstein.png" width="16"/>  [Kahmlstein?](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kahmlstein?)  15000HP Miniboss Crits  
-always 1 <img src="repo_img/male07.png" width="16"/>  [Male 07](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-male-07)  100000HP  
+always 1 <img src="repo_img/male07.png" width="16"/>  [Male 07](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-male-07)  50000HP  
 ## 11  
 Wave XP: 20  
 Wave cash: $200  

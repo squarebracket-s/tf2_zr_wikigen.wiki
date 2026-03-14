@@ -2650,7 +2650,7 @@ Flags: Miniboss
 Gates that seem to be opening up on their own...or are they?  
 Portal Gates teleport foes that you may or may not have went up against in the past.  
 Living beings that are deemed too weak get refragmented.  
-# <img src="repo_img/cat.png" width="32"/> C.A.T.  
+# <img src="repo_img/cat_new.png" width="32"/> C.A.T.  
 _npc_cat_  
 Default health: 5000HP  
 Flags: Miniboss, Crits  
@@ -2662,7 +2662,7 @@ Default health: 700HP
 Flags: Miniboss, Crits  
 A.R.I.S. never makes an appearance in the main laboratories unless C.A.T. fails to fulfill its task, or if it requires assistance.  
  but since C.A.T. was never assumed to fail its task, A.R.I.S. was never equipped with any high defense mechanisms to deal with intruders.  
-# <img src="repo_img/chimera.png" width="32"/> C.H.I.M.E.R.A.  
+# <img src="repo_img/chimera_new.png" width="32"/> C.H.I.M.E.R.A.  
 _npc_chimera_  
 Default health: 700HP  
 Flags: Miniboss, Crits  
@@ -2928,14 +2928,77 @@ a DDT. Invis and having heavy resistances to most damage types.
 _npc_bad_  
 Default health: dynamicHP  
 The Biggest of all Blimps! (for now...)  
-# <img src="repo_img/glug_slime.png" width="32"/> Glug  
-_npc_glug_  
+# <img src="./premedia_icons/pyro.png" width="32"/> Undead Deckhand  
+_npc_undeaddeckhand_  
+Default health: 900HP  
+• Permanently transforms into a random pirate skeleton when buffed.  
+   
+  
+Whenever someone would surrender to Faux-Beard's crew in combat, they would be spared, then immediately recruited.  
+These poor fools would typically spend the rest of their very short futures assigned to cleaning the poop deck  
+before dying in combat, never given any equipment until proving their loyalty in battle.  
+# <img src="repo_img/combine_elite.png" width="32"/> Voided W.F. Elite  
+_npc_voided_combine_soldier_elite_  
+Default health: 1500HP  
+A W.F. Elite controled by the void.  
+-Has a ranged attack and reloads.   
+-Shoots 3 explosive projectiles one after another.  
+# <img src="repo_img/matrix_engineer_reflect.png" width="32"/> Agent Dave  
+_npc_agent_dave_  
+Default health: 700HP  
+He has the ability to reflect incoming attacks, gaining insane resistance under reflect.   
+-Has a ranged attack.   
+-Attacks inflict Corruption Debuff.   
+-Able to go into a reflecting state, turning himself green, and reflects damage taken back to the attacker.  
+# <img src="repo_img/chaos_gunmen.png" width="32"/> Chaos Gunman  
+_npc_chaos_gunmen_  
 Default health: 1000HP  
-A Harmless rockslime.  
--Jumps around randomly  
--Jumps at you if close enough  
--Spins to deal AOE damage if close  
--Splits apart into 3 once on death  
+-Fires a barrage of bullets dealing immensive damage  
+-Predicts if enemy is too close.  
+-Stands still while attacking  
+-Kites around you while not shooting  
+# <img src="repo_img/pap.png" width="32"/> Pack-a-Punch  
+_npc_packapunch_  
+Default health: ?  
+  
+# <img src="repo_img/mb_miku.png" width="32"/> Ravaging Intellectual  
+_npc_ravaging_intellectual_  
+Default health: Miniboss health scaling (Base 40.0HP)  
+Flags: Miniboss, Crits  
+A promise is a promise.  
+Applies a buff on hit against you.  
+Has an aura that gives the buff to allies.  
+When losing a life, spawns a clone that does the same as him, and always attacks the same target.  
+Sometimes teleports all allies to a location.  
+# <img src="./premedia_icons/pyro.png" width="32"/> Basic Bones  
+_npc_basicbones_  
+Buffed&&!randomlybuffed: 600HPDefault: 300HPAn average resident of Necropolis, who decided to join the Necropolain Armed Forces as an excuse to see the mortal realm one last time.  
+# <img src="./premedia_icons/pyro.png" width="32"/> Brittle Bones  
+_npc_brittlebones_  
+Buffed&&!randomlybuffed: 300HPDefault: 100HPBest not to ponder why this Necropolain is so small. Even better not to consider why there are so many...  
+# <img src="./premedia_icons/demo.png" width="32"/> Brigadier Bones  
+_npc_buccaneerbones_  
+Buffed&&!randomlybuffed: 30000HPDefault: 1000HP• Transforms into Boner Bomber when buffed.  
+• Fires explosive cannonballs from a distance.  
+• Will retreat if enemies get too close.  
+• Deals huge damage to buildings.  
+   
+  
+Despite the ''crazy barbarian'' image he projects in battle, Faux-Beard is a shockingly talented inventor.  
+It takes ingenuity to make a literal handcannon that can be wielded by a skeleton WITHOUT blowing them to bits.  
+# <img src="./premedia_icons/pyro.png" width="32"/> Beefy Bones  
+_npc_beefybones_  
+Buffed&&!randomlybuffed: 2000HPDefault: 1000HPMost Beefy Bones are deceased weightlifters, whose strength carried over into the afterlife.  
+They've always hated cardio, though, so they aren't very fast.  
+# <img src="./premedia_icons/pyro.png" width="32"/> Rattler  
+_npc_rattler_  
+Buffed&&!randomlybuffed: 4500HPDefault: 900HP• Transforms into Hollow Hitman when buffed.  
+• Runs to the nearest target, then stops and unloads his entire clip on them when close enough.  
+• Runs away to reload once out of ammo.  
+   
+  
+''Sure, sure, my aim MIGHT be bad,'' says one Rattler, ''but does it REALLY matter when I have so many bullets?''  
+They would have lived if they didn't waste all of their ammo in their shootout with the cops.  
 # <img src="./premedia_icons/pyro.png" width="32"/> Calcium Criminal  
 _npc_criminal_  
 Default health: 900HP  
@@ -2950,6 +3013,64 @@ Default health: 900HP
    
   
 The humble peasant, a hard worker who loves his crops, loves his family, hates the plague, simple as.  
+# <img src="./premedia_icons/pyro.png" width="32"/> Skeletal Squire  
+_npc_skeletalsquire_  
+Buffed&&!randomlybuffed: 40000HPDefault: 20000HP• Transforms into Knightmare when buffed.  
+   
+  
+The common riff-raff of medieval armies: the noble squire.  
+Is he great with his sword? Nope. Is he only there because being a peasant sucks? Yep.  
+Did it work out for him? He's a resident of Necropolis now, so take a wild guess.  
+# <img src="./premedia_icons/pyro.png" width="32"/> Aleraiser  
+_npc_aleraiser_  
+Default health: 5000HP  
+• Tosses bottles of ale at allies, which explode, healing nearby allies with a chance to permanently buff them.  
+• Enters a psychotic rampage when no non-healer allies are alive.  
+   
+  
+There's not a whole lot in this world that a pirate loves more than ale.  
+Even in death, with no organs or tastebuds, they've found a way to enjoy it!  
+# <img src="./premedia_icons/pyro.png" width="32"/> Bone Brewer  
+_npc_alchemist_  
+Default health: 15000HP  
+• Tosses potions at nearby allies, which heal them with a small chance to permanently buff them.  
+• Enters a psychotic rampage when all non-healer allies are dead.  
+   
+  
+Alchemy is a difficult field, which draws people in with promises of gold, then crushes them under the weight of its complexity.  
+Sometimes, though, it just outright kills them when they accidentally make toxic gas. Whoops!  
+# <img src="./premedia_icons/pyro.png" width="32"/> Novice Necromancer  
+_npc_necromancer_  
+Buffed&&!randomlybuffed: 25000HPDefault: 5000HP• Transforms into Bringer of Bones when buffed.  
+• Periodically casts necrotic energy from the sky, which summons Unpleasant Peasants.  
+• Can only have 4 Peasants at once.  
+   
+  
+Due to how Necropolis works, the art of necromancy, as is commonly understood, is impossible.  
+In reality, what we view as necromancy is merely a manifestation of one's arcane energy in the form of a living puppet.  
+# <img src="./premedia_icons/pyro.png" width="32"/> Fearsome Fool  
+_npc_jester_  
+Buffed&&!randomlybuffed: 600HPDefault: 300HP• Transforms into Servant of Mondo when buffed.  
+• Juggles two bombs, which it will throw at the same target once it is holding both of them.  
+• Deals huge building damage.  
+   
+  
+Not all kings have the patience to recognize ''Jester's Privilege''.  
+In fact, none of them do if you ask one of these guys!  
+They don't mind, though. The afterlife has given them plenty of time to master juggling.  
+# <img src="./premedia_icons/pyro.png" width="32"/> Buccaneer Bones  
+_npc_calciumcorsair_  
+Buffed&&!randomlybuffed: 4000HPDefault: 1500HP• Transforms into Calcium Corsair when buffed.  
+   
+  
+What they lack in trained swordsmanship, pirates more than make up for in boldness.  
+This typically results in the pirate's death in combat, but you can bet Faux-Beard's crew always took some of those filthy landlubbers down with them.  
+# <img src="repo_img/victoria_shotgunner.png" width="32"/> Chemical Specialist  
+_npc_chemical_specialist_  
+Default health: 7500HP  
+A Chemical expert of Victorian Chemical Platoon   
+ Always head all of its elemental damage taken   
+ fire bullets coated with armor corrosion liquid  
 # <img src="./premedia_icons/pyro.png" width="32"/> Swashbuckler Skelebones  
 _npc_flintlock_  
 Buffed&&!randomlybuffed: 4500HPDefault: 900HP• Transforms into Deadeye when buffed.  
@@ -2961,91 +3082,6 @@ Buffed&&!randomlybuffed: 4500HPDefault: 900HP• Transforms into Deadeye when bu
 No pirate gang would be complete without flintlock!  
 Faux-Beard's deranged crew tend to overload their guns.  
 ''More balls means more kills,'' they say, ''it's not that hard to understand.''  
-# <img src="repo_img/crossbow.png" width="32"/> Skilled Crossbowman  
-_npc_skilled_crossbowman_  
-Default health: 1000HP  
-Extreme skill with their crossbow, but weak to melee  
--attacks in bursts of 3 arrows  
--Arrows predict your movement  
--Surrounds and strafes around target  
--Dealing enough melee damage in 1 hit will disarm them.  
-# <img src="./premedia_icons/pyro.png" width="32"/> Undead Deckhand  
-_npc_undeaddeckhand_  
-Default health: 900HP  
-• Permanently transforms into a random pirate skeleton when buffed.  
-   
-  
-Whenever someone would surrender to Faux-Beard's crew in combat, they would be spared, then immediately recruited.  
-These poor fools would typically spend the rest of their very short futures assigned to cleaning the poop deck  
-before dying in combat, never given any equipment until proving their loyalty in battle.  
-# <img src="repo_img/chaos_gunmen.png" width="32"/> Chaos Gunman  
-_npc_chaos_gunmen_  
-Default health: 1000HP  
--Fires a barrage of bullets dealing immensive damage  
--Predicts if enemy is too close.  
--Stands still while attacking  
--Kites around you while not shooting  
-# <img src="repo_img/pap.png" width="32"/> Pack-a-Punch  
-_npc_packapunch_  
-Default health: ?  
-  
-# <img src="./premedia_icons/pyro.png" width="32"/> Rattler  
-_npc_rattler_  
-Buffed&&!randomlybuffed: 4500HPDefault: 900HP• Transforms into Hollow Hitman when buffed.  
-• Runs to the nearest target, then stops and unloads his entire clip on them when close enough.  
-• Runs away to reload once out of ammo.  
-   
-  
-''Sure, sure, my aim MIGHT be bad,'' says one Rattler, ''but does it REALLY matter when I have so many bullets?''  
-They would have lived if they didn't waste all of their ammo in their shootout with the cops.  
-# <img src="repo_img/mb_miku.png" width="32"/> Ravaging Intellectual  
-_npc_ravaging_intellectual_  
-Default health: Miniboss health scaling (Base 40.0HP)  
-Flags: Miniboss, Crits  
-A promise is a promise.  
-Applies a buff on hit against you.  
-Has an aura that gives the buff to allies.  
-When losing a life, spawns a clone that does the same as him, and always attacks the same target.  
-Sometimes teleports all allies to a location.  
-# <img src="./builtin_img/missing.png" width="32"/> Almagest Proxima  
-_npc_almagest_proxima_  
-Default health: 1000HP  
--Starts with high armor and 5 shields  
--Heals its own kind near eachother  
--Deals high melee damage and deals 3x damage once the debuff maxes out  
--Applies 2 spearmen debuff each hit  
--Will try to surround you at all times  
-# <img src="./premedia_icons/demo.png" width="32"/> Brigadier Bones  
-_npc_buccaneerbones_  
-Buffed&&!randomlybuffed: 30000HPDefault: 1000HP• Transforms into Boner Bomber when buffed.  
-• Fires explosive cannonballs from a distance.  
-• Will retreat if enemies get too close.  
-• Deals huge damage to buildings.  
-   
-  
-Despite the ''crazy barbarian'' image he projects in battle, Faux-Beard is a shockingly talented inventor.  
-It takes ingenuity to make a literal handcannon that can be wielded by a skeleton WITHOUT blowing them to bits.  
-# <img src="./premedia_icons/medic_uber.png" width="32"/> Giant Armored Medibot  
-_npc_giant_armored_medic_  
-Default health: 50000HP  
-Flags: Miniboss  
-A Giant support unit of Victorian Chemical Platoon designed only for defense   
- its patient receives massive buff and never dies unless oneshot   
-It moves very slowly  
-# <img src="./premedia_icons/pyro.png" width="32"/> Skeletal Squire  
-_npc_skeletalsquire_  
-Buffed&&!randomlybuffed: 40000HPDefault: 20000HP• Transforms into Knightmare when buffed.  
-   
-  
-The common riff-raff of medieval armies: the noble squire.  
-Is he great with his sword? Nope. Is he only there because being a peasant sucks? Yep.  
-Did it work out for him? He's a resident of Necropolis now, so take a wild guess.  
-# <img src="repo_img/victoria_shotgunner.png" width="32"/> Chemical Specialist  
-_npc_chemical_specialist_  
-Default health: 7500HP  
-A Chemical expert of Victorian Chemical Platoon   
- Always head all of its elemental damage taken   
- fire bullets coated with armor corrosion liquid  
 # <img src="./premedia_icons/pyro.png" width="32"/> Spelleton  
 _npc_archmage_  
 Buffed&&!randomlybuffed: 4500HPDefault: 900HP• Transforms into Alakablaster when buffed.  
@@ -3056,12 +3092,66 @@ Buffed&&!randomlybuffed: 4500HPDefault: 900HP• Transforms into Alakablaster wh
 Necropolis is an inherently magical society which simply could not exist without magic.  
 Many Necropolains dedicate their afterlives to worshipping and researching this magic.  
 These guys are newbies, but they're on the right track!  
+# <img src="./premedia_icons/pyro.png" width="32"/> Godfather Grimme  
+_npc_boss_godfather_  
+Default health: 50000HP  
+Flags: Miniboss  
+• Can fire both SMGs independently at different targets.  
+• Can order a hit on a specific enemy, forcing all nearby NPC allies to target that enemy.  
+• Has a heavy kick which deals knockback, and a dirty kick which stuns the target.  
+   
+  
+One of the Four Great Rulers of Necropolis.  
+Some of his mobsters ran with him during their mortal lives, others joined him in Necropolis, all are loyal.  
+# <img src="./premedia_icons/pyro.png" width="32"/> Captain Faux-Beard, Terror of the Dead Sea  
+_npc_boss_captain_  
+Default health: 500000HP  
+Flags: Miniboss  
+• Can slam his anchor down, dealing huge damage within a short radius.  
+• Can rapidly fire cannonballs.  
+• Can throw his anchor, which bounces several times, dealing AOE damage and knockback.  
+• Can rally his troops, healing and buffing them.  
+   
+  
+One of the Four Great Rulers of Necropolis.  
+As talented in the workshop as he is on the battlefield, Faux-Beard built his ship by himself.  
+# <img src="./premedia_icons/pyro.png" width="32"/> Lordread, Royal Executioner of Necropolis  
+_npc_boss_executioner_  
+Default health: 50000HP  
+Flags: Miniboss  
+• Melee attack one-shots, and will halve your downed HP.  
+• Can spin wildly, dealing rapid damage and drawing enemies in.  
+• When at low health, will call upon lightning which summons allies.  
+   
+  
+In life, Lordread was a beloved warrior king, known for his skills as a master warlock.  
+As one of the Four Great Rulers of Necropolis, he is responsible for slaying those infected by Chaos.  
+# <img src="repo_img/mb_reaper.png" width="32"/> The Reaper  
+_npc_reaper_  
+Default health: dynamicHP  
+• Melee deals huge damage and can hit multiple targets.  
+• Teleports at certain HP thresholds.  
+• Becomes faster the further away his target is.  
+• Takes bonus damage from his target, but is resistant to all else.  
+• Is stunned if his target dodges a melee swing.  
+   
+  
+Unlike the other Great Rulers of Necropolis, The Reaper does not lead an army.  
+He must be REALLY confident... or really lazy.  
 # <img src="repo_img/victoria_basebreaker.png" width="32"/> Barbaric Teardown  
 _npc_barbaric_teardown_  
 Default health: 1000HP  
 Fellow outposts base demolisher's.  
 -First 3 hits deal bonus damage  
 These 3 hits deal much higher building damage.  
+# <img src="repo_img/crossbow.png" width="32"/> Skilled Crossbowman  
+_npc_skilled_crossbowman_  
+Default health: 1000HP  
+Extreme skill with their crossbow, but weak to melee  
+-attacks in bursts of 3 arrows  
+-Arrows predict your movement  
+-Surrounds and strafes around target  
+-Dealing enough melee damage in 1 hit will disarm them.  
 # <img src="repo_img/demon_devoter.png" width="32"/> Demon Devoter  
 _npc_demon_devoter_  
 Default health: 1000HP  
@@ -3069,14 +3159,13 @@ A warrior dealing with the demons that got possed by chaos.
 -Once losing his life he will enrage and fullheal  
 This buff lasts only for a few seconds.  
 -This can be canceled by dealing enough damage at once, or stunning him and then killing him.  
-# <img src="repo_img/agent_61.png" width="32"/> Agent 61  
-_npc_agent_61_  
-Default health: 5000HP  
-A hired hitman merc, number assosiation unknown.  
--Will find the weakest target on the map and focus them  
--Phases through everything  
--Has challanger buff  
--Shoots his gun once which if hitting, deals a stacking fear debuff.  
+# <img src="repo_img/battlefield_supplier.png" width="32"/> Battlefield Supplier  
+_npc_battlefield_supplier_  
+Default health: 600HP  
+Hired supplier.  
+-Has a supply drop every 15 seconds when placed down  
+-This supplydrop heals & buffs everyone, benifits their own team more.  
+-Is slower and gets resistance while holding the supplydrop.  
 # <img src="./premedia_icons/soldier_backup.png" width="32"/> Contracted Motivator  
 _npc_contracted_motivator_  
 Default health: 1000HP  
@@ -3094,6 +3183,64 @@ Manned Catapult to demolish buildings
 -Has a great deviation  
 -Attacks buildings with high priority  
 -Collision hurts targets  
+# <img src="repo_img/possesed_armor.png" width="32"/> Demon Possesed Armor  
+_npc_demon_possesed_armor_  
+Default health: 1000HP  
+Flags: Miniboss  
+An armor possesing a giant warrior.  
+-Has 2 lives  
+-If he loses his life, he splits apart and his armor and he attacks seperatly  
+-This can be canceled by dealing enough damage at once, or stunning him and then killing him.  
+# <img src="repo_img/victoria_bulldozer.png" width="32"/> Demolitionist  
+_npc_demolitionist_  
+Default health: 12000HP  
+Heavy melee unit of Victorian Chemical Platoon   
+Swings a massive hammer to create and explosion that deals MASSIVE damage to buildings  
+# <img src="./premedia_icons/medic_uber.png" width="32"/> Giant Armored Medibot  
+_npc_giant_armored_medic_  
+Default health: 50000HP  
+Flags: Miniboss  
+A Giant support unit of Victorian Chemical Platoon designed only for defense   
+ its patient receives massive buff and never dies unless oneshot   
+It moves very slowly  
+# <img src="repo_img/glug_slime.png" width="32"/> Glug  
+_npc_glug_  
+Default health: 1000HP  
+A Harmless rockslime.  
+-Jumps around randomly  
+-Jumps at you if close enough  
+-Spins to deal AOE damage if close  
+-Splits apart into 3 once on death  
+# <img src="repo_img/behemoth_behemoth.png" width="32"/> Behemoth Behemoth  
+_npc_behemoth_behemoth_  
+Default health: 600000HP  
+Flags: Miniboss  
+A Bigger Behemoth, too many vitamins.  
+-Deals chaos damage on hit  
+-Has AOE swings  
+-Immune to Headshots  
+# <img src="repo_img/cursed_king.png" width="32"/> Cursed King  
+_npc_cursed_king_  
+Default health: 1000HP  
+A king that delt too many deals  
+-Each 1％ life lost boosts the king with minor buffs for 10 seconds, stacking  
+-Once below 25％ health, enrages more and gains the chaos buff  
+Its recommended to slowly take him out, not with burst.  
+# <img src="repo_img/victoria_aviator.png" width="32"/> Victoria Gasleader  
+_npc_gasleader_  
+Default health: 50000HP  
+Victorian Chemical Platoon leader.   
+ applies armor corrosion elemental damage near while his armor is up   
+Pulls out a sword that applies more armor corrosion damage on 3rd hit when its target gets close   
+Becomes stronger as near allies die  
+# <img src="./builtin_img/missing.png" width="32"/> Almagest Proxima  
+_npc_almagest_proxima_  
+Default health: 1000HP  
+-Starts with high armor and 5 shields  
+-Heals its own kind near eachother  
+-Deals high melee damage and deals 3x damage once the debuff maxes out  
+-Applies 2 spearmen debuff each hit  
+-Will try to surround you at all times  
 # <img src="repo_img/mrx.png" width="32"/> Vivithorn  
 _npc_xeno_mrx_  
 Default health: 20000000HP  
@@ -3360,13 +3507,6 @@ This agent starts extremely slow, but gains velocity over time, uncapped.
 -Has a ranged attack.   
 -Attacks inflict Corruption Debuff.   
 -Gains more movement speed over time.  
-# <img src="repo_img/matrix_engineer_reflect.png" width="32"/> Agent Dave  
-_npc_agent_dave_  
-Default health: 700HP  
-He has the ability to reflect incoming attacks, gaining insane resistance under reflect.   
--Has a ranged attack.   
--Attacks inflict Corruption Debuff.   
--Able to go into a reflecting state, turning himself green, and reflects damage taken back to the attacker.  
 # <img src="repo_img/matrix_demoman_plague.png" width="32"/> Agent Graham  
 _npc_agent_graham_  
 Default health: 700HP  
@@ -3584,12 +3724,6 @@ Default health: 700HP
 Strongest variant of Agent Chris.   
 -Has a ranged attack.   
 -Attacks inflict Corruption Debuff.  
-# <img src="repo_img/combine_elite.png" width="32"/> Voided W.F. Elite  
-_npc_voided_combine_soldier_elite_  
-Default health: 1500HP  
-A W.F. Elite controled by the void.  
--Has a ranged attack and reloads.   
--Shoots 3 explosive projectiles one after another.  
 # <img src="repo_img/combine_pistol.png" width="32"/> Voided Metro Cop  
 _npc_voided_combine_police_pistol_  
 Default health: 550HP  

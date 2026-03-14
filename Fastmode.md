@@ -2242,7 +2242,7 @@ always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://g
 3 <img src="./premedia_icons/sniper.png" width="16"/>  [Aperture Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-sniper)  1000HP Support  
 6 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Aperture Halter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-halter)  3500HP Miniboss  
 1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  18000HP  
-always 1 <img src="repo_img/cat.png" width="16"/>  [C.A.T.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.a.t.)  140000HP Miniboss Crits  
+always 1 <img src="repo_img/cat_new.png" width="16"/>  [C.A.T.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.a.t.)  140000HP Miniboss Crits  
 ## 11  
 Setup time: 1m   
 always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
@@ -2375,7 +2375,7 @@ always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builde
 8 <img src="./premedia_icons/demo.png" width="16"/>  [Aperture Devastator V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-devastator-v2)  8000HP  
 1 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  100000HP  
 always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Aperture Spokesman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-spokesman)  300000HP  
-always 1 <img src="repo_img/chimera.png" width="16"/>  [C.H.I.M.E.R.A.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.h.i.m.e.r.a.)  1500000HP Miniboss Crits  
+always 1 <img src="repo_img/chimera_new.png" width="16"/>  [C.H.I.M.E.R.A.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.h.i.m.e.r.a.)  1500000HP Miniboss Crits  
 ## 31  
 Setup time: 1m   
 always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  

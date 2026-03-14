@@ -112,6 +112,7 @@ always 1 <img src="repo_img/matrix_agent_johnson.png" width="16"/>  [Agent Johns
 always 1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-smith)  5500000HP Miniboss Crits  
 always 1 <img src="repo_img/omega.png" width="16"/>  [Omega](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-omega)  6000000HP Miniboss Crits  
 always 1 <img src="repo_img/corruptedbarney.png" width="16"/>  [Corrupted Barney](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-corrupted-barney)  1400000HP Miniboss Crits  
+3 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  150000HP  
 always 1 <img src="repo_img/mrx.png" width="16"/>  [Vivithorn](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vivithorn)  5000000HP Miniboss Crits  
 always 1 <img src="repo_img/nemesis_boss.png" width="16"/>  [Calmaticus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-calmaticus)  4000000HP Miniboss Crits  
 always 1 <img src="repo_img/mrx.png" width="16"/>  [Vivithorn](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vivithorn)  6000000HP Miniboss Crits  
@@ -214,7 +215,7 @@ always 1 <img src="repo_img/alaxios.png" width="16"/>  [God Alaxios](https://git
 always 1 <img src="repo_img/sensal_raid.png" width="16"/>  [Sensal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sensal)  75000HP Miniboss Crits  
 always 1 <img src="repo_img/donner.png" width="16"/>  [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  27300HP Miniboss Crits  
 always 1 <img src="repo_img/nemal_1.png" width="16"/>  [Nemal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nemal)  90000HP Miniboss Crits  
-always 1 <img src="repo_img/cat.png" width="16"/>  [C.A.T.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.a.t.)  140000HP Miniboss Crits  
+always 1 <img src="repo_img/cat_new.png" width="16"/>  [C.A.T.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.a.t.)  140000HP Miniboss Crits  
 always 1 <img src="repo_img/raid_unspeakable.png" width="16"/>  [Unspeakable](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-unspeakable)  100000HP Miniboss Crits  
 always 1 <img src="repo_img/victoria_atomizer_raid.png" width="16"/>  [Victoria Atomizer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-atomizer)  70000HP Miniboss Crits  
 always 1 <img src="repo_img/twirl.png" width="16"/>  [Twirl](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twirl)  115000HP  
@@ -244,7 +245,7 @@ always 1 <img src="repo_img/alaxios.png" width="16"/>  [God Alaxios](https://git
 always 1 <img src="repo_img/sensal_raid.png" width="16"/>  [Sensal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sensal)  1250000HP Miniboss Crits  
 always 1 <img src="repo_img/donner.png" width="16"/>  [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  845000HP Miniboss Crits  
 always 1 <img src="repo_img/nemal_1.png" width="16"/>  [Nemal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nemal)  1100000HP Miniboss Crits  
-always 1 <img src="repo_img/chimera.png" width="16"/>  [C.H.I.M.E.R.A.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.h.i.m.e.r.a.)  2000000HP Miniboss Crits  
+always 1 <img src="repo_img/chimera_new.png" width="16"/>  [C.H.I.M.E.R.A.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.h.i.m.e.r.a.)  2000000HP Miniboss Crits  
 always 1 <img src="repo_img/raid_unspeakable.png" width="16"/>  [Unspeakable](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-unspeakable)  1600000HP Miniboss Crits  
 always 1 <img src="repo_img/victoria_harrison_raid.png" width="16"/>  [Victoria Harrison](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-harrison)  1900000HP Miniboss Crits  
 always 1 <img src="repo_img/twirl.png" width="16"/>  [Twirl](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twirl)  1900000HP  
@@ -312,9 +313,9 @@ always 1 <img src="repo_img/victoria_atomizer_raid.png" width="16"/>  [Victoria 
 always 1 <img src="repo_img/victoria_huscarls_raid.png" width="16"/>  [Victoria Huscarls](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-huscarls)  5000000HP Miniboss Crits  
 always 1 <img src="repo_img/victoria_harrison_raid.png" width="16"/>  [Victoria Harrison](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-harrison)  6000000HP Miniboss Crits  
 always 1 <img src="repo_img/victoria_castellan_raid.png" width="16"/>  [Victoria Castellan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-castellan)  7000000HP Miniboss Crits  
-always 1 <img src="repo_img/cat.png" width="16"/>  [C.A.T.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.a.t.)  6000000HP Miniboss Crits  
+always 1 <img src="repo_img/cat_new.png" width="16"/>  [C.A.T.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.a.t.)  6000000HP Miniboss Crits  
 always 1 <img src="repo_img/aris.png" width="16"/>  [A.R.I.S.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-a.r.i.s.)  5500000HP Miniboss Crits  
-always 1 <img src="repo_img/chimera.png" width="16"/>  [C.H.I.M.E.R.A.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.h.i.m.e.r.a.)  4000000HP Miniboss Crits  
+always 1 <img src="repo_img/chimera_new.png" width="16"/>  [C.H.I.M.E.R.A.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.h.i.m.e.r.a.)  4000000HP Miniboss Crits  
 always 1 <img src="repo_img/vincent_1.png" width="16"/>  [Vincent](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vincent)  7000000HP Miniboss Crits  
 ## 6  
 Setup time: 1m   
@@ -326,6 +327,7 @@ always 1 <img src="repo_img/kahmlstein.png" width="16"/>  [Chaos Kahmlstein](htt
 ## 7  
 Setup time: 1m   
 always 1 <img src="repo_img/vincent_1.png" width="16"/>  [Vincent](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vincent)  5000000HP Miniboss Crits  
+3 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  150000HP  
 always 1 <img src="repo_img/mrx.png" width="16"/>  [Vivithorn](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vivithorn)  5000000HP Miniboss Crits  
 always 1 <img src="repo_img/nemesis_boss.png" width="16"/>  [Calmaticus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-calmaticus)  4000000HP Miniboss Crits  
 always 1 <img src="repo_img/mrx.png" width="16"/>  [Vivithorn](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vivithorn)  6000000HP Miniboss Crits  

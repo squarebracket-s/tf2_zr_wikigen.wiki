@@ -1,23 +1,23 @@
 **Available tags:** 
- - #AoE  
- - #DoT  
- - #Defense  
- - #Cash-Recovery  
  - #AOE  
- - #Mobility  
- - #Survival  
- - #DPS  
+ - #Cash-Recovery  
+ - #DoT  
  - #Melee  
- - #Burst  
  - #Support  
- - #Knockback  
- - #Debuff  
- - #Summon  
- - #Crowd-Control  
  - #Brusts  
- - #Fast-Recovery  
  - #Healing  
+ - #Mobility  
+ - #Crowd-Control  
+ - #Burst  
+ - #Summon  
+ - #Survival  
+ - #Fast-Recovery  
+ - #AoE  
+ - #Defense  
+ - #DPS  
  - #RNG  
+ - #Debuff  
+ - #Knockback  
 ## Weapons  
 ### Ranged Weapons  
 #### Grenade  
@@ -1394,10 +1394,11 @@ You cannot use the ability because you do not have system permission.
 #Survival #Melee #Debuff #Support #Knockback  
 Author: eno, Unknown(fish), artvin  
 $1000  
-Kit has no self resistance, you instead have high hp regen as youre a doctor.  
+Kit has no self resistance, you instead have high hp regen as you're a doctor.  
 Your pistol cannot reload.  
 Debuff the enemy with your M2, a melee attack.  
 On melee hit, gain ammo.  
+You revive allies 30％ faster.  
   
   #### The Blitzkrieg  
 #DPS #AOE  
