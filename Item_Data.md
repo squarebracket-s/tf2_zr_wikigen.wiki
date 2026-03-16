@@ -1,23 +1,23 @@
 **Available tags:** 
- - #AOE  
- - #Cash-Recovery  
- - #DoT  
- - #Melee  
- - #Support  
- - #Brusts  
- - #Healing  
- - #Mobility  
- - #Crowd-Control  
- - #Burst  
- - #Summon  
- - #Survival  
  - #Fast-Recovery  
- - #AoE  
- - #Defense  
- - #DPS  
  - #RNG  
- - #Debuff  
+ - #Healing  
+ - #Survival  
+ - #Burst  
+ - #Mobility  
  - #Knockback  
+ - #DPS  
+ - #Support  
+ - #Defense  
+ - #Melee  
+ - #Summon  
+ - #Debuff  
+ - #DoT  
+ - #Cash-Recovery  
+ - #Crowd-Control  
+ - #AoE  
+ - #AOE  
+ - #Brusts  
 ## Weapons  
 ### Ranged Weapons  
 #### Grenade  
@@ -2168,7 +2168,7 @@ Level: 28
   
 $0  
 Level: 5  
-You can now see the armor of fellow allies via their shield.  
+You can now see the armor of fellow allies via a bar above their head.  
   
   ##### Building Health Forcer  
   
