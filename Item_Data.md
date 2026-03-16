@@ -1,22 +1,22 @@
 **Available tags:** 
- - #DPS  
- - #Brusts  
  - #Fast-Recovery  
- - #Support  
- - #Mobility  
+ - #Summon  
+ - #Knockback  
  - #Melee  
+ - #DPS  
+ - #Crowd-Control  
+ - #Defense  
+ - #Mobility  
+ - #RNG  
  - #AOE  
  - #Cash-Recovery  
- - #Knockback  
  - #Debuff  
- - #Burst  
- - #Summon  
- - #RNG  
  - #AoE  
+ - #Support  
+ - #Brusts  
+ - #Burst  
  - #DoT  
  - #Survival  
- - #Defense  
- - #Crowd-Control  
  - #Healing  
 ## Weapons  
 ### Ranged Weapons  
