@@ -8,8 +8,9 @@
  **Legend**
  - `☖` All Damage
  - `☛` Melee Damage
- - `➶` Ranged Damage
- _Documentation only:_
+ - `➶` Ranged Damage  
+
+_Documentation only:_
  - `↗` Speed
  - `⤡` Size
  
