@@ -37,5 +37,6 @@
 - [zr_matrix](zr_matrix)  
 - [zr_towncenter](zr_towncenter)  
 - [zr_novaprospekt](zr_novaprospekt)  
-<sub>Code parsed at 16:37:20 17.03.2026 H:M:S D.M.Y</sub>  
+
+<sub>Code parsed at 16:42:35 17.03.2026 H:M:S D.M.Y UTC</sub>  
 <sub>Source repository commit [artvin01/TF2-Zombie-Riot@`7a35af852`](https://github.com/artvin01/TF2-Zombie-Riot/commit/7a35af852db0c0ffe39f1bd5fa682475142b05b2)</sub>

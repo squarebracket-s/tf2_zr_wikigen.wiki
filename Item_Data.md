@@ -1,23 +1,23 @@
 **Available tags:** 
- - #Support  
- - #DoT  
  - #Cash-Recovery  
- - #AoE  
- - #AOE  
- - #Mobility  
- - #Survival  
- - #Crowd-Control  
- - #Summon  
- - #Defense  
- - #Melee  
- - #Brusts  
- - #Burst  
- - #RNG  
- - #Healing  
- - #DPS  
- - #Debuff  
  - #Fast-Recovery  
+ - #AOE  
+ - #AoE  
+ - #Debuff  
+ - #DPS  
+ - #Survival  
+ - #Summon  
+ - #Crowd-Control  
+ - #Brusts  
+ - #Defense  
+ - #Support  
+ - #Mobility  
+ - #RNG  
  - #Knockback  
+ - #DoT  
+ - #Burst  
+ - #Healing  
+ - #Melee  
 ## Weapons  
 ### Ranged Weapons  
 #### Grenade  
