@@ -118,7 +118,7 @@ Wave cash: $500
 ## 19  
 Wave XP: 25  
 Wave cash: $300  
-1 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  30000HP  
+1 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  30000HP Boss Outline  
 20 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  750HP <mark>Support</mark>  
 10 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  500HP  
 ## 20  
@@ -148,7 +148,7 @@ Wave cash: $500
 ## 24  
 Wave XP: 25  
 Wave cash: $1400  
-1 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  50000HP <mark>Support</mark>  
+1 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  50000HP <mark>Support</mark> Outline NukeImmunity  
 50 <img src="repo_img/ds_demo.png" width="16"/>  [Seaborn Demoman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-demoman)  3000HP  
 ## 25  
 Wave XP: 50  
@@ -169,7 +169,7 @@ Wave cash: $800
 ## 28  
 Wave XP: 25  
 Wave cash: $700  
-1 <img src="./premedia_icons/engineer.png" width="16"/>  [Mecha Engineer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-engineer)  50000HP  
+1 <img src="./premedia_icons/engineer.png" width="16"/>  [Mecha Engineer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-engineer)  50000HP Outline NukeImmunity  
 ## 29  
 Wave XP: 25  
 Wave cash: $999  
@@ -276,4 +276,4 @@ Wave cash: $1250
 ## 47  
 Wave XP: 100  
 Wave cash: $1250  
-always 1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-smith)  2012500HP Miniboss Crits  
+always 1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-smith)  2012500HP Miniboss Crits HealthScaling NukeImmunity  

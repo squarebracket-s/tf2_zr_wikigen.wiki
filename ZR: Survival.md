@@ -51,7 +51,7 @@ Setup time: 59s
 375 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-torsoless-headcrab-zombie)  250HP  
 100 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-fast-zombie)  300HP  
 75 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  3750HP Miniboss  
-1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  15000HP  
+1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  15000HP Boss  
 ## 4  
 Wave XP: 125  
 Wave cash: $2000  
@@ -71,7 +71,7 @@ Setup time: 59s
 100 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  1250HP  
 50 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-giant-swordsman)  7500HP Miniboss  
 50 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  1500HP  
-1 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  30000HP Miniboss  
+1 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  30000HP Miniboss Boss  
 ## 6  
 Wave XP: 250  
 Wave cash: $5000  
@@ -86,8 +86,8 @@ Setup time: 59s
 125 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  1250HP  
 75 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-giant-swordsman)  7500HP Miniboss  
 75 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  1500HP  
-1 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  30000HP Miniboss  
-1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  45000HP  
+1 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  30000HP Miniboss Boss  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  45000HP Boss  
 ## 7  
 Wave XP: 250  
 Wave cash: $4000  
@@ -120,7 +120,7 @@ Setup time: 59s
 125 <img src="./premedia_icons/demo.png" width="16"/>  [Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kamikaze-demo)  1255HP  
 125 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  3500HP  
 50 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-heavy-brawler)  22500HP Miniboss  
-1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-giant-summoner)  350000HP  
+1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-giant-summoner)  350000HP Boss  
 ## 10  
 Wave XP: 500  
 Wave cash: $9000  
@@ -153,7 +153,7 @@ Setup time: 59s
 38 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-torsoless-headcrab-zombie)  12500HP  
 10 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-fast-zombie)  15000HP  
 8 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  150000HP Miniboss  
-1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  100000HP  
+1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  100000HP Boss  
 15 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  25000HP  
 13 <img src="repo_img/combine_smg.png" width="16"/>  [Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-raider)  25000HP  
 13 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  25000HP  
@@ -162,8 +162,8 @@ Setup time: 59s
 13 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  25000HP  
 8 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-giant-swordsman)  112500HP Miniboss  
 8 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  25000HP  
-1 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  250000HP Miniboss  
-1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  250000HP  
+1 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  250000HP Miniboss Boss  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  250000HP Boss  
 225 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scout-assaulter)  25000HP  
 175 <img src="./premedia_icons/engineer.png" width="16"/>  [Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-engineer-deconstructor)  25000HP  
 150 <img src="./premedia_icons/demoknight.png" width="16"/>  [Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flying-armor)  25000HP  
@@ -171,7 +171,7 @@ Setup time: 59s
 125 <img src="./premedia_icons/demo.png" width="16"/>  [Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kamikaze-demo)  5000HP  
 125 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  25000HP  
 50 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-heavy-brawler)  112500HP Miniboss  
-1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-giant-summoner)  250000HP  
+1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-giant-summoner)  250000HP Boss  
 200 <img src="./premedia_icons/spy.png" width="16"/>  [Spy Thief](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spy-thief)  25000HP  
 000 <img src="./premedia_icons/spy.png" width="16"/>  [Spy Trickstabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spy-trickstabber)  25000HP  
 150 <img src="./premedia_icons/demoknight.png" width="16"/>  [Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-demoknight-main)  25000HP  
@@ -180,7 +180,7 @@ Setup time: 59s
 75 <img src="repo_img/medic_main.png" width="16"/>  [Battle Medic Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-battle-medic-main)  25000HP  
 50 <img src="./premedia_icons/pyro.png" width="16"/>  [Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-pyro-main)  112500HP Miniboss  
 50 <img src="repo_img/teutons.png" width="16"/>  [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  90000HP  
-1 <img src="repo_img/spy_x10_main.png" width="16"/>  [X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-x10-spy-main)  750000HP  
+1 <img src="repo_img/spy_x10_main.png" width="16"/>  [X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-x10-spy-main)  750000HP Boss  
 # Blitz's Army  
 [Back to top](#wavesets)  
 Blitzkrieg sends his army to attack you. Blitz itself does not see you worthy enough to fight it.  
@@ -217,7 +217,7 @@ Setup time: 59s
 100 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-fast-zombie)  300HP  
 75 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  3750HP Miniboss  
 3 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  100HP  
-1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  15000HP  
+1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  15000HP Boss  
 ## 4  
 Wave XP: 125  
 Wave cash: $2000  
@@ -241,7 +241,7 @@ Setup time: 59s
 5 <img src="./premedia_icons/sniper.png" width="16"/>  [Sniper Railgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniper-railgunner)  1000HP  
 50 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-giant-swordsman)  7500HP Miniboss  
 50 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  1500HP  
-1 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  30000HP Miniboss  
+1 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  30000HP Miniboss Boss  
 ## 6  
 Wave XP: 250  
 Wave cash: $5000  
@@ -258,8 +258,8 @@ Setup time: 59s
 75 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-giant-swordsman)  7500HP Miniboss  
 50 <img src="./premedia_icons/sniper.png" width="16"/>  [Sniper Railgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniper-railgunner)  1000HP  
 75 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  1500HP  
-1 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  30000HP Miniboss  
-1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  45000HP  
+1 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  30000HP Miniboss Boss  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  45000HP Boss  
 ## 7  
 Wave XP: 250  
 Wave cash: $4000  
@@ -300,7 +300,7 @@ Setup time: 59s
 100 <img src="repo_img/medic_main.png" width="16"/>  [Medic Berserker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-berserker)  6000HP  
 50 <img src="./premedia_icons/heavy.png" width="16"/>  [Mecha Giant Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-giant-heavy)  20000HP Miniboss  
 50 <img src="repo_img/heavy_punel.png" width="16"/>  [Medic Supperior Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supperior-mage)  20000HP Miniboss  
-1 <img src="repo_img/ikunage.png" width="16"/>  [Ikunagae](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ikunagae)  300000HP Miniboss  
+1 <img src="repo_img/ikunage.png" width="16"/>  [Ikunagae](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ikunagae)  300000HP Miniboss Boss  
 ## 10  
 Wave XP: 500  
 Wave cash: $9000  
@@ -310,7 +310,7 @@ Setup time: 59s
 200 <img src="./premedia_icons/demoknight.png" width="16"/>  [Medic Charger](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-charger)  12500HP  
 100 <img src="./premedia_icons/soldier.png" width="16"/>  [Mecha Soldier Barrager](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-soldier-barrager)  5000HP  
 100 <img src="repo_img/medic_main.png" width="16"/>  [Medic Berserker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-berserker)  9000HP  
-always 1 <img src="repo_img/schwert.png" width="16"/>  [Schwertkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-schwertkrieg)  800000HP Miniboss  
+always 1 <img src="repo_img/schwert.png" width="16"/>  [Schwertkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-schwertkrieg)  800000HP Miniboss Boss  
 ## 11  
 Wave XP: 500  
 Wave cash: $11000  
@@ -322,7 +322,7 @@ Setup time: 59s
 100 <img src="repo_img/medic_main.png" width="16"/>  [Medic Berserker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-berserker)  9000HP  
 150 <img src="./premedia_icons/sniper.png" width="16"/>  [Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniper-main)  20000HP  
 125 <img src="./premedia_icons/spy.png" width="16"/>  [Half Cloaked Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-half-cloaked-spy)  18000HP  
-always 1 <img src="repo_img/donner.png" width="16"/>  [Donnerkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-donnerkrieg)  500000HP Miniboss  
+always 1 <img src="repo_img/donner.png" width="16"/>  [Donnerkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-donnerkrieg)  500000HP Miniboss Boss  
 75 <img src="repo_img/medic_main.png" width="16"/>  [Battle Medic Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-battle-medic-main)  25000HP  
 50 <img src="repo_img/teutons.png" width="16"/>  [Holy Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-holy-knight)  75000HP  
 50 <img src="./premedia_icons/pyro.png" width="16"/>  [Mecha Giant Pyro](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-giant-pyro)  112500HP Miniboss  
@@ -341,9 +341,9 @@ Setup time: 59s
 500 <img src="repo_img/combine_pistol.png" width="16"/>  [W.F. Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-mage)  25000HP  
 250 <img src="./premedia_icons/heavy.png" width="16"/>  [Mecha Giant Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-giant-heavy)  100000HP Miniboss  
 50 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [The Shit Slapper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-shit-slapper)  50000HP Miniboss Crits  
-1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  250000HP  
-always 1 <img src="repo_img/kahmlstein.png" width="16"/>  [Kahmlstein?](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kahmlstein?)  2000000HP Miniboss Crits  
-1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  250000HP  
+1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  250000HP Boss  
+always 1 <img src="repo_img/kahmlstein.png" width="16"/>  [Kahmlstein?](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kahmlstein?)  2000000HP Miniboss Crits Boss  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  250000HP Boss  
 200 <img src="repo_img/medic_main.png" width="16"/>  [Medic Berserker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-berserker)  25000HP  
 200 <img src="./premedia_icons/soldier.png" width="16"/>  [Mecha Soldier Barrager](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-soldier-barrager)  25000HP  
 200 <img src="repo_img/heavy_punel.png" width="16"/>  [Medic Supperior Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supperior-mage)  25000HP Miniboss  
@@ -351,7 +351,7 @@ always 1 <img src="repo_img/kahmlstein.png" width="16"/>  [Kahmlstein?](https://
 100 <img src="repo_img/teutons.png" width="16"/>  [Holy Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-holy-knight)  75000HP  
 100 <img src="./premedia_icons/pyro.png" width="16"/>  [Mecha Giant Pyro](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-giant-pyro)  100000HP Miniboss  
 50 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [The Shit Slapper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-shit-slapper)  50000HP Miniboss Crits  
-1 <img src="repo_img/ikunage.png" width="16"/>  [Ikunagae](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ikunagae)  250000HP Miniboss  
+1 <img src="repo_img/ikunage.png" width="16"/>  [Ikunagae](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ikunagae)  250000HP Miniboss Boss  
 # Xeno  
 [Back to top](#wavesets)  
 After defeating Blitzkrieg, we start an infection we last saw in Rogue 1, the Xeno infection. It seems to be mutating their victims with new abilities! We need to take this out before it gets bad.  
@@ -374,7 +374,7 @@ Setup time: 59s
 300 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-torsoless-headcrab-zombie)  350HP  
 100 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Xeno Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fast-zombie)  225HP  
 50 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Xeno Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-giant-poison-zombie)  4500HP Miniboss  
-1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  10000HP  
+1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  10000HP Boss  
 ## 3  
 Wave XP: 250  
 Wave cash: $2500  
@@ -385,8 +385,8 @@ Setup time: 59s
 375 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-torsoless-headcrab-zombie)  350HP  
 100 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Xeno Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-fast-zombie)  400HP  
 75 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Xeno Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-giant-poison-zombie)  4500HP Miniboss  
-1 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  15000HP  
-1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  15000HP  
+1 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  15000HP Boss  
+1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  15000HP Boss  
 ## 4  
 Wave XP: 250  
 Wave cash: $2000  
@@ -394,7 +394,7 @@ Setup time: 59s
 500 <img src="repo_img/combine_pistol.png" width="16"/>  [Xeno Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-cop)  650HP  
 300 <img src="repo_img/combine_smg.png" width="16"/>  [Xeno Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-raider)  900HP  
 200 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  1600HP  
-1 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  20000HP  
+1 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  20000HP Boss  
 ## 5  
 Wave XP: 250  
 Wave cash: $3000  
@@ -407,8 +407,8 @@ Setup time: 59s
 100 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
 50 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  9000HP Miniboss  
 50 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  1750HP  
-2 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  25000HP Miniboss  
-1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  25000HP  
+2 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  25000HP Miniboss Boss  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  25000HP Boss  
 ## 6  
 Wave XP: 500  
 Wave cash: $5000  
@@ -422,9 +422,9 @@ Setup time: 59s
 125 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  1500HP  
 75 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  9000HP Miniboss  
 75 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  1750HP  
-2 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  30000HP Miniboss  
-1 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  40000HP  
-1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  50000HP  
+2 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  30000HP Miniboss Boss  
+1 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  40000HP Boss  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  50000HP Boss  
 ## 7  
 Wave XP: 500  
 Wave cash: $4000  
@@ -433,7 +433,7 @@ Setup time: 59s
 325 <img src="./premedia_icons/engineer.png" width="16"/>  [Xeno Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-engineer-deconstructor)  3000HP  
 175 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  3000HP  
 125 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-heavy-brawler)  6000HP  
-1 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  70000HP  
+1 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Xeno Infected Lab Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-infected-lab-doctor)  70000HP Boss  
 ## 8  
 Wave XP: 500  
 Wave cash: $6000  
@@ -445,7 +445,7 @@ Setup time: 59s
 100 <img src="./premedia_icons/demo.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  1455HP  
 100 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  4500HP  
 50 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-heavy-brawler)  22500HP Miniboss  
-1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  166000HP  
+1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  166000HP Boss  
 ## 9  
 Wave XP: 750  
 Wave cash: $10000  
@@ -458,8 +458,8 @@ Setup time: 59s
 125 <img src="./premedia_icons/demo.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  1455HP  
 125 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  4500HP  
 50 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-heavy-brawler)  22500HP Miniboss  
-1 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  250000HP  
-1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  250000HP  
+1 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  250000HP Boss  
+1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  250000HP Boss  
 ## 10  
 Wave XP: 750  
 Wave cash: $9000  
@@ -468,7 +468,7 @@ Setup time: 59s
 300 <img src="./premedia_icons/spy.png" width="16"/>  [Xeno Spy Trickstabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-trickstabber)  7000HP  
 200 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-demoknight-main)  15000HP  
 200 <img src="./premedia_icons/sniper.png" width="16"/>  [Xeno Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-sniper-main)  7500HP  
-1 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  333000HP  
+1 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  333000HP Boss  
 ## 11  
 Wave XP: 750  
 Wave cash: $11000  
@@ -481,7 +481,7 @@ Setup time: 59s
 75 <img src="repo_img/medic_main.png" width="16"/>  [Xeno Battle Medic Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-battle-medic-main)  30000HP  
 50 <img src="./premedia_icons/pyro.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  127500HP Miniboss  
 50 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  110000HP  
-always 1 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  555555HP  
+always 1 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  555555HP Boss  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/wave\_music/wave\_60\_prepare.mp3 [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/wave_60_prepare.mp3)  
 ## 12  
 Wave XP: 1500  
@@ -493,7 +493,7 @@ Setup time: 59s
 38 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-torsoless-headcrab-zombie)  35000HP  
 10 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Xeno Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-fast-zombie)  20000HP  
 8 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Xeno Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-giant-poison-zombie)  150000HP Miniboss  
-1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  250000HP  
+1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  250000HP Boss  
 15 <img src="repo_img/combine_pistol.png" width="16"/>  [Xeno Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-cop)  50000HP  
 13 <img src="repo_img/combine_smg.png" width="16"/>  [Xeno Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-raider)  50000HP  
 13 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  50000HP  
@@ -502,8 +502,8 @@ Setup time: 59s
 13 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-ddt)  50000HP  
 8 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-swordsman)  175000HP Miniboss  
 8 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  50000HP  
-1 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  300000HP Miniboss  
-1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  300000HP  
+1 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  300000HP Miniboss Boss  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  300000HP Boss  
 225 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  35000HP  
 175 <img src="./premedia_icons/engineer.png" width="16"/>  [Xeno Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-engineer-deconstructor)  35000HP  
 150 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  35000HP  
@@ -511,7 +511,7 @@ Setup time: 59s
 125 <img src="./premedia_icons/demo.png" width="16"/>  [Xeno Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-kamikaze-demo)  6000HP  
 125 <img src="./premedia_icons/medic.png" width="16"/>  [Xeno Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-medic-supporter)  35000HP  
 50 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Xeno Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-heavy-brawler)  127500HP Miniboss  
-1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  350000HP  
+1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Xeno Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-soldier-giant-summoner)  350000HP Boss  
 200 <img src="./premedia_icons/spy.png" width="16"/>  [Xeno Spy Thief](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-thief)  35000HP  
 200 <img src="./premedia_icons/spy.png" width="16"/>  [Xeno Spy Trickstabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-spy-trickstabber)  35000HP  
 150 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-demoknight-main)  35000HP  
@@ -520,8 +520,8 @@ Setup time: 59s
 75 <img src="repo_img/medic_main.png" width="16"/>  [Xeno Battle Medic Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-battle-medic-main)  35000HP  
 50 <img src="./premedia_icons/pyro.png" width="16"/>  [Xeno Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-giant-pyro-main)  127500HP Miniboss  
 50 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  110000HP  
-1 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  700000HP  
-1 <img src="repo_img/spy_x10_main.png" width="16"/>  [Xeno X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-x10-spy-main)  700000HP  
+1 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  700000HP Boss  
+1 <img src="repo_img/spy_x10_main.png" width="16"/>  [Xeno X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-x10-spy-main)  700000HP Boss  
 ## 13  
 Wave XP: 2500  
 Wave cash: $25000  
@@ -536,7 +536,7 @@ Setup time: 59s
 100 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  160000HP  
 100 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  170000HP  
 100 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Xeno Patient Few](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-patient-few)  180000HP  
-always 1 <img src="repo_img/heavy_champ_vac_blast.png" width="16"/>  [Xeno Lab Security](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-lab-security)  1900000HP Normal Miniboss  
+always 1 <img src="repo_img/heavy_champ_vac_blast.png" width="16"/>  [Xeno Lab Security](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-lab-security)  1900000HP Normal Miniboss Boss  
 # Medieval  
 [Back to top](#wavesets)  
 While Alaxios is away talking with Sensal, he tells his army to come to you. They ask us to train them? We have nothing else to do, so why not Alaxios can just revive them after we're done.  
@@ -571,7 +571,7 @@ Setup time: 59s
 175 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Skirmisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-skirmisher)  400HP  
 100 <img src="./premedia_icons/scout.png" width="16"/>  [Eagle Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eagle-scout)  600HP  
 75 <img src="repo_img/man_at_arms.png" width="16"/>  [Man-At-Arms](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-man-at-arms)  1250HP  
-1 <img src="repo_img/construct.png" width="16"/>  [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  15000HP  
+1 <img src="repo_img/construct.png" width="16"/>  [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  15000HP Boss  
 ## 4  
 Wave XP: 125  
 Wave cash: $2000  
@@ -610,8 +610,8 @@ Setup time: 59s
 50 <img src="repo_img/obuch.png" width="16"/>  [Obuch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-obuch)  15000HP  
 1 <img src="repo_img/man_at_arms.png" width="16"/>  [Swordsman Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-swordsman-giant)  25000HP Miniboss  
 1 <img src="repo_img/crossbow_big.png" width="16"/>  [Crossbow Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-giant)  20000HP Miniboss  
-always 1 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Medieval Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-brawler)  35000HP  
-1 <img src="repo_img/monk.png" width="16"/>  [Monk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-monk)  25000HP  
+always 1 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Medieval Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-brawler)  35000HP Boss  
+1 <img src="repo_img/monk.png" width="16"/>  [Monk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-monk)  25000HP Boss  
 ## 7  
 Wave XP: 250  
 Wave cash: $4000  
@@ -645,7 +645,7 @@ Setup time: 59s
 100 <img src="./premedia_icons/soldier_spammer.png" width="16"/>  [Trebuchet](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-trebuchet)  3500HP  
 50 <img src="./premedia_icons/scout_giant_fast.png" width="16"/>  [Giant Eagle Warrior](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-eagle-warrior)  47500HP Miniboss  
 100 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  10000HP  
-1 <img src="repo_img/achilles.png" width="16"/>  [Achilles](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-achilles)  300000HP  
+1 <img src="repo_img/achilles.png" width="16"/>  [Achilles](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-achilles)  300000HP Boss  
 ## 10  
 Wave XP: 500  
 Wave cash: $9000  
@@ -688,17 +688,17 @@ Setup time: 59s
 500 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  75000HP  
 500 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Medieval Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-brawler)  75000HP  
 250 <img src="repo_img/ram.png" width="16"/>  [Capped Ram](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-capped-ram)  25000HP  
-always 1 <img src="repo_img/construct.png" width="16"/>  [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  150000HP  
-always 1 <img src="repo_img/man_at_arms.png" width="16"/>  [Swordsman Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-swordsman-giant)  137500HP Miniboss  
-always 1 <img src="repo_img/crossbow_big.png" width="16"/>  [Crossbow Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-giant)  112500HP Miniboss  
-always 1 <img src="./premedia_icons/scout_giant_fast.png" width="16"/>  [Giant Eagle Warrior](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-eagle-warrior)  125000HP Miniboss  
-1 <img src="repo_img/crossbow_big.png" width="16"/>  [Crossbow Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-giant)  100000HP Miniboss  
-1 <img src="repo_img/monk.png" width="16"/>  [Monk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-monk)  75000HP  
-1 <img src="./premedia_icons/scout_giant_fast.png" width="16"/>  [Giant Eagle Warrior](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-eagle-warrior)  100000HP Miniboss  
-1 <img src="repo_img/achilles.png" width="16"/>  [Achilles](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-achilles)  300000HP  
-always 1 <img src="repo_img/son_of_osiris.png" width="16"/>  [Son Of Osiris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-son-of-osiris)  700000HP Miniboss Crits  
-always 1 <img src="repo_img/villager.png" width="16"/>  [Medieval Villager](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-villager)  50000HP  
-always 1 <img src="repo_img/monk.png" width="16"/>  [Monk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-monk)  50000HP  
+always 1 <img src="repo_img/construct.png" width="16"/>  [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  150000HP Boss  
+always 1 <img src="repo_img/man_at_arms.png" width="16"/>  [Swordsman Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-swordsman-giant)  137500HP Miniboss Boss  
+always 1 <img src="repo_img/crossbow_big.png" width="16"/>  [Crossbow Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-giant)  112500HP Miniboss Boss  
+always 1 <img src="./premedia_icons/scout_giant_fast.png" width="16"/>  [Giant Eagle Warrior](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-eagle-warrior)  125000HP Miniboss Boss  
+1 <img src="repo_img/crossbow_big.png" width="16"/>  [Crossbow Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-giant)  100000HP Miniboss Boss  
+1 <img src="repo_img/monk.png" width="16"/>  [Monk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-monk)  75000HP Boss  
+1 <img src="./premedia_icons/scout_giant_fast.png" width="16"/>  [Giant Eagle Warrior](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-eagle-warrior)  100000HP Miniboss Boss  
+1 <img src="repo_img/achilles.png" width="16"/>  [Achilles](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-achilles)  300000HP Boss  
+always 1 <img src="repo_img/son_of_osiris.png" width="16"/>  [Son Of Osiris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-son-of-osiris)  700000HP Miniboss Crits Boss  
+always 1 <img src="repo_img/villager.png" width="16"/>  [Medieval Villager](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-villager)  50000HP Boss  
+always 1 <img src="repo_img/monk.png" width="16"/>  [Monk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-monk)  50000HP Boss  
 # Expidonsa  
 [Back to top](#wavesets)  
 While you're wandering around, while Koshi and Zeina make their simulation to prepare us for whatever Lelouch released, you find some other expidonsans. You go up to greet them, but they immediately attack you?  
@@ -739,7 +739,7 @@ Setup time: 59s
 100 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Vaus Magica](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-magica)  1250HP  
 100 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  750HP <mark>Support</mark>  
 75 <img src="repo_img/heavy_punel.png" width="16"/>  [Heavy Punuel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-punuel)  1750HP Miniboss  
-1 <img src="repo_img/seargent_ideal.png" width="16"/>  [Sergeant Ideal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sergeant-ideal)  30000HP  
+1 <img src="repo_img/seargent_ideal.png" width="16"/>  [Sergeant Ideal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sergeant-ideal)  30000HP Boss  
 ## 4  
 Wave XP: 125  
 Wave cash: $2000  
@@ -761,7 +761,7 @@ Setup time: 59s
 25 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Enega Kapus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enega-kapus)  1500HP  
 50 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  1000HP  
 50 <img src="./premedia_icons/demoknight.png" width="16"/>  [Ega Bunar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ega-bunar)  1500HP  
-1 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Soldine Prototype](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldine-prototype)  30000HP Miniboss  
+1 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Soldine Prototype](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldine-prototype)  30000HP Miniboss Boss  
 ## 6  
 Wave XP: 250  
 Wave cash: $5000  
@@ -775,8 +775,8 @@ Setup time: 59s
 125 <img src="./premedia_icons/demoknight.png" width="16"/>  [Ega Bunar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ega-bunar)  1500HP  
 25 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Enega Kapus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enega-kapus)  5000HP  
 100 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  2500HP <mark>Support</mark>  
-1 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Soldine Prototype](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldine-prototype)  25000HP Miniboss  
-1 <img src="repo_img/soldine.png" width="16"/>  [Soldine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldine)  50000HP  
+1 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Soldine Prototype](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldine-prototype)  25000HP Miniboss Boss  
+1 <img src="repo_img/soldine.png" width="16"/>  [Soldine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldine)  50000HP Boss  
 ## 7  
 Wave XP: 250  
 Wave cash: $4000  
@@ -815,7 +815,7 @@ Setup time: 59s
 50 <img src="./premedia_icons/pyro.png" width="16"/>  [Ignitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ignitus)  20000HP Miniboss  
 125 <img src="./premedia_icons/medic.png" width="16"/>  [Helena](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-helena)  3500HP  
 150 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  2500HP <mark>Support</mark>  
-1 <img src="repo_img/captino_agentus.png" width="16"/>  [Captino Agentus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-captino-agentus)  225000HP  
+1 <img src="repo_img/captino_agentus.png" width="16"/>  [Captino Agentus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-captino-agentus)  225000HP Boss  
 ## 10  
 Wave XP: 500  
 Wave cash: $9000  
@@ -849,26 +849,26 @@ Setup time: 59s
 10 <img src="repo_img/pistoleer.png" width="16"/>  [Pistoleer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pistoleer)  40000HP  
 150 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  50000HP <mark>Support</mark>  
 8 <img src="repo_img/heavy_punel.png" width="16"/>  [Heavy Punuel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-punuel)  100000HP Miniboss  
-1 <img src="repo_img/seargent_ideal.png" width="16"/>  [Sergeant Ideal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sergeant-ideal)  500000HP  
+1 <img src="repo_img/seargent_ideal.png" width="16"/>  [Sergeant Ideal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sergeant-ideal)  500000HP Boss  
 15 <img src="repo_img/rifler.png" width="16"/>  [Rifal Manu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rifal-manu)  65000HP  
 13 <img src="./premedia_icons/scout.png" width="16"/>  [Siccerino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-siccerino)  80000HP  
 13 <img src="./premedia_icons/medic.png" width="16"/>  [Protecta](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-protecta)  80000HP  
 150 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  50000HP  
 18 <img src="./premedia_icons/demoknight.png" width="16"/>  [Ega Bunar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ega-bunar)  40000HP  
 75 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Enega Kapus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enega-kapus)  40000HP  
-1 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Soldine Prototype](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldine-prototype)  150000HP Miniboss  
-1 <img src="repo_img/soldine.png" width="16"/>  [Soldine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldine)  300000HP  
+1 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Soldine Prototype](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldine-prototype)  150000HP Miniboss Boss  
+1 <img src="repo_img/soldine.png" width="16"/>  [Soldine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldine)  300000HP Boss  
 20 <img src="./premedia_icons/scout.png" width="16"/>  [Dual Rea](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dual-rea)  80000HP  
 150 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Guardus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-guardus)  100000HP Miniboss  
 150 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Vaus Techicus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-techicus)  100000HP  
 150 <img src="./premedia_icons/heavy.png" width="16"/>  [Minigun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-minigun-assisa)  100000HP  
 150 <img src="./premedia_icons/pyro.png" width="16"/>  [Ignitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ignitus)  100000HP Miniboss  
 150 <img src="./premedia_icons/medic.png" width="16"/>  [Helena](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-helena)  100000HP  
-1 <img src="repo_img/captino_agentus.png" width="16"/>  [Captino Agentus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-captino-agentus)  350000HP  
+1 <img src="repo_img/captino_agentus.png" width="16"/>  [Captino Agentus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-captino-agentus)  350000HP Boss  
 150 <img src="./premedia_icons/scout.png" width="16"/>  [Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-erasus)  100000HP  
 150 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Adivus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-adivus)  30000HP  
 150 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Giant Tankus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-tankus)  200000HP Miniboss  
-1 <img src="repo_img/eisenhard.png" width="16"/>  [Anfuhrer Eisenhard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anfuhrer-eisenhard)  700000HP  
+1 <img src="repo_img/eisenhard.png" width="16"/>  [Anfuhrer Eisenhard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anfuhrer-eisenhard)  700000HP Boss  
 ## 13  
 Wave XP: 1000  
 Wave cash: $5000  
@@ -894,10 +894,10 @@ Setup time: 59s
 100 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Vaus Shaldus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-shaldus)  100000HP  
 100 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Selfam Scythus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-scythus)  100000HP  
 100 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  100000HP <mark>Support</mark>  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  400000HP Miniboss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  400000HP Miniboss Boss  
 100 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Haltera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-haltera)  300000HP Miniboss  
 100 <img src="./premedia_icons/heavy.png" width="16"/>  [Biggun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-biggun-assisa)  150000HP  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  400000HP Miniboss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  400000HP Miniboss Boss  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/wave\_music/wave\_60\_prepare.mp3 [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/wave_60_prepare.mp3)  
 ## 15  
 Wave XP: 1500  
@@ -914,10 +914,10 @@ Setup time: 59s
 100 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  125000HP <mark>Support</mark>  
 100 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Haltera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-haltera)  450000HP Miniboss  
 100 <img src="./premedia_icons/heavy.png" width="16"/>  [Biggun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-biggun-assisa)  225000HP  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP Miniboss  
-1 <img src="./builtin_img/missing.png" width="16"/>  [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  1500000HP  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP Miniboss  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP Miniboss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP Miniboss Boss  
+1 <img src="./builtin_img/missing.png" width="16"/>  [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  1500000HP Boss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP Miniboss Boss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP Miniboss Boss  
 # Deep Sea  
 [Back to top](#wavesets)  
 You head to W.F.'s Outpost, after seeing his elite soldiers infected by Xeno, to see if there are any remaining soldiers there. Turns out there was, but they're infected by the Seaborn. And the sea has an army ready to attack the mainland.  
@@ -944,13 +944,13 @@ Setup time: 59s
 200 <img src="repo_img/combine_pistol.png" width="16"/>  [Seaborn Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-cop)  600HP  
 200 <img src="repo_img/combine_smg.png" width="16"/>  [Seaborn Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-raider)  600HP  
 50 <img src="repo_img/ds_piercer.png" width="16"/>  [Primal Sea Piercer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-primal-sea-piercer)  1350HP Normal Miniboss  
-2 <img src="repo_img/ds_firsttotalk.png" width="16"/>  [The First To Talk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-first-to-talk)  5000HP  
+2 <img src="repo_img/ds_firsttotalk.png" width="16"/>  [The First To Talk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-first-to-talk)  5000HP Boss  
 ## 3  
 Wave XP: 250  
 Wave cash: $2500  
 Setup time: 59s   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Under Tide by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/bat_abyssalhunters.mp3)  
-always 1 <img src="repo_img/ds_quintus.png" width="16"/>  [Sal Viento Bishop Quintus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sal-viento-bishop-quintus)  45000HP Normal Miniboss  
+always 1 <img src="repo_img/ds_quintus.png" width="16"/>  [Sal Viento Bishop Quintus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sal-viento-bishop-quintus)  45000HP Normal Miniboss Boss  
 400 <img src="repo_img/ds_slider.png" width="16"/> Elite [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)   540HP  
 150 <img src="repo_img/ds_runner.png" width="16"/> Elite [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)   450HP  
 300 <img src="repo_img/ds_spitter.png" width="16"/> Elite [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)   750HP  
@@ -960,21 +960,21 @@ always 1 <img src="repo_img/ds_quintus.png" width="16"/>  [Sal Viento Bishop Qui
 75 <img src="repo_img/combine_smg.png" width="16"/>  [Seaborn Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-raider)  700HP  
 75 <img src="repo_img/combine_rifle.png" width="16"/>  [Seaborn W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-rifler)  700HP  
 50 <img src="repo_img/ds_piercer.png" width="16"/> Elite [Primal Sea Piercer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-primal-sea-piercer)   1875HP Normal Miniboss  
-1 <img src="repo_img/ds_firsttotalk.png" width="16"/>  [The First To Talk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-first-to-talk)  10000HP  
+1 <img src="repo_img/ds_firsttotalk.png" width="16"/>  [The First To Talk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-first-to-talk)  10000HP Boss  
 ## 4  
 Wave XP: 250  
 Wave cash: $2000  
 Setup time: 59s   
-always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  [The Endspeaker, Will of We Many](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-endspeaker-will-of-we-many)  5000HP Normal  
+always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  [The Endspeaker, Will of We Many](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-endspeaker-will-of-we-many)  5000HP Normal Outline HealthScaling  
 200 <img src="repo_img/ds_slider.png" width="16"/> Elite [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)   540HP  
 200 <img src="repo_img/ds_runner.png" width="16"/> Elite [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)   450HP  
 200 <img src="repo_img/ds_spitter.png" width="16"/> Elite [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)   750HP  
 200 <img src="repo_img/ds_spewer.png" width="16"/>  [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  1200HP  
 200 <img src="repo_img/combine_smg.png" width="16"/>  [Seaborn Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-raider)  1500HP  
 200 <img src="repo_img/ds_predator.png" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  2000HP  
-always 1 <img src="repo_img/ds_founder.png" width="16"/> Regressed [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)   2100HP  
-always 1 <img src="repo_img/ds_brandguide.png" width="16"/> Regressed [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)   5700HP  
-always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Will of We Many  ? Normal Miniboss  
+always 1 <img src="repo_img/ds_founder.png" width="16"/> Regressed [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)   2100HP Boss  
+always 1 <img src="repo_img/ds_brandguide.png" width="16"/> Regressed [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)   5700HP Boss  
+always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Will of We Many  ? Normal Miniboss Boss Outline NukeImmunity  
 ## 5  
 Wave XP: 250  
 Wave cash: $3000  
@@ -990,9 +990,9 @@ Setup time: 59s
 200 <img src="repo_img/combine_smg.png" width="16"/>  [Seaborn Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-raider)  1750HP  
 200 <img src="repo_img/combine_rifle.png" width="16"/>  [Seaborn W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-rifler)  1750HP  
 75 <img src="repo_img/ds_swarmcaller.png" width="16"/>  [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)  3000HP  
-always 1 <img src="repo_img/ds_predator.png" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  2000HP  
-always 1 <img src="repo_img/ds_swarmcaller.png" width="16"/> Regressed [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)   3000HP  
-always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Will of We Many  ? Normal Miniboss  
+always 1 <img src="repo_img/ds_predator.png" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  2000HP Boss  
+always 1 <img src="repo_img/ds_swarmcaller.png" width="16"/> Regressed [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)   3000HP Boss  
+always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Will of We Many  ? Normal Miniboss Boss Outline NukeImmunity  
 ## 6  
 Wave XP: 500  
 Wave cash: $5000  
@@ -1007,9 +1007,9 @@ Setup time: 59s
 75 <img src="repo_img/combine_rifle.png" width="16"/>  [Seaborn W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-rifler)  2000HP  
 75 <img src="repo_img/combine_shotgun.png" width="16"/>  [Seaborn W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-shotgunner)  2000HP  
 125 <img src="repo_img/ds_swarmcaller.png" width="16"/> Elite [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)   4200HP  
-always 1 <img src="repo_img/ds_spewer.png" width="16"/> Regressed [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)   1200HP  
-always 1 <img src="repo_img/ds_reefbreaker.png" width="16"/> Regressed [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)   6000HP  
-always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Will of We Many  ? Normal Miniboss Crits  
+always 1 <img src="repo_img/ds_spewer.png" width="16"/> Regressed [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)   1200HP Boss  
+always 1 <img src="repo_img/ds_reefbreaker.png" width="16"/> Regressed [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)   6000HP Boss  
+always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Will of We Many  ? Normal Miniboss Crits Outline NukeImmunity  
 ## 7  
 Wave XP: 500  
 Wave cash: $4000  
@@ -1021,7 +1021,7 @@ Setup time: 59s
 150 <img src="repo_img/combine_rifle.png" width="16"/>  [Seaborn W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-rifler)  5400HP  
 100 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  15000HP  
 10 <img src="repo_img/ds_engi.png" width="16"/>  [Seaborn Engineer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-engineer)  5000HP <mark>Support</mark>  
-75 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  6000HP <mark>Support</mark>  
+75 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  6000HP <mark>Support</mark> Outline  
 125 <img src="repo_img/ds_sniper.png" width="16"/>  [Seaborn Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-sniper)  9000HP  
 100 <img src="repo_img/ds_spy.png" width="16"/>  [Seaborn Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-spy)  5000HP  
 ## 8  
@@ -1046,7 +1046,7 @@ Setup time: 59s
 125 <img src="repo_img/ds_demo.png" width="16"/>  [Seaborn Demoman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-demoman)  1500HP  
 100 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  15000HP  
 10 <img src="repo_img/ds_engi.png" width="16"/>  [Seaborn Engineer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-engineer)  5000HP <mark>Support</mark>  
-75 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  6000HP <mark>Support</mark>  
+75 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  6000HP <mark>Support</mark> Outline  
 125 <img src="repo_img/ds_sniper.png" width="16"/>  [Seaborn Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-sniper)  9000HP  
 100 <img src="repo_img/ds_spy.png" width="16"/>  [Seaborn Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-spy)  5000HP  
 300 <img src="repo_img/ds_knight.png" width="16"/>  [Armorless Union Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armorless-union-knight)  12000HP  
@@ -1057,21 +1057,21 @@ Setup time: 59s
 100 <img src="repo_img/combine_shotgun.png" width="16"/>  [Seaborn W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-shotgunner)  6600HP  
 100 <img src="repo_img/combine_elite.png" width="16"/>  [Seaborn W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-elite)  6600HP  
 200 <img src="repo_img/ds_assasin.png" width="16"/>  [Armorless Union Assassin](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armorless-union-assassin)  11000HP  
-always 1 <img src="repo_img/ds_lastknight.png" width="16"/>  [The Last Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-last-knight)  250000HP Normal Miniboss  
+always 1 <img src="repo_img/ds_lastknight.png" width="16"/>  [The Last Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-last-knight)  250000HP Normal Miniboss Boss  
 ## 10  
 Wave XP: 750  
 Wave cash: $9000  
 Setup time: 59s   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Timeless, Immortal Reefs by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/bat_act17side_02_loop.mp3)  
 200 <img src="repo_img/ds_guard.png" width="16"/>  [Seaborn Guard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-guard)  35000HP  
-10 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  25000HP <mark>Support</mark>  
+10 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  25000HP <mark>Support</mark> Outline  
 200 <img src="repo_img/ds_caster.png" width="16"/>  [Seaborn Caster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-caster)  15000HP  
-always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  [The Endspeaker, Will of We Many](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-endspeaker-will-of-we-many)  30000HP Normal  
+always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  [The Endspeaker, Will of We Many](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-endspeaker-will-of-we-many)  30000HP Normal Outline HealthScaling NukeImmunity  
 150 <img src="repo_img/ds_defender.png" width="16"/>  [Seaborn Defender](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-defender)  50000HP  
-always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Will of We Many  ? Normal Miniboss  
+always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Will of We Many  ? Normal Miniboss Outline NukeImmunity  
 125 <img src="repo_img/ds_specialist.png" width="16"/>  [Seaborn Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-specialist)  25000HP  
 125 <img src="repo_img/ds_supporter.png" width="16"/>  [Seaborn Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-supporter)  35000HP  
-always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Will of We Many  ? Normal Miniboss  
+always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Will of We Many  ? Normal Miniboss Outline NukeImmunity  
 ## 11  
 Wave XP: 750  
 Wave cash: $11000  
@@ -1082,17 +1082,17 @@ Setup time: 59s
 150 <img src="repo_img/ds_defender.png" width="16"/>  [Seaborn Defender](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-defender)  50000HP  
 125 <img src="repo_img/ds_specialist.png" width="16"/>  [Seaborn Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-specialist)  25000HP  
 125 <img src="repo_img/ds_supporter.png" width="16"/>  [Seaborn Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-supporter)  35000HP  
-10 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  25000HP <mark>Support</mark>  
-always 1 <img src="repo_img/ds_saint.png" width="16"/>  [Saint Carmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-saint-carmen)  250000HP Normal Miniboss  
-3 <img src="repo_img/ds_berserker.png" width="16"/>  [Bloodboil Knightclub Trainee](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloodboil-knightclub-trainee)  90000HP Normal Miniboss  
-always 1 <img src="repo_img/ds_pathshaper.png" width="16"/>  [Pathshaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pathshaper)  500000HP Normal Miniboss  
+10 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  25000HP <mark>Support</mark> Outline  
+always 1 <img src="repo_img/ds_saint.png" width="16"/>  [Saint Carmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-saint-carmen)  250000HP Normal Miniboss Boss  
+3 <img src="repo_img/ds_berserker.png" width="16"/>  [Bloodboil Knightclub Trainee](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloodboil-knightclub-trainee)  90000HP Normal Miniboss Boss  
+always 1 <img src="repo_img/ds_pathshaper.png" width="16"/>  [Pathshaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pathshaper)  500000HP Normal Miniboss Boss  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/wave\_music/sys\_rglk2theme2distort\_loop.mp3 [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/sys_rglk2theme2distort_loop.mp3)  
 ## 12  
 Wave XP: 1500  
 Wave cash: $20000  
 Setup time: 59s   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Traveler//Conqueror by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/bat_rglk2boss2.mp3)  
-always 1 <img src="repo_img/ds_quintus.png" width="16"/>  [Sal Viento Bishop Quintus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sal-viento-bishop-quintus)  45000HP Normal Miniboss  
+always 1 <img src="repo_img/ds_quintus.png" width="16"/>  [Sal Viento Bishop Quintus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sal-viento-bishop-quintus)  45000HP Normal Miniboss Boss  
 40 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  25000HP  
 15 <img src="repo_img/ds_runner.png" width="16"/>  [Shell Sea Runner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shell-sea-runner)  25000HP  
 30 <img src="repo_img/ds_spitter.png" width="16"/>  [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)  25000HP  
@@ -1101,7 +1101,7 @@ always 1 <img src="repo_img/ds_quintus.png" width="16"/>  [Sal Viento Bishop Qui
 10 <img src="repo_img/combine_pistol.png" width="16"/>  [Seaborn Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-cop)  30000HP  
 10 <img src="repo_img/combine_smg.png" width="16"/>  [Seaborn Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-raider)  30000HP  
 5 <img src="repo_img/ds_piercer.png" width="16"/>  [Primal Sea Piercer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-primal-sea-piercer)  35000HP Normal Miniboss  
-1 <img src="repo_img/ds_firsttotalk.png" width="16"/>  [The First To Talk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-first-to-talk)  210000HP  
+1 <img src="repo_img/ds_firsttotalk.png" width="16"/>  [The First To Talk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-first-to-talk)  210000HP Boss  
 25 <img src="repo_img/ds_spewer.png" width="16"/>  [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  20000HP  
 25 <img src="repo_img/ds_predator.png" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  66667HP  
 13 <img src="repo_img/ds_founder.png" width="16"/>  [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  30000HP  
@@ -1109,17 +1109,17 @@ always 1 <img src="repo_img/ds_quintus.png" width="16"/>  [Sal Viento Bishop Qui
 13 <img src="repo_img/ds_reefbreaker.png" width="16"/>  [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  35000HP  
 10 <img src="repo_img/combine_shotgun.png" width="16"/>  [Seaborn W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-shotgunner)  30000HP  
 13 <img src="repo_img/ds_swarmcaller.png" width="16"/>  [Nethersea Swarmcaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-swarmcaller)  25000HP  
-always 1 <img src="repo_img/ds_predator.png" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  15000HP  
-always 1 <img src="repo_img/ds_spewer.png" width="16"/>  [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  5000HP  
-always 1 <img src="repo_img/ds_reefbreaker.png" width="16"/>  [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  20000HP  
-always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Will of We Many  ? Normal Miniboss Crits  
+always 1 <img src="repo_img/ds_predator.png" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  15000HP Boss  
+always 1 <img src="repo_img/ds_spewer.png" width="16"/>  [Nethersea Spewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-spewer)  5000HP Boss  
+always 1 <img src="repo_img/ds_reefbreaker.png" width="16"/>  [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  20000HP Boss  
+always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Will of We Many  ? Normal Miniboss Crits Outline NukeImmunity  
 150 <img src="repo_img/ds_scout.png" width="16"/>  [Seaborn Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-scout)  30000HP  
 100 <img src="repo_img/ds_soldier.png" width="16"/>  [Seaborn Soldier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-soldier)  35000HP  
 150 <img src="repo_img/ds_pyro.png" width="16"/>  [Seaborn Pyro](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-pyro)  25000HP  
 125 <img src="repo_img/ds_demo.png" width="16"/>  [Seaborn Demoman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-demoman)  3000HP  
 100 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  35000HP  
 10 <img src="repo_img/ds_engi.png" width="16"/>  [Seaborn Engineer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-engineer)  20000HP <mark>Support</mark>  
-8 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  120000HP <mark>Support</mark>  
+8 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  120000HP <mark>Support</mark> Outline  
 125 <img src="repo_img/ds_sniper.png" width="16"/>  [Seaborn Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-sniper)  8000HP  
 100 <img src="repo_img/ds_spy.png" width="16"/>  [Seaborn Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-spy)  3000HP  
 300 <img src="repo_img/ds_knight.png" width="16"/>  [Armorless Union Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armorless-union-knight)  16000HP  
@@ -1129,17 +1129,17 @@ always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Wil
 10 <img src="repo_img/combine_rifle.png" width="16"/>  [Seaborn W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-rifler)  30000HP  
 10 <img src="repo_img/combine_elite.png" width="16"/>  [Seaborn W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-elite)  30000HP  
 200 <img src="repo_img/ds_assasin.png" width="16"/>  [Armorless Union Assassin](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armorless-union-assassin)  18000HP  
-always 1 <img src="repo_img/ds_lastknight.png" width="16"/>  [The Last Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-last-knight)  500000HP Normal Miniboss  
-always 1 <img src="repo_img/ds_saint.png" width="16"/>  [Saint Carmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-saint-carmen)  500000HP Normal Miniboss  
-10 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  25000HP <mark>Support</mark>  
+always 1 <img src="repo_img/ds_lastknight.png" width="16"/>  [The Last Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-last-knight)  500000HP Normal Miniboss Boss  
+always 1 <img src="repo_img/ds_saint.png" width="16"/>  [Saint Carmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-saint-carmen)  500000HP Normal Miniboss Boss  
+10 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  25000HP <mark>Support</mark> Outline  
 200 <img src="repo_img/ds_guard.png" width="16"/>  [Seaborn Guard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-guard)  35000HP  
 200 <img src="repo_img/ds_caster.png" width="16"/>  [Seaborn Caster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-caster)  15000HP  
 150 <img src="repo_img/ds_defender.png" width="16"/>  [Seaborn Defender](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-defender)  50000HP  
 125 <img src="repo_img/ds_specialist.png" width="16"/>  [Seaborn Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-specialist)  25000HP  
 125 <img src="repo_img/ds_supporter.png" width="16"/>  [Seaborn Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-supporter)  35000HP  
-always 1 <img src="repo_img/ds_pathshaper.png" width="16"/>  [Pathshaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pathshaper)  400000HP Normal Miniboss  
-always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  300000HP  
-always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  300000HP  
+always 1 <img src="repo_img/ds_pathshaper.png" width="16"/>  [Pathshaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pathshaper)  400000HP Normal Miniboss Boss  
+always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  300000HP Boss  
+always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  300000HP Boss  
 # Iberia & Expidonsa  
 [Back to top](#wavesets)  
 After the main mercs are done with their training, Iberia comes to us, the secondary mercs, for some more training. Nemal and Silvester won't be here this time since they're on vacation with Sensal.  
@@ -1164,7 +1164,7 @@ Setup time: 59s
 200 <img src="./premedia_icons/heavy_deflector.png" width="16"/>  [Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kinat)  650HP  
 100 <img src="./premedia_icons/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  600HP  
 150 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Victorian](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian)  750HP  
-1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss  
+1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss Boss  
 100 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Initus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-initus)  500HP  
 100 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Anania](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anania)  3500HP Miniboss  
 ## 3  
@@ -1179,9 +1179,9 @@ Setup time: 59s
 375 <img src="./premedia_icons/spy.png" width="16"/>  [Cambino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cambino)  650HP  
 375 <img src="./premedia_icons/heavy_deflector.png" width="16"/>  [Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kinat)  700HP  
 375 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Victorian](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian)  800HP  
-1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss  
+1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss Boss  
 75 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Anania](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anania)  3750HP Miniboss  
-1 <img src="repo_img/shattertide_1.png" width="16"/>  [Inquisitor IIdutas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inquisitor-iidutas)  17500HP  
+1 <img src="repo_img/shattertide_1.png" width="16"/>  [Inquisitor IIdutas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inquisitor-iidutas)  17500HP Boss  
 ## 4  
 Wave XP: 125  
 Wave cash: $2000  
@@ -1189,7 +1189,7 @@ Setup time: 59s
 500 <img src="repo_img/mark_sniper_r2.png" width="16"/>  [Vivintu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vivintu)  900HP  
 300 <img src="./premedia_icons/spy.png" width="16"/>  [Kumbai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kumbai)  1100HP  
 200 <img src="./premedia_icons/heavy_deflector.png" width="16"/>  [Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kinat)  1200HP  
-1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss  
+1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss Boss  
 200 <img src="./premedia_icons/sniper.png" width="16"/>  [Cenula](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cenula)  1000HP  
 ## 5  
 Wave XP: 125  
@@ -1202,7 +1202,7 @@ Setup time: 59s
 275 <img src="./premedia_icons/demo.png" width="16"/>  [Sea-Xploder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sea-xploder)  1500HP  
 200 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Morato](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-morato)  1500HP  
 250 <img src="./premedia_icons/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  2000HP  
-1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss  
+1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss Boss  
 100 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Instantus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-instantus)  1500HP  
 50 <img src="./premedia_icons/heavy_urgent.png" width="16"/>  [Combastia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-combastia)  9000HP Miniboss  
 ## 6  
@@ -1216,9 +1216,9 @@ Setup time: 59s
 150 <img src="./premedia_icons/heavy_deflector.png" width="16"/>  [Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kinat)  1500HP  
 175 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Morato](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-morato)  1750HP  
 125 <img src="./premedia_icons/spy.png" width="16"/>  [Kumbai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kumbai)  1400HP  
-1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss  
+1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss Boss  
 50 <img src="./premedia_icons/heavy_urgent.png" width="16"/>  [Combastia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-combastia)  12000HP Miniboss  
-1 <img src="./premedia_icons/tank.png" width="16"/>  [Anti Sea Robot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-sea-robot)  60000HP Miniboss  
+1 <img src="./premedia_icons/tank.png" width="16"/>  [Anti Sea Robot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-sea-robot)  60000HP Miniboss Boss  
 ## 7  
 Wave XP: 250  
 Wave cash: $4000  
@@ -1228,9 +1228,9 @@ Setup time: 59s
 175 <img src="./premedia_icons/scout.png" width="16"/>  [Ibira Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ibira-kinat)  3500HP  
 125 <img src="./premedia_icons/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  7000HP  
 375 <img src="./premedia_icons/sniper.png" width="16"/>  [Cenula](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cenula)  5500HP  
-1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss  
+1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss Boss  
 375 <img src="./premedia_icons/spy.png" width="16"/>  [Kumbai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kumbai)  6500HP  
-always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  25000HP Support  
+always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  25000HP Support Boss  
 ## 8  
 Wave XP: 250  
 Wave cash: $6000  
@@ -1243,20 +1243,20 @@ Setup time: 59s
 200 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Itus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-itus)  4000HP  
 175 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Murdarato](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-murdarato)  7500HP  
 125 <img src="./premedia_icons/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  7500HP  
-1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss  
+1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss Boss  
 100 <img src="./premedia_icons/demo.png" width="16"/>  [Sea-Xploder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sea-xploder)  5000HP  
 100 <img src="./premedia_icons/heavy_chief.png" width="16"/>  [Ironborus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironborus)  8000HP Miniboss  
 50 <img src="./premedia_icons/heavy_urgent.png" width="16"/>  [Combastia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-combastia)  9000HP Miniboss  
 100 <img src="repo_img/seargent_ideal.png" width="16"/>  [Ranka S](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ranka-s)  15000HP Miniboss  
-always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  35000HP Support  
+always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  35000HP Support Boss  
 ## 9  
 Wave XP: 500  
 Wave cash: $10000  
 Setup time: 59s   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Extinguish by Bao.Uner [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/wave_45.mp3)  
-1 <img src="repo_img/seaborn_annihilator.png" width="16"/>  [Iberia-Expidonsan Seaborn Eradicator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-expidonsan-seaborn-eradicator)  30000000HP Miniboss  
+1 <img src="repo_img/seaborn_annihilator.png" width="16"/>  [Iberia-Expidonsan Seaborn Eradicator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-expidonsan-seaborn-eradicator)  30000000HP Miniboss Boss  
 225 <img src="./premedia_icons/sentry_buster.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  7500HP <mark>Support</mark>  
-1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss  
+1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss Boss  
 175 <img src="./premedia_icons/heavy_urgent.png" width="16"/>  [Combastia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-combastia)  15000HP Miniboss  
 150 <img src="./premedia_icons/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  9000HP  
 150 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Murdarato](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-murdarato)  7500HP  
@@ -1266,7 +1266,7 @@ Setup time: 59s
 125 <img src="./premedia_icons/demo.png" width="16"/>  [Sea-Xploder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sea-xploder)  6000HP  
 125 <img src="repo_img/mark_sniper_r2.png" width="16"/>  [Vivintu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vivintu)  8000HP  
 125 <img src="./premedia_icons/sniper.png" width="16"/>  [Cenula](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cenula)  6000HP  
-always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  80000HP Support  
+always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  80000HP Support Boss  
 ## 10  
 Wave XP: 500  
 Wave cash: $9000  
@@ -1274,9 +1274,9 @@ Setup time: 59s
 300 <img src="repo_img/mark_sniper_r3.png" width="16"/>  [Death Marker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-death-marker)  22000HP  
 300 <img src="./premedia_icons/sniper.png" width="16"/>  [Cenula](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cenula)  22000HP  
 200 <img src="./premedia_icons/sentry_buster.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  15000HP <mark>Support</mark>  
-1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss  
+1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss Boss  
 200 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  17000HP  
-always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  90000HP Support  
+always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  90000HP Support Boss  
 ## 11  
 Wave XP: 500  
 Wave cash: $11000  
@@ -1287,17 +1287,17 @@ Setup time: 59s
 200 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  17000HP  
 200 <img src="./premedia_icons/heavy_urgent.png" width="16"/>  [Combastia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-combastia)  60000HP Miniboss  
 200 <img src="./premedia_icons/heavy_chief.png" width="16"/>  [Ironborus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironborus)  80000HP Miniboss  
-1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss  
+1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss Boss  
 150 <img src="./premedia_icons/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  20000HP  
 50 <img src="repo_img/seargent_ideal.png" width="16"/>  [Runaka](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runaka)  100000HP Miniboss  
-always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  100000HP Support  
+always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  100000HP Support Boss  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/wave\_music/wave\_60\_prepare.mp3 [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/wave_60_prepare.mp3)  
 ## 12  
 Wave XP: 1000  
 Wave cash: $20000  
 Setup time: 59s   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Dimensional Escape by Steven Grove [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/wave_60.mp3)  
-1 <img src="repo_img/seaborn_annihilator.png" width="16"/>  [Iberia-Expidonsan Seaborn Eradicator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-expidonsan-seaborn-eradicator)  50000000HP Miniboss  
+1 <img src="repo_img/seaborn_annihilator.png" width="16"/>  [Iberia-Expidonsan Seaborn Eradicator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-expidonsan-seaborn-eradicator)  50000000HP Miniboss Boss  
 30 <img src="repo_img/mark_sniper_r1.png" width="16"/>  [Irani](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani)  65000HP  
 300 <img src="./premedia_icons/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  65000HP  
 15 <img src="./premedia_icons/spy.png" width="16"/>  [Cambino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cambino)  65000HP  
@@ -1305,26 +1305,26 @@ Setup time: 59s
 15 <img src="./premedia_icons/heavy_deflector.png" width="16"/>  [Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kinat)  65000HP  
 15 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Itus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-itus)  30000HP  
 15 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Victorian](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian)  65000HP  
-1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss  
-1 <img src="repo_img/shattertide_1.png" width="16"/>  [Inquisitor IIdutas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inquisitor-iidutas)  300000HP  
+1 <img src="repo_img/lighthouse_1.png" width="16"/>  [Iberia Lighthouse](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-lighthouse)  Miniboss health scaling (Base 100.0HP) Miniboss Boss  
+1 <img src="repo_img/shattertide_1.png" width="16"/>  [Inquisitor IIdutas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inquisitor-iidutas)  300000HP Boss  
 15 <img src="repo_img/mark_sniper_r2.png" width="16"/>  [Vivintu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vivintu)  65000HP  
 300 <img src="./premedia_icons/sniper.png" width="16"/>  [Cenula](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cenula)  65000HP  
 300 <img src="./premedia_icons/heavy_urgent.png" width="16"/>  [Combastia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-combastia)  200000HP Miniboss  
 15 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Morato](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-morato)  65000HP  
 300 <img src="./premedia_icons/spy.png" width="16"/>  [Kumbai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kumbai)  65000HP  
 13 <img src="./premedia_icons/demo.png" width="16"/>  [Sea-Xploder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sea-xploder)  65000HP  
-1 <img src="./premedia_icons/tank.png" width="16"/>  [Anti Sea Robot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-sea-robot)  400000HP Miniboss  
+1 <img src="./premedia_icons/tank.png" width="16"/>  [Anti Sea Robot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-sea-robot)  400000HP Miniboss Boss  
 300 <img src="./premedia_icons/sentry_buster.png" width="16"/>  [Destructius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-destructius)  65000HP <mark>Support</mark>  
 20 <img src="repo_img/seargent_ideal.png" width="16"/>  [Ranka S](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ranka-s)  250000HP Miniboss  
 300 <img src="./premedia_icons/heavy_chief.png" width="16"/>  [Ironborus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironborus)  80000HP Miniboss  
 300 <img src="./premedia_icons/scout.png" width="16"/>  [Ibira Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ibira-kinat)  65000HP  
 300 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Murdarato](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-murdarato)  65000HP  
-always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  50000HP Support  
+always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sentinel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sentinel)  50000HP Support Boss  
 300 <img src="repo_img/mark_sniper_r3.png" width="16"/>  [Death Marker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-death-marker)  65000HP  
 300 <img src="repo_img/seargent_ideal.png" width="16"/>  [Runaka](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runaka)  250000HP Miniboss  
 300 <img src="./premedia_icons/demo.png" width="16"/>  [Sea Dryer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sea-dryer)  65000HP  
 300 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  65000HP  
-always 1 <img src="repo_img/judgement_1.png" width="16"/>  [Inquisitor Irene](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inquisitor-irene)  650000HP  
+always 1 <img src="repo_img/judgement_1.png" width="16"/>  [Inquisitor Irene](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inquisitor-irene)  650000HP Boss  
 # Victoria Outpost  
 [Back to top](#wavesets)  
 Before Bob the First comes to us for help in Rogue 2, we come across a Victoria outpost. They decide to attack us. Guess they're pissed off about beating them before.  
@@ -1339,7 +1339,7 @@ Wave cash: $1000
 100 <img src="repo_img/victoria_teslars.png" width="16"/>  [Teslar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-teslar)  550HP  
 100 <img src="repo_img/victoria_charger.png" width="16"/>  [Victoria Charger](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-charger)  750HP  
 200 <img src="repo_img/victoria_ballistas.png" width="16"/>  [Ballista](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ballista)  600HP  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  3000HP Support  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  3000HP Support Outline  
 ## 2  
 Wave XP: 75  
 Wave cash: $1500  
@@ -1352,7 +1352,7 @@ Setup time: 59s
 300 <img src="repo_img/victoria_ballistas.png" width="16"/>  [Ballista](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ballista)  550HP  
 100 <img src="repo_img/victoria_suppliers.png" width="16"/>  [Supplier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-supplier)  750HP  
 50 <img src="repo_img/victoria_igniter.png" width="16"/>  [Victorian Igniter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-igniter)  3000HP Miniboss  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  3500HP Support  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  3500HP Support Outline  
 ## 3  
 Wave XP: 125  
 Wave cash: $2500  
@@ -1366,8 +1366,8 @@ Setup time: 59s
 100 <img src="repo_img/victoria_suppliers.png" width="16"/>  [Supplier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-supplier)  850HP  
 100 <img src="repo_img/victoria_ballistas.png" width="16"/>  [Ballista](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ballista)  600HP  
 75 <img src="repo_img/victoria_igniter.png" width="16"/>  [Victorian Igniter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-igniter)  3500HP Miniboss  
-1 <img src="repo_img/victoria_squadleaders.png" width="16"/>  [Victorian ScoutSquad Leader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-scoutsquad-leader)  17500HP  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  4500HP Support  
+1 <img src="repo_img/victoria_squadleaders.png" width="16"/>  [Victorian ScoutSquad Leader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-scoutsquad-leader)  17500HP Boss  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  4500HP Support Outline  
 ## 4  
 Wave XP: 125  
 Wave cash: $2000  
@@ -1377,7 +1377,7 @@ Setup time: 59s
 300 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-raider)  2500HP  
 300 <img src="repo_img/victoria_humbee.png" width="16"/>  [Humbee](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-humbee)  2000HP Miniboss  
 200 <img src="repo_img/victoria_blocker.png" width="16"/>  [Blocker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blocker)  3000HP  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  8000HP Support  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  8000HP Support Outline  
 ## 5  
 Wave XP: 125  
 Wave cash: $3000  
@@ -1392,7 +1392,7 @@ always 1 <img src="repo_img/victoria_factory.png" width="16"/>  [Victoria Factor
 100 <img src="repo_img/victoria_hardener.png" width="16"/>  [Hardender](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hardender)  1500HP  
 100 <img src="repo_img/victoria_destructor.png" width="16"/>  [Victoria Destructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-destructor)  3000HP  
 50 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  6500HP Miniboss  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  9000HP Support  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  9000HP Support Outline  
 ## 6  
 Wave XP: 250  
 Wave cash: $5000  
@@ -1408,8 +1408,8 @@ Setup time: 59s
 125 <img src="repo_img/victoria_bulldozer.png" width="16"/>  [Bulldozer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bulldozer)  6750HP  
 75 <img src="repo_img/victoria_destructor.png" width="16"/>  [Victoria Destructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-destructor)  3750HP  
 75 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  7500HP Miniboss  
-1 <img src="repo_img/victoria_aviator.png" width="16"/>  [Victoria Aviator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-aviator)  50000HP  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  12500HP Support  
+1 <img src="repo_img/victoria_aviator.png" width="16"/>  [Victoria Aviator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-aviator)  50000HP Boss  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  12500HP Support Outline  
 ## 7  
 Wave XP: 250  
 Wave cash: $4000  
@@ -1419,8 +1419,8 @@ Setup time: 59s
 175 <img src="repo_img/victoria_assaulter.png" width="16"/>  [Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-assaulter)  5000HP  
 175 <img src="repo_img/victoria_mechafist.png" width="16"/>  [Mechafist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mechafist)  7000HP  
 100 <img src="repo_img/victoria_tacticalprotectors.png" width="16"/>  [Victoria Tactical Protector](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tactical-protector)  11000HP Miniboss  
-always 1 <img src="repo_img/victoria_bombcart.png" width="16"/>  [Bomb Cart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bomb-cart)  20000HP  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  15500HP Support  
+always 1 <img src="repo_img/victoria_bombcart.png" width="16"/>  [Bomb Cart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bomb-cart)  20000HP Boss Outline  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  15500HP Support Outline  
 ## 8  
 Wave XP: 250  
 Wave cash: $6000  
@@ -1433,13 +1433,13 @@ Setup time: 59s
 100 <img src="repo_img/victoria_antiarmor_infantry.png" width="16"/>  [Anti-Armor Infantry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-armor-infantry)  8000HP  
 100 <img src="repo_img/victoria_artillerist.png" width="16"/>  [Victorian Mortar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-mortar)  5000HP  
 always 1 <img src="repo_img/victoria_factory.png" width="16"/>  [Victoria Factory](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-factory)  dynamicHP  
-always 1 <img src="repo_img/victoria_bombcart.png" width="16"/>  [Bomb Cart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bomb-cart)  60000HP  
+always 1 <img src="repo_img/victoria_bombcart.png" width="16"/>  [Bomb Cart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bomb-cart)  60000HP Outline  
 100 <img src="repo_img/victoria_tacticalprotectors.png" width="16"/>  [Victoria Tactical Protector](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tactical-protector)  11000HP Miniboss  
 100 <img src="repo_img/victoria_tacticalunits.png" width="16"/>  [Victoria Tacticalunit](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tacticalunit)  7500HP  
 100 <img src="repo_img/victoria_booster.png" width="16"/>  [Booster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-booster)  4000HP  
 100 <img src="repo_img/victoria_breachcart.png" width="16"/>  [Breachcart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-breachcart)  40000HP Miniboss  
 75 <img src="repo_img/victoria_mowdown.png" width="16"/>  [Mowdown](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mowdown)  25000HP Miniboss  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  30000HP Support  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  30000HP Support Outline  
 ## 9  
 Wave XP: 500  
 Wave cash: $10000  
@@ -1452,18 +1452,18 @@ Setup time: 59s
 50 <img src="repo_img/victoria_mortar.png" width="16"/>  [Victorian Artillerist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-artillerist)  4500HP  
 125 <img src="repo_img/victoria_antiarmor_infantry.png" width="16"/>  [Anti-Armor Infantry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-armor-infantry)  9000HP  
 125 <img src="repo_img/victoria_artillerist.png" width="16"/>  [Victorian Mortar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-mortar)  6000HP  
-always 1 <img src="repo_img/victoria_bombcart.png" width="16"/>  [Bomb Cart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bomb-cart)  75000HP  
-always 1 <img src="repo_img/victoria_bombcart.png" width="16"/>  [Bomb Cart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bomb-cart)  25000HP  
+always 1 <img src="repo_img/victoria_bombcart.png" width="16"/>  [Bomb Cart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bomb-cart)  75000HP Outline  
+always 1 <img src="repo_img/victoria_bombcart.png" width="16"/>  [Bomb Cart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bomb-cart)  25000HP Boss Outline  
 100 <img src="repo_img/victoria_tacticalprotectors.png" width="16"/>  [Victoria Tactical Protector](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tactical-protector)  11000HP Miniboss  
 100 <img src="repo_img/victoria_tacticalunits.png" width="16"/>  [Victoria Tacticalunit](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tacticalunit)  7500HP  
 50 <img src="repo_img/victoria_mowdown.png" width="16"/>  [Mowdown](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mowdown)  30000HP Miniboss  
 125 <img src="repo_img/victoria_booster.png" width="16"/>  [Booster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-booster)  5000HP  
 125 <img src="repo_img/victoria_breachcart.png" width="16"/>  [Breachcart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-breachcart)  50000HP Miniboss  
-always 1 <img src="repo_img/sniper_headshot.png" width="16"/>  [Birdeye](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-birdeye)  70000HP  
-always 1 <img src="repo_img/big_pipe.png" width="16"/>  [Bigpipe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bigpipe)  70000HP Miniboss  
-always 1 <img src="repo_img/knight.png" width="16"/>  [Harbringer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-harbringer)  70000HP Miniboss  
-always 1 <img src="repo_img/victoria_bombcart.png" width="16"/>  [Bomb Cart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bomb-cart)  60000HP  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  45000HP Support  
+always 1 <img src="repo_img/sniper_headshot.png" width="16"/>  [Birdeye](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-birdeye)  70000HP Boss HealthScaling NukeImmunity  
+always 1 <img src="repo_img/big_pipe.png" width="16"/>  [Bigpipe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bigpipe)  70000HP Miniboss Boss HealthScaling NukeImmunity  
+always 1 <img src="repo_img/knight.png" width="16"/>  [Harbringer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-harbringer)  70000HP Miniboss Boss HealthScaling NukeImmunity  
+always 1 <img src="repo_img/victoria_bombcart.png" width="16"/>  [Bomb Cart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bomb-cart)  60000HP Outline  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  45000HP Support Outline  
 ## 10  
 Wave XP: 500  
 Wave cash: $9000  
@@ -1477,7 +1477,7 @@ Setup time: 59s
 50 <img src="repo_img/victoria_mechanist.png" width="16"/>  [Mechanist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mechanist)  35000HP  
 50 <img src="repo_img/victoria_ambusher.png" width="16"/>  [Brassbunker Ambusher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brassbunker-ambusher)  12000HP  
 25 <img src="repo_img/victoria_assault_vehicle.png" width="16"/>  [Victorian Assault Vehicle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-assault-vehicle)  50000HP Miniboss  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  50000HP Support  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  50000HP Support Outline  
 ## 11  
 Wave XP: 500  
 Wave cash: $11000  
@@ -1495,7 +1495,7 @@ Setup time: 59s
 always 1 <img src="repo_img/victoria_factory.png" width="16"/>  [Victoria Factory](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-factory)  dynamicHP  
 75 <img src="repo_img/victoria_caffeinator.png" width="16"/>  [Caffeinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-caffeinator)  30000HP  
 25 <img src="repo_img/victoria_tank.png" width="16"/>  [Victoria Tank](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tank)  100000HP Miniboss  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  75000HP Support  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  75000HP Support Outline  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/wave\_music/wave\_60\_prepare.mp3 [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/wave_60_prepare.mp3)  
 ## 12  
 Wave XP: 1000  
@@ -1511,8 +1511,8 @@ Setup time: 59s
 50 <img src="repo_img/victoria_ballistas.png" width="16"/>  [Ballista](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ballista)  65000HP  
 50 <img src="repo_img/victoria_grenadiers.png" width="16"/>  [Grenadier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-grenadier)  65000HP  
 25 <img src="repo_img/victoria_igniter.png" width="16"/>  [Victorian Igniter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-igniter)  200000HP Miniboss  
-1 <img src="repo_img/victoria_squadleaders.png" width="16"/>  [Victorian ScoutSquad Leader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-scoutsquad-leader)  300000HP  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  100000HP Support  
+1 <img src="repo_img/victoria_squadleaders.png" width="16"/>  [Victorian ScoutSquad Leader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-scoutsquad-leader)  300000HP Boss  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  100000HP Support Outline  
 50 <img src="repo_img/victoria_humbee.png" width="16"/>  [Humbee](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-humbee)  65000HP Miniboss  
 50 <img src="repo_img/victoria_shotgunner.png" width="16"/>  [Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shotgunner)  65000HP  
 50 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-raider)  65000HP  
@@ -1523,8 +1523,8 @@ always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](ht
 25 <img src="repo_img/victoria_blocker.png" width="16"/>  [Blocker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blocker)  65000HP  
 50 <img src="repo_img/victoria_tacticalprotectors.png" width="16"/>  [Victoria Tactical Protector](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tactical-protector)  100000HP Miniboss  
 25 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  65000HP Miniboss  
-1 <img src="repo_img/victoria_ironshield.png" width="16"/>  [IronShield](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironshield)  300000HP  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  100000HP Support  
+1 <img src="repo_img/victoria_ironshield.png" width="16"/>  [IronShield](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironshield)  300000HP Boss  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  100000HP Support Outline  
 50 <img src="repo_img/victoria_basebreaker.png" width="16"/>  [Basebreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-basebreaker)  65000HP  
 25 <img src="repo_img/victoria_mowdown.png" width="16"/>  [Mowdown](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mowdown)  250000HP Miniboss  
 50 <img src="./premedia_icons/pyro.png" width="16"/>  [Scorcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scorcher)  60000HP  
@@ -1535,10 +1535,10 @@ always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](ht
 50 <img src="repo_img/victoria_tacticalunits.png" width="16"/>  [Victoria Tacticalunit](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tacticalunit)  60000HP  
 35 <img src="repo_img/victoria_mortar.png" width="16"/>  [Victorian Artillerist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-artillerist)  40000HP  
 25 <img src="repo_img/victoria_breachcart.png" width="16"/>  [Breachcart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-breachcart)  90000HP Miniboss  
-always 1 <img src="repo_img/sniper_headshot.png" width="16"/>  [Birdeye](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-birdeye)  75000HP  
-always 1 <img src="repo_img/big_pipe.png" width="16"/>  [Bigpipe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bigpipe)  75000HP Miniboss  
-always 1 <img src="repo_img/knight.png" width="16"/>  [Harbringer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-harbringer)  75000HP Miniboss  
-always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  100000HP Support  
+always 1 <img src="repo_img/sniper_headshot.png" width="16"/>  [Birdeye](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-birdeye)  75000HP Boss  
+always 1 <img src="repo_img/big_pipe.png" width="16"/>  [Bigpipe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bigpipe)  75000HP Miniboss Boss  
+always 1 <img src="repo_img/knight.png" width="16"/>  [Harbringer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-harbringer)  75000HP Miniboss Boss  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  100000HP Support Outline  
 25 <img src="repo_img/victoria_mechanist.png" width="16"/>  [Mechanist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mechanist)  25000HP  
 50 <img src="repo_img/victoria_welder.png" width="16"/>  [Welder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-welder)  65000HP  
 50 <img src="repo_img/victoria_tanker.png" width="16"/>  [Tanker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-tanker)  65000HP  
@@ -1546,9 +1546,9 @@ always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](ht
 25 <img src="repo_img/victoria_ambusher.png" width="16"/>  [Brassbunker Ambusher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brassbunker-ambusher)  50000HP  
 50 <img src="repo_img/victoria_taser.png" width="16"/>  [Victoria Taser](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-taser)  65000HP  
 25 <img src="repo_img/victoria_assault_vehicle.png" width="16"/>  [Victorian Assault Vehicle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-assault-vehicle)  100000HP Miniboss  
-1 <img src="repo_img/victoria_tank.png" width="16"/>  [Victoria Tank](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tank)  250000HP Miniboss  
+1 <img src="repo_img/victoria_tank.png" width="16"/>  [Victoria Tank](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tank)  250000HP Miniboss Boss  
 25 <img src="repo_img/victoria_caffeinator.png" width="16"/>  [Caffeinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-caffeinator)  65000HP  
-always 1 <img src="repo_img/victoria_radiomast.png" width="16"/>  [Victoria Radiomast](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-radiomast)  1000000HP Miniboss  
+always 1 <img src="repo_img/victoria_radiomast.png" width="16"/>  [Victoria Radiomast](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-radiomast)  1000000HP Miniboss Boss  
 # Laboratories  
 [Back to top](#wavesets)  
 You find yourself on the outskirts of an old facility. The inhabitants see you as a threat and attack you. Hopefully, we won't have to come back here again after this.  
@@ -1588,7 +1588,7 @@ Setup time: 59s
 150 <img src="./premedia_icons/spy.png" width="16"/>  [Aperture Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-specialist)  800HP  
 300 <img src="./premedia_icons/spy.png" width="16"/>  [Aperture Phaser](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-phaser)  250HP  
 50 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Aperture Halter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-halter)  3500HP Miniboss  
-1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  17500HP  
+1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  17500HP Boss  
 ## 4  
 Wave XP: 125  
 Wave cash: $2000  
@@ -1638,7 +1638,7 @@ Setup time: 59s
 50 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Aperture Halter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-halter)  10000HP Miniboss  
 50 <img src="repo_img/heavy_punel.png" width="16"/>  [Aperture Suppressor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-suppressor)  10000HP Miniboss  
 always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  10000HP <mark>Support</mark>  
-1 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  70000HP  
+1 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  70000HP Boss  
 ## 7  
 Wave XP: 250  
 Wave cash: $4000  
@@ -1694,8 +1694,8 @@ Setup time: 59s
 50 <img src="repo_img/heavy_punel.png" width="16"/>  [Aperture Suppressor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-suppressor)  20000HP Miniboss  
 50 <img src="repo_img/victoria_igniter.png" width="16"/>  [Aperture Fueler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-fueler)  20000HP Miniboss  
 always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  10000HP <mark>Support</mark>  
-2 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  100000HP  
-always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Aperture Spokesman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-spokesman)  300000HP  
+2 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  100000HP Boss  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Aperture Spokesman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-spokesman)  300000HP Boss  
 ## 10  
 Wave XP: 500  
 Wave cash: $9000  
@@ -1747,26 +1747,26 @@ Setup time: 59s
 300 <img src="./premedia_icons/spy.png" width="16"/>  [Perfected Aperture Phaser](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-phaser)  80000HP  
 200 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Aperture Halter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-halter)  150000HP Miniboss  
 always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  100000HP <mark>Support</mark>  
-1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  200000HP  
+1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  200000HP Boss  
 300 <img src="./premedia_icons/soldier.png" width="16"/>  [Perfected Aperture Demolisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-demolisher)  80000HP  
 300 <img src="./premedia_icons/demo.png" width="16"/>  [Perfected Aperture Devastator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-devastator)  80000HP  
 100 <img src="./premedia_icons/heavy.png" width="16"/>  [Aperture Minigunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-minigunner)  80000HP  
 100 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Aperture Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-supporter)  50000HP  
 300 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Repulsor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-repulsor)  80000HP  
 200 <img src="repo_img/heavy_punel.png" width="16"/>  [Aperture Suppressor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-suppressor)  150000HP Miniboss  
-1 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  450000HP  
+1 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  450000HP Boss  
 100 <img src="./premedia_icons/heavy.png" width="16"/>  [Aperture Minigunner V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-minigunner-v2)  80000HP  
 100 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Aperture Supporter V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-supporter-v2)  50000HP  
 300 <img src="./premedia_icons/pyro.png" width="16"/>  [Aperture Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-container)  80000HP  
 200 <img src="repo_img/victoria_igniter.png" width="16"/>  [Aperture Fueler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-fueler)  150000HP Miniboss  
-always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Aperture Spokesman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-spokesman)  500000HP  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Aperture Spokesman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-spokesman)  500000HP Boss  
 100 <img src="./premedia_icons/heavy.png" width="16"/>  [Perfected Aperture Minigunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-minigunner)  80000HP  
 100 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Perfected Aperture Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-supporter)  50000HP  
 300 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Traveller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-traveller)  80000HP  
 200 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Aperture Collector](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-collector)  150000HP Miniboss  
-always 1 <img src="./premedia_icons/medic.png" width="16"/>  [Aperture Researcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-researcher)  750000HP  
-1 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  150000HP  
-1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  100000HP  
+always 1 <img src="./premedia_icons/medic.png" width="16"/>  [Aperture Researcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-researcher)  750000HP Boss  
+1 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  150000HP Boss  
+1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  100000HP Boss  
 # Ruina  
 [Back to top](#wavesets)  
 After finishing the Umbral Incursion simulation, Twirl decides to send her army to fight us, in another one of Expidonsa's simulations, to see how strong we are now.  
@@ -1795,8 +1795,8 @@ Setup time: 59s
 100 <img src="./premedia_icons/scout_jumping.png" width="16"/>  [Astria](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astria)  150HP Support  
 300 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Ruriana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ruriana)  2500HP  
 300 <img src="./premedia_icons/engineer.png" width="16"/>  [Malius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-malius)  600HP  
-always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  1000HP Miniboss Crits  
-1 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Adiantum](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-adiantum)  15000HP Miniboss Crits  
+always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  1000HP Miniboss Crits HealthScaling  
+1 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Adiantum](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-adiantum)  15000HP Miniboss Crits Boss  
 ## 3  
 Wave XP: 125  
 Wave cash: $2500  
@@ -1812,9 +1812,9 @@ Setup time: 59s
 100 <img src="./premedia_icons/scout_jumping.png" width="16"/>  [Astria](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astria)  2500HP Support  
 300 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Ruriana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ruriana)  1300HP  
 300 <img src="./premedia_icons/engineer.png" width="16"/>  [Malius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-malius)  600HP  
-always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  1000HP Miniboss Crits  
-1 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Adiantum](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-adiantum)  10000HP Miniboss Crits  
-1 <img src="repo_img/eisenhard.png" width="16"/>  [Theocracy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-theocracy)  20000HP Miniboss Crits  
+always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  1000HP Miniboss Crits HealthScaling  
+1 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Adiantum](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-adiantum)  10000HP Miniboss Crits Boss  
+1 <img src="repo_img/eisenhard.png" width="16"/>  [Theocracy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-theocracy)  20000HP Miniboss Crits Boss  
 ## 4  
 Wave XP: 125  
 Wave cash: $2000  
@@ -1837,8 +1837,8 @@ Setup time: 59s
 100 <img src="./premedia_icons/scout_jumping.png" width="16"/>  [Astriana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astriana)  5000HP Support  
 50 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Ruianus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ruianus)  3000HP  
 50 <img src="./premedia_icons/engineer.png" width="16"/>  [Maliana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-maliana)  1200HP  
-always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  5000HP Miniboss Crits  
-1 <img src="repo_img/iana.png" width="16"/>  [Iana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iana)  30000HP Miniboss Crits  
+always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  5000HP Miniboss Crits HealthScaling  
+1 <img src="repo_img/iana.png" width="16"/>  [Iana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iana)  30000HP Miniboss Crits Boss  
 ## 6  
 Wave XP: 250  
 Wave cash: $5000  
@@ -1854,8 +1854,8 @@ Setup time: 59s
 100 <img src="./premedia_icons/scout_jumping.png" width="16"/>  [Astriana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astriana)  7500HP Support  
 50 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Ruianus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ruianus)  3000HP  
 50 <img src="./premedia_icons/engineer.png" width="16"/>  [Maliana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-maliana)  1200HP  
-always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  10000HP Miniboss Crits  
-1 <img src="repo_img/lex.png" width="16"/>  [Lex](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lex)  30000HP Miniboss Crits  
+always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  10000HP Miniboss Crits HealthScaling  
+1 <img src="repo_img/lex.png" width="16"/>  [Lex](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lex)  30000HP Miniboss Crits Boss  
 ## 7  
 Wave XP: 250  
 Wave cash: $4000  
@@ -1877,7 +1877,7 @@ Setup time: 59s
 100 <img src="repo_img/laz.png" width="16"/>  [Lazines](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lazines)  1800HP  
 100 <img src="./premedia_icons/scout_jumping.png" width="16"/>  [Astrianis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astrianis)  7500HP Support  
 100 <img src="./premedia_icons/engineer.png" width="16"/>  [Malianium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-malianium)  2400HP  
-always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  12000HP Miniboss Crits  
+always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  12000HP Miniboss Crits HealthScaling  
 100 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Rulius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulius)  7500HP  
 ## 9  
 Wave XP: 500  
@@ -1894,8 +1894,8 @@ Setup time: 59s
 100 <img src="./premedia_icons/scout_jumping.png" width="16"/>  [Astrianis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astrianis)  9000HP Support  
 100 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Rulius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulius)  7000HP  
 100 <img src="./premedia_icons/engineer.png" width="16"/>  [Malianium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-malianium)  5000HP  
-always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  50000HP Miniboss Crits  
-always 1 <img src="repo_img/ruliana.png" width="16"/>  [Ruliana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ruliana)  150000HP Miniboss Crits  
+always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  50000HP Miniboss Crits HealthScaling  
+always 1 <img src="repo_img/ruliana.png" width="16"/>  [Ruliana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ruliana)  150000HP Miniboss Crits Boss  
 ## 10  
 Wave XP: 500  
 Wave cash: $9000  
@@ -1917,7 +1917,7 @@ Setup time: 59s
 125 <img src="repo_img/lazurus.png" width="16"/>  [Lazurus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lazurus)  8000HP  
 75 <img src="./premedia_icons/scout_jumping.png" width="16"/>  [Astrianious](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astrianious)  25000HP Support  
 50 <img src="./premedia_icons/engineer.png" width="16"/>  [Malianius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-malianius)  12500HP  
-always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  90000HP Miniboss Crits  
+always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  90000HP Miniboss Crits HealthScaling  
 50 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Rulianius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulianius)  30000HP  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/wave\_music/wave\_60\_prepare.mp3 [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/wave_60_prepare.mp3)  
 ## 12  
@@ -1935,13 +1935,13 @@ Setup time: 59s
 500 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Rulianius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulianius)  65000HP  
 500 <img src="./premedia_icons/engineer.png" width="16"/>  [Malianius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-malianius)  120000HP  
 500 <img src="./premedia_icons/scout_jumping.png" width="16"/>  [Astrianious](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astrianious)  250000HP Support  
-1 <img src="repo_img/eisenhard.png" width="16"/>  [Theocracy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-theocracy)  300000HP Miniboss Crits  
-1 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Adiantum](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-adiantum)  90000HP Miniboss Crits  
-1 <img src="repo_img/lex.png" width="16"/>  [Lex](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lex)  125000HP Miniboss Crits  
-always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  200000HP Miniboss Crits  
-always 1 <img src="repo_img/ruliana.png" width="16"/>  [Ruliana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ruliana)  300000HP Miniboss Crits  
-always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  200000HP Miniboss Crits  
-1 <img src="repo_img/lancelot.png" width="16"/>  [Lancelot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lancelot)  700000HP Miniboss Crits  
+1 <img src="repo_img/eisenhard.png" width="16"/>  [Theocracy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-theocracy)  300000HP Miniboss Crits Boss  
+1 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Adiantum](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-adiantum)  90000HP Miniboss Crits Boss  
+1 <img src="repo_img/lex.png" width="16"/>  [Lex](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lex)  125000HP Miniboss Crits Boss  
+always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  200000HP Miniboss Crits Boss  
+always 1 <img src="repo_img/ruliana.png" width="16"/>  [Ruliana](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ruliana)  300000HP Miniboss Crits Boss  
+always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Valiant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-valiant)  200000HP Miniboss Crits Boss  
+1 <img src="repo_img/lancelot.png" width="16"/>  [Lancelot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lancelot)  700000HP Miniboss Crits Boss  
 # Void  
 [Back to top](#wavesets)  
 One of many void outbreaks. Luckily, we were nearby to help out.  
@@ -1988,7 +1988,7 @@ Setup time: 59s
 75 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Growing Exat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-growing-exat)  3750HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
-1 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  19000HP Miniboss  
+1 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  19000HP Miniboss Boss  
 ## 4  
 Wave XP: 125  
 Wave cash: $2000  
@@ -2031,7 +2031,7 @@ Setup time: 59s
 75 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  10000HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
-1 <img src="repo_img/swordsman.png" width="16"/>  [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  70000HP Miniboss  
+1 <img src="repo_img/swordsman.png" width="16"/>  [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  70000HP Miniboss Boss  
 ## 7  
 Wave XP: 250  
 Wave cash: $4000  
@@ -2057,7 +2057,7 @@ Setup time: 59s
 100 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  6000HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 100 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  50HP  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  25000HP Miniboss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  25000HP Miniboss Boss  
 50 <img src="./premedia_icons/demoknight.png" width="16"/>  [Heavy Perisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-perisher)  15000HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 ## 9  
@@ -2073,12 +2073,12 @@ Setup time: 59s
 125 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  10000HP  
 125 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  9000HP  
 100 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  3500HP <mark>Support</mark>  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  30000HP Miniboss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  30000HP Miniboss Boss  
 3 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 50 <img src="./premedia_icons/demoknight.png" width="16"/>  [Heavy Perisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-perisher)  22500HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
-1 <img src="./premedia_icons/engineer.png" width="16"/>  [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  300000HP Miniboss  
+1 <img src="./premedia_icons/engineer.png" width="16"/>  [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  300000HP Miniboss Boss  
 ## 10  
 Wave XP: 500  
 Wave cash: $9000  
@@ -2088,7 +2088,7 @@ Setup time: 59s
 200 <img src="./premedia_icons/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  15000HP  
 125 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  50000HP  
 50 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  25000HP <mark>Support</mark>  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  30000HP Miniboss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  30000HP Miniboss Boss  
 200 <img src="./premedia_icons/soldier.png" width="16"/>  [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voids-offspring)  20000HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 ## 11  
@@ -2107,7 +2107,7 @@ Setup time: 59s
 50 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  25000HP <mark>Support</mark>  
 2 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 75 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  50HP  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  40000HP Miniboss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  40000HP Miniboss Boss  
 50 <img src="./premedia_icons/soldier_conch.png" width="16"/>  [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  110000HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/wave\_music/wave\_60\_prepare.mp3 [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/wave_60_prepare.mp3)  
@@ -2132,7 +2132,7 @@ always 1 <img src="./builtin_img/missing.png" width="16"/>  Zeina  303HP
 250 <img src="./premedia_icons/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  70000HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 8 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Growing Exat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-growing-exat)  200000HP Miniboss  
-1 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  200000HP Miniboss  
+1 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  200000HP Miniboss Boss  
 15 <img src="repo_img/militia.png" width="16"/>  [Blood Pollutor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blood-pollutor)  70000HP  
 13 <img src="./premedia_icons/teleporter.png" width="16"/>  [Hosting Blob](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hosting-blob)  70000HP  
 13 <img src="./premedia_icons/soldier.png" width="16"/>  [Enframed Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enframed-voider)  70000HP  
@@ -2141,9 +2141,9 @@ always 1 <img src="./builtin_img/missing.png" width="16"/>  Zeina  303HP
 13 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voided Expidonsan Fortifier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-fortifier)  70000HP  
 150 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  50000HP <mark>Support</mark>  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  150000HP Miniboss  
-1 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  250000HP Miniboss  
-1 <img src="repo_img/swordsman.png" width="16"/>  [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  500000HP Miniboss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  150000HP Miniboss Boss  
+1 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  250000HP Miniboss Boss  
+1 <img src="repo_img/swordsman.png" width="16"/>  [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  500000HP Miniboss Boss  
 250 <img src="./premedia_icons/teleporter.png" width="16"/>  [Void Mini-Gatekeeper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-mini-gatekeeper)  70000HP  
 25 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  70000HP  
 25 <img src="./premedia_icons/engineer.png" width="16"/>  [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  70000HP  
@@ -2151,13 +2151,13 @@ always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expido
 250 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  70000HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 18 <img src="./premedia_icons/demoknight.png" width="16"/>  [Heavy Perisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-perisher)  250000HP Miniboss  
-1 <img src="./premedia_icons/engineer.png" width="16"/>  [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  500000HP Miniboss  
+1 <img src="./premedia_icons/engineer.png" width="16"/>  [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  500000HP Miniboss Boss  
 250 <img src="./premedia_icons/scout.png" width="16"/>  [Voided Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-erasus)  70000HP  
 250 <img src="./premedia_icons/engineer.png" width="16"/>  [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  70000HP  
 250 <img src="./premedia_icons/soldier.png" width="16"/>  [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voids-offspring)  70000HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 250 <img src="./premedia_icons/soldier_conch.png" width="16"/>  [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  250000HP Miniboss  
-always 1 <img src="./premedia_icons/soldier_major_crits.png" width="16"/>  [Major Voided](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-voided)  750000HP  
+always 1 <img src="./premedia_icons/soldier_major_crits.png" width="16"/>  [Major Voided](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-voided)  750000HP Boss  
 # Interitus  
 [Back to top](#wavesets)  
 After Kahml sees that we beat his clone in Rogue 1, Kahml decides to send part of his army to attack us because he’s bored.  
@@ -2197,7 +2197,7 @@ Setup time: 59s
 100 <img src="./premedia_icons/demo.png" width="16"/>  [Sakratan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sakratan)  450HP  
 100 <img src="./premedia_icons/sniper.png" width="16"/>  [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  450HP Support  
 75 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Rajul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rajul)  3000HP Miniboss  
-1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  20000HP  
+1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  20000HP Boss  
 ## 4  
 Wave XP: 250  
 Wave cash: $2000  
@@ -2231,7 +2231,7 @@ Setup time: 59s
 125 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Snowey Gunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-snowey-gunner)  1500HP  
 100 <img src="./premedia_icons/sniper.png" width="16"/>  [Winter Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-winter-sniper)  1250HP Support  
 75 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Arctic Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-arctic-mage)  10000HP Miniboss  
-1 <img src="./premedia_icons/heavy_urgent.png" width="16"/>  [Irritated Person](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irritated-person)  75000HP  
+1 <img src="./premedia_icons/heavy_urgent.png" width="16"/>  [Irritated Person](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irritated-person)  75000HP Boss  
 ## 7  
 Wave XP: 375  
 Wave cash: $4000  
@@ -2266,7 +2266,7 @@ Setup time: 59s
 125 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Absolute Incinirator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-absolute-incinirator)  6500HP  
 100 <img src="./premedia_icons/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  3500HP Support  
 50 <img src="./premedia_icons/heavy_chief.png" width="16"/>  [Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-behemoth)  50000HP Miniboss  
-1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  250000HP  
+1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  250000HP Boss  
 ## 10  
 Wave XP: 750  
 Wave cash: $9000  
@@ -2311,7 +2311,7 @@ Setup time: 59s
 12 <img src="repo_img/sniper_camper_1.png" width="16"/>  [Yadeam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-yadeam)  75000HP  
 6 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Rajul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rajul)  250000HP Miniboss  
 50 <img src="./premedia_icons/sniper.png" width="16"/>  [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  50000HP Support  
-1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  350000HP  
+1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  350000HP Boss  
 12 <img src="repo_img/soldier_jug_market_1.png" width="16"/>  [Airborn Explorer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-airborn-explorer)  75000HP  
 12 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Freezing Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-freezing-cleaner)  75000HP  
 12 <img src="./premedia_icons/scout_fan.png" width="16"/>  [Frost Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-frost-hunter)  75000HP  
@@ -2320,7 +2320,7 @@ Setup time: 59s
 12 <img src="./premedia_icons/engineer.png" width="16"/>  [Ziberian Miner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ziberian-miner)  75000HP  
 6 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Arctic Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-arctic-mage)  250000HP Miniboss  
 30 <img src="./premedia_icons/sniper.png" width="16"/>  [Winter Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-winter-sniper)  50000HP Support  
-1 <img src="./premedia_icons/heavy_urgent.png" width="16"/>  [Irritated Person](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irritated-person)  400000HP  
+1 <img src="./premedia_icons/heavy_urgent.png" width="16"/>  [Irritated Person](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irritated-person)  400000HP Boss  
 12 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Absolute Incinirator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-absolute-incinirator)  75000HP  
 12 <img src="./premedia_icons/soldier.png" width="16"/>  [Braindead](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-braindead)  75000HP  
 12 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  50000HP  
@@ -2329,12 +2329,12 @@ Setup time: 59s
 12 <img src="./premedia_icons/demoknight.png" width="16"/>  [Runover](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runover)  75000HP  
 6 <img src="./premedia_icons/heavy_chief.png" width="16"/>  [Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-behemoth)  250000HP Miniboss  
 30 <img src="./premedia_icons/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  50000HP Support  
-1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  450000HP  
+1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  450000HP Boss  
 150 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  50000HP  
 150 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  50000HP  
 150 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  50000HP  
 150 <img src="repo_img/chaos_sword.png" width="16"/>  [Chaos Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-swordsman)  50000HP  
-always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Chaos Evil Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-evil-demon)  1000000HP  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Chaos Evil Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-evil-demon)  1000000HP Boss  
 # Curtain Outbreak  
 [Back to top](#wavesets)  
 Before regrouping with Bob and Twirl in Rogue 3, a rift opens before us, releasing Void and Umbral creatures. With Al-Hallam and Vuntulum nearby, we are attacked from every direction.  
@@ -2399,8 +2399,8 @@ Setup time: 59s
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
-1 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  17500HP Miniboss  
-always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  30000HP  
+1 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  17500HP Miniboss Boss  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  30000HP Boss  
 ## 4  
 Wave XP: 125  
 Wave cash: $2200  
@@ -2415,7 +2415,7 @@ Setup time: 59s
 100 <img src="./builtin_img/missing.png" width="16"/>  [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  5000HP  
 100 <img src="./premedia_icons/sniper.png" width="16"/>  [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  1875HP Support  
 100 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1875HP <mark>Support</mark>  
-always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  35000HP  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  35000HP Boss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 ## 5  
@@ -2438,7 +2438,7 @@ Setup time: 59s
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 50 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  8000HP Miniboss  
-always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  40000HP  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  40000HP Boss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 ## 6  
@@ -2466,8 +2466,8 @@ Setup time: 59s
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
-1 <img src="repo_img/swordsman.png" width="16"/>  [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  60000HP Miniboss  
-always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  80000HP  
+1 <img src="repo_img/swordsman.png" width="16"/>  [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  60000HP Miniboss Boss  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  80000HP Boss  
 ## 7  
 Wave XP: 250  
 Wave cash: $4400  
@@ -2481,7 +2481,7 @@ Setup time: 59s
 100 <img src="repo_img/ltzens.png" width="16"/>  [Umbral Ltzens](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-ltzens)  12500HP  
 100 <img src="repo_img/spuud.png" width="16"/>  [Umbral Spuud](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-spuud)  12500HP  
 150 <img src="./premedia_icons/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  5000HP  
-always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  90000HP  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  90000HP Boss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 ## 8  
@@ -2501,9 +2501,9 @@ Setup time: 59s
 100 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  6000HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  50000HP Miniboss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  50000HP Miniboss Boss  
 50 <img src="./premedia_icons/demoknight.png" width="16"/>  [Heavy Perisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-perisher)  15000HP Miniboss  
-always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  100000HP  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  100000HP Boss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 ## 9  
@@ -2522,7 +2522,7 @@ Setup time: 59s
 100 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Absolute Incinirator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-absolute-incinirator)  11250HP  
 100 <img src="./premedia_icons/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  15000HP Support  
 100 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  15000HP <mark>Support</mark>  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  50000HP Miniboss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  50000HP Miniboss Boss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 100 <img src="repo_img/rouam.png" width="16"/>  [Umbral Rouam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-rouam)  22500HP  
@@ -2532,8 +2532,8 @@ always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expido
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
-1 <img src="./premedia_icons/engineer.png" width="16"/>  [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  250000HP Miniboss  
-always 1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  200000HP  
+1 <img src="./premedia_icons/engineer.png" width="16"/>  [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  250000HP Miniboss Boss  
+always 1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  200000HP Boss  
 ## 10  
 Wave XP: 500  
 Wave cash: $9900  
@@ -2549,10 +2549,10 @@ Setup time: 59s
 50 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  20000HP <mark>Support</mark>  
 100 <img src="repo_img/rouam.png" width="16"/>  [Umbral Rouam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-rouam)  50000HP  
 100 <img src="repo_img/refract.png" width="16"/>  [Umbral Refract](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-refract)  50000HP  
-always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  125000HP  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  100000HP Miniboss  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  125000HP Boss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  100000HP Miniboss Boss  
 200 <img src="./premedia_icons/soldier.png" width="16"/>  [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voids-offspring)  20000HP  
-always 1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  250000HP  
+always 1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  250000HP Boss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 ## 11  
@@ -2573,12 +2573,12 @@ Setup time: 59s
 125 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  50000HP  
 100 <img src="./premedia_icons/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  25000HP Support  
 50 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  25000HP <mark>Support</mark>  
-always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  150000HP  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  150000HP Miniboss  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  150000HP Boss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  150000HP Miniboss Boss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 50 <img src="./premedia_icons/soldier_conch.png" width="16"/>  [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  110000HP Miniboss  
-always 1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  300000HP  
+always 1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  300000HP Boss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/wave\_music/wave\_60\_prepare.mp3 [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/wave_60_prepare.mp3)  
@@ -2606,8 +2606,8 @@ Setup time: 59s
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 8 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Growing Exat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-growing-exat)  200000HP Miniboss  
-1 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  200000HP Miniboss  
-always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  750000HP  
+1 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  200000HP Miniboss Boss  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  750000HP Boss  
 15 <img src="repo_img/militia.png" width="16"/>  [Blood Pollutor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blood-pollutor)  75000HP  
 13 <img src="./premedia_icons/soldier.png" width="16"/>  [Enframed Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enframed-voider)  75000HP  
 250 <img src="./premedia_icons/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  75000HP  
@@ -2615,9 +2615,9 @@ always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https
 200 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  75000HP <mark>Support</mark>  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  300000HP Miniboss  
-1 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  250000HP Miniboss  
-1 <img src="repo_img/swordsman.png" width="16"/>  [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  450000HP Miniboss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  300000HP Miniboss Boss  
+1 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  250000HP Miniboss Boss  
+1 <img src="repo_img/swordsman.png" width="16"/>  [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  450000HP Miniboss Boss  
 25 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  75000HP  
 25 <img src="./premedia_icons/engineer.png" width="16"/>  [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  75000HP  
 200 <img src="./premedia_icons/demoknight.png" width="16"/>  [Runover](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runover)  75000HP  
@@ -2629,16 +2629,16 @@ always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expido
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 18 <img src="./premedia_icons/demoknight.png" width="16"/>  [Heavy Perisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-perisher)  250000HP Miniboss  
-always 1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  350000HP  
-1 <img src="./premedia_icons/engineer.png" width="16"/>  [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  450000HP Miniboss  
+always 1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  350000HP Boss  
+1 <img src="./premedia_icons/engineer.png" width="16"/>  [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  450000HP Miniboss Boss  
 250 <img src="./premedia_icons/engineer.png" width="16"/>  [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  75000HP  
 250 <img src="./premedia_icons/soldier.png" width="16"/>  [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voids-offspring)  75000HP  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 250 <img src="./premedia_icons/soldier_conch.png" width="16"/>  [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  250000HP Miniboss  
-always 1 <img src="./premedia_icons/soldier_major_crits.png" width="16"/>  [Major Steam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-steam)  400000HP  
+always 1 <img src="./premedia_icons/soldier_major_crits.png" width="16"/>  [Major Steam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-steam)  400000HP Boss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
-always 1 <img src="./premedia_icons/soldier_major_crits.png" width="16"/>  [Major Voided](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-voided)  600000HP  
+always 1 <img src="./premedia_icons/soldier_major_crits.png" width="16"/>  [Major Voided](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-voided)  600000HP Boss  
 # Chaos Intrusion  
 [Back to top](#modifiers)  
 Minimum level: 500.0  

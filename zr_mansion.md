@@ -34,7 +34,7 @@ Setup time: 59s
 Wave XP: 25  
 Wave cash: $3000  
 Setup time: 59s   
-always 1 <img src="repo_img/mb_l4dtank.png" width="16"/>  [L4D2 Tank](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-l4d2-tank)  150000HP  
+always 1 <img src="repo_img/mb_l4dtank.png" width="16"/>  [L4D2 Tank](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-l4d2-tank)  150000HP Boss NukeImmunity  
 1000 <img src="./builtin_img/missing.png" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  3500HP  
 2000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  6500HP  
 4000 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  6000HP  
@@ -43,7 +43,7 @@ always 1 <img src="repo_img/mb_l4dtank.png" width="16"/>  [L4D2 Tank](https://gi
 Wave XP: 25  
 Wave cash: $3000  
 Setup time: 59s   
-always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Petrisis' Baron](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-petrisis-baron)  300000HP Miniboss Crits  
+always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Petrisis' Baron](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-petrisis-baron)  300000HP Miniboss Crits Boss NukeImmunity  
 2000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  9500HP  
 500 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Z-Main Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-poison-zombie)  9500HP  
 500 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  9500HP  
@@ -54,7 +54,7 @@ always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Petrisis' Baron](ht
 Wave XP: 25  
 Wave cash: $3000  
 Setup time: 59s   
-always 1 <img src="./premedia_icons/medic.png" width="16"/>  [Sphynx](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sphynx)  450000HP Miniboss Crits  
+always 1 <img src="./premedia_icons/medic.png" width="16"/>  [Sphynx](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sphynx)  450000HP Miniboss Crits Boss NukeImmunity  
 1000 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  5000HP  
 1000 <img src="./builtin_img/missing.png" width="16"/>  [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  5000HP  
 1000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Z-Main Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-poison-zombie)  5000HP  
@@ -65,7 +65,7 @@ always 1 <img src="./premedia_icons/medic.png" width="16"/>  [Sphynx](https://gi
 Wave XP: 25  
 Wave cash: $3000  
 Setup time: 59s   
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Nightmare](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nightmare)  600000HP Miniboss Crits  
+always 1 <img src="./builtin_img/missing.png" width="16"/>  [Nightmare](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nightmare)  600000HP Miniboss Crits Boss NukeImmunity  
 100 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  15000HP  
 6000 <img src="./builtin_img/missing.png" width="16"/>  [Zombine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zombine)  35000HP  
 # Chaos Intrusion  

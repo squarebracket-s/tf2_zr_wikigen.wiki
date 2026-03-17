@@ -68,7 +68,7 @@ Wave cash: $300
 Wave XP: 100  
 Wave cash: $1000  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Burly Brawl by Juno Reactor, Don Davis [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/matrix/burlybrawl.mp3)  
-always 1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-smith)  2500HP Miniboss Crits  
+always 1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-smith)  2500HP Miniboss Crits Boss  
 15 <img src="repo_img/matrix_scout.png" width="16"/>  [Agent John](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-john)  700HP  
 15 <img src="repo_img/matrix_spy.png" width="16"/>  [Agent James](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-james)  700HP  
 15 <img src="repo_img/matrix_sniper_agility.png" width="16"/>  [Agent Chase](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-chase)  700HP  
@@ -78,7 +78,7 @@ always 1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](
 10 <img src="repo_img/matrix_heavy_knockout.png" width="16"/>  [Agent Alexander](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-alexander)  900HP  
 10 <img src="repo_img/matrix_medic_regeneration.png" width="16"/>  [Agent Alan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-alan)  800HP  
 2 <img src="repo_img/matrix_heavy_knockout.png" width="16"/>  [Hijacked Red Pill](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hijacked-red-pill)  2500HP Miniboss  
-always 1 <img src="repo_img/matrix_agent_thompson.png" width="16"/>  [Agent Thompson](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-thompson)  75000HP Miniboss Crits  
+always 1 <img src="repo_img/matrix_agent_thompson.png" width="16"/>  [Agent Thompson](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-thompson)  75000HP Miniboss Crits HealthScaling NukeImmunity  
 ## 11  
 Wave XP: 50  
 Wave cash: $500  
@@ -148,7 +148,7 @@ Wave cash: $2500
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Chateau by Rob Dougan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/matrix/chateau.mp3)  
 5 <img src="repo_img/matrix_heavy_knockout.png" width="16"/>  [Hijacked Red Pill](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hijacked-red-pill)  15000HP Miniboss  
 5 <img src="repo_img/matrix_medic_regeneration.png" width="16"/>  [Hijacked Red Pill](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hijacked-red-pill)  15000HP Miniboss  
-1 <img src="repo_img/matrix_merovingian.png" width="16"/>  [Merovingian](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merovingian)  100000HP  
+1 <img src="repo_img/matrix_merovingian.png" width="16"/>  [Merovingian](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merovingian)  100000HP Boss  
 25 <img src="repo_img/matrix_scout.png" width="16"/>  [Agent Josh](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-josh)  2000HP  
 20 <img src="repo_img/matrix_spy.png" width="16"/>  [Agent Jim](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-jim)  3000HP  
 10 <img src="repo_img/matrix_medic_regeneration.png" width="16"/>  [Agent Paul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-paul)  5000HP  
@@ -158,7 +158,7 @@ Wave cash: $2500
 10 <img src="repo_img/matrix_pyro_plague.png" width="16"/>  [Agent Tyler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-tyler)  3500HP  
 15 <img src="repo_img/matrix_sniper_haste.png" width="16"/>  [Agent Jack](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-jack)  2000HP  
 15 <img src="repo_img/matrix_engineer_agility.png" width="16"/>  [Agent Kenneth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-kenneth)  1500HP  
-always 1 <img src="repo_img/matrix_twin.png" width="16"/>  [Twin No.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twin-no.)  200000HP  
+always 1 <img src="repo_img/matrix_twin.png" width="16"/>  [Twin No.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twin-no.)  200000HP HealthScaling NukeImmunity  
 ## 21  
 Wave XP: 100  
 Wave cash: $1250  
@@ -221,7 +221,7 @@ Wave cash: $1750
 Wave XP: 500  
 Wave cash: $5000  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Mona Lisa Overdrive by Juno Reactor [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/matrix/monalisaoverdrive.mp3)  
-1 <img src="repo_img/matrix_agent_jackson.png" width="16"/>  [Agent Jackson](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-jackson)  300000HP  
+1 <img src="repo_img/matrix_agent_jackson.png" width="16"/>  [Agent Jackson](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-jackson)  300000HP Boss NukeImmunity  
 25 <img src="repo_img/matrix_scout.png" width="16"/>  [Agent Sam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-sam)  5000HP  
 15 <img src="repo_img/matrix_spy.png" width="16"/>  [Agent Chris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-chris)  5000HP  
 10 <img src="repo_img/matrix_sniper_haste.png" width="16"/>  [Agent Ben](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-ben)  10000HP  
@@ -232,7 +232,7 @@ Wave cash: $5000
 3 <img src="repo_img/matrix_soldier_haste.png" width="16"/>  [Hijacked Red Pill](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hijacked-red-pill)  40000HP Miniboss  
 12 <img src="repo_img/matrix_pyro_plague.png" width="16"/>  [Agent Mike](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-mike)  10000HP  
 12 <img src="repo_img/matrix_medic_regeneration.png" width="16"/>  [Agent Chad](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-chad)  8000HP  
-always 1 <img src="repo_img/matrix_agent_johnson.png" width="16"/>  [Agent Johnson](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-johnson)  2000000HP  
+always 1 <img src="repo_img/matrix_agent_johnson.png" width="16"/>  [Agent Johnson](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-johnson)  2000000HP HealthScaling NukeImmunity  
 ## 31  
 Wave XP: 150  
 Wave cash: $1850  
@@ -299,7 +299,7 @@ Wave XP: 1500
 Wave cash: $20000  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Clubbed to Death by Rob Dougan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/matrix/clubbedtodeath.mp3)  
-1 <img src="repo_img/matrix_agent_jones.png" width="16"/>  [Agent Jones](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-jones)  500000HP  
+1 <img src="repo_img/matrix_agent_jones.png" width="16"/>  [Agent Jones](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-jones)  500000HP Boss NukeImmunity  
 5 <img src="repo_img/matrix_engineer_reflect.png" width="16"/>  [Hijacked Red Pill](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hijacked-red-pill)  150000HP Miniboss  
 5 <img src="repo_img/matrix_soldier_haste.png" width="16"/>  [Hijacked Red Pill](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hijacked-red-pill)  150000HP Miniboss  
 5 <img src="repo_img/matrix_medic_regeneration.png" width="16"/>  [Hijacked Red Pill](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hijacked-red-pill)  150000HP Miniboss  
@@ -325,7 +325,7 @@ Setup time: 1m
 5 <img src="repo_img/matrix_soldier_knockout.png" width="16"/>  [Agent Kurt](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-kurt)  80000HP  
 5 <img src="repo_img/matrix_sniper_haste.png" width="16"/>  [Agent Ross](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-ross)  80000HP  
 5 <img src="repo_img/matrix_heavy_reflect.png" width="16"/>  [Agent Spencer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-spencer)  80000HP  
-always 1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-smith)  8312500HP Miniboss Crits  
+always 1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-smith)  8312500HP Miniboss Crits HealthScaling NukeImmunity  
 # Chaos Intrusion  
 [Back to top](#modifiers)  
 Minimum level: 500.0  

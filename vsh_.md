@@ -11,16 +11,16 @@ Starting cash: $85000
 fight 10 random raids to win  
 Format by: Artvin  
 ## 1  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3500000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3600000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3700000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3800000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3900000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4000000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4100000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4200000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4300000HP Miniboss  
-always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4500000HP Miniboss  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3500000HP Miniboss HealthScaling NukeImmunity  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3600000HP Miniboss HealthScaling NukeImmunity  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3700000HP Miniboss HealthScaling NukeImmunity  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3800000HP Miniboss HealthScaling NukeImmunity  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  3900000HP Miniboss HealthScaling NukeImmunity  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4000000HP Miniboss HealthScaling NukeImmunity  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4100000HP Miniboss HealthScaling NukeImmunity  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4200000HP Miniboss HealthScaling NukeImmunity  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4300000HP Miniboss HealthScaling NukeImmunity  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  4500000HP Miniboss HealthScaling NukeImmunity  
 # Chaos Intrusion  
 [Back to top](#modifiers)  
 Minimum level: 500.0  

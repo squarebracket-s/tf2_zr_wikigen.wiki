@@ -15,7 +15,7 @@ always 1 <img src="./builtin_img/missing.png" width="16"/>  [VIP Building, The O
 10 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-headcrab-zombie)  800HP  
 ## 2  
 Wave cash: $200  
-2 <img src="./premedia_icons/medic.png" width="16"/>  [Defanda](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-defanda)  2ß00HP  
+2 <img src="./premedia_icons/medic.png" width="16"/>  [Defanda](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-defanda)  2ß00HP Boss  
 20 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Benera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-benera)  800HP  
 ## 3  
 Wave cash: $200  
@@ -30,7 +30,7 @@ Wave cash: $300
 Wave cash: $200  
 Setup time: 30s   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Arknights Jakiller by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/wave_15_music.mp3)  
-always 1 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  12000HP <mark>Support</mark>  
+always 1 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  12000HP <mark>Support</mark> Boss  
 20 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Selfam Ire](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-ire)  1200HP  
 5 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Rajul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rajul)  3000HP Miniboss  
 5 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Anania](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anania)  3000HP Miniboss  
@@ -39,7 +39,7 @@ always 1 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](ht
 Wave cash: $200  
 15 <img src="./premedia_icons/heavy_deflector.png" width="16"/>  [Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kinat)  1200HP  
 5 <img src="repo_img/heavy_punel.png" width="16"/>  [Heavy Punuel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-punuel)  700HP Miniboss  
-always 1 <img src="repo_img/construct.png" width="16"/>  [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  30000HP  
+always 1 <img src="repo_img/construct.png" width="16"/>  [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  30000HP Boss  
 ## 7  
 Wave cash: $200  
 25 <img src="./premedia_icons/scout.png" width="16"/>  [Siccerino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-siccerino)  2500HP  
@@ -57,7 +57,7 @@ Wave cash: $200
 Wave cash: $200  
 Setup time: 30s   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Twisted Nun by GosT [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/void_wave/wave_15_1.mp3)  
-always 1 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  40000HP Miniboss  
+always 1 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  40000HP Miniboss Boss  
 20 <img src="repo_img/militia.png" width="16"/>  [Blood Pollutor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blood-pollutor)  2500HP  
 10 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Growing Exat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-growing-exat)  5000HP Miniboss  
 15 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Initus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-initus)  400HP  
@@ -83,9 +83,9 @@ Wave cash: $200
 Wave cash: $1000  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> m\_avg\_exciting02 (no name?)- Arknights by Bao.Uner (probably?) [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/wave_30.mp3)  
-always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Anti Sea Robot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-sea-robot)  120000HP Miniboss  
-1 <img src="repo_img/shattertide_1.png" width="16"/>  [Inquisitor IIdutas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inquisitor-iidutas)  30000HP  
-2 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  8000HP <mark>Support</mark>  
+always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Anti Sea Robot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-sea-robot)  120000HP Miniboss Boss  
+1 <img src="repo_img/shattertide_1.png" width="16"/>  [Inquisitor IIdutas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inquisitor-iidutas)  30000HP Boss  
+2 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  8000HP <mark>Support</mark> Outline  
 20 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-poison-zombie)  6500HP  
 20 <img src="./premedia_icons/scout.png" width="16"/>  [Dual Rea](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dual-rea)  6500HP  
 15 <img src="repo_img/man_at_arms.png" width="16"/>  [Man-At-Arms](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-man-at-arms)  6500HP  
@@ -93,7 +93,7 @@ always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Anti Sea Robot](htt
 ## 16  
 Wave cash: $300  
 Setup time: 30s   
-always 1 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  40000HP <mark>Support</mark>  
+always 1 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  40000HP <mark>Support</mark> Boss  
 8 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Anania](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anania)  15000HP Miniboss  
 ## 17  
 Wave cash: $300  
@@ -114,7 +114,7 @@ Wave cash: $300
 Wave cash: $500  
 Setup time: 30s   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Arknights OST bat seize by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/bat_seize.mp3)  
-always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  110000HP  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  110000HP Boss  
 20 <img src="repo_img/combine_shotgun.png" width="16"/>  [Xeno Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-shotgunner)  7500HP  
 20 <img src="./premedia_icons/demoknight.png" width="16"/>  [Inabdil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inabdil)  4000HP  
 20 <img src="./premedia_icons/engineer.png" width="16"/>  [Ziberian Miner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ziberian-miner)  7500HP  
@@ -127,7 +127,7 @@ Wave cash: $600
 Wave cash: $400  
 3 <img src="repo_img/construct.png" width="16"/>  [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  25000HP  
 20 <img src="repo_img/obuch.png" width="16"/>  [Obuch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-obuch)  13000HP  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  15000HP Miniboss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  15000HP Miniboss Boss  
 ## 23  
 Wave cash: $500  
 25 <img src="./premedia_icons/scout.png" width="16"/>  [Eagle Warrior](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eagle-warrior)  2500HP  
@@ -138,10 +138,10 @@ Wave cash: $1500
 ## 25  
 Wave cash: $1500  
 Setup time: 30s   
-always 1 <img src="repo_img/mb_guln.png" width="16"/>  [Guln the Fallen One](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-guln-the-fallen-one)  100000HP  
+always 1 <img src="repo_img/mb_guln.png" width="16"/>  [Guln the Fallen One](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-guln-the-fallen-one)  100000HP Boss  
 15 <img src="repo_img/obuch.png" width="16"/>  [Obuch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-obuch)  29000HP  
 15 <img src="repo_img/man_at_arms.png" width="16"/>  [Swordsman Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-swordsman-giant)  50000HP Miniboss  
-always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  60000HP  
+always 1 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  60000HP Boss  
 ## 26  
 Wave cash: $600  
 10 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Snowey Gunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-snowey-gunner)  30000HP  
@@ -157,12 +157,12 @@ Wave cash: $700
 ## 29  
 Wave cash: $950  
 10 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  40000HP Miniboss  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  70000HP Miniboss  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  70000HP Miniboss Boss  
 ## 30  
 Wave cash: $2500  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Extinguish by Bao.Uner [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/iberia/wave_45.mp3)  
-always 1 <img src="repo_img/seaborn_annihilator.png" width="16"/>  [Iberia-Expidonsan Seaborn Eradicator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-expidonsan-seaborn-eradicator)  12500000HP Miniboss  
+always 1 <img src="repo_img/seaborn_annihilator.png" width="16"/>  [Iberia-Expidonsan Seaborn Eradicator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-iberia-expidonsan-seaborn-eradicator)  12500000HP Miniboss Boss  
 15 <img src="./premedia_icons/medic.png" width="16"/>  [Protecta](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-protecta)  30000HP  
 15 <img src="./premedia_icons/scout.png" width="16"/>  [Light Cavalry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-light-cavalry)  17000HP  
 20 <img src="./premedia_icons/demoknight.png" width="16"/>  [Ega Bunar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ega-bunar)  3000HP  
@@ -194,7 +194,7 @@ Wave cash: $1000
 Wave cash: $1500  
 Setup time: 30s   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Serious Sam Next Encounter Ancient Rome Battle (2) by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/wave_30.mp3)  
-1 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  250000HP  
+1 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  250000HP Boss  
 50 <img src="./premedia_icons/medic.png" width="16"/>  [Helena](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-helena)  15000HP  
 ## 36  
 Wave cash: $1000  
@@ -233,9 +233,9 @@ Wave cash: $1500
 15 <img src="repo_img/achilles.png" width="16"/>  [Achilles](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-achilles)  100000HP  
 ## 43  
 Wave cash: $1500  
-always 1 <img src="repo_img/ds_saint.png" width="16"/>  [Saint Carmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-saint-carmen)  500000HP Normal Miniboss  
-always 1 <img src="repo_img/ds_pathshaper.png" width="16"/>  [Pathshaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pathshaper)  750000HP Normal Miniboss  
-always 1 <img src="repo_img/ds_bishop.png" width="16"/>  [Tidelinked Bishop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-tidelinked-bishop)  500000HP Normal Miniboss  
+always 1 <img src="repo_img/ds_saint.png" width="16"/>  [Saint Carmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-saint-carmen)  500000HP Normal Miniboss Boss  
+always 1 <img src="repo_img/ds_pathshaper.png" width="16"/>  [Pathshaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pathshaper)  750000HP Normal Miniboss Boss  
+always 1 <img src="repo_img/ds_bishop.png" width="16"/>  [Tidelinked Bishop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-tidelinked-bishop)  500000HP Normal Miniboss Boss  
 ## 44  
 Wave cash: $1500  
 50 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [The Shit Slapper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-shit-slapper)  40000HP Miniboss Crits  
@@ -245,10 +245,10 @@ Setup time: 1m
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Diabolus Ex Machina by Pertubator [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/expidonsa_waves/wave_45_music_1.mp3)  
 25 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  25000HP  
 25 <img src="./premedia_icons/heavy_chief.png" width="16"/>  [Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-behemoth)  100000HP Miniboss  
-2 <img src="./premedia_icons/heavy_urgent.png" width="16"/>  [Irritated Person](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irritated-person)  250000HP  
-2 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Liberi](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-liberi)  200000HP  
-always 1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  100000HP  
-always 1 <img src="repo_img/captino_agentus.png" width="16"/>  [Captino Agentus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-captino-agentus)  200000HP  
+2 <img src="./premedia_icons/heavy_urgent.png" width="16"/>  [Irritated Person](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irritated-person)  250000HP Boss  
+2 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Liberi](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-liberi)  200000HP Boss  
+always 1 <img src="repo_img/pyro_armored2_1.png" width="16"/>  [Abomination](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-abomination)  100000HP Boss  
+always 1 <img src="repo_img/captino_agentus.png" width="16"/>  [Captino Agentus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-captino-agentus)  200000HP Boss  
 75 <img src="./premedia_icons/scout.png" width="16"/>  [Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-erasus)  35000HP  
 ## 46  
 Wave cash: $1500  
@@ -261,7 +261,7 @@ Wave cash: $1500
 25 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Ursus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ursus)  130000HP  
 ## 48  
 Wave cash: $1500  
-always 1 <img src="repo_img/ram.png" width="16"/>  [Capped Ram](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-capped-ram)  100000HP  
+always 1 <img src="repo_img/ram.png" width="16"/>  [Capped Ram](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-capped-ram)  100000HP Boss  
 ## 49  
 Wave cash: $1500  
 10 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  150000HP  
@@ -272,7 +272,7 @@ Setup time: 30s
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Marilyn Manson - Seizure of Power by ??? [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/internius/wave_45.mp3)  
 30 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Xeno Early Infected](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-early-infected)  80000HP  
 20 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  100000HP  
-always 1 <img src="repo_img/scout_armored_hyper.png" width="16"/>  [Speechless](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speechless)  500000HP Miniboss  
+always 1 <img src="repo_img/scout_armored_hyper.png" width="16"/>  [Speechless](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speechless)  500000HP Miniboss Boss  
 20 <img src="./premedia_icons/soldier_conch.png" width="16"/>  [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  200000HP Miniboss  
 30 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  130000HP  
 ## 51  
@@ -301,7 +301,7 @@ Setup time: 30s
 7 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Adivus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-adivus)  45000HP  
 7 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  45000HP  
 30 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  180000HP <mark>Support</mark>  
-always 1 <img src="repo_img/eisenhard.png" width="16"/>  [Anfuhrer Eisenhard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anfuhrer-eisenhard)  450000HP  
+always 1 <img src="repo_img/eisenhard.png" width="16"/>  [Anfuhrer Eisenhard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anfuhrer-eisenhard)  450000HP Boss  
 ## 56  
 Wave cash: $2000  
 50 <img src="./premedia_icons/scout_giant_fast.png" width="16"/>  [Paladin](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-paladin)  250000HP  
@@ -321,16 +321,16 @@ Wave cash: $3000
 8 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  75000HP  
 8 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  75000HP  
 8 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  75000HP  
-always 1 <img src="repo_img/chaos_cultist.png" width="16"/>  [Chaos Injured Cultist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-injured-cultist)  600000HP Miniboss  
+always 1 <img src="repo_img/chaos_cultist.png" width="16"/>  [Chaos Injured Cultist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-injured-cultist)  600000HP Miniboss Boss  
 ## 60  
 Wave cash: $20000  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Arknights Ironguy by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/internius/wave_60.mp3)  
-always 1 <img src="./premedia_icons/soldier_major_crits.png" width="16"/>  [Major Steam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-steam)  6500000HP  
+always 1 <img src="./premedia_icons/soldier_major_crits.png" width="16"/>  [Major Steam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-steam)  6500000HP Boss  
 25 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  65000HP  
 25 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Medieval Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-brawler)  300000HP  
 25 <img src="./premedia_icons/scout_stun.png" width="16"/>  [Aslan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aslan)  300000HP  
-2 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Liberi](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-liberi)  500000HP  
+2 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Liberi](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-liberi)  500000HP Boss  
 25 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Absolute Incinirator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-absolute-incinirator)  450000HP  
 30 <img src="./premedia_icons/heavy.png" width="16"/>  [Minigun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-minigun-assisa)  300000HP  
 20 <img src="./premedia_icons/medic.png" width="16"/>  [Mad Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mad-doctor)  300000HP  

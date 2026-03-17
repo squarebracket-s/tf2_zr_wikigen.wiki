@@ -102,7 +102,7 @@ Setup time: 1m
 15 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-fast-zombie)  300HP  
 10 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-torsoless-headcrab-zombie)  250HP  
 4 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  3750HP Miniboss  
-1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  15000HP  
+1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  15000HP Boss  
 ## 16  
 Wave XP: 25  
 Wave cash: $300  
@@ -203,7 +203,7 @@ Setup time: 1m
 10 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  1500HP  
 1 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  30000HP Miniboss  
 5 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  1250HP  
-1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  45000HP  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  45000HP Boss  
 ## 31  
 Wave XP: 50  
 Wave cash: $750  
@@ -306,7 +306,7 @@ Setup time: 1m
 15 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-heavy-brawler)  22500HP Miniboss  
 15 <img src="./premedia_icons/engineer.png" width="16"/>  [Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-engineer-deconstructor)  2500HP  
 15 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  3500HP  
-1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-giant-summoner)  350000HP  
+1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-giant-summoner)  350000HP Boss  
 ## 46  
 Wave XP: 100  
 Wave cash: $1250  
@@ -378,18 +378,18 @@ Wave cash: $2000
 ## 57  
 Wave XP: 200  
 Wave cash: $2000  
-10 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  90000HP _(forcibly scaled)_  
+10 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  90000HP ForcedScaling HealthScaling NukeImmunity  
 20 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  15000HP  
 ## 58  
 Wave XP: 300  
 Wave cash: $3000  
-10 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  60000HP  
+10 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  60000HP HealthScaling NukeImmunity  
 20 <img src="repo_img/teutons.png" width="16"/>  [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  90000HP  
 ## 59  
 Wave XP: 400  
 Wave cash: $3000  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/wave\_music/wave\_60\_prepare.mp3 [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/wave_music/wave_60_prepare.mp3)  
-8 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-giant-summoner)  150000HP  
+8 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-giant-summoner)  150000HP HealthScaling NukeImmunity  
 20 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  80000HP  
 ## 60  
 Wave XP: 1000  
@@ -401,7 +401,7 @@ Setup time: 1m
 5 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  50000HP  
 5 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  15000HP  
 5 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  150000HP Miniboss  
-1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  100000HP  
+1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  100000HP Boss  
 5 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  25000HP  
 5 <img src="repo_img/combine_smg.png" width="16"/>  [Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-raider)  25000HP  
 5 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  25000HP  
@@ -410,14 +410,14 @@ Setup time: 1m
 5 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  25000HP  
 5 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  25000HP  
 1 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  250000HP Miniboss  
-1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  250000HP  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  250000HP Boss  
 15 <img src="./premedia_icons/spy.png" width="16"/>  [Spy Facestabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spy-facestabber)  25000HP  
 15 <img src="./premedia_icons/demo.png" width="16"/>  [Kamikaze Demo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kamikaze-demo)  5000HP  
 15 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-brawler)  25000HP  
 15 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scout-assaulter)  25000HP  
 15 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Giant Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-heavy-brawler)  112500HP Miniboss  
 15 <img src="./premedia_icons/engineer.png" width="16"/>  [Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-engineer-deconstructor)  25000HP  
-1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-giant-summoner)  250000HP  
+1 <img src="./premedia_icons/soldier_libertylauncher.png" width="16"/>  [Soldier Giant Summoner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-giant-summoner)  250000HP Boss  
 15 <img src="repo_img/medic_main.png" width="16"/>  [Battle Medic Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-battle-medic-main)  25000HP  
 15 <img src="./premedia_icons/spy.png" width="16"/>  [Spy Thief](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spy-thief)  25000HP  
 15 <img src="./premedia_icons/demoknight.png" width="16"/>  [Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-demoknight-main)  25000HP  
@@ -426,7 +426,7 @@ Setup time: 1m
 20 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  25000HP  
 20 <img src="./premedia_icons/sniper.png" width="16"/>  [Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniper-main)  25000HP  
 20 <img src="repo_img/teutons.png" width="16"/>  [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  90000HP  
-1 <img src="repo_img/spy_x10_main.png" width="16"/>  [X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-x10-spy-main)  750000HP  
+1 <img src="repo_img/spy_x10_main.png" width="16"/>  [X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-x10-spy-main)  750000HP Boss  
 # Chaos Intrusion  
 [Back to top](#modifiers)  
 Minimum level: 500.0  

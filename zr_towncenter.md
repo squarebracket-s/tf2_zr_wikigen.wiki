@@ -92,7 +92,7 @@ Wave cash: $115
 12 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
 10 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
 5 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  dynamicHP  
-1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  3000HP  
+1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  3000HP Boss  
 ## 16  
 Wave XP: 5  
 Wave cash: $116  
@@ -228,7 +228,7 @@ Wave cash: $139
 ## 40  
 Wave XP: 0  
 Wave cash: $0  
-always 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  Bloonarius the Inflator  400000HP  
+always 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  Bloonarius the Inflator  400000HP HealthScaling NukeImmunity  
 ## 41  
 Wave XP: 10  
 Wave cash: $141  
@@ -337,7 +337,7 @@ Wave cash: $159
 ## 60  
 Wave XP: 0  
 Wave cash: $0  
-always 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  Bloonarius the Inflator  3000000HP  
+always 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  Bloonarius the Inflator  3000000HP HealthScaling NukeImmunity  
 ## 61  
 Wave XP: 20  
 Wave cash: $161  
@@ -450,7 +450,7 @@ Wave cash: $179
 ## 80  
 Wave XP: 0  
 Wave cash: $0  
-always 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  Bloonarius the Inflator  12000000HP  
+always 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  Bloonarius the Inflator  12000000HP HealthScaling NukeImmunity  
 ## 81  
 Wave XP: 40  
 Wave cash: $181  
@@ -550,7 +550,7 @@ Wave cash: $199
 ## 100  
 Wave XP: 0  
 Wave cash: $0  
-always 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  Bloonarius the Inflator  48000000HP  
+always 1 <img src="./premedia_icons/special_blimp.png" width="16"/>  Bloonarius the Inflator  48000000HP HealthScaling NukeImmunity  
 ## 101  
 Wave XP: 1  
 Wave cash: $201  

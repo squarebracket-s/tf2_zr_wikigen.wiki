@@ -64,7 +64,7 @@ Wave cash: $600
 Setup time: 30s   
 always 1 <img src="repo_img/cyanheavysoul.png" width="16"/>  [Cyan Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cyan-heavy)  1000000000000HP  
 1 <img src="repo_img/kahmlstein.png" width="16"/>  [Kahmlstein?](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kahmlstein?)  15000HP Miniboss Crits  
-always 1 <img src="repo_img/male07.png" width="16"/>  [Male 07](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-male-07)  50000HP  
+always 1 <img src="repo_img/male07.png" width="16"/>  [Male 07](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-male-07)  50000HP Boss  
 ## 11  
 Wave XP: 20  
 Wave cash: $200  
@@ -100,7 +100,7 @@ always 1 <img src="repo_img/orangeheavysoul.png" width="16"/>  [Orange Heavy](ht
 20 <img src="repo_img/pistoleer.png" width="16"/>  [Pistoleer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pistoleer)  3000HP  
 20 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Initus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-initus)  3000HP  
 20 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Xeno Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-scout-assaulter)  3000HP  
-always 1 <img src="repo_img/kevinmery.png" width="16"/>  [kevinmery2009](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kevinmery2009)  250000HP  
+always 1 <img src="repo_img/kevinmery.png" width="16"/>  [kevinmery2009](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kevinmery2009)  250000HP HealthScaling NukeImmunity  
 ## 16  
 Wave XP: 25  
 Wave cash: $2000  
@@ -121,7 +121,7 @@ Wave cash: $500
 ## 19  
 Wave XP: 25  
 Wave cash: $300  
-1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-smith)  50HP Miniboss Crits  
+1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-smith)  50HP Miniboss Crits Boss  
 ## 20  
 Wave XP: 25  
 Wave cash: $750  
@@ -163,7 +163,7 @@ always 1 <img src="repo_img/purpleheavysoul.png" width="16"/>  [Purple Heavy](ht
 1 <img src="repo_img/perk.png" width="16"/>  [Perk Machine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perk-machine)  10000HP  
 1 <img src="./builtin_img/missing.png" width="16"/>  [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  25000HP Crits  
 1 <img src="repo_img/ammobox.png" width="16"/>  [Ammo Box](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ammo-box)  10000HP  
-always 1 <img src="repo_img/toddhoward.png" width="16"/>  [Todd Howard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-todd-howard)  250000HP Miniboss Crits  
+always 1 <img src="repo_img/toddhoward.png" width="16"/>  [Todd Howard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-todd-howard)  250000HP Miniboss Crits HealthScaling NukeImmunity  
 ## 26  
 Wave XP: 25  
 Wave cash: $666  
@@ -176,8 +176,8 @@ always 1 <img src="repo_img/ram.png" width="16"/>  [Capped Ram](https://github.c
 ## 28  
 Wave XP: 25  
 Wave cash: $444  
-always 1 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  100000HP  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  10000HP Miniboss  
+always 1 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  100000HP Outline NukeImmunity  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  10000HP Miniboss Outline NukeImmunity  
 ## 29  
 Wave XP: 25  
 Wave cash: $5000  
@@ -226,18 +226,18 @@ Wave cash: $10000
 Wave XP: 50  
 Wave cash: $2025  
 Setup time: 1m   
-always 1 <img src="repo_img/raid_unspeakable.png" width="16"/>  [Unspeakable](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-unspeakable)  500000HP Miniboss Crits  
-always 1 <img src="repo_img/nemal_1.png" width="16"/>  [Nemal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nemal)  500000HP Miniboss Crits  
-always 1 <img src="repo_img/twirl.png" width="16"/>  [Twirl](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twirl)  500000HP  
-always 1 <img src="repo_img/fusion_warrior.png" width="16"/>  [Infected Silvester](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-infected-silvester)  500000HP Miniboss Crits  
-always 1 <img src="repo_img/victoria_castellan_raid.png" width="16"/>  [Victoria Castellan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-castellan)  500000HP Miniboss Crits  
-always 1 <img src="repo_img/messenger.png" width="16"/>  [The Messenger](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-messenger)  500000HP  
-always 1 <img src="repo_img/sensal_raid.png" width="16"/>  [Sensal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sensal)  500000HP Miniboss Crits  
-always 1 <img src="repo_img/victoria_harrison_raid.png" width="16"/>  [Victoria Harrison](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-harrison)  500000HP Miniboss Crits  
-always 1 <img src="repo_img/blitzkrieg.png" width="16"/>  [Blitzkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blitzkrieg)  500000HP  
-always 1 <img src="repo_img/nemesis_boss.png" width="16"/>  [Calmaticus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-calmaticus)  550000HP Miniboss Crits  
-always 1 <img src="repo_img/victoria_atomizer_raid.png" width="16"/>  [Victoria Atomizer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-atomizer)  500000HP Miniboss Crits  
-always 1 <img src="repo_img/victoria_huscarls_raid.png" width="16"/>  [Victoria Huscarls](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-huscarls)  500000HP Miniboss Crits  
+always 1 <img src="repo_img/raid_unspeakable.png" width="16"/>  [Unspeakable](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-unspeakable)  500000HP Miniboss Crits HealthScaling NukeImmunity  
+always 1 <img src="repo_img/nemal_1.png" width="16"/>  [Nemal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nemal)  500000HP Miniboss Crits HealthScaling NukeImmunity  
+always 1 <img src="repo_img/twirl.png" width="16"/>  [Twirl](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twirl)  500000HP HealthScaling NukeImmunity  
+always 1 <img src="repo_img/fusion_warrior.png" width="16"/>  [Infected Silvester](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-infected-silvester)  500000HP Miniboss Crits HealthScaling NukeImmunity  
+always 1 <img src="repo_img/victoria_castellan_raid.png" width="16"/>  [Victoria Castellan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-castellan)  500000HP Miniboss Crits HealthScaling NukeImmunity  
+always 1 <img src="repo_img/messenger.png" width="16"/>  [The Messenger](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-messenger)  500000HP HealthScaling NukeImmunity  
+always 1 <img src="repo_img/sensal_raid.png" width="16"/>  [Sensal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sensal)  500000HP Miniboss Crits HealthScaling NukeImmunity  
+always 1 <img src="repo_img/victoria_harrison_raid.png" width="16"/>  [Victoria Harrison](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-harrison)  500000HP Miniboss Crits HealthScaling NukeImmunity  
+always 1 <img src="repo_img/blitzkrieg.png" width="16"/>  [Blitzkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blitzkrieg)  500000HP HealthScaling NukeImmunity  
+always 1 <img src="repo_img/nemesis_boss.png" width="16"/>  [Calmaticus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-calmaticus)  550000HP Miniboss Crits HealthScaling NukeImmunity  
+always 1 <img src="repo_img/victoria_atomizer_raid.png" width="16"/>  [Victoria Atomizer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-atomizer)  500000HP Miniboss Crits HealthScaling NukeImmunity  
+always 1 <img src="repo_img/victoria_huscarls_raid.png" width="16"/>  [Victoria Huscarls](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-huscarls)  500000HP Miniboss Crits HealthScaling NukeImmunity  
 always 1 <img src="repo_img/yellowheavysoul.png" width="16"/>  [Yellow Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-yellow-heavy)  1000000000000HP  
 # Chaos Intrusion  
 [Back to top](#modifiers)  
