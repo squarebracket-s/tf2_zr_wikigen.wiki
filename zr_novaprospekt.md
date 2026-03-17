@@ -336,24 +336,24 @@ always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://gi
 12 <img src="repo_img/combine_elite.png" width="16"/>  [Seaborn W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-elite)  10000HP  
 always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  400000HP Boss  
 10 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  10000HP  
-10 <img src="./premedia_icons/demoknight.png" width="16"/>  [Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flying-armor)  10000HP  
+10 <img src="./premedia_icons/demoknight.png" width="16"/>  [Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flying-armor)  10000HP ☖ 150％  
 15 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  10000HP  
 ## 46  
 Wave XP: 100  
 Wave cash: $1250  
 Setup time: 1m   
-10 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  10000HP  
+10 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  10000HP ☖ 55％  
 15 <img src="./premedia_icons/scout_giant_fast.png" width="16"/>  [Paladin](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-paladin)  15000HP  
 ## 47  
 Wave XP: 100  
 Wave cash: $1250  
-12 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  10000HP  
+12 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  10000HP ☖ 55％  
 12 <img src="repo_img/victoria_antiarmor_infantry.png" width="16"/>  [Anti-Armor Infantry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-armor-infantry)  15000HP  
 ## 48  
 Wave XP: 100  
 Wave cash: $1250  
-10 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  10000HP  
-20 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  20000HP  
+10 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  10000HP ☖ 55％  
+20 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-flying-armor)  20000HP ☖ 150％  
 ## 49  
 Wave XP: 100  
 Wave cash: $1250  
@@ -363,16 +363,16 @@ Wave cash: $1250
 Wave XP: 100  
 Wave cash: $1250  
 Setup time: 30s   
-5 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  15000HP  
-5 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  15000HP  
-5 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  15000HP  
+5 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  15000HP ☖ 65％  
+5 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  15000HP ☖ 65％  
+5 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  15000HP ☖ 65％  
 ## 51  
 Wave XP: 100  
 Wave cash: $1250  
-8 <img src="repo_img/combine_elite.png" width="16"/>  [Seaborn W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-elite)  25000HP  
-8 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  25000HP  
-8 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  25000HP  
-8 <img src="repo_img/combine_smg.png" width="16"/>  [Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-raider)  25000HP  
+8 <img src="repo_img/combine_elite.png" width="16"/>  [Seaborn W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-elite)  25000HP ☖ 200％  
+8 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  25000HP ☖ 200％  
+8 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  25000HP ☖ 200％  
+8 <img src="repo_img/combine_smg.png" width="16"/>  [Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-raider)  25000HP ☖ 200％  
 ## 52  
 Wave XP: 100  
 Wave cash: $1250  
@@ -381,37 +381,37 @@ Wave cash: $1250
 ## 53  
 Wave XP: 100  
 Wave cash: $1250  
-10 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  25000HP  
-10 <img src="repo_img/victoria_destructor.png" width="16"/>  [Victoria Destructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-destructor)  25000HP  
-10 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  15000HP  
+10 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  25000HP ☖ 125％  
+10 <img src="repo_img/victoria_destructor.png" width="16"/>  [Victoria Destructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-destructor)  25000HP ☖ 125％  
+10 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  15000HP ☖ 65％  
 ## 54  
 Wave XP: 100  
 Wave cash: $1250  
-1 <img src="./premedia_icons/demoknight.png" width="16"/>  [Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flying-armor)  100000HP Boss  
-15 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  25000HP  
+1 <img src="./premedia_icons/demoknight.png" width="16"/>  [Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flying-armor)  100000HP Boss ☖ 200％  
+15 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  25000HP ☖ 125％  
 ## 55  
 Wave XP: 100  
 Wave cash: $2000  
 Setup time: 30s   
-12 <img src="./premedia_icons/scout.png" width="16"/>  [Mounted Archer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mounted-archer)  30000HP  
-12 <img src="repo_img/victoria_breachcart.png" width="16"/>  [Breachcart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-breachcart)  30000HP Miniboss  
-12 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  30000HP  
+12 <img src="./premedia_icons/scout.png" width="16"/>  [Mounted Archer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mounted-archer)  30000HP ☖ 150％  
+12 <img src="repo_img/victoria_breachcart.png" width="16"/>  [Breachcart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-breachcart)  30000HP Miniboss ☖ 150％  
+12 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  30000HP ☖ 150％  
 ## 56  
 Wave XP: 100  
 Wave cash: $2000  
-7 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  50000HP Miniboss  
-10 <img src="repo_img/construct.png" width="16"/>  [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  50000HP  
-10 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  50000HP Miniboss  
+7 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  50000HP Miniboss ☖ 200％  
+10 <img src="repo_img/construct.png" width="16"/>  [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  50000HP ☖ 200％  
+10 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  50000HP Miniboss ☖ 200％  
 ## 57  
 Wave XP: 100  
 Wave cash: $5000  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Infiltrate by Spencer Baggett [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/infiltrate.mp3)  
-15 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  100000HP Boss ForcedScaling  
+15 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  100000HP Boss ForceScaling  
 ## 58  
 Wave XP: 100  
 Wave cash: $7500  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Eon Trap by Kelly Bailey [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/eontrap.mp3)  
-10 <img src="./builtin_img/missing.png" width="16"/>  [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  200000HP Boss  
+10 <img src="./builtin_img/missing.png" width="16"/>  [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  200000HP Boss ☖ 250％  
 ## 59  
 Wave XP: 100  
 Wave cash: $10000  
@@ -423,45 +423,45 @@ Wave XP: 100
 Wave cash: $20000  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Omega by Infugue [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/omega.mp3)  
-2 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  10000HP  
-2 <img src="repo_img/combine_smg.png" width="16"/>  [Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-raider)  10000HP  
+2 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  10000HP ☖ 500％  
+2 <img src="repo_img/combine_smg.png" width="16"/>  [Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-raider)  10000HP ☖ 500％  
 always 1 <img src="./builtin_img/missing.png" width="16"/>  [Lost Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lost-knight)  500000HP Boss  
-2 <img src="repo_img/combine_shotgun.png" width="16"/>  [W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-shotgunner)  10000HP  
-2 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  10000HP  
-2 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  10000HP  
-1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  100000HP Boss  
-1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  100000HP Boss  
-4 <img src="repo_img/combine_pistol.png" width="16"/>  [Xeno Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-cop)  30000HP  
-4 <img src="repo_img/combine_smg.png" width="16"/>  [Xeno Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-raider)  30000HP  
-4 <img src="repo_img/combine_shotgun.png" width="16"/>  [Xeno Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-shotgunner)  30000HP  
-4 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  30000HP  
-4 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  30000HP  
-6 <img src="repo_img/combine_pistol.png" width="16"/>  [Voided Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-cop)  40000HP  
-6 <img src="repo_img/combine_smg.png" width="16"/>  [Voided Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-raider)  40000HP  
-6 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  40000HP  
-6 <img src="repo_img/combine_rifle.png" width="16"/>  [Voided W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-rifler)  40000HP  
-6 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  40000HP  
+2 <img src="repo_img/combine_shotgun.png" width="16"/>  [W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-shotgunner)  10000HP ☖ 500％  
+2 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  10000HP ☖ 500％  
+2 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  10000HP ☖ 500％  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  100000HP Boss ☖ 500％  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  100000HP Boss ☖ 500％  
+4 <img src="repo_img/combine_pistol.png" width="16"/>  [Xeno Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-cop)  30000HP ☖ 500％  
+4 <img src="repo_img/combine_smg.png" width="16"/>  [Xeno Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-raider)  30000HP ☖ 500％  
+4 <img src="repo_img/combine_shotgun.png" width="16"/>  [Xeno Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-shotgunner)  30000HP ☖ 500％  
+4 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  30000HP ☖ 500％  
+4 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  30000HP ☖ 500％  
+6 <img src="repo_img/combine_pistol.png" width="16"/>  [Voided Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-cop)  40000HP ☖ 300％  
+6 <img src="repo_img/combine_smg.png" width="16"/>  [Voided Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-raider)  40000HP ☖ 300％  
+6 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  40000HP ☖ 300％  
+6 <img src="repo_img/combine_rifle.png" width="16"/>  [Voided W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-rifler)  40000HP ☖ 300％  
+6 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  40000HP ☖ 200％  
 always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  150000HP Boss  
-8 <img src="repo_img/combine_pistol.png" width="16"/>  [Seaborn Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-cop)  55000HP  
-8 <img src="repo_img/combine_smg.png" width="16"/>  [Seaborn Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-raider)  55000HP  
-8 <img src="repo_img/combine_shotgun.png" width="16"/>  [Seaborn W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-shotgunner)  55000HP  
-8 <img src="repo_img/combine_rifle.png" width="16"/>  [Seaborn W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-rifler)  55000HP  
-8 <img src="repo_img/combine_elite.png" width="16"/>  [Seaborn W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-elite)  55000HP  
-2 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  100000HP Miniboss  
-2 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  100000HP Miniboss  
-2 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  80000HP Miniboss  
-4 <img src="repo_img/teutons.png" width="16"/>  [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  75000HP  
-4 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  75000HP  
-8 <img src="./premedia_icons/demoknight.png" width="16"/>  [Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flying-armor)  55000HP  
-8 <img src="./premedia_icons/demoknight.png" width="16"/>  [Champion](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-champion)  55000HP  
-8 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  55000HP  
-8 <img src="repo_img/obuch.png" width="16"/>  [Obuch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-obuch)  55000HP  
-8 <img src="./premedia_icons/scout_fan.png" width="16"/>  [Hand Cannoneer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hand-cannoneer)  55000HP  
-8 <img src="./premedia_icons/sniper_bow_multi.png" width="16"/>  [Medieval Elite Longbowmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-elite-longbowmen)  55000HP  
-8 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Elite Skirmisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-elite-skirmisher)  55000HP  
-4 <img src="repo_img/victoria_breachcart.png" width="16"/>  [Breachcart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-breachcart)  55000HP Miniboss  
-4 <img src="repo_img/victoria_destructor.png" width="16"/>  [Victoria Destructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-destructor)  55000HP  
-4 <img src="repo_img/victoria_blocker.png" width="16"/>  [Blocker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blocker)  55000HP  
+8 <img src="repo_img/combine_pistol.png" width="16"/>  [Seaborn Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-cop)  55000HP ☖ 300％  
+8 <img src="repo_img/combine_smg.png" width="16"/>  [Seaborn Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-raider)  55000HP ☖ 300％  
+8 <img src="repo_img/combine_shotgun.png" width="16"/>  [Seaborn W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-shotgunner)  55000HP ☖ 300％  
+8 <img src="repo_img/combine_rifle.png" width="16"/>  [Seaborn W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-rifler)  55000HP ☖ 300％  
+8 <img src="repo_img/combine_elite.png" width="16"/>  [Seaborn W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-elite)  55000HP ☖ 300％  
+2 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  100000HP Miniboss ☖ 300％  
+2 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  100000HP Miniboss ☖ 300％  
+2 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  80000HP Miniboss ☖ 150％  
+4 <img src="repo_img/teutons.png" width="16"/>  [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  75000HP ☖ 500％  
+4 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  75000HP ☖ 500％  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flying-armor)  55000HP ☖ 500％  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [Champion](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-champion)  55000HP ☖ 200％  
+8 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  55000HP ☖ 200％  
+8 <img src="repo_img/obuch.png" width="16"/>  [Obuch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-obuch)  55000HP ☖ 200％  
+8 <img src="./premedia_icons/scout_fan.png" width="16"/>  [Hand Cannoneer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hand-cannoneer)  55000HP ☖ 200％  
+8 <img src="./premedia_icons/sniper_bow_multi.png" width="16"/>  [Medieval Elite Longbowmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-elite-longbowmen)  55000HP ☖ 200％  
+8 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Elite Skirmisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-elite-skirmisher)  55000HP ☖ 100％  
+4 <img src="repo_img/victoria_breachcart.png" width="16"/>  [Breachcart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-breachcart)  55000HP Miniboss ☖ 200％  
+4 <img src="repo_img/victoria_destructor.png" width="16"/>  [Victoria Destructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-destructor)  55000HP ☖ 200％  
+4 <img src="repo_img/victoria_blocker.png" width="16"/>  [Blocker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blocker)  55000HP ☖ 200％  
 4 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  20000HP  
 4 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  20000HP  
 4 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  20000HP  
@@ -674,49 +674,49 @@ always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://gi
 12 <img src="repo_img/combine_pistol.png" width="16"/>  [Seaborn Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-cop)  10000HP  
 12 <img src="repo_img/combine_elite.png" width="16"/>  [Seaborn W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-elite)  10000HP  
 always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  400000HP Boss  
-10 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  10000HP  
-10 <img src="./premedia_icons/demoknight.png" width="16"/>  [Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flying-armor)  10000HP  
-15 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  10000HP  
+10 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  10000HP ☖ 200％  
+10 <img src="./premedia_icons/demoknight.png" width="16"/>  [Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flying-armor)  10000HP ☖ 200％  
+15 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  10000HP ☖ 200％  
 ## 31  
 Wave XP: 100  
 Setup time: 1m   
-10 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  10000HP  
-12 <img src="./premedia_icons/scout_giant_fast.png" width="16"/>  [Paladin](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-paladin)  15000HP  
-12 <img src="repo_img/victoria_antiarmor_infantry.png" width="16"/>  [Anti-Armor Infantry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-armor-infantry)  15000HP  
+10 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  10000HP ☖ 55％  
+12 <img src="./premedia_icons/scout_giant_fast.png" width="16"/>  [Paladin](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-paladin)  15000HP ☖ 125％  
+12 <img src="repo_img/victoria_antiarmor_infantry.png" width="16"/>  [Anti-Armor Infantry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-armor-infantry)  15000HP ☖ 125％  
 ## 32  
 Wave XP: 100  
-10 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  25000HP  
-10 <img src="repo_img/victoria_destructor.png" width="16"/>  [Victoria Destructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-destructor)  25000HP  
-10 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  10000HP  
+10 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  25000HP ☖ 125％  
+10 <img src="repo_img/victoria_destructor.png" width="16"/>  [Victoria Destructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-destructor)  25000HP ☖ 125％  
+10 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  10000HP ☖ 55％  
 ## 33  
 Wave XP: 100  
-12 <img src="./premedia_icons/scout.png" width="16"/>  [Mounted Archer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mounted-archer)  30000HP  
-12 <img src="repo_img/victoria_breachcart.png" width="16"/>  [Breachcart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-breachcart)  30000HP Miniboss  
-12 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  30000HP  
+12 <img src="./premedia_icons/scout.png" width="16"/>  [Mounted Archer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mounted-archer)  30000HP ☖ 125％  
+12 <img src="repo_img/victoria_breachcart.png" width="16"/>  [Breachcart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-breachcart)  30000HP Miniboss ☖ 125％  
+12 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  30000HP ☖ 125％  
 ## 34  
 Wave XP: 100  
-10 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  50000HP Miniboss  
-10 <img src="repo_img/construct.png" width="16"/>  [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  50000HP  
-10 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  10000HP  
+10 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  50000HP Miniboss ☖ 200％  
+10 <img src="repo_img/construct.png" width="16"/>  [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  50000HP ☖ 200％  
+10 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  10000HP ☖ 55％  
 ## 35  
 Wave XP: 100  
 Setup time: 30s   
-7 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  50000HP Miniboss  
-12 <img src="repo_img/victoria_blocker.png" width="16"/>  [Blocker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blocker)  50000HP  
-12 <img src="repo_img/victoria_destructor.png" width="16"/>  [Victoria Destructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-destructor)  50000HP  
+7 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  50000HP Miniboss ☖ 200％  
+12 <img src="repo_img/victoria_blocker.png" width="16"/>  [Blocker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blocker)  50000HP ☖ 200％  
+12 <img src="repo_img/victoria_destructor.png" width="16"/>  [Victoria Destructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-destructor)  50000HP ☖ 200％  
 ## 36  
 Wave XP: 100  
-4 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  15000HP  
-4 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  15000HP  
-4 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  15000HP  
+4 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  15000HP ☖ 65％  
+4 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  15000HP ☖ 65％  
+4 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  15000HP ☖ 65％  
 ## 37  
 Wave XP: 100  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Infiltrate by Spencer Baggett [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/infiltrate.mp3)  
-15 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  100000HP Boss ForcedScaling  
+15 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  100000HP Boss ForceScaling  
 ## 38  
 Wave XP: 100  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Eon Trap by Kelly Bailey [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/eontrap.mp3)  
-10 <img src="./builtin_img/missing.png" width="16"/>  [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  200000HP Boss  
+10 <img src="./builtin_img/missing.png" width="16"/>  [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  200000HP Boss ☖ 250％  
 ## 39  
 Wave XP: 100  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> npc/overwatch/cityvoice/f\_citizenshiprevoked\_6\_spkr.wav <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
@@ -726,48 +726,48 @@ Wave XP: 100
 Wave XP: 100  
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Omega by Infugue [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/omega.mp3)  
-2 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  10000HP  
-2 <img src="repo_img/combine_smg.png" width="16"/>  [Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-raider)  10000HP  
+2 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  10000HP ☖ 500％  
+2 <img src="repo_img/combine_smg.png" width="16"/>  [Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-raider)  10000HP ☖ 500％  
 always 1 <img src="./builtin_img/missing.png" width="16"/>  [Lost Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lost-knight)  500000HP Boss  
-2 <img src="repo_img/combine_shotgun.png" width="16"/>  [W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-shotgunner)  10000HP  
-2 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  10000HP  
-2 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  10000HP  
-1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  100000HP Boss  
-1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  100000HP Boss  
-4 <img src="repo_img/combine_pistol.png" width="16"/>  [Xeno Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-cop)  30000HP  
-4 <img src="repo_img/combine_smg.png" width="16"/>  [Xeno Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-raider)  30000HP  
-4 <img src="repo_img/combine_shotgun.png" width="16"/>  [Xeno Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-shotgunner)  30000HP  
-4 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  30000HP  
-4 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  30000HP  
-6 <img src="repo_img/combine_pistol.png" width="16"/>  [Voided Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-cop)  40000HP  
-6 <img src="repo_img/combine_smg.png" width="16"/>  [Voided Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-raider)  40000HP  
-6 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  40000HP  
-6 <img src="repo_img/combine_rifle.png" width="16"/>  [Voided W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-rifler)  40000HP  
-6 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  40000HP  
+2 <img src="repo_img/combine_shotgun.png" width="16"/>  [W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-shotgunner)  10000HP ☖ 500％  
+2 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  10000HP ☖ 500％  
+2 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  10000HP ☖ 500％  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  100000HP Boss ☖ 500％  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [Xeno Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-overlord)  100000HP Boss ☖ 500％  
+4 <img src="repo_img/combine_pistol.png" width="16"/>  [Xeno Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-cop)  30000HP ☖ 500％  
+4 <img src="repo_img/combine_smg.png" width="16"/>  [Xeno Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-metro-raider)  30000HP ☖ 500％  
+4 <img src="repo_img/combine_shotgun.png" width="16"/>  [Xeno Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-shotgunner)  30000HP ☖ 500％  
+4 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  30000HP ☖ 500％  
+4 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  30000HP ☖ 500％  
+6 <img src="repo_img/combine_pistol.png" width="16"/>  [Voided Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-cop)  40000HP ☖ 300％  
+6 <img src="repo_img/combine_smg.png" width="16"/>  [Voided Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-raider)  40000HP ☖ 300％  
+6 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  40000HP ☖ 300％  
+6 <img src="repo_img/combine_rifle.png" width="16"/>  [Voided W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-rifler)  40000HP ☖ 300％  
+6 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  40000HP ☖ 200％  
 always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  150000HP Boss  
-8 <img src="repo_img/combine_pistol.png" width="16"/>  [Seaborn Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-cop)  55000HP  
-8 <img src="repo_img/combine_smg.png" width="16"/>  [Seaborn Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-raider)  55000HP  
-8 <img src="repo_img/combine_shotgun.png" width="16"/>  [Seaborn W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-shotgunner)  55000HP  
-8 <img src="repo_img/combine_rifle.png" width="16"/>  [Seaborn W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-rifler)  55000HP  
-8 <img src="repo_img/combine_elite.png" width="16"/>  [Seaborn W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-elite)  55000HP  
-2 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  100000HP Miniboss  
-2 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  100000HP Miniboss  
-2 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  80000HP Miniboss  
-4 <img src="repo_img/teutons.png" width="16"/>  [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  75000HP  
-4 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  75000HP  
-8 <img src="./premedia_icons/demoknight.png" width="16"/>  [Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flying-armor)  55000HP  
-8 <img src="./premedia_icons/demoknight.png" width="16"/>  [Champion](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-champion)  55000HP  
-8 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  55000HP  
-8 <img src="repo_img/obuch.png" width="16"/>  [Obuch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-obuch)  55000HP  
-8 <img src="./premedia_icons/scout_fan.png" width="16"/>  [Hand Cannoneer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hand-cannoneer)  55000HP  
-8 <img src="./premedia_icons/sniper_bow_multi.png" width="16"/>  [Medieval Elite Longbowmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-elite-longbowmen)  55000HP  
-8 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Elite Skirmisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-elite-skirmisher)  55000HP  
-4 <img src="repo_img/victoria_breachcart.png" width="16"/>  [Breachcart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-breachcart)  55000HP Miniboss  
-4 <img src="repo_img/victoria_destructor.png" width="16"/>  [Victoria Destructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-destructor)  55000HP  
-4 <img src="repo_img/victoria_blocker.png" width="16"/>  [Blocker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blocker)  55000HP  
-3 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  20000HP  
-3 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  20000HP  
-3 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  20000HP  
+8 <img src="repo_img/combine_pistol.png" width="16"/>  [Seaborn Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-cop)  55000HP ☖ 300％  
+8 <img src="repo_img/combine_smg.png" width="16"/>  [Seaborn Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-raider)  55000HP ☖ 300％  
+8 <img src="repo_img/combine_shotgun.png" width="16"/>  [Seaborn W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-shotgunner)  55000HP ☖ 300％  
+8 <img src="repo_img/combine_rifle.png" width="16"/>  [Seaborn W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-rifler)  55000HP ☖ 300％  
+8 <img src="repo_img/combine_elite.png" width="16"/>  [Seaborn W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-elite)  55000HP ☖ 300％  
+2 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  100000HP Miniboss ☖ 300％  
+2 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  100000HP Miniboss ☖ 300％  
+2 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  80000HP Miniboss ☖ 150％  
+4 <img src="repo_img/teutons.png" width="16"/>  [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  75000HP ☖ 500％  
+4 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  75000HP ☖ 500％  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flying-armor)  55000HP ☖ 500％  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [Champion](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-champion)  55000HP ☖ 200％  
+8 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  55000HP ☖ 200％  
+8 <img src="repo_img/obuch.png" width="16"/>  [Obuch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-obuch)  55000HP ☖ 200％  
+8 <img src="./premedia_icons/scout_fan.png" width="16"/>  [Hand Cannoneer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hand-cannoneer)  55000HP ☖ 200％  
+8 <img src="./premedia_icons/sniper_bow_multi.png" width="16"/>  [Medieval Elite Longbowmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-elite-longbowmen)  55000HP ☖ 200％  
+8 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Elite Skirmisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-elite-skirmisher)  55000HP ☖ 100％  
+4 <img src="repo_img/victoria_breachcart.png" width="16"/>  [Breachcart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-breachcart)  55000HP Miniboss ☖ 200％  
+4 <img src="repo_img/victoria_destructor.png" width="16"/>  [Victoria Destructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-destructor)  55000HP ☖ 200％  
+4 <img src="repo_img/victoria_blocker.png" width="16"/>  [Blocker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blocker)  55000HP ☖ 200％  
+3 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  20000HP ☖ 75％  
+3 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  20000HP ☖ 75％  
+3 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  20000HP ☖ 75％  
 always 1 <img src="repo_img/omega.png" width="16"/>  [Omega](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-omega)  8100000HP Miniboss Crits HealthScaling NukeImmunity  
 # Chaos Intrusion  
 [Back to top](#modifiers)  
