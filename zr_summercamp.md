@@ -27,7 +27,7 @@ Wave cash: $250
 ## 4  
 Wave XP: 15  
 Wave cash: $200  
-5 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  1000HP ↗ 500％ ☖ 20％  
+5 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  1000HP `↗` 500％ `☖` 20％  
 ## 5  
 Wave XP: 20  
 Wave cash: $300  
@@ -40,18 +40,18 @@ always 1 <img src="repo_img/redheavysoul.png" width="16"/>  [Red Heavy](https://
 ## 6  
 Wave XP: 25  
 Wave cash: $250  
-20 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  250HP ↗ 110％  
+20 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  250HP `↗` 110％  
 ## 7  
 Wave XP: 20  
 Wave cash: $200  
-5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  1250HP ☖ 150％  
-5 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Z-Main Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-poison-zombie)  1500HP ☖ 150％  
-5 <img src="./builtin_img/missing.png" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  1000HP ☖ 150％  
+5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  1250HP `☖` 150％  
+5 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Z-Main Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-poison-zombie)  1500HP `☖` 150％  
+5 <img src="./builtin_img/missing.png" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  1000HP `☖` 150％  
 ## 8  
 Wave XP: 30  
 Wave cash: $500  
 always 1 <img src="./premedia_icons/medic.png" width="16"/>  [Sphynx](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sphynx)  30000HP Miniboss Crits  
-5 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  10000HP ☖ 90％  
+5 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  10000HP `☖` 90％  
 ## 9  
 Wave XP: 30  
 Wave cash: $200  
@@ -63,7 +63,7 @@ Wave XP: 30
 Wave cash: $600  
 Setup time: 30s   
 always 1 <img src="repo_img/cyanheavysoul.png" width="16"/>  [Cyan Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cyan-heavy)  1000000000000HP  
-1 <img src="repo_img/kahmlstein.png" width="16"/>  [Kahmlstein?](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kahmlstein?)  15000HP Miniboss Crits ☖ 50％  
+1 <img src="repo_img/kahmlstein.png" width="16"/>  [Kahmlstein?](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kahmlstein?)  15000HP Miniboss Crits `☖` 50％  
 always 1 <img src="repo_img/male07.png" width="16"/>  [Male 07](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-male-07)  50000HP Boss  
 ## 11  
 Wave XP: 20  
@@ -81,12 +81,12 @@ Wave cash: $300
 ## 13  
 Wave XP: 15  
 Wave cash: $300  
-10 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  2500HP ↗ 200％ ☖ 75％ ⤡ 50％  
+10 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  2500HP `↗` 200％ `☖` 75％ `⤡` 50％  
 ## 14  
 Wave XP: 15  
 Wave cash: $300  
-1 <img src="repo_img/mb_sawrunner.png" width="16"/>  [Sawrunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sawrunner)  7500HP ☖ 200％  
-1 <img src="./builtin_img/missing.png" width="16"/>  [Spiritrunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spiritrunner)  7500HP ☖ 200％  
+1 <img src="repo_img/mb_sawrunner.png" width="16"/>  [Sawrunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sawrunner)  7500HP `☖` 200％  
+1 <img src="./builtin_img/missing.png" width="16"/>  [Spiritrunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spiritrunner)  7500HP `☖` 200％  
 always 1 <img src="repo_img/mb_spirit.png" width="16"/>  [Wandering Spirit](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-wandering-spirit)  5000HP  
 ## 15  
 Wave XP: 50  
@@ -105,13 +105,13 @@ always 1 <img src="repo_img/kevinmery.png" width="16"/>  [kevinmery2009](https:/
 Wave XP: 25  
 Wave cash: $2000  
 Setup time: 25s   
-5 <img src="repo_img/baby.png" width="16"/>  [Baby](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-baby)  50000HP ↗ 50％ ☖ 2000％ ⤡ 300％  
+5 <img src="repo_img/baby.png" width="16"/>  [Baby](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-baby)  50000HP `↗` 50％ `☖` 2000％ `⤡` 300％  
 ## 17  
 Wave XP: 25  
 Wave cash: $500  
 Setup time: 25s   
-10 <img src="repo_img/sewmo.png" width="16"/>  [Sewmo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sewmo)  5000HP ☖ 500％  
-10 <img src="repo_img/stranger.png" width="16"/>  [Stranger](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stranger)  5000HP ☖ 500％  
+10 <img src="repo_img/sewmo.png" width="16"/>  [Sewmo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sewmo)  5000HP `☖` 500％  
+10 <img src="repo_img/stranger.png" width="16"/>  [Stranger](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stranger)  5000HP `☖` 500％  
 ## 18  
 Wave XP: 50  
 Wave cash: $500  
@@ -138,7 +138,7 @@ Setup time: 15s
 Wave XP: 50  
 Wave cash: $500  
 3 <img src="repo_img/perk.png" width="16"/>  [Perk Machine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perk-machine)  10000HP  
-15 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  5000HP ☖ 120％  
+15 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  5000HP `☖` 120％  
 ## 23  
 Wave XP: 25  
 Wave cash: $500  
@@ -167,7 +167,7 @@ always 1 <img src="repo_img/toddhoward.png" width="16"/>  [Todd Howard](https://
 ## 26  
 Wave XP: 25  
 Wave cash: $666  
-1 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  5000HP ↗ 500％ ☖ 1000％ ⤡ 10％  
+1 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  5000HP `↗` 500％ `☖` 1000％ `⤡` 10％  
 ## 27  
 Wave XP: 25  
 Wave cash: $555  
@@ -176,12 +176,12 @@ always 1 <img src="repo_img/ram.png" width="16"/>  [Capped Ram](https://github.c
 ## 28  
 Wave XP: 25  
 Wave cash: $444  
-always 1 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  100000HP Outline NukeImmunity ↗ 200％ ☖ 200％  
-always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  10000HP Miniboss Outline NukeImmunity ↗ 500％  
+always 1 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  100000HP Outline NukeImmunity `↗` 200％ `☖` 200％  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  10000HP Miniboss Outline NukeImmunity `↗` 500％  
 ## 29  
 Wave XP: 25  
 Wave cash: $5000  
-30 <img src="./builtin_img/missing.png" width="16"/>  [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  20000HP ↗ 1500％ ☖ 50％  
+30 <img src="./builtin_img/missing.png" width="16"/>  [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  20000HP `↗` 1500％ `☖` 50％  
 ## 30  
 Wave XP: 100  
 Wave cash: $2222  
@@ -199,8 +199,8 @@ Setup time: 30s
 ## 32  
 Wave XP: 75  
 Wave cash: $1111  
-10 <img src="repo_img/troll.png" width="16"/>  [Troll Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-rifler)  15000HP ☖ 120％  
-10 <img src="./builtin_img/missing.png" width="16"/>  [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  15000HP ☖ 120％  
+10 <img src="repo_img/troll.png" width="16"/>  [Troll Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-rifler)  15000HP `☖` 120％  
+10 <img src="./builtin_img/missing.png" width="16"/>  [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  15000HP `☖` 120％  
 1 <img src="repo_img/perk.png" width="16"/>  [Perk Machine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perk-machine)  15000HP  
 ## 33  
 Wave XP: 50  
@@ -212,32 +212,32 @@ Wave cash: $1337
 Wave XP: 50  
 Wave cash: $10000  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Mmph the Way You Mmph by mymapagainstyourcash [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aprilfools/wave_34_shitpost.mp3)  
-10 <img src="repo_img/troll.png" width="16"/>  [Troll Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-rifler)  20000HP ☖ 120％  
-10 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  20000HP ☖ 120％  
-10 <img src="repo_img/troll.png" width="16"/>  [Troll Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-cop)  20000HP ☖ 120％  
-10 <img src="repo_img/troll.png" width="16"/>  [Troll RPG Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-rpg-carrier)  20000HP ☖ 120％  
+10 <img src="repo_img/troll.png" width="16"/>  [Troll Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-rifler)  20000HP `☖` 120％  
+10 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  20000HP `☖` 120％  
+10 <img src="repo_img/troll.png" width="16"/>  [Troll Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-cop)  20000HP `☖` 120％  
+10 <img src="repo_img/troll.png" width="16"/>  [Troll RPG Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-rpg-carrier)  20000HP `☖` 120％  
 1 <img src="repo_img/perk.png" width="16"/>  [Perk Machine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perk-machine)  15000HP  
 1 <img src="repo_img/pap.png" width="16"/>  [Pack-a-Punch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pack-a-punch)  15000HP  
 1 <img src="./builtin_img/missing.png" width="16"/>  [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  25000HP Crits  
 1 <img src="repo_img/ammobox.png" width="16"/>  [Ammo Box](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ammo-box)  15000HP  
-10 <img src="./builtin_img/missing.png" width="16"/>  [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  20000HP ☖ 120％  
-10 <img src="./builtin_img/missing.png" width="16"/>  [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  20000HP ☖ 120％  
+10 <img src="./builtin_img/missing.png" width="16"/>  [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  20000HP `☖` 120％  
+10 <img src="./builtin_img/missing.png" width="16"/>  [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  20000HP `☖` 120％  
 ## 35  
 Wave XP: 50  
 Wave cash: $2025  
 Setup time: 1m   
-always 1 <img src="repo_img/raid_unspeakable.png" width="16"/>  [Unspeakable](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-unspeakable)  500000HP Miniboss Crits HealthScaling NukeImmunity ☖ 25％  
-always 1 <img src="repo_img/nemal_1.png" width="16"/>  [Nemal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nemal)  500000HP Miniboss Crits HealthScaling NukeImmunity ☖ 25％  
-always 1 <img src="repo_img/twirl.png" width="16"/>  [Twirl](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twirl)  500000HP HealthScaling NukeImmunity ☖ 25％  
-always 1 <img src="repo_img/fusion_warrior.png" width="16"/>  [Infected Silvester](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-infected-silvester)  500000HP Miniboss Crits HealthScaling NukeImmunity ☖ 25％  
-always 1 <img src="repo_img/victoria_castellan_raid.png" width="16"/>  [Victoria Castellan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-castellan)  500000HP Miniboss Crits HealthScaling NukeImmunity ☖ 25％  
-always 1 <img src="repo_img/messenger.png" width="16"/>  [The Messenger](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-messenger)  500000HP HealthScaling NukeImmunity ☖ 25％  
-always 1 <img src="repo_img/sensal_raid.png" width="16"/>  [Sensal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sensal)  500000HP Miniboss Crits HealthScaling NukeImmunity ☖ 25％  
-always 1 <img src="repo_img/victoria_harrison_raid.png" width="16"/>  [Victoria Harrison](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-harrison)  500000HP Miniboss Crits HealthScaling NukeImmunity ☖ 25％  
-always 1 <img src="repo_img/blitzkrieg.png" width="16"/>  [Blitzkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blitzkrieg)  500000HP HealthScaling NukeImmunity ☖ 25％  
-always 1 <img src="repo_img/nemesis_boss.png" width="16"/>  [Calmaticus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-calmaticus)  550000HP Miniboss Crits HealthScaling NukeImmunity ☖ 25％  
-always 1 <img src="repo_img/victoria_atomizer_raid.png" width="16"/>  [Victoria Atomizer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-atomizer)  500000HP Miniboss Crits HealthScaling NukeImmunity ☖ 25％  
-always 1 <img src="repo_img/victoria_huscarls_raid.png" width="16"/>  [Victoria Huscarls](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-huscarls)  500000HP Miniboss Crits HealthScaling NukeImmunity ☖ 25％  
+always 1 <img src="repo_img/raid_unspeakable.png" width="16"/>  [Unspeakable](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-unspeakable)  500000HP Miniboss Crits HealthScaling NukeImmunity `☖` 25％  
+always 1 <img src="repo_img/nemal_1.png" width="16"/>  [Nemal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nemal)  500000HP Miniboss Crits HealthScaling NukeImmunity `☖` 25％  
+always 1 <img src="repo_img/twirl.png" width="16"/>  [Twirl](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twirl)  500000HP HealthScaling NukeImmunity `☖` 25％  
+always 1 <img src="repo_img/fusion_warrior.png" width="16"/>  [Infected Silvester](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-infected-silvester)  500000HP Miniboss Crits HealthScaling NukeImmunity `☖` 25％  
+always 1 <img src="repo_img/victoria_castellan_raid.png" width="16"/>  [Victoria Castellan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-castellan)  500000HP Miniboss Crits HealthScaling NukeImmunity `☖` 25％  
+always 1 <img src="repo_img/messenger.png" width="16"/>  [The Messenger](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-messenger)  500000HP HealthScaling NukeImmunity `☖` 25％  
+always 1 <img src="repo_img/sensal_raid.png" width="16"/>  [Sensal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sensal)  500000HP Miniboss Crits HealthScaling NukeImmunity `☖` 25％  
+always 1 <img src="repo_img/victoria_harrison_raid.png" width="16"/>  [Victoria Harrison](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-harrison)  500000HP Miniboss Crits HealthScaling NukeImmunity `☖` 25％  
+always 1 <img src="repo_img/blitzkrieg.png" width="16"/>  [Blitzkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blitzkrieg)  500000HP HealthScaling NukeImmunity `☖` 25％  
+always 1 <img src="repo_img/nemesis_boss.png" width="16"/>  [Calmaticus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-calmaticus)  550000HP Miniboss Crits HealthScaling NukeImmunity `☖` 25％  
+always 1 <img src="repo_img/victoria_atomizer_raid.png" width="16"/>  [Victoria Atomizer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-atomizer)  500000HP Miniboss Crits HealthScaling NukeImmunity `☖` 25％  
+always 1 <img src="repo_img/victoria_huscarls_raid.png" width="16"/>  [Victoria Huscarls](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-huscarls)  500000HP Miniboss Crits HealthScaling NukeImmunity `☖` 25％  
 always 1 <img src="repo_img/yellowheavysoul.png" width="16"/>  [Yellow Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-yellow-heavy)  1000000000000HP  
 # Chaos Intrusion  
 [Back to top](#modifiers)  

@@ -378,7 +378,7 @@ Wave cash: $2000
 ## 57  
 Wave XP: 200  
 Wave cash: $2000  
-10 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  90000HP ForceScaling HealthScaling NukeImmunity ☖ 300％  
+10 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  90000HP ForceScaling HealthScaling NukeImmunity `☖` 300％  
 20 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  15000HP  
 ## 58  
 Wave XP: 300  
