@@ -224,7 +224,7 @@ Setup time: 30s
 2 <img src="repo_img/combine_shotgun.png" width="16"/>  [Xeno Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-shotgunner)  2600HP  
 2 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  3000HP  
 2 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  3500HP  
-1 <img src="./builtin_img/missing.png" width="16"/>  [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  125000HP Boss  
+1   [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  125000HP Boss  
 10 <img src="repo_img/combine_smg.png" width="16"/>  [Voided Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-raider)  4000HP  
 7 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  7500HP  
 7 <img src="repo_img/combine_rifle.png" width="16"/>  [Voided W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-rifler)  6000HP  
@@ -411,7 +411,7 @@ Wave cash: $5000
 Wave XP: 100  
 Wave cash: $7500  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Eon Trap by Kelly Bailey [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/eontrap.mp3)  
-10 <img src="./builtin_img/missing.png" width="16"/>  [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  200000HP Boss `☖` 250％  
+2   [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  1000000HP Boss `☖` 550％  
 ## 59  
 Wave XP: 100  
 Wave cash: $10000  
@@ -425,7 +425,7 @@ Setup time: 1m
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Omega by Infugue [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/omega.mp3)  
 2 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  10000HP `☖` 500％  
 2 <img src="repo_img/combine_smg.png" width="16"/>  [Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-raider)  10000HP `☖` 500％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Lost Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lost-knight)  500000HP Boss  
+always 1   [Lost Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lost-knight)  500000HP Boss  
 2 <img src="repo_img/combine_shotgun.png" width="16"/>  [W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-shotgunner)  10000HP `☖` 500％  
 2 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  10000HP `☖` 500％  
 2 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  10000HP `☖` 500％  
@@ -601,7 +601,7 @@ Setup time: 30s
 2 <img src="repo_img/combine_shotgun.png" width="16"/>  [Xeno Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-shotgunner)  2600HP  
 2 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  3000HP  
 2 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  3500HP  
-1 <img src="./builtin_img/missing.png" width="16"/>  [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  125000HP Boss  
+1   [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  125000HP Boss  
 10 <img src="repo_img/combine_smg.png" width="16"/>  [Voided Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-raider)  4000HP  
 7 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  7500HP  
 7 <img src="repo_img/combine_rifle.png" width="16"/>  [Voided W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-rifler)  6000HP  
@@ -716,7 +716,7 @@ Wave XP: 100
 ## 38  
 Wave XP: 100  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Eon Trap by Kelly Bailey [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/eontrap.mp3)  
-10 <img src="./builtin_img/missing.png" width="16"/>  [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  200000HP Boss `☖` 250％  
+2   [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  1000000HP Boss `☖` 550％  
 ## 39  
 Wave XP: 100  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> npc/overwatch/cityvoice/f\_citizenshiprevoked\_6\_spkr.wav <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
@@ -728,7 +728,7 @@ Setup time: 1m
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Omega by Infugue [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/omega.mp3)  
 2 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  10000HP `☖` 500％  
 2 <img src="repo_img/combine_smg.png" width="16"/>  [Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-raider)  10000HP `☖` 500％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Lost Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lost-knight)  500000HP Boss  
+always 1   [Lost Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lost-knight)  500000HP Boss  
 2 <img src="repo_img/combine_shotgun.png" width="16"/>  [W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-shotgunner)  10000HP `☖` 500％  
 2 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  10000HP `☖` 500％  
 2 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  10000HP `☖` 500％  

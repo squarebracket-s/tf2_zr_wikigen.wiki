@@ -88,7 +88,7 @@ Setup time: 1m
 always 1 <img src="repo_img/sensal_raid.png" width="16"/>  [Sensal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sensal)  5000000HP Miniboss Crits HealthScaling NukeImmunity  
 always 1 <img src="repo_img/donner.png" width="16"/>  [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  2028000HP Miniboss Crits HealthScaling NukeImmunity  
 always 1 <img src="repo_img/donner.png" width="16"/>  [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  2028000HP Miniboss Crits Boss HealthScaling NukeImmunity `☖` 25％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  ?????????????  7000000HP HealthScaling NukeImmunity `☖` 80％  
+always 1   ?????????????  7000000HP HealthScaling NukeImmunity `☖` 80％  
 always 1 <img src="repo_img/nemal_1.png" width="16"/>  [Nemal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nemal)  4400000HP Miniboss Crits HealthScaling NukeImmunity  
 always 1 <img src="repo_img/victoria_castellan_raid.png" width="16"/>  [Victoria Castellan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-castellan)  8000000HP Miniboss Crits HealthScaling NukeImmunity  
 always 1 <img src="repo_img/raid_unspeakable.png" width="16"/>  [Unspeakable](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-unspeakable)  7000000HP Miniboss Crits HealthScaling NukeImmunity `☖` 95％  
@@ -119,13 +119,13 @@ always 1 <img src="repo_img/mrx.png" width="16"/>  [Vivithorn](https://github.co
 always 1 <img src="repo_img/alaxios.png" width="16"/>  God Alaxios  3000000HP HealthScaling NukeImmunity `↗` 90％ `☖` 90％  
 ## 3  
 Setup time: 1m   
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Overlord The Last](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-overlord-the-last)  5000000HP NukeImmunity `↗` 150％ `☖` 85％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  5000000HP HealthScaling NukeImmunity `↗` 150％ `☖` 75％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
+always 1   [Overlord The Last](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-overlord-the-last)  5000000HP NukeImmunity `↗` 150％ `☖` 85％  
+always 1   [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  5000000HP HealthScaling NukeImmunity `↗` 150％ `☖` 75％  
+always 1   [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
+always 1   [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
+always 1   [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
+always 1   [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
+always 1   [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
 always 1 <img src="repo_img/flowering_darkness.png" width="16"/>  [W.F. Flowering Darkness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-flowering-darkness)  5000000HP Miniboss HealthScaling NukeImmunity `↗` 110％ `☖` 114％  
 always 1 <img src="repo_img/whiteflower.png" width="16"/>  [Whiteflower The Traitor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-whiteflower-the-traitor)  5000000HP Miniboss Crits HealthScaling NukeImmunity `☛` 350％ `➶` 350％ `☖` 75％  
 always 1 <img src="repo_img/void_vhxis.png" width="16"/>  [Vhxis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vhxis)  10000000HP Miniboss HealthScaling NukeImmunity `☖` 75％  
@@ -175,7 +175,7 @@ always 1 <img src="repo_img/zilius.png" width="16"/>  [Zilius](https://github.co
 5 <img src="./premedia_icons/scout.png" width="16"/>  [Flaigus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flaigus)  80000HP `☖` 75％  
 5 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Absolutos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-absolutos)  75000HP `↗` 100％ `☖` 75％  
 5 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Selfam Scythus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-scythus)  80000HP `☖` 75％  
-2 <img src="./builtin_img/missing.png" width="16"/>  [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  200000HP Boss `☖` 75％  
+2   [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  200000HP Boss `☖` 75％  
 3 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Vaus Shaldus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-shaldus)  80000HP `☖` 75％  
 4 <img src="repo_img/rifler.png" width="16"/>  [Armsa Manu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armsa-manu)  75000HP `☖` 75％  
 4 <img src="./premedia_icons/scout.png" width="16"/>  [Eirasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eirasus)  80000HP `☖` 75％  
@@ -187,7 +187,7 @@ always 1 <img src="repo_img/zilius.png" width="16"/>  [Zilius](https://github.co
 5 <img src="./premedia_icons/scout.png" width="16"/>  [Flaigus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flaigus)  80000HP `☖` 75％  
 5 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Absolutos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-absolutos)  75000HP `↗` 100％ `☖` 75％  
 5 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Selfam Scythus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-scythus)  80000HP `☖` 75％  
-2 <img src="./builtin_img/missing.png" width="16"/>  [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  200000HP Boss `☖` 75％  
+2   [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  200000HP Boss `☖` 75％  
 3 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Vaus Shaldus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-shaldus)  80000HP `☖` 75％  
 4 <img src="repo_img/rifler.png" width="16"/>  [Armsa Manu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armsa-manu)  75000HP `☖` 75％  
 4 <img src="./premedia_icons/scout.png" width="16"/>  [Eirasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eirasus)  80000HP `☖` 75％  
@@ -199,7 +199,7 @@ always 1 <img src="repo_img/zilius.png" width="16"/>  [Zilius](https://github.co
 5 <img src="./premedia_icons/scout.png" width="16"/>  [Flaigus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flaigus)  80000HP `☖` 75％  
 5 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Absolutos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-absolutos)  75000HP `↗` 100％ `☖` 75％  
 5 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Selfam Scythus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-scythus)  80000HP `☖` 75％  
-2 <img src="./builtin_img/missing.png" width="16"/>  [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  200000HP Boss `☖` 75％  
+2   [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  200000HP Boss `☖` 75％  
 # Boss Rush [Mega]  
 Fight against every single raidboss on the server avaiable in raidrush!  
 Item on win: Mr. X's Files  
@@ -261,7 +261,7 @@ always 1 <img src="repo_img/alaxios.png" width="16"/>  [God Alaxios](https://git
 always 1 <img src="repo_img/sensal_raid.png" width="16"/>  [Sensal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sensal)  5000000HP Miniboss Crits HealthScaling NukeImmunity  
 always 1 <img src="repo_img/donner.png" width="16"/>  [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  2028000HP Miniboss Crits HealthScaling NukeImmunity  
 always 1 <img src="repo_img/donner.png" width="16"/>  [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  2028000HP Miniboss Crits Boss HealthScaling NukeImmunity `☖` 25％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  ?????????????  7000000HP HealthScaling NukeImmunity `☖` 80％  
+always 1   ?????????????  7000000HP HealthScaling NukeImmunity `☖` 80％  
 always 1 <img src="repo_img/nemal_1.png" width="16"/>  [Nemal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nemal)  4400000HP Miniboss Crits HealthScaling NukeImmunity  
 always 1 <img src="repo_img/vincent_1.png" width="16"/>  [Vincent](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vincent)  9000000HP Miniboss Crits HealthScaling NukeImmunity  
 always 1 <img src="repo_img/victoria_castellan_raid.png" width="16"/>  [Victoria Castellan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-castellan)  8000000HP Miniboss Crits HealthScaling NukeImmunity  
@@ -303,7 +303,7 @@ always 1 <img src="repo_img/blitzkrieg.png" width="16"/>  [Blitzkrieg](https://g
 Setup time: 1m   
 always 1 <img src="repo_img/donner.png" width="16"/>  [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  2000000HP Miniboss Crits HealthScaling NukeImmunity  
 always 1 <img src="repo_img/donner.png" width="16"/>  [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  2028000HP Miniboss Crits Boss HealthScaling NukeImmunity `☖` 25％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  ?????????????  6500000HP HealthScaling NukeImmunity `☖` 80％  
+always 1   ?????????????  6500000HP HealthScaling NukeImmunity `☖` 80％  
 always 1 <img src="repo_img/omega.png" width="16"/>  [Omega](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-omega)  6000000HP Miniboss Crits HealthScaling NukeImmunity `↗` 120％ `☖` 120％  
 always 1 <img src="repo_img/corruptedbarney.png" width="16"/>  [Corrupted Barney](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-corrupted-barney)  1400000HP Miniboss Crits Outline NukeImmunity `⤡` 100％  
 always 1 <img src="repo_img/nemal_1.png" width="16"/>  [Nemal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nemal)  4400000HP Miniboss Crits HealthScaling NukeImmunity  
@@ -334,13 +334,13 @@ always 1 <img src="repo_img/mrx.png" width="16"/>  [Vivithorn](https://github.co
 always 1 <img src="repo_img/alaxios.png" width="16"/>  God Alaxios  3000000HP HealthScaling NukeImmunity `↗` 90％ `☖` 90％  
 ## 8  
 Setup time: 1m   
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Overlord The Last](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-overlord-the-last)  5000000HP HealthScaling NukeImmunity `↗` 150％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  5000000HP HealthScaling NukeImmunity `↗` 150％ `☖` 75％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
+always 1   [Overlord The Last](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-overlord-the-last)  5000000HP HealthScaling NukeImmunity `↗` 150％  
+always 1   [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  5000000HP HealthScaling NukeImmunity `↗` 150％ `☖` 75％  
+always 1   [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
+always 1   [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
+always 1   [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
+always 1   [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
+always 1   [Bladedance The Betrayed](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bladedance-the-betrayed)  500000HP HealthScaling `↗` 150％ `☖` 75％  
 always 1 <img src="repo_img/flowering_darkness.png" width="16"/>  [W.F. Flowering Darkness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-flowering-darkness)  5000000HP Miniboss HealthScaling NukeImmunity `↗` 110％ `☖` 114％  
 always 1 <img src="repo_img/whiteflower.png" width="16"/>  [Whiteflower The Traitor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-whiteflower-the-traitor)  5000000HP Miniboss Crits HealthScaling NukeImmunity `☛` 350％ `➶` 350％ `☖` 75％  
 always 1 <img src="repo_img/void_vhxis.png" width="16"/>  [Vhxis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vhxis)  10000000HP Miniboss HealthScaling NukeImmunity `☖` 75％  
@@ -383,7 +383,7 @@ always 1 <img src="repo_img/zilius.png" width="16"/>  [Zilius](https://github.co
 5 <img src="./premedia_icons/scout.png" width="16"/>  [Flaigus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flaigus)  80000HP `☖` 75％  
 5 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Absolutos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-absolutos)  75000HP `↗` 100％ `☖` 75％  
 5 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Selfam Scythus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-scythus)  80000HP `☖` 75％  
-2 <img src="./builtin_img/missing.png" width="16"/>  [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  200000HP Boss `☖` 75％  
+2   [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  200000HP Boss `☖` 75％  
 3 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Vaus Shaldus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-shaldus)  80000HP `☖` 75％  
 4 <img src="repo_img/rifler.png" width="16"/>  [Armsa Manu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armsa-manu)  75000HP `☖` 75％  
 4 <img src="./premedia_icons/scout.png" width="16"/>  [Eirasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eirasus)  80000HP `☖` 75％  
@@ -395,7 +395,7 @@ always 1 <img src="repo_img/zilius.png" width="16"/>  [Zilius](https://github.co
 5 <img src="./premedia_icons/scout.png" width="16"/>  [Flaigus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flaigus)  80000HP `☖` 75％  
 5 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Absolutos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-absolutos)  75000HP `↗` 100％ `☖` 75％  
 5 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Selfam Scythus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-scythus)  80000HP `☖` 75％  
-2 <img src="./builtin_img/missing.png" width="16"/>  [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  200000HP Boss `☖` 75％  
+2   [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  200000HP Boss `☖` 75％  
 3 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Vaus Shaldus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-shaldus)  80000HP `☖` 75％  
 4 <img src="repo_img/rifler.png" width="16"/>  [Armsa Manu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armsa-manu)  75000HP `☖` 75％  
 4 <img src="./premedia_icons/scout.png" width="16"/>  [Eirasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eirasus)  80000HP `☖` 75％  
@@ -407,7 +407,7 @@ always 1 <img src="repo_img/zilius.png" width="16"/>  [Zilius](https://github.co
 5 <img src="./premedia_icons/scout.png" width="16"/>  [Flaigus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flaigus)  80000HP `☖` 75％  
 5 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Absolutos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-absolutos)  75000HP `↗` 100％ `☖` 75％  
 5 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Selfam Scythus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-scythus)  80000HP `☖` 75％  
-2 <img src="./builtin_img/missing.png" width="16"/>  [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  200000HP Boss `☖` 75％  
+2   [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  200000HP Boss `☖` 75％  
 ## 9  
 Setup time: 1m   
 always 1 <img src="repo_img/messenger.png" width="16"/>  [The Messenger](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-messenger)  7500000HP HealthScaling NukeImmunity  

@@ -915,7 +915,7 @@ Setup time: 59s
 100 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Haltera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-haltera)  450000HP Miniboss `☖` 111％  
 100 <img src="./premedia_icons/heavy.png" width="16"/>  [Biggun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-biggun-assisa)  225000HP `☖` 111％  
 always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP Miniboss Boss `☖` 111％  
-1 <img src="./builtin_img/missing.png" width="16"/>  [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  1500000HP Boss `☖` 200％  
+1   [Soldinus ilus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldinus-ilus)  1500000HP Boss `☖` 200％  
 always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP Miniboss Boss `☖` 111％  
 always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  600000HP Miniboss Boss `☖` 111％  
 # Deep Sea  
@@ -2116,8 +2116,8 @@ Wave XP: 1000
 Wave cash: $20000  
 Setup time: 59s   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Enoch by GosT [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/void_wave/wave_60_1.mp3)  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Sensal  303HP  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Zeina  303HP  
+always 1   Sensal  303HP  
+always 1   Zeina  303HP  
 3 <img src="./premedia_icons/scout.png" width="16"/>  [Dual Rea](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dual-rea)  2000HP `☖` 1000％  
 2 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Guardus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-guardus)  2500HP Miniboss `☖` 1000％  
 2 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Vaus Techicus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-techicus)  2000HP `☖` 1000％  
@@ -2350,7 +2350,7 @@ Wave cash: $1100
 300 <img src="./premedia_icons/sentry_buster.png" width="16"/>  [Void Infestor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-infestor)  500HP  
 200 <img src="./premedia_icons/demo.png" width="16"/>  [Sakratan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sakratan)  1000HP `↗` 90％  
 100 <img src="./premedia_icons/sniper.png" width="16"/>  [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  550HP Support `☖` 90％  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  2000HP `↗` 90％ `☖` 30％  
+100   [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  2000HP `↗` 90％ `☖` 30％  
 100 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  550HP <mark>Support</mark> `↗` 75％ `☖` 75％  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
@@ -2362,8 +2362,8 @@ Setup time: 59s
 150 <img src="./premedia_icons/soldier.png" width="16"/>  [Framing Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-framing-voider)  800HP  
 300 <img src="./premedia_icons/sentry_buster.png" width="16"/>  [Void Infestor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-infestor)  500HP  
 300 <img src="./premedia_icons/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  600HP  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  3000HP `↗` 90％ `☖` 40％  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  3000HP `↗` 90％ `☖` 40％  
+100   [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  3000HP `↗` 90％ `☖` 40％  
+100   [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  3000HP `↗` 90％ `☖` 40％  
 150 <img src="./premedia_icons/demo.png" width="16"/>  [Sakratan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sakratan)  1500HP `↗` 90％  
 150 <img src="./premedia_icons/demoknight.png" width="16"/>  [Inabdil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inabdil)  1500HP `↗` 90％  
 300 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  1000HP  
@@ -2392,8 +2392,8 @@ Setup time: 59s
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 100 <img src="./premedia_icons/sniper.png" width="16"/>  [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  1375HP Support `☖` 90％  
 100 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1375HP <mark>Support</mark> `↗` 75％ `☖` 75％  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  4000HP `↗` 90％ `☖` 50％  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  4000HP `↗` 90％ `☖` 50％  
+100   [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  4000HP `↗` 90％ `☖` 50％  
+100   [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  4000HP `↗` 90％ `☖` 50％  
 75 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Growing Exat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-growing-exat)  3750HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
@@ -2411,8 +2411,8 @@ Setup time: 59s
 100 <img src="./premedia_icons/demoknight.png" width="16"/>  [Inabdil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inabdil)  2500HP `↗` 95％ `☖` 125％  
 100 <img src="repo_img/sniper_camper_1.png" width="16"/>  [Yadeam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-yadeam)  2500HP `☖` 125％  
 100 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Rajul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rajul)  5000HP Miniboss `☖` 125％  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  5000HP `↗` 90％ `☖` 50％  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  5000HP `☖` 50％  
+100   [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  5000HP `↗` 90％ `☖` 50％  
+100   [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  5000HP `☖` 50％  
 100 <img src="./premedia_icons/sniper.png" width="16"/>  [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  1875HP Support `☖` 125％  
 100 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  1875HP <mark>Support</mark> `↗` 95％ `☖` 135％  
 always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  35000HP Boss `☖` 125％  
@@ -2433,7 +2433,7 @@ Setup time: 59s
 100 <img src="./premedia_icons/sniper.png" width="16"/>  [Qanaas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-qanaas)  2050HP Support `☖` 125％  
 100 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  2050HP <mark>Support</mark> `☖` 135％  
 100 <img src="repo_img/ltzens.png" width="16"/>  [Umbral Ltzens](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-ltzens)  8000HP `☖` 60％  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  8000HP `☖` 60％  
+100   [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  8000HP `☖` 60％  
 100 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  2500HP `☖` 125％  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
@@ -2460,7 +2460,7 @@ Setup time: 59s
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 100 <img src="repo_img/ltzens.png" width="16"/>  [Umbral Ltzens](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-ltzens)  10000HP `☖` 70％  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  10000HP `☖` 70％  
+100   [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  10000HP `☖` 70％  
 75 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  10000HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
 1 <img src="repo_img/void_gate.png" width="16"/>  [Void Portal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-portal)  700HP Miniboss  
@@ -2568,7 +2568,7 @@ Setup time: 59s
 100 <img src="./premedia_icons/heavy_chief.png" width="16"/>  [Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-behemoth)  75000HP Miniboss `☖` 110％  
 150 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  20000HP `☖` 111％  
 150 <img src="./premedia_icons/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  17500HP `☖` 125％  
-100 <img src="./builtin_img/missing.png" width="16"/>  [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  75000HP  
+100   [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  75000HP  
 100 <img src="repo_img/refract.png" width="16"/>  [Umbral Refract](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-refract)  75000HP  
 125 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  50000HP `☖` 130％  
 100 <img src="./premedia_icons/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  25000HP Support `☖` 110％  
@@ -2595,10 +2595,10 @@ Setup time: 59s
 150 <img src="repo_img/sniper_camper_1.png" width="16"/>  [Yadeam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-yadeam)  75000HP `☖` 125％  
 250 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  75000HP `☖` 300％  
 10 <img src="./premedia_icons/sentry_buster.png" width="16"/>  [Void Infestor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-infestor)  75000HP `☖` 200％  
-150 <img src="./builtin_img/missing.png" width="16"/>  [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  100000HP  
-150 <img src="./builtin_img/missing.png" width="16"/>  [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  100000HP  
+150   [Disturbed Umbral](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-disturbed-umbral)  100000HP  
+150   [Vanishing Matter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vanishing-matter)  100000HP  
 150 <img src="repo_img/ltzens.png" width="16"/>  [Umbral Ltzens](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-ltzens)  100000HP  
-150 <img src="./builtin_img/missing.png" width="16"/>  [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  100000HP  
+150   [Immutable Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-immutable-heavy)  100000HP  
 150 <img src="repo_img/rouam.png" width="16"/>  [Umbral Rouam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-rouam)  100000HP  
 150 <img src="repo_img/spuud.png" width="16"/>  [Umbral Spuud](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-spuud)  100000HP  
 150 <img src="repo_img/refract.png" width="16"/>  [Umbral Refract](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-umbral-refract)  100000HP  

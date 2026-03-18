@@ -33,7 +33,7 @@ Wave XP: 20
 Wave cash: $300  
 Setup time: 30s   
 always 1 <img src="repo_img/redheavysoul.png" width="16"/>  [Red Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-red-heavy)  1000000000000HP  
-1 <img src="./builtin_img/missing.png" width="16"/>  [Spiritrunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spiritrunner)  5000HP  
+1   [Spiritrunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spiritrunner)  5000HP  
 6 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  800HP  
 6 <img src="repo_img/troll.png" width="16"/>  [Troll Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-rifler)  800HP  
 6 <img src="repo_img/troll.png" width="16"/>  [Troll Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-cop)  800HP  
@@ -46,7 +46,7 @@ Wave XP: 20
 Wave cash: $200  
 5 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  1250HP `☖` 150％  
 5 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Z-Main Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-poison-zombie)  1500HP `☖` 150％  
-5 <img src="./builtin_img/missing.png" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  1000HP `☖` 150％  
+5   [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  1000HP `☖` 150％  
 ## 8  
 Wave XP: 30  
 Wave cash: $500  
@@ -86,7 +86,7 @@ Wave cash: $300
 Wave XP: 15  
 Wave cash: $300  
 1 <img src="repo_img/mb_sawrunner.png" width="16"/>  [Sawrunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sawrunner)  7500HP `☖` 200％  
-1 <img src="./builtin_img/missing.png" width="16"/>  [Spiritrunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spiritrunner)  7500HP `☖` 200％  
+1   [Spiritrunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spiritrunner)  7500HP `☖` 200％  
 always 1 <img src="repo_img/mb_spirit.png" width="16"/>  [Wandering Spirit](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-wandering-spirit)  5000HP  
 ## 15  
 Wave XP: 50  
@@ -144,7 +144,7 @@ Wave XP: 25
 Wave cash: $500  
 15 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  5000HP  
 15 <img src="repo_img/troll.png" width="16"/>  [Troll Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-rifler)  5000HP  
-1 <img src="./builtin_img/missing.png" width="16"/>  [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  25000HP Crits  
+1   [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  25000HP Crits  
 3 <img src="repo_img/ammobox.png" width="16"/>  [Ammo Box](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ammo-box)  10000HP  
 ## 24  
 Wave XP: 25  
@@ -157,11 +157,11 @@ Wave XP: 50
 Wave cash: $1505  
 Setup time: 30s   
 always 1 <img src="repo_img/purpleheavysoul.png" width="16"/>  [Purple Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-purple-heavy)  1000000000000HP  
-5 <img src="./builtin_img/missing.png" width="16"/>  [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  50000HP  
-5 <img src="./builtin_img/missing.png" width="16"/>  [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  50000HP  
+5   [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  50000HP  
+5   [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  50000HP  
 1 <img src="repo_img/pap.png" width="16"/>  [Pack-a-Punch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pack-a-punch)  10000HP  
 1 <img src="repo_img/perk.png" width="16"/>  [Perk Machine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perk-machine)  10000HP  
-1 <img src="./builtin_img/missing.png" width="16"/>  [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  25000HP Crits  
+1   [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  25000HP Crits  
 1 <img src="repo_img/ammobox.png" width="16"/>  [Ammo Box](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ammo-box)  10000HP  
 always 1 <img src="repo_img/toddhoward.png" width="16"/>  [Todd Howard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-todd-howard)  250000HP Miniboss Crits HealthScaling NukeImmunity  
 ## 26  
@@ -172,7 +172,7 @@ Wave cash: $666
 Wave XP: 25  
 Wave cash: $555  
 always 1 <img src="repo_img/ram.png" width="16"/>  [Capped Ram](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-capped-ram)  10000HP  
-1 <img src="./builtin_img/missing.png" width="16"/>  [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  25000HP Crits  
+1   [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  25000HP Crits  
 ## 28  
 Wave XP: 25  
 Wave cash: $444  
@@ -181,32 +181,32 @@ always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expido
 ## 29  
 Wave XP: 25  
 Wave cash: $5000  
-30 <img src="./builtin_img/missing.png" width="16"/>  [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  20000HP `↗` 1500％ `☖` 50％  
+30   [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  20000HP `↗` 1500％ `☖` 50％  
 ## 30  
 Wave XP: 100  
 Wave cash: $2222  
 Setup time: 1m   
 always 1 <img src="repo_img/greenheavysoul.png" width="16"/>  [Green Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-green-heavy)  1000000000000HP  
-10 <img src="./builtin_img/missing.png" width="16"/>  [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  15000HP  
+10   [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  15000HP  
 10 <img src="repo_img/troll.png" width="16"/>  [Troll Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-brawler)  15000HP  
-1 <img src="./builtin_img/missing.png" width="16"/>  [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  30000HP Crits  
+1   [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  30000HP Crits  
 ## 31  
 Wave XP: 75  
 Wave cash: $1111  
 Setup time: 30s   
-10 <img src="./builtin_img/missing.png" width="16"/>  [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  15000HP  
+10   [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  15000HP  
 10 <img src="repo_img/troll.png" width="16"/>  [Troll Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-rifler)  15000HP  
 ## 32  
 Wave XP: 75  
 Wave cash: $1111  
 10 <img src="repo_img/troll.png" width="16"/>  [Troll Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-rifler)  15000HP `☖` 120％  
-10 <img src="./builtin_img/missing.png" width="16"/>  [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  15000HP `☖` 120％  
+10   [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  15000HP `☖` 120％  
 1 <img src="repo_img/perk.png" width="16"/>  [Perk Machine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perk-machine)  15000HP  
 ## 33  
 Wave XP: 50  
 Wave cash: $1337  
 2 <img src="repo_img/perk.png" width="16"/>  [Perk Machine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perk-machine)  15000HP  
-1 <img src="./builtin_img/missing.png" width="16"/>  [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  25000HP Crits  
+1   [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  25000HP Crits  
 2 <img src="repo_img/ammobox.png" width="16"/>  [Ammo Box](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ammo-box)  15000HP  
 ## 34  
 Wave XP: 50  
@@ -218,10 +218,10 @@ Wave cash: $10000
 10 <img src="repo_img/troll.png" width="16"/>  [Troll RPG Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-troll-rpg-carrier)  20000HP `☖` 120％  
 1 <img src="repo_img/perk.png" width="16"/>  [Perk Machine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perk-machine)  15000HP  
 1 <img src="repo_img/pap.png" width="16"/>  [Pack-a-Punch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pack-a-punch)  15000HP  
-1 <img src="./builtin_img/missing.png" width="16"/>  [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  25000HP Crits  
+1   [Anti-Camp Temperal Buster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-camp-temperal-buster)  25000HP Crits  
 1 <img src="repo_img/ammobox.png" width="16"/>  [Ammo Box](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ammo-box)  15000HP  
-10 <img src="./builtin_img/missing.png" width="16"/>  [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  20000HP `☖` 120％  
-10 <img src="./builtin_img/missing.png" width="16"/>  [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  20000HP `☖` 120％  
+10   [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  20000HP `☖` 120％  
+10   [nothing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nothing)  20000HP `☖` 120％  
 ## 35  
 Wave XP: 50  
 Wave cash: $2025  

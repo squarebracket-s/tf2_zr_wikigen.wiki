@@ -849,7 +849,7 @@ _npc_biggun_assisa_
 Default health: 10000HP  
 Similar to a Minigun Assisa  
 -Once armor is broken once, their lose their hat and will gain double damage.  
-# <img src="./builtin_img/missing.png" width="32"/> Soldinus ilus  
+#  Soldinus ilus  
 _npc_soldinus_ilus_  
 Default health: 40000HP  
   
@@ -2427,20 +2427,20 @@ Whiteflower’s most prestigious swordman, now afflicted by chaos.
 _npc_chaos_evil_demon_  
 Default health: 15000HP  
   
-# <img src="./builtin_img/missing.png" width="32"/> Disturbed Umbral  
+#  Disturbed Umbral  
 _npc_dimensionfrag_  
 Default health: 22500HP  
 Alerted by the rip in the curtain, they come to stop the ''invasors''...  
 These creatures are completely crazed, doing various things when harmed.  
 (Silence) Reduces its attackspeed greatly.  
-# <img src="./builtin_img/missing.png" width="32"/> Vanishing Matter  
+#  Vanishing Matter  
 _npc_vanishingmatter_  
 Default health: 75000HP  
 It begs for the pain to stop...  
 It slowly vanishes overtime. As it attacks, it vanishes faster.  
 Seems to have some sort of barrier that prevents it from being instantly killed...  
 (Silence) Reduces its enraged attackspeed greatly.  
-# <img src="./builtin_img/missing.png" width="32"/> Immutable Heavy  
+#  Immutable Heavy  
 _npc_immutableheavy_  
 Default health: 300000HP  
 A bigger, stronger enemy from the Curtain.  
@@ -2566,7 +2566,7 @@ Her spells are far more refined and ''pure'' compared to her enslaved state
 Alonside that she's wearing the most recent Ruanian fashion AND protective gear  
 Just don't get poked by her ears...  
 (Silence: makes crystall speed and turn rate 10％ slower)  
-# <img src="./builtin_img/missing.png" width="32"/> Citizen  
+#  Citizen  
 _npc_citizen_runner_  
 Default health: 500HP  
 Flags: Support  
@@ -2833,7 +2833,7 @@ Flags: Miniboss, Crits
 It is purpose that defines us.  
 Initially appears as a normal boss which can multiply for up to 64 times.  
 Appears later on once more, with the ability to infect players and turn them into clones, better cure them fast!  
-# <img src="./builtin_img/missing.png" width="32"/> Rebel  
+#  Rebel  
 _npc_citizen_  
 Default health: 150HP  
 Survivor of zombies and outlaw of all. Assist them and they will assist you.  
@@ -2858,7 +2858,7 @@ _npc_psycho_
 Default health: 400HP  
 A man who moves quickly and wields an axe.   
 -Very fast  
-# <img src="./builtin_img/missing.png" width="32"/> Cured Purnell  
+#  Cured Purnell  
 _npc_cured_purnell_  
 Default health: 10000HP  
 He was always on your side.  
@@ -2900,11 +2900,11 @@ _npc_corruptedbarney_
 Default health: 400HP  
 Flags: Miniboss, Crits  
 I̶̡̡͕̟̍͋͑̒ț̵̜̈̉̉'̶̹̃͜s̸̟̗̺̀͐͠ ̵͐̃͜m̴̹̩̓̏̑̕è̷̖͍ ̵̡̮̟̑̾͝G̷͚͍̈́͆͜ő̶̡̧̀̃͒r̵̛̘̙̳̐͝d̵̹̼̭̃̌̀͘ö̶̙͖̬́̄n̷̫̾̈,̸̨̻̲̩̿͛̒͠ ̴̢̼̝̗͛͊͋͠B̸̩̜̲̔a̵̙̜͈͔̐r̵̜͂ṇ̵̥̯̥͊́̏̎e̵̦̙͘y̸̪̏͌ f̷̭̋͆̌ŕ̵͇̦͈͎͗͝ó̶̞̐̇m̵̡̭͔̦̃̚̚ ̶̠̞̝̓̈̎̀B̵͚̼̯̕ľ̴̝̙͕̭́a̷̬̔c̸̟̅́k̶ M̴̬̐͘͝e̶̺̹͋̌͆s̷̻͔̙̅͗͜a̵̢͔̍͛̚  
-# <img src="./builtin_img/missing.png" width="32"/> VIP Building, The Objective  
+#  VIP Building, The Objective  
 _npc_vip_building_  
 Default health: ?  
 Tower defense objective, defend it, if it dies you lose!  
-# <img src="./builtin_img/missing.png" width="32"/> Bloon  
+#  Bloon  
 _npc_bloon_  
 Default health: dynamicHP  
 Default Bloon, pop it.  
@@ -3233,7 +3233,7 @@ Victorian Chemical Platoon leader.
  applies armor corrosion elemental damage near while his armor is up   
 Pulls out a sword that applies more armor corrosion damage on 3rd hit when its target gets close   
 Becomes stronger as near allies die  
-# <img src="./builtin_img/missing.png" width="32"/> Almagest Proxima  
+#  Almagest Proxima  
 _npc_almagest_proxima_  
 Default health: 1000HP  
 -Starts with high armor and 5 shields  
@@ -3253,15 +3253,15 @@ Activator of the xeno infection source. He won't let you stop him from infecting
 _npc_zmain_headcrabzombie_  
 Default health: Miniboss health scaling (Base 20.0HP)  
   
-# <img src="./builtin_img/missing.png" width="32"/> Z-Main Headcrab  
+#  Z-Main Headcrab  
 _npc_zmain_headcrab_  
 Default health: Miniboss health scaling (Base 20.0HP)  
 Zmaining is full time job now.  
-# <img src="./builtin_img/missing.png" width="32"/> Headcrab  
+#  Headcrab  
 _npc_headcrab_  
 Default health: 200HP  
 A 'crab' that tries to latch onto your head, very fast and annoying.  
-# <img src="./builtin_img/missing.png" width="32"/> Poison Headcrab  
+#  Poison Headcrab  
 _npc_poisonheadcrab_  
 Default health: 200HP  
 Yet another crab that tries to latch onto your head, inflicts bleed on hit.  
@@ -3279,16 +3279,16 @@ _npc_sphynx_
 Default health: 1000HP  
 Flags: Miniboss, Crits  
 Rumors say this beast was created in the Abandoned Lab. It emits noxious gasses and heals zombies.  
-# <img src="./builtin_img/missing.png" width="32"/> Nightmare  
+#  Nightmare  
 _npc_nightmare_  
 Default health: 400HP  
 Flags: Miniboss, Crits  
 Stronger than the every day zombie in almost every way, the Nightmare is a force to be reckoned with. One swipe of its claws is enough to put down almost any person.  
-# <img src="./builtin_img/missing.png" width="32"/> Zombine  
+#  Zombine  
 _npc_zombine_  
 Default health: 20000HP  
   
-# <img src="./builtin_img/missing.png" width="32"/> W.F. Subject  
+#  W.F. Subject  
 _npc_stalker_combine_  
 Default health: 6666HP  
 Immortal, run.  
@@ -3328,13 +3328,13 @@ He has come to save Bob from Whiteflower's Soldiers.
 The unfortunate part? He thinks you're a part of them.  
 Despite performing hand-to-hand combat, he still keeps his trusty Rocket Launcher with him.  
 After enough hits, his hands will start generating enough energy to perform a powerful attack.  
-# <img src="./builtin_img/missing.png" width="32"/> Overlord The Last  
+#  Overlord The Last  
 _npc_overlord_rogue_  
 Default health: 100000HP  
 He thinks youre for his crown aswell...  
 His fire is global range and has a LOS check.  
 Stands when appearing for a while.  
-# <img src="./builtin_img/missing.png" width="32"/> Bladedance The Betrayed  
+#  Bladedance The Betrayed  
 _npc_bladedance_  
 Default health: 1500000HP  
 What can be as strong as Bob?  
@@ -3422,7 +3422,7 @@ Default health: 550HP
 _npc_red_heavy_  
 Default health: 1000000000000HP  
   
-# <img src="./builtin_img/missing.png" width="32"/> Spiritrunner  
+#  Spiritrunner  
 _npc_spiritrunner_  
 Default health: dynamicHP  
 A mix of a sawrunner and a spirit.  
@@ -3455,7 +3455,7 @@ Default health: 1000000000000HP
 _npc_perkmachine_  
 Default health: ?  
   
-# <img src="./builtin_img/missing.png" width="32"/> Anti-Camp Temperal Buster  
+#  Anti-Camp Temperal Buster  
 _npc_buster_man_  
 Default health: 3000HP  
 Flags: Crits  
@@ -3468,11 +3468,11 @@ Default health: ?
 _npc_purple_heavy_  
 Default health: 1000000000000HP  
   
-# <img src="./builtin_img/missing.png" width="32"/> nothing  
+#  nothing  
 _npc_error_melee_  
 Default health: 700HP  
 Example Text!  
-# <img src="./builtin_img/missing.png" width="32"/> nothing  
+#  nothing  
 _npc_error_ranged_  
 Default health: 700HP  
 Example Text!  
@@ -3749,14 +3749,14 @@ Default health: 1250HP
 A W.F. Rifler controled by the void.   
 -Has a ranged attack.   
 -Once they reload once they wont have to again.  
-# <img src="./builtin_img/missing.png" width="32"/> Hunter  
+#  Hunter  
 _npc_hunter_  
 Default health: 1000HP  
 A dog-like creature that isn't very friendly to Mercenaries.  
 Will occasionally charge, gaining 50 percent resistance while actively charging.  
 Will occasionally fire flechettes.  
 Every 5th hit, it'll skewer whatever is in its way, dealing extra damage and inflicting bleed.  
-# <img src="./builtin_img/missing.png" width="32"/> Lost Knight  
+#  Lost Knight  
 _npc_combine_lost_knight_  
 Default health: 90000HP  
 This Knight does not belong here.  

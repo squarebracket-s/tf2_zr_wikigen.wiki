@@ -18,7 +18,7 @@ Wave XP: 10
 Wave cash: $300  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Drown by Cry of Fear [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/cof/wave_passive_1.mp3)  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Saxon Avenue by Cry of Fear [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/cof/wave_passive_2.mp3)  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Rebel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rebel)  200HP Outline  
+always 1   [Rebel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rebel)  200HP Outline  
 5 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-brawler)  300HP `☖` 50％  
 ## 2  
 Wave cash: $300  
@@ -97,7 +97,7 @@ Wave cash: $500
 Setup time: 1m   
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Drown by Cry of Fear [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/cof/wave_passive_1.mp3)  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Saxon Avenue by Cry of Fear [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/cof/wave_passive_2.mp3)  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Cured Purnell](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cured-purnell)  5247HP Outline  
+always 1   [Cured Purnell](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cured-purnell)  5247HP Outline  
 15 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Xeno Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-headcrab-zombie)  600HP  
 10 <img src="repo_img/sewmo.png" width="16"/>  [Sewmo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sewmo)  1000HP  
 ## 12  

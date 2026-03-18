@@ -18,16 +18,16 @@ Wave XP: 35
 Wave cash: $3000  
 Setup time: 59s   
 500 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  3000HP `↗` 110％  
-500 <img src="./builtin_img/missing.png" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  1500HP  
-1000 <img src="./builtin_img/missing.png" width="16"/>  [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  1500HP  
+500   [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  1500HP  
+1000   [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  1500HP  
 8000 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  3000HP `↗` 150％  
 ## 3  
 Wave XP: 25  
 Wave cash: $3000  
 Setup time: 59s   
 500 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  4500HP `↗` 110％  
-500 <img src="./builtin_img/missing.png" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  2000HP  
-2000 <img src="./builtin_img/missing.png" width="16"/>  [Poison Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-headcrab)  2500HP  
+500   [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  2000HP  
+2000   [Poison Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-headcrab)  2500HP  
 2000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  5000HP `↗` 150％  
 6000 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  4500HP `↗` 150％  
 ## 4  
@@ -35,7 +35,7 @@ Wave XP: 25
 Wave cash: $3000  
 Setup time: 59s   
 always 1 <img src="repo_img/mb_l4dtank.png" width="16"/>  [L4D2 Tank](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-l4d2-tank)  150000HP Boss NukeImmunity `↗` 80％  
-1000 <img src="./builtin_img/missing.png" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  3500HP  
+1000   [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  3500HP  
 2000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  6500HP `↗` 150％  
 4000 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  6000HP `↗` 150％  
 6000 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  3000HP `↗` 120％ `☖` 500％  
@@ -47,7 +47,7 @@ always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Petrisis' Baron](ht
 2000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  9500HP `↗` 150％  
 500 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Z-Main Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-poison-zombie)  9500HP  
 500 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  9500HP  
-2000 <img src="./builtin_img/missing.png" width="16"/>  [Poison Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-headcrab)  5000HP  
+2000   [Poison Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-headcrab)  5000HP  
 1000 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  4000HP `↗` 120％ `☖` 500％  
 4000 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  9000HP `↗` 150％  
 ## 6  
@@ -56,18 +56,18 @@ Wave cash: $3000
 Setup time: 59s   
 always 1 <img src="./premedia_icons/medic.png" width="16"/>  [Sphynx](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sphynx)  450000HP Miniboss Crits Boss NukeImmunity  
 1000 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  5000HP `↗` 120％ `☖` 500％  
-1000 <img src="./builtin_img/missing.png" width="16"/>  [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  5000HP  
+1000   [Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab)  5000HP  
 1000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Z-Main Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-poison-zombie)  5000HP  
-500 <img src="./builtin_img/missing.png" width="16"/>  [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  5000HP  
+500   [Z-Main Headcrab](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main-headcrab)  5000HP  
 2000 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  11000HP `↗` 175％  
 1500 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-headcrab-zombie)  10500HP `↗` 120％  
 ## 7  
 Wave XP: 25  
 Wave cash: $3000  
 Setup time: 59s   
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Nightmare](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nightmare)  600000HP Miniboss Crits Boss NukeImmunity `☖` 175％  
+always 1   [Nightmare](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nightmare)  600000HP Miniboss Crits Boss NukeImmunity `☖` 175％  
 100 <img src="repo_img/norm_poison_zombie.png" width="16"/>  [Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-poison-zombie)  15000HP `↗` 150％ `☖` 175％  
-6000 <img src="./builtin_img/missing.png" width="16"/>  [Zombine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zombine)  35000HP `↗` 100％ `☖` 200％  
+6000   [Zombine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zombine)  35000HP `↗` 100％ `☖` 200％  
 # Chaos Intrusion  
 [Back to top](#modifiers)  
 Minimum level: 500.0  

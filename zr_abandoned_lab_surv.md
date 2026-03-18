@@ -176,14 +176,14 @@ Setup time: 1m
 30 <img src="repo_img/ds_demo.png" width="16"/>  [Seaborn Demoman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-demoman)  1500HP  
 2 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  6000HP <mark>Support</mark> Outline  
 3 <img src="repo_img/ds_spy.png" width="16"/>  [Seaborn Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-spy)  5000HP  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Citizen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-citizen)  500HP Support  
+always 1   [Citizen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-citizen)  500HP Support  
 ## 27  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> bat mephistovariation by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/seaborn_lab_2.mp3)  
 10 <img src="repo_img/ds_soldier.png" width="16"/>  [Seaborn Soldier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-soldier)  8000HP  
 5 <img src="repo_img/ds_knight.png" width="16"/>  [Armorless Union Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armorless-union-knight)  12000HP  
 5 <img src="repo_img/ds_assasin.png" width="16"/>  [Armorless Union Assassin](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armorless-union-assassin)  11000HP  
 1 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  6000HP <mark>Support</mark> Outline  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Citizen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-citizen)  500HP Support  
+always 1   [Citizen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-citizen)  500HP Support  
 ## 28  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> bat mephistovariation by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/seaborn_lab_2.mp3)  
 20 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  15000HP  
@@ -191,7 +191,7 @@ always 1 <img src="./builtin_img/missing.png" width="16"/>  [Citizen](https://gi
 5 <img src="repo_img/ds_spy.png" width="16"/>  [Seaborn Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-spy)  5000HP  
 5 <img src="repo_img/ds_cleanup.png" width="16"/>  [Armorless Union Cleanup Squad](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armorless-union-cleanup-squad)  20000HP  
 15 <img src="repo_img/ds_archer.png" width="16"/>  [Roar Knightclub Trainee](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-roar-knightclub-trainee)  8000HP  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Citizen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-citizen)  500HP Support  
+always 1   [Citizen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-citizen)  500HP Support  
 ## 29  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> bat mephistovariation by Arknights [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombie_riot/abandoned_lab/music/seaborn_lab_2.mp3)  
 5 <img src="repo_img/ds_berserker.png" width="16"/>  [Bloodboil Knightclub Trainee](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloodboil-knightclub-trainee)  70000HP Normal Miniboss  
@@ -319,7 +319,7 @@ always 1 <img src="repo_img/ds_lastknight.png" width="16"/>  [The Last Knight](h
 10 <img src="repo_img/ds_supporter.png" width="16"/>  [Seaborn Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-supporter)  70000HP  
 1 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  6000HP <mark>Support</mark>  
 always 1 <img src="repo_img/donner.png" width="16"/>  [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  2028000HP Miniboss Crits HealthScaling NukeImmunity `☖` 25％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  ?????????????  7000000HP HealthScaling NukeImmunity `☖` 80％  
+always 1   ?????????????  7000000HP HealthScaling NukeImmunity `☖` 80％  
 always 1 <img src="repo_img/alaxios.png" width="16"/>  God Alaxios  5000000HP HealthScaling NukeImmunity  
 # Xeno Investigation ⚠  
 You enter the source of the Xeno infection, they're much stronger here, beware...  

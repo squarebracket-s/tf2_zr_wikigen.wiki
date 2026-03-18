@@ -1421,20 +1421,20 @@ Setup time: 1m
 30 <img src="repo_img/ds_demo.png" width="16"/>  [Seaborn Demoman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-demoman)  1500HP  
 2 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  6000HP <mark>Support</mark> Outline  
 3 <img src="repo_img/ds_spy.png" width="16"/>  [Seaborn Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-spy)  5000HP  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Citizen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-citizen)  500HP Support  
+always 1   [Citizen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-citizen)  500HP Support  
 ## 27  
 10 <img src="repo_img/ds_soldier.png" width="16"/>  [Seaborn Soldier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-soldier)  8000HP  
 5 <img src="repo_img/ds_knight.png" width="16"/>  [Armorless Union Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armorless-union-knight)  12000HP  
 5 <img src="repo_img/ds_assasin.png" width="16"/>  [Armorless Union Assassin](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armorless-union-assassin)  11000HP  
 1 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  6000HP <mark>Support</mark> Outline  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Citizen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-citizen)  500HP Support  
+always 1   [Citizen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-citizen)  500HP Support  
 ## 28  
 20 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  15000HP  
 1 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  6000HP <mark>Support</mark> Outline  
 5 <img src="repo_img/ds_spy.png" width="16"/>  [Seaborn Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-spy)  5000HP  
 5 <img src="repo_img/ds_cleanup.png" width="16"/>  [Armorless Union Cleanup Squad](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armorless-union-cleanup-squad)  20000HP  
 15 <img src="repo_img/ds_archer.png" width="16"/>  [Roar Knightclub Trainee](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-roar-knightclub-trainee)  8000HP  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [Citizen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-citizen)  500HP Support  
+always 1   [Citizen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-citizen)  500HP Support  
 ## 29  
 5 <img src="repo_img/ds_berserker.png" width="16"/>  [Bloodboil Knightclub Trainee](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloodboil-knightclub-trainee)  70000HP Normal Miniboss  
 5 <img src="repo_img/ds_engi.png" width="16"/>  [Seaborn Engineer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-engineer)  15000HP <mark>Support</mark>  
@@ -1557,7 +1557,7 @@ always 1 <img src="repo_img/ds_lastknight.png" width="16"/>  [The Last Knight](h
 10 <img src="repo_img/ds_supporter.png" width="16"/>  [Seaborn Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-supporter)  70000HP  
 1 <img src="repo_img/ds_medic.png" width="16"/>  [Seaborn Medic](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-medic)  6000HP <mark>Support</mark>  
 always 1 <img src="repo_img/donner.png" width="16"/>  [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  2028000HP Miniboss Crits HealthScaling NukeImmunity `☖` 25％  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  ?????????????  7000000HP HealthScaling NukeImmunity `☖` 80％  
+always 1   ?????????????  7000000HP HealthScaling NukeImmunity `☖` 80％  
 # Nemal  
 [Back to top](#wavesets)  
 (10) Iberia and Expidonsa offer training to help against the true final battle against the void... Although iberians seem to take it extremly seriously.  
@@ -2193,7 +2193,7 @@ Raidboss by: eno, wo, Artvin
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Technical Difficulties by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/technicaldifficulties.mp3)  
 ## 1  
 15 <img src="./premedia_icons/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  500HP  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
+always 1   Back  99999HP  
 ## 2  
 15 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-shotgunner)  600HP  
 ## 3  
@@ -2211,7 +2211,7 @@ always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://g
 20 <img src="./premedia_icons/soldier.png" width="16"/>  [Aperture Jumper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-jumper)  800HP  
 10 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Aperture Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-huntsman)  800HP  
 ## 6  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
+always 1   Back  99999HP  
 20 <img src="./premedia_icons/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  500HP  
 15 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-shotgunner)  600HP  
 3 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Aperture Halter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-halter)  2500HP Miniboss  
@@ -2231,7 +2231,7 @@ always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://g
 8 <img src="./premedia_icons/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  500HP  
 ## 10  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Reconstructing More Science by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/reconstructingscience.mp3)  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
+always 1   Back  99999HP  
 always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-portal-gate)  100000000HP Miniboss  
 12 <img src="./premedia_icons/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  500HP  
 12 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-shotgunner)  600HP  
@@ -2245,7 +2245,7 @@ always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://g
 always 1 <img src="repo_img/cat_new.png" width="16"/>  [C.A.T.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.a.t.)  140000HP Miniboss Crits HealthScaling NukeImmunity  
 ## 11  
 Setup time: 1m   
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
+always 1   Back  99999HP  
 10 <img src="./premedia_icons/demo.png" width="16"/>  [Aperture Devastator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-devastator)  1000HP  
 10 <img src="./premedia_icons/scout.png" width="16"/>  [Aperture Combatant V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant-v2)  1500HP  
 ## 12  
@@ -2264,7 +2264,7 @@ always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://g
 6 <img src="repo_img/heavy_punel.png" width="16"/>  [Aperture Suppressor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-suppressor)  6000HP Miniboss `☖` 200％  
 8 <img src="./premedia_icons/spy.png" width="16"/>  [Aperture Phaser V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-phaser-v2)  1000HP  
 ## 15  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
+always 1   Back  99999HP  
 10 <img src="./premedia_icons/heavy.png" width="16"/>  [Aperture Minigunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-minigunner)  2000HP  
 10 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Aperture Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-supporter)  1750HP  
 20 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Aperture Huntsman V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-huntsman-v2)  1500HP  
@@ -2290,7 +2290,7 @@ always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://g
 10 <img src="./premedia_icons/scout_fan.png" width="16"/>  [Aperture Repulsor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-repulsor)  1200HP  
 ## 20  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Adjacency [Menu] by Harry Callaghan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/adjacency.mp3)  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
+always 1   Back  99999HP  
 always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-portal-gate)  100000000HP Miniboss `☖` 200％  
 always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  10000HP <mark>Support</mark> Boss  
 15 <img src="./premedia_icons/soldier.png" width="16"/>  [Aperture Demolisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-demolisher)  2000HP  
@@ -2309,7 +2309,7 @@ always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builde
 always 1 <img src="repo_img/aris.png" width="16"/>  [A.R.I.S.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-a.r.i.s.)  380000HP Miniboss Crits HealthScaling NukeImmunity  
 ## 21  
 Setup time: 1m   
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
+always 1   Back  99999HP  
 15 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-combatant)  3000HP  
 10 <img src="./premedia_icons/engineer.png" width="16"/>  [Perfected Aperture Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-shotgunner)  5000HP  
 ## 22  
@@ -2328,7 +2328,7 @@ always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://g
 6 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Perfected Aperture Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-huntsman)  5000HP  
 8 <img src="./premedia_icons/soldier.png" width="16"/>  [Aperture Demolisher V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-demolisher-v2)  5500HP  
 ## 25  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
+always 1   Back  99999HP  
 always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  10000HP <mark>Support</mark> Boss  
 3 <img src="./premedia_icons/sniper.png" width="16"/>  [Perfected Aperture Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-sniper)  5000HP Support  
 3 <img src="repo_img/victoria_igniter.png" width="16"/>  [Aperture Fueler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-fueler)  15000HP Miniboss `☖` 200％  
@@ -2358,7 +2358,7 @@ always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://g
 25 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Aperture Supporter V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-supporter-v2)  5000HP  
 ## 30  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Troubled Water by Harry Callaghan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/troubledwater.mp3)  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
+always 1   Back  99999HP  
 3 <img src="repo_img/heavy_punel.png" width="16"/>  [Aperture Suppressor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-suppressor)  20000HP Miniboss `☖` 300％  
 always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-portal-gate)  100000000HP Miniboss `☖` 200％  
 8 <img src="./premedia_icons/pyro.png" width="16"/>  [Aperture Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-container)  10000HP  
@@ -2378,7 +2378,7 @@ always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Aperture Spokesman](
 always 1 <img src="repo_img/chimera_new.png" width="16"/>  [C.H.I.M.E.R.A.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-c.h.i.m.e.r.a.)  1500000HP Miniboss Crits HealthScaling NukeImmunity  
 ## 31  
 Setup time: 1m   
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
+always 1   Back  99999HP  
 5 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Traveller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-traveller)  30000HP  
 15 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Repulsor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-repulsor)  25000HP  
 15 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-combatant)  20000HP  
@@ -2411,7 +2411,7 @@ always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://g
 2 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Aperture Supporter V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-supporter-v2)  50000HP `☖` 150％  
 2 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Perfected Aperture Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-supporter)  40000HP  
 ## 36  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
+always 1   Back  99999HP  
 always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  100000HP <mark>Support</mark> Boss  
 5 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Traveller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-traveller)  30000HP  
 3 <img src="./premedia_icons/sniper.png" width="16"/>  [Perfected Aperture Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-sniper)  50000HP Support  
@@ -2422,12 +2422,12 @@ always 1 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builde
 10 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Perfected Aperture Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-huntsman)  30000HP  
 ## 37  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Reconstructing More Science by Mike Morasky [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/reconstructingscience.mp3)  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
+always 1   Back  99999HP  
 always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-portal-gate)  100000000HP Miniboss `☖` 200％  
 15 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  60000HP Boss ForceScaling `☖` 200％  
 ## 38  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Adjacency [Menu] by Harry Callaghan [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/aperture/adjacency.mp3)  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  Back  99999HP  
+always 1   Back  99999HP  
 always 1 <img src="repo_img/void_gate.png" width="16"/>  [Portal Gate](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-portal-gate)  100000000HP Miniboss `☖` 200％  
 8 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  100000HP Boss ForceScaling  
 ## 39  

@@ -108,7 +108,7 @@ Wave XP: 25
 Wave cash: $300  
 Setup time: 30s   
 20 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  550HP  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [W.F. Subject](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-subject)  6666HP  
+always 1   [W.F. Subject](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-subject)  6666HP  
 ## 17  
 Wave XP: 25  
 Wave cash: $300  

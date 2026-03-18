@@ -79,27 +79,27 @@
 | 4 | always 1 <img src="repo_img/kahmlstein.png" width="16"/>  [Kahmlstein?](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kahmlstein?)  20000HP Miniboss Crits `☖` 200％ |  
 | 4 | always 1 <img src="repo_img/scout_armored_hyper.png" width="16"/>  [Speechless](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speechless)  8000HP Miniboss `☖` 65％ |  
 | 1 | 8 <img src="./premedia_icons/pyro.png" width="16"/>  [Basic Bones](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-basic-bones)  300HP |  
-| 1 | 4 <img src="./builtin_img/missing.png" width="16"/>  npc_basicbones_buffed  400HP |  
+| 1 | 4   npc_basicbones_buffed  400HP |  
 | 1 | 11 <img src="./premedia_icons/pyro.png" width="16"/>  [Brittle Bones](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brittle-bones)  120HP |  
 | 1 | 6 <img src="./premedia_icons/demo.png" width="16"/>  [Brigadier Bones](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brigadier-bones)  500HP `☖` 50％ |  
 | 1 | 6 <img src="./premedia_icons/pyro.png" width="16"/>  [Beefy Bones](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beefy-bones)  900HP |  
-| 2 | 5 <img src="./builtin_img/missing.png" width="16"/>  npc_beefybones_buffed  2000HP |  
-| 3 | 1 <img src="./builtin_img/missing.png" width="16"/>  npc_bigbones_buffed  5000HP |  
+| 2 | 5   npc_beefybones_buffed  2000HP |  
+| 3 | 1   npc_bigbones_buffed  5000HP |  
 | 1 | 4 <img src="./premedia_icons/pyro.png" width="16"/>  [Rattler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rattler)  500HP `☖` 50％ |  
-| 1 | 2 <img src="./builtin_img/missing.png" width="16"/>  npc_rattler_buffed  1250HP |  
+| 1 | 2   npc_rattler_buffed  1250HP |  
 | 1 | 6 <img src="./premedia_icons/pyro.png" width="16"/>  [Calcium Criminal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-calcium-criminal)  400HP |  
 | 1 | 6 <img src="./premedia_icons/pyro.png" width="16"/>  [Unpleasant Peasant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-unpleasant-peasant)  600HP |  
 | 2 | 6 <img src="./premedia_icons/pyro.png" width="16"/>  [Skeletal Squire](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-skeletal-squire)  1200HP |  
 | 2 | 4 <img src="./premedia_icons/pyro.png" width="16"/>  [Aleraiser](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aleraiser)  1000HP |  
 | 2 | 4 <img src="./premedia_icons/pyro.png" width="16"/>  [Bone Brewer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bone-brewer)  1250HP |  
-| 3 | 1 <img src="./builtin_img/missing.png" width="16"/>  npc_skeletalsaint_buffed  15000HP |  
+| 3 | 1   npc_skeletalsaint_buffed  15000HP |  
 | 2 | 2 <img src="./premedia_icons/pyro.png" width="16"/>  [Novice Necromancer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-novice-necromancer)  7500HP |  
-| 3 | 1 <img src="./builtin_img/missing.png" width="16"/>  npc_necromancer_buffed  10000HP |  
+| 3 | 1   npc_necromancer_buffed  10000HP |  
 | 2 | 4 <img src="./premedia_icons/pyro.png" width="16"/>  [Fearsome Fool](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fearsome-fool)  500HP `☖` 65％ |  
-| 2 | 4 <img src="./builtin_img/missing.png" width="16"/>  npc_archmage_buffed  900HP `☖` 25％ |  
-| 1 | 2 <img src="./builtin_img/missing.png" width="16"/>  npc_buccaneerbones_buffed  1250HP |  
+| 2 | 4   npc_archmage_buffed  900HP `☖` 25％ |  
+| 1 | 2   npc_buccaneerbones_buffed  1250HP |  
 | 2 | 6 <img src="./premedia_icons/pyro.png" width="16"/>  [Buccaneer Bones](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-buccaneer-bones)  1000HP `☖` 80％ |  
-| 2 | 6 <img src="./builtin_img/missing.png" width="16"/>  npc_calciumcorsair_buffed  1200HP `☖` 65％ |  
+| 2 | 6   npc_calciumcorsair_buffed  1200HP `☖` 65％ |  
 | 2 | 4 <img src="repo_img/victoria_shotgunner.png" width="16"/>  [Chemical Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chemical-specialist)  1500HP `☖` 150％ |  
 | 2 | 6 <img src="./premedia_icons/pyro.png" width="16"/>  [Swashbuckler Skelebones](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-swashbuckler-skelebones)  600HP `☖` 50％ |  
 | 2 | 4 <img src="./premedia_icons/pyro.png" width="16"/>  [Spelleton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spelleton)  600HP `☖` 10％ |  
@@ -121,4 +121,4 @@
 | 4 | always 1 <img src="repo_img/behemoth_behemoth.png" width="16"/>  [Behemoth Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-behemoth-behemoth)  15000HP Miniboss |  
 | 4 | always 1 <img src="repo_img/cursed_king.png" width="16"/>  [Cursed King](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cursed-king)  15000HP |  
 | 4 | always 1 <img src="repo_img/victoria_aviator.png" width="16"/>  [Victoria Gasleader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-gasleader)  15000HP |  
-| 4 | 1 <img src="./builtin_img/missing.png" width="16"/>  [Almagest Proxima](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-almagest-proxima)  1HP |  
+| 4 | 1   [Almagest Proxima](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-almagest-proxima)  1HP |  

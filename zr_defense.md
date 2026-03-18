@@ -10,7 +10,7 @@ Easier difficulty.
 Format by: Artvin  
 ## 1  
 Wave cash: $200  
-always 1 <img src="./builtin_img/missing.png" width="16"/>  [VIP Building, The Objective](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vip-building-the-objective)  50000HP  
+always 1   [VIP Building, The Objective](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vip-building-the-objective)  50000HP  
 10 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  800HP `↗` 50％  
 10 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-headcrab-zombie)  800HP `↗` 100％  
 ## 2  
@@ -212,11 +212,11 @@ Wave cash: $1000
 10 <img src="repo_img/mb_l4dtank.png" width="16"/>  [L4D2 Tank](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-l4d2-tank)  50000HP `↗` 50％ `☖` 1000％  
 ## 39  
 Wave cash: $1000  
-10 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  25000HP `↗` 100％ `☖` 100％  
-10 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  25000HP `↗` 100％ `☖` 100％  
-20 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  25000HP `↗` 100％ `☖` 100％  
-20 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  25000HP `↗` 100％ `☖` 100％  
-18 <img src="./builtin_img/missing.png" width="16"/>  [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  25000HP `↗` 100％ `☖` 100％  
+10   [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  25000HP `↗` 100％ `☖` 100％  
+10   [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  25000HP `↗` 100％ `☖` 100％  
+20   [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  25000HP `↗` 100％ `☖` 100％  
+20   [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  25000HP `↗` 100％ `☖` 100％  
+18   [Bloon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloon)  25000HP `↗` 100％ `☖` 100％  
 ## 40  
 Wave cash: $1750  
 Setup time: 30s   
@@ -282,7 +282,7 @@ Wave cash: $1500
 20 <img src="./premedia_icons/demoknight.png" width="16"/>  [Champion](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-champion)  120000HP `↗` 35％ `☖` 500％  
 ## 52  
 Wave cash: $1500  
-20 <img src="./builtin_img/missing.png" width="16"/>  [Zombine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zombine)  120000HP `↗` 50％ `☖` 300％  
+20   [Zombine](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zombine)  120000HP `↗` 50％ `☖` 300％  
 20 <img src="repo_img/suicider.png" width="16"/>  [Suicider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-suicider)  150000HP `↗` 50％ `☖` 300％  
 ## 53  
 Wave cash: $1500  

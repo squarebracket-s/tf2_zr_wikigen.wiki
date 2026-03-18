@@ -4,6 +4,7 @@
  - [Weapon Enhancements](Weapon_Paps)
  - [NPC List](NPCs)
  - [Skilltree](Skilltree)
+<br>
 
  **Legend**
  - `☖` All Damage
@@ -38,5 +39,5 @@
 - [zr_towncenter](zr_towncenter)  
 - [zr_novaprospekt](zr_novaprospekt)  
 
-<sub>Code parsed at 16:42:35 17.03.2026 H:M:S D.M.Y UTC</sub>  
-<sub>Source repository commit [artvin01/TF2-Zombie-Riot@`7a35af852`](https://github.com/artvin01/TF2-Zombie-Riot/commit/7a35af852db0c0ffe39f1bd5fa682475142b05b2)</sub>
+<sub>Code parsed at 07:27:06 18.03.2026 H:M:S D.M.Y UTC</sub>  
+<sub>Source repository commit [artvin01/TF2-Zombie-Riot@`3b0bea1f1`](https://github.com/artvin01/TF2-Zombie-Riot/commit/3b0bea1f1ab66e03ff44635fd4dbdf4a25add747)</sub>
