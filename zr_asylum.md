@@ -70,4 +70,4 @@ Wave cash: $3333
 # Busting  
 [Back to top](#modifiers)  
 Minimum level: 1000.0  
-Bustin' makes me feel good  
+  

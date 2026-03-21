@@ -106,11 +106,11 @@ always 1 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://
 ## 2  
 Setup time: 1m 40s   
 always 1 <img src="repo_img/kevinmery.png" width="16"/>  [kevinmery2009](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kevinmery2009)  3500000HP HealthScaling NukeImmunity `☛` 125％ `☖` 110％  
-always 1 <img src="repo_img/matrix_agent_thompson.png" width="16"/>  [Agent Thompson](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-thompson)  4500000HP Miniboss Crits HealthScaling NukeImmunity `↗` 120％ `☖` 110％  
-always 1 <img src="repo_img/matrix_twin.png" width="16"/>  [Twin No.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twin-no.)  2250000HP HealthScaling NukeImmunity `↗` 130％  
+always 1 <img src="repo_img/matrix_agent_thompson.png" width="16"/>  [Agent Thompson](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-thompson)  4500000HP Miniboss Crits HealthScaling NukeImmunity `↗` 110％ `☖` 100％  
+always 1 <img src="repo_img/matrix_twin.png" width="16"/>  [Twin No.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twin-no.)  2250000HP HealthScaling NukeImmunity `↗` 120％  
 always 1 <img src="repo_img/matrix_agent_johnson.png" width="16"/>  [Agent Johnson](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-johnson)  4500000HP HealthScaling NukeImmunity `↗` 170％  
 always 1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-smith)  5500000HP Miniboss Crits Boss HealthScaling NukeImmunity  
-always 1 <img src="repo_img/omega.png" width="16"/>  [Omega](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-omega)  6000000HP Miniboss Crits HealthScaling NukeImmunity `↗` 120％ `☖` 120％  
+always 1 <img src="repo_img/omega.png" width="16"/>  [Omega](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-omega)  6000000HP Miniboss Crits HealthScaling NukeImmunity `↗` 100％ `☖` 100％  
 always 1 <img src="repo_img/corruptedbarney.png" width="16"/>  [Corrupted Barney](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-corrupted-barney)  1400000HP Miniboss Crits HealthScaling NukeImmunity  
 3 <img src="./premedia_icons/demoknight.png" width="16"/>  [Xeno Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-acclaimed-swordsman)  150000HP Boss  
 always 1 <img src="repo_img/mrx.png" width="16"/>  [Vivithorn](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vivithorn)  5000000HP Miniboss Crits HealthScaling NukeImmunity `↗` 110％ `☖` 65％  
@@ -294,8 +294,8 @@ always 1 <img src="repo_img/nemesis_boss.png" width="16"/>  [Calmaticus](https:/
 Setup time: 1m   
 always 1 <img src="repo_img/alaxios.png" width="16"/>  [God Alaxios](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-god-alaxios)  3000000HP Miniboss Crits HealthScaling NukeImmunity  
 always 1 <img src="repo_img/sensal_raid.png" width="16"/>  [Sensal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sensal)  5000000HP Miniboss Crits HealthScaling NukeImmunity  
-always 1 <img src="repo_img/matrix_agent_thompson.png" width="16"/>  [Agent Thompson](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-thompson)  4500000HP Miniboss Crits HealthScaling NukeImmunity `↗` 120％ `☖` 110％  
-always 1 <img src="repo_img/matrix_twin.png" width="16"/>  [Twin No.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twin-no.)  2250000HP HealthScaling NukeImmunity `↗` 130％  
+always 1 <img src="repo_img/matrix_agent_thompson.png" width="16"/>  [Agent Thompson](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-thompson)  4500000HP Miniboss Crits HealthScaling NukeImmunity `↗` 110％ `☖` 100％  
+always 1 <img src="repo_img/matrix_twin.png" width="16"/>  [Twin No.](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twin-no.)  2250000HP HealthScaling NukeImmunity `↗` 120％  
 always 1 <img src="repo_img/matrix_agent_johnson.png" width="16"/>  [Agent Johnson](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-johnson)  4500000HP HealthScaling NukeImmunity `↗` 170％  
 always 1 <img src="repo_img/matrix_agent_smith.png" width="16"/>  [Agent Smith](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-agent-smith)  5000000HP Miniboss Crits HealthScaling NukeImmunity  
 always 1 <img src="repo_img/blitzkrieg.png" width="16"/>  [Blitzkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blitzkrieg)  4000000HP HealthScaling NukeImmunity  
@@ -304,7 +304,7 @@ Setup time: 1m
 always 1 <img src="repo_img/donner.png" width="16"/>  [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  2000000HP Miniboss Crits HealthScaling NukeImmunity  
 always 1 <img src="repo_img/donner.png" width="16"/>  [Stella](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-stella)  2028000HP Miniboss Crits Boss HealthScaling NukeImmunity `☖` 25％  
 always 1   ?????????????  6500000HP HealthScaling NukeImmunity `☖` 80％  
-always 1 <img src="repo_img/omega.png" width="16"/>  [Omega](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-omega)  6000000HP Miniboss Crits HealthScaling NukeImmunity `↗` 120％ `☖` 120％  
+always 1 <img src="repo_img/omega.png" width="16"/>  [Omega](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-omega)  6000000HP Miniboss Crits HealthScaling NukeImmunity `↗` 100％ `☖` 100％  
 always 1 <img src="repo_img/corruptedbarney.png" width="16"/>  [Corrupted Barney](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-corrupted-barney)  1400000HP Miniboss Crits Outline NukeImmunity `⤡` 100％  
 always 1 <img src="repo_img/nemal_1.png" width="16"/>  [Nemal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nemal)  4400000HP Miniboss Crits HealthScaling NukeImmunity  
 ## 5  

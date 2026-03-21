@@ -14,6 +14,8 @@
 - [zr_hisworld](zr_hisworld)  
 - [zr_1city](zr_1city)  
 - [zr_xfactor](zr_xfactor)  
+- [zr_deepforest - Rogue 2](zr_deepforest)  
+- [zr_rift_between_fates - Rogue 3](zr_rift_between_fates)  
 - [zr_tankplayground](zr_tankplayground)  
 - [vsh_](vsh_)  
 - [zr_bettingwars](zr_bettingwars)  
@@ -28,3 +30,4 @@
 - [zr_matrix](zr_matrix)  
 - [zr_towncenter](zr_towncenter)  
 - [zr_novaprospekt](zr_novaprospekt)  
+- [zr_integratedstrategies - Rogue 1](zr_integratedstrategies)  

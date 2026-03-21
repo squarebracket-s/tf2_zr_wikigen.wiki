@@ -24,6 +24,8 @@
 - [zr_hisworld](zr_hisworld)  
 - [zr_1city](zr_1city)  
 - [zr_xfactor](zr_xfactor)  
+- [zr_deepforest - Rogue 2](zr_deepforest)  
+- [zr_rift_between_fates - Rogue 3](zr_rift_between_fates)  
 - [zr_tankplayground](zr_tankplayground)  
 - [vsh_](vsh_)  
 - [zr_bettingwars](zr_bettingwars)  
@@ -38,6 +40,7 @@
 - [zr_matrix](zr_matrix)  
 - [zr_towncenter](zr_towncenter)  
 - [zr_novaprospekt](zr_novaprospekt)  
+- [zr_integratedstrategies - Rogue 1](zr_integratedstrategies)  
 
-<sub>Code parsed at 07:27:06 18.03.2026 H:M:S D.M.Y UTC</sub>  
-<sub>Source repository commit [artvin01/TF2-Zombie-Riot@`3b0bea1f1`](https://github.com/artvin01/TF2-Zombie-Riot/commit/3b0bea1f1ab66e03ff44635fd4dbdf4a25add747)</sub>
+<sub>Code parsed at 21:01:31 21.03.2026 H:M:S D.M.Y UTC</sub>  
+<sub>Source repository commit [artvin01/TF2-Zombie-Riot@`4625534f8`](https://github.com/artvin01/TF2-Zombie-Riot/commit/4625534f80327e0c243797b5e751318f7256f392)</sub>

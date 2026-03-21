@@ -224,7 +224,7 @@ Setup time: 30s
 2 <img src="repo_img/combine_shotgun.png" width="16"/>  [Xeno Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-shotgunner)  2600HP  
 2 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  3000HP  
 2 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  3500HP  
-1   [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  125000HP Boss  
+1 <img src="./premedia_icons/demoknight.png" width="16"/>  [Nova Prospekt Overseer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nova-prospekt-overseer)  125000HP Boss  
 10 <img src="repo_img/combine_smg.png" width="16"/>  [Voided Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-raider)  4000HP  
 7 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  7500HP  
 7 <img src="repo_img/combine_rifle.png" width="16"/>  [Voided W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-rifler)  6000HP  
@@ -411,13 +411,13 @@ Wave cash: $5000
 Wave XP: 100  
 Wave cash: $7500  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Eon Trap by Kelly Bailey [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/eontrap.mp3)  
-2   [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  1000000HP Boss `☖` 550％  
+2 <img src="./premedia_icons/demoknight.png" width="16"/>  [Nova Prospekt Overseer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nova-prospekt-overseer)  1000000HP Boss `☖` 550％  
 ## 59  
 Wave XP: 100  
 Wave cash: $10000  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> npc/overwatch/cityvoice/f\_citizenshiprevoked\_6\_spkr.wav <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Escalation (Part 2) by Spencer Baggett [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/escalationP2.mp3)  
-8 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  250000HP Boss  
+4 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  200000HP Boss  
 ## 60  
 Wave XP: 100  
 Wave cash: $20000  
@@ -449,6 +449,7 @@ always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://gi
 8 <img src="repo_img/combine_elite.png" width="16"/>  [Seaborn W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-elite)  55000HP `☖` 300％  
 2 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  100000HP Miniboss `☖` 300％  
 2 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  100000HP Miniboss `☖` 300％  
+1 <img src="./premedia_icons/demoknight.png" width="16"/>  [Nova Prospekt Overseer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nova-prospekt-overseer)  100000HP Boss `☖` 200％  
 2 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  80000HP Miniboss `☖` 150％  
 4 <img src="repo_img/teutons.png" width="16"/>  [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  75000HP `☖` 500％  
 4 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  75000HP `☖` 500％  
@@ -601,7 +602,7 @@ Setup time: 30s
 2 <img src="repo_img/combine_shotgun.png" width="16"/>  [Xeno Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-shotgunner)  2600HP  
 2 <img src="repo_img/combine_rifle.png" width="16"/>  [Xeno Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-rifler)  3000HP  
 2 <img src="repo_img/combine_elite.png" width="16"/>  [Xeno Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-elite)  3500HP  
-1   [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  125000HP Boss  
+1 <img src="./premedia_icons/demoknight.png" width="16"/>  [Nova Prospekt Overseer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nova-prospekt-overseer)  125000HP Boss  
 10 <img src="repo_img/combine_smg.png" width="16"/>  [Voided Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-raider)  4000HP  
 7 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  7500HP  
 7 <img src="repo_img/combine_rifle.png" width="16"/>  [Voided W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-rifler)  6000HP  
@@ -716,12 +717,12 @@ Wave XP: 100
 ## 38  
 Wave XP: 100  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Eon Trap by Kelly Bailey [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/eontrap.mp3)  
-2   [Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hunter)  1000000HP Boss `☖` 550％  
+2 <img src="./premedia_icons/demoknight.png" width="16"/>  [Nova Prospekt Overseer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nova-prospekt-overseer)  1000000HP Boss `☖` 550％  
 ## 39  
 Wave XP: 100  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> npc/overwatch/cityvoice/f\_citizenshiprevoked\_6\_spkr.wav <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Escalation (Part 2) by Spencer Baggett [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/combinehell/escalationP2.mp3)  
-8 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  250000HP Boss  
+4 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  200000HP Boss  
 ## 40  
 Wave XP: 100  
 Setup time: 1m   
@@ -752,6 +753,7 @@ always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://gi
 8 <img src="repo_img/combine_elite.png" width="16"/>  [Seaborn W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-elite)  55000HP `☖` 300％  
 2 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  100000HP Miniboss `☖` 300％  
 2 <img src="repo_img/combine_gold.png" width="16"/>  [Xeno Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-golden-collos)  100000HP Miniboss `☖` 300％  
+1 <img src="./premedia_icons/demoknight.png" width="16"/>  [Nova Prospekt Overseer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nova-prospekt-overseer)  100000HP Boss `☖` 200％  
 2 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  80000HP Miniboss `☖` 150％  
 4 <img src="repo_img/teutons.png" width="16"/>  [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  75000HP `☖` 500％  
 4 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  75000HP `☖` 500％  

@@ -3749,13 +3749,10 @@ Default health: 1250HP
 A W.F. Rifler controled by the void.   
 -Has a ranged attack.   
 -Once they reload once they wont have to again.  
-#  Hunter  
-_npc_hunter_  
-Default health: 1000HP  
-A dog-like creature that isn't very friendly to Mercenaries.  
-Will occasionally charge, gaining 50 percent resistance while actively charging.  
-Will occasionally fire flechettes.  
-Every 5th hit, it'll skewer whatever is in its way, dealing extra damage and inflicting bleed.  
+# <img src="./premedia_icons/demoknight.png" width="32"/> Nova Prospekt Overseer  
+_npc_nova_prospekt_overseer_  
+Default health: 1500HP  
+  
 #  Lost Knight  
 _npc_combine_lost_knight_  
 Default health: 90000HP  
