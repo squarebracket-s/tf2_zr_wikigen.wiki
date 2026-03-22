@@ -42,5 +42,5 @@
 - [zr_novaprospekt](zr_novaprospekt)  
 - [zr_integratedstrategies - Rogue 1](zr_integratedstrategies)  
 
-<sub>Code parsed at 21:06:26 21.03.2026 H:M:S D.M.Y UTC</sub>  
+<sub>Code parsed at 07:30:45 22.03.2026 H:M:S D.M.Y UTC</sub>  
 <sub>Source repository commit [artvin01/TF2-Zombie-Riot@`4625534f8`](https://github.com/artvin01/TF2-Zombie-Riot/commit/4625534f80327e0c243797b5e751318f7256f392)</sub>
