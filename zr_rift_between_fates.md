@@ -1,9 +1,130 @@
 # Rogue 3
->[!NOTE]
->Rogue parser currently incomplete.
 
--> [Curses](#Curses)  
--> [Artifacts](#Artifacts)  
+- [Curses](#Curses)  
+- [Artifacts](#Artifacts)  
+- [Floors](#Floors)  
+    - [Cloned Subjects](#cloned-subjects)  
+    - [Cloned Subjects!](#cloned-subjects!)  
+    - [Shipment Deliviered](#shipment-deliviered)  
+    - [Shipment Deliviered!](#shipment-deliviered!)  
+    - [The Insane](#the-insane)  
+    - [The Insane!](#the-insane!)  
+    - [Confused Ruanians](#confused-ruanians)  
+    - [Confused Ruanians!](#confused-ruanians!)  
+    - [Sabotaging Electric's](#sabotaging-electrics)  
+    - [Sabotaging Electric's!](#sabotaging-electrics!)  
+    - [Zombies Land](#zombies-land)  
+    - [Zombies Land!](#zombies-land!)  
+    - [Underpaid Mercs](#underpaid-mercs)  
+    - [Underpaid Mercs!](#underpaid-mercs!)  
+    - [Ruina'n Magic Factory](#ruinan-magic-factory)  
+    - [Poisoned Water](#poisoned-water)  
+    - [Lone Health](#lone-health)  
+    - [Strange Gateway](#strange-gateway)  
+    - [Looters Keepers](#looters-keepers)  
+    - [Looters Keepers!](#looters-keepers!)  
+    - [Unknown Army](#unknown-army)  
+    - [Unknown Army!](#unknown-army!)  
+    - [Desperate Voiders](#desperate-voiders)  
+    - [Desperate Voiders!](#desperate-voiders!)  
+    - [Automaton Failure](#automaton-failure)  
+    - [Automaton Failure!](#automaton-failure!)  
+    - [Chaos Sea Creatures](#chaos-sea-creatures)  
+    - [Chaos Sea Creatures!](#chaos-sea-creatures!)  
+    - [Pillaging Mercs](#pillaging-mercs)  
+    - [Pillaging Mercs!](#pillaging-mercs!)  
+    - [Cold Inhabitans](#cold-inhabitans)  
+    - [Cold Inhabitans!](#cold-inhabitans!)  
+    - [Strange Visitor](#strange-visitor)  
+    - [Broken Crest](#broken-crest)  
+    - [Emergency Dispatch](#emergency-dispatch)  
+    - [Wish Fulfilled](#wish-fulfilled)  
+    - [Shop](#shop)  
+    - [Safe House](#safe-house)  
+    - [Prophecy](#prophecy)  
+    - [Strange Gateway](#strange-gateway)  
+    - [Gate Persuers](#gate-persuers)  
+    - [Gate Persuers!](#gate-persuers!)  
+    - [Bladedance Animated](#bladedance-animated)  
+    - [Bladedance Animated!](#bladedance-animated!)  
+    - [Corrupted Ruinan's](#corrupted-ruinans)  
+    - [Corrupted Ruinan's!](#corrupted-ruinans!)  
+    - [Adamant Expidonsans](#adamant-expidonsans)  
+    - [Adamant Expidonsans!](#adamant-expidonsans!)  
+    - [True Survival Zombies](#true-survival-zombies)  
+    - [True Survival Zombies!](#true-survival-zombies!)  
+    - [Medieval Traitors](#medieval-traitors)  
+    - [Medieval Traitors!](#medieval-traitors!)  
+    - [Slaves Controlled](#slaves-controlled)  
+    - [Slaves Controlled!](#slaves-controlled!)  
+    - [Shop](#shop)  
+    - [Free Treasure!!!](#free-treasure!!!)  
+    - [Pool of Clarity](#pool-of-clarity)  
+    - [Incorruptable Tree](#incorruptable-tree)  
+    - [Emergency Dispatch](#emergency-dispatch)  
+    - [Wish Fulfilled](#wish-fulfilled)  
+    - [Safe House](#safe-house)  
+    - [Strange Gateway](#strange-gateway)  
+    - [Gateway](#gateway)  
+    - [Almagest Security?](#almagest-security?)  
+    - [Almagest Security?!](#almagest-security?!)  
+    - [Automatic Defenses](#automatic-defenses)  
+    - [Automatic Defenses!](#automatic-defenses!)  
+    - [Experimental Creatures](#experimental-creatures)  
+    - [Experimental Creatures!](#experimental-creatures!)  
+    - [Lost Warriors](#lost-warriors)  
+    - [Lost Warriors!](#lost-warriors!)  
+    - [Failed Mercs](#failed-mercs)  
+    - [Failed Mercs!](#failed-mercs!)  
+    - [Void Entangled](#void-entangled)  
+    - [Void Entangled!](#void-entangled!)  
+    - [Washed Expidonsans](#washed-expidonsans)  
+    - [Washed Expidonsans!](#washed-expidonsans!)  
+    - [Shop](#shop)  
+    - [Familiar Faces](#familiar-faces)  
+    - [Crystalized Warped Subjects](#crystalized-warped-subjects)  
+    - [Almagest Alien Tech](#almagest-alien-tech)  
+    - [Broken Gambing Machine](#broken-gambing-machine)  
+    - [Emergency Dispatch](#emergency-dispatch)  
+    - [Wish Fulfilled](#wish-fulfilled)  
+    - [Safe House](#safe-house)  
+    - [Strange Gateway](#strange-gateway)  
+    - [Boons](#boons)  
+    - [Bladedance survivors](#bladedance-survivors)  
+    - [Bladedance survivors!](#bladedance-survivors!)  
+    - [Rescued W.F. Soldiers](#rescued-w.f.-soldiers)  
+    - [Rescued W.F. Soldiers!](#rescued-w.f.-soldiers!)  
+    - [Unknown Taskforce](#unknown-taskforce)  
+    - [Unknown Taskforce!](#unknown-taskforce!)  
+    - [Beyond Recognition](#beyond-recognition)  
+    - [Beyond Recognition!](#beyond-recognition!)  
+    - [Mind Equals Controlled](#mind-equals-controlled)  
+    - [Mind Equals Controlled!](#mind-equals-controlled!)  
+    - [Top Voided Elites](#top-voided-elites)  
+    - [Top Voided Elites!](#top-voided-elites!)  
+    - [Shop](#shop)  
+    - [Library of Lixandria](#library-of-lixandria)  
+    - [Unknown Computer](#unknown-computer)  
+    - [Wish Fulfilled](#wish-fulfilled)  
+    - [Safe House](#safe-house)  
+    - [Strange Gateway](#strange-gateway)  
+    - [We Are Fractured](#we-are-fractured)  
+    - [Gateway](#gateway)  
+    - [Shop](#shop)  
+    - [Wish Fulfilled](#wish-fulfilled)  
+    - [Encounter](#encounter)  
+    - [Seaborn Enslaved!](#seaborn-enslaved!)  
+    - [Voided Superior's!](#voided-superiors!)  
+    - [Expert Warpers!](#expert-warpers!)  
+    - [Hitman III!](#hitman-iii!)  
+    - [Gateway](#gateway)  
+    - [Versus Saxton Hale](#versus-saxton-hale)  
+    - [Gun Game](#gun-game)  
+    - [Super Zombie Fortress](#super-zombie-fortress)  
+    - [Class Warfare](#class-warfare)  
+    - [Randomizer](#randomizer)  
+    - [Slender Fortress](#slender-fortress)  
+    - [Zombie Riot](#zombie-riot)  
 Starting cash: $700  
 
 $$ \textbf{ Rift Level 1 } $$
@@ -1201,3 +1322,1525 @@ $$ \textbf{ Ascension Stack } $$
 $$
 \color{red}Enemies \space receive \space +30％ \space health \space and \space +20％ \space damage
 $$  
+# Floors
+## Ruin
+4 rooms  
+Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Silverfrost Frontier by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme1.mp3)  
+Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Silverfrost Frontier by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme1.mp3)  
+### Cloned Subjects
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+6 <img src="./premedia_icons/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Aperture Halter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-halter)  2500HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+10 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Aperture Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-huntsman)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+7 <img src="./premedia_icons/spy.png" width="16"/>  [Aperture Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-specialist)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+7 <img src="./premedia_icons/soldier.png" width="16"/>  [Aperture Jumper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-jumper)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2 <img src="repo_img/combine_pistol.png" width="16"/>  [Refragmented Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-metro-cop)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  5000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Cloned Subjects!
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+6 <img src="./premedia_icons/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Aperture Halter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-halter)  2500HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+10 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Aperture Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-huntsman)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+7 <img src="./premedia_icons/spy.png" width="16"/>  [Aperture Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-specialist)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+7 <img src="./premedia_icons/soldier.png" width="16"/>  [Aperture Jumper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-jumper)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2 <img src="repo_img/combine_pistol.png" width="16"/>  [Refragmented Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-metro-cop)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  5000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Shipment Deliviered
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+4 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Anania](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anania)  2500HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/sniper.png" width="16"/>  [Ginus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ginus)  1100HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/spy.png" width="16"/>  [Cambino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cambino)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="repo_img/mark_sniper_r1.png" width="16"/>  [Irani](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/heavy_deflector.png" width="16"/>  [Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kinat)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Anania](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anania)  2500HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+### Shipment Deliviered!
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+4 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Anania](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anania)  2500HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/sniper.png" width="16"/>  [Ginus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ginus)  1100HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/spy.png" width="16"/>  [Cambino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cambino)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="repo_img/mark_sniper_r1.png" width="16"/>  [Irani](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-irani)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/heavy_deflector.png" width="16"/>  [Kinat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kinat)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Anania](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anania)  2500HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+### The Insane
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+8 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Ransacker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ransacker)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 30％  
+3 <img src="./premedia_icons/heavy_chief.png" width="16"/>  [Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-behemoth)  3500HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 35％  
+8 <img src="./premedia_icons/soldier.png" width="16"/>  [Braindead](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-braindead)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 50％  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [Inabdil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inabdil)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Ahim](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ahim)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+3 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 35％  
+### The Insane!
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+8 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Ransacker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ransacker)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 30％  
+3 <img src="./premedia_icons/heavy_chief.png" width="16"/>  [Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-behemoth)  3500HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 35％  
+8 <img src="./premedia_icons/soldier.png" width="16"/>  [Braindead](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-braindead)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 50％  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [Inabdil](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-inabdil)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Ahim](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ahim)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+3 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 35％  
+### Confused Ruanians
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+8 <img src="repo_img/magia.png" width="16"/>  [Magia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magia)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="repo_img/swordsman.png" width="16"/>  [Lanius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lanius)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="./premedia_icons/soldier_buff.png" width="16"/>  [Daedalus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-daedalus)  900HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="repo_img/magia.png" width="16"/>  [Magia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magia)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="./premedia_icons/scout_stun.png" width="16"/>  [Europa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-europa)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Rajul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rajul)  3000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Rajul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rajul)  3000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Confused Ruanians!
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+8 <img src="repo_img/magia.png" width="16"/>  [Magia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magia)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="repo_img/swordsman.png" width="16"/>  [Lanius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lanius)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="./premedia_icons/soldier_buff.png" width="16"/>  [Daedalus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-daedalus)  900HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="repo_img/magia.png" width="16"/>  [Magia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magia)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="./premedia_icons/scout_stun.png" width="16"/>  [Europa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-europa)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Rajul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rajul)  3000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Rajul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rajul)  3000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Sabotaging Electric's
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+4 <img src="./premedia_icons/scout.png" width="16"/>  [Ealing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="./premedia_icons/soldier.png" width="16"/>  [Framing Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-framing-voider)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+always 1 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  10000HP Miniboss Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voided Hard Crust](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-hard-crust)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Growing Exat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-growing-exat)  2500HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Sabotaging Electric's!
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+4 <img src="./premedia_icons/scout.png" width="16"/>  [Ealing](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ealing)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="./premedia_icons/soldier.png" width="16"/>  [Framing Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-framing-voider)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+always 1 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  10000HP Miniboss Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voided Hard Crust](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-hard-crust)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Growing Exat](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-growing-exat)  2500HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Zombies Land
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+4 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scout-assaulter)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+4 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scout-assaulter)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+4 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scout-assaulter)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+6 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-brawler)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 60％  
+6 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-brawler)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 60％  
+7 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  4000HP Miniboss `☛` 100％ `➶` 100％ `↗` 150％ `☖` 200％  
+5 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+5 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Zombies Land!
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+4 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scout-assaulter)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+4 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scout-assaulter)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+4 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scout-assaulter)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+6 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-brawler)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 60％  
+6 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-brawler)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 60％  
+7 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  4000HP Miniboss `☛` 100％ `➶` 100％ `↗` 150％ `☖` 200％  
+5 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fast-zombie)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+5 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Underpaid Mercs
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+4 <img src="repo_img/ds_defender.png" width="16"/>  [Seaborn Defender](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-defender)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="./premedia_icons/medic.png" width="16"/>  [Mad Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mad-doctor)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="repo_img/victoria_grenadiers.png" width="16"/>  [Grenadier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-grenadier)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="repo_img/victoria_teslars.png" width="16"/>  [Teslar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-teslar)  1100HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="repo_img/victoria_ballistas.png" width="16"/>  [Ballista](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ballista)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3   [Rebel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rebel)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 65％  
+3 <img src="repo_img/spearmen.png" width="16"/>  [Victorian Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-vanguard)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="repo_img/victoria_igniter.png" width="16"/>  [Victorian Igniter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-igniter)  2500HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+### Underpaid Mercs!
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+4 <img src="repo_img/ds_defender.png" width="16"/>  [Seaborn Defender](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-defender)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="./premedia_icons/medic.png" width="16"/>  [Mad Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mad-doctor)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="repo_img/victoria_grenadiers.png" width="16"/>  [Grenadier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-grenadier)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="repo_img/victoria_teslars.png" width="16"/>  [Teslar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-teslar)  1100HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="repo_img/victoria_ballistas.png" width="16"/>  [Ballista](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ballista)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3   [Rebel](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rebel)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 65％  
+3 <img src="repo_img/spearmen.png" width="16"/>  [Victorian Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-vanguard)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="repo_img/victoria_igniter.png" width="16"/>  [Victorian Igniter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victorian-igniter)  2500HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+### Ruina'n Magic Factory
+_Encounter_  
+### Poisoned Water
+_Encounter_  
+### Lone Health
+_Encounter_  
+### Strange Gateway
+Only with key: This is a stage set from gateways after battles, keep it named this way for all 5 floors  
+#### 1  
+Wave cash: $1000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Hunt by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_1_loop.mp3)  
+6 <img src="./premedia_icons/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/scout.png" width="16"/>  [Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Aperture Halter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-halter)  2500HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+10 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Aperture Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-huntsman)  700HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+7 <img src="./premedia_icons/spy.png" width="16"/>  [Aperture Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-specialist)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+7 <img src="./premedia_icons/soldier.png" width="16"/>  [Aperture Jumper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-jumper)  900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2 <img src="repo_img/combine_pistol.png" width="16"/>  [Refragmented Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-metro-cop)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  10000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+## Whatever is Left
+5 rooms  
+Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Silverfrost Frontier by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme1.mp3)  
+Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Silverfrost Frontier by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme1.mp3)  
+### Looters Keepers
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+1 <img src="repo_img/man_at_arms.png" width="16"/>  [Swordsman Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-swordsman-giant)  25000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/crossbow_big.png" width="16"/>  [Crossbow Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-giant)  25000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 85％  
+6 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Elite Skirmisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-elite-skirmisher)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+10 <img src="./premedia_icons/scout.png" width="16"/>  [Light Cavalry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-light-cavalry)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+10 <img src="./premedia_icons/demoknight.png" width="16"/>  [Long Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-long-swordsman)  2100HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+10 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Medieval Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-brawler)  2500HP `☛` 150％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="repo_img/crossbow.png" width="16"/>  [Crossbow Man](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-man)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/construct.png" width="16"/>  [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  20000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+2 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+### Looters Keepers!
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+1 <img src="repo_img/man_at_arms.png" width="16"/>  [Swordsman Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-swordsman-giant)  25000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/crossbow_big.png" width="16"/>  [Crossbow Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-giant)  25000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 85％  
+6 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Elite Skirmisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-elite-skirmisher)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+10 <img src="./premedia_icons/scout.png" width="16"/>  [Light Cavalry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-light-cavalry)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+10 <img src="./premedia_icons/demoknight.png" width="16"/>  [Long Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-long-swordsman)  2100HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+10 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Medieval Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-brawler)  2500HP `☛` 150％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="repo_img/crossbow.png" width="16"/>  [Crossbow Man](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-man)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/construct.png" width="16"/>  [Medieval Construct](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-construct)  20000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+2 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+### Unknown Army
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+8 <img src="repo_img/combine_pistol.png" width="16"/>  [Voided Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-cop)  2000HP `☛` 100％ `➶` 100％ `↗` 150％ `☖` 200％  
+5 <img src="repo_img/combine_rifle.png" width="16"/>  [Voided W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-rifler)  2500HP `☛` 100％ `➶` 100％ `↗` 125％ `☖` 140％  
+1 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  30000HP Boss `☛` 100％ `➶` 100％ `↗` 114％ `☖` 150％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  3000HP `☛` 100％ `➶` 100％ `↗` 130％ `☖` 300％  
+4 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-giant-swordsman)  20000HP Miniboss `☛` 100％ `➶` 100％ `↗` 130％ `☖` 300％  
+4 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  1200HP `☛` 100％ `➶` 100％ `↗` 114％ `☖` 500％  
+3 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  2000HP Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 30％  
+3 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  2000HP Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 30％  
+8 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  2000HP `☛` 100％ `➶` 100％ `↗` 150％ `☖` 200％  
+5 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  2500HP `☛` 100％ `➶` 100％ `↗` 125％ `☖` 150％  
+1 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 65％  
+### Unknown Army!
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+8 <img src="repo_img/combine_pistol.png" width="16"/>  [Voided Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-cop)  2000HP `☛` 100％ `➶` 100％ `↗` 150％ `☖` 200％  
+5 <img src="repo_img/combine_rifle.png" width="16"/>  [Voided W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-rifler)  2500HP `☛` 100％ `➶` 100％ `↗` 125％ `☖` 140％  
+1 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  30000HP Boss `☛` 100％ `➶` 100％ `↗` 114％ `☖` 150％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  3000HP `☛` 100％ `➶` 100％ `↗` 130％ `☖` 300％  
+4 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-giant-swordsman)  20000HP Miniboss `☛` 100％ `➶` 100％ `↗` 130％ `☖` 300％  
+4 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  1200HP `☛` 100％ `➶` 100％ `↗` 114％ `☖` 500％  
+3 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  2000HP Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 30％  
+3 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  2000HP Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 30％  
+8 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  2000HP `☛` 100％ `➶` 100％ `↗` 150％ `☖` 200％  
+5 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  2500HP `☛` 100％ `➶` 100％ `↗` 125％ `☖` 150％  
+1 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 65％  
+### Desperate Voiders
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+1 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 65％  
+8 <img src="repo_img/militia.png" width="16"/>  [Blood Pollutor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blood-pollutor)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  2500HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 65％  
+3 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  15000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+3 <img src="./premedia_icons/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+3 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  15000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+8 <img src="./premedia_icons/soldier.png" width="16"/>  [Framing Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-framing-voider)  1900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+7 <img src="./premedia_icons/demo.png" width="16"/>  [Sakratan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sakratan)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 175％  
+4 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Freezing Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-freezing-cleaner)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Desperate Voiders!
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+1 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 65％  
+8 <img src="repo_img/militia.png" width="16"/>  [Blood Pollutor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blood-pollutor)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  2500HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 65％  
+3 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  15000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+3 <img src="./premedia_icons/demo.png" width="16"/>  [Void Spreader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-spreader)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+3 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  15000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+8 <img src="./premedia_icons/soldier.png" width="16"/>  [Framing Voider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-framing-voider)  1900HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+7 <img src="./premedia_icons/demo.png" width="16"/>  [Sakratan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sakratan)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 175％  
+4 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Freezing Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-freezing-cleaner)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Automaton Failure
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+5 <img src="./premedia_icons/scout.png" width="16"/>  [Mecha Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-scout)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+5 <img src="./premedia_icons/engineer.png" width="16"/>  [Mecha Engineer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-engineer)  2100HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+3 <img src="repo_img/heavy_punel.png" width="16"/>  [Medic Supperior Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supperior-mage)  10000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+4 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-constructor)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/heavy.png" width="16"/>  [Mecha Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-heavy)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+1 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  35000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 75％  
+always 1 <img src="./premedia_icons/heavy.png" width="16"/>  [Xeno Malfunctioning Robot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-malfunctioning-robot)  40000HP Miniboss Crits Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/heavy.png" width="16"/>  [Mecha Giant Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-giant-heavy)  25000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 114％  
+7 <img src="./premedia_icons/demoknight.png" width="16"/>  [Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flying-armor)  1400HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+4 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-combatant)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 85％  
+5 <img src="./premedia_icons/scout.png" width="16"/>  [Mecha Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-scout)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+4 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-constructor)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Automaton Failure!
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+5 <img src="./premedia_icons/scout.png" width="16"/>  [Mecha Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-scout)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+5 <img src="./premedia_icons/engineer.png" width="16"/>  [Mecha Engineer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-engineer)  2100HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+3 <img src="repo_img/heavy_punel.png" width="16"/>  [Medic Supperior Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supperior-mage)  10000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+4 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-constructor)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/heavy.png" width="16"/>  [Mecha Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-heavy)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+1 <img src="repo_img/demo_robot_nys.png" width="16"/>  [Aperture Exterminator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-exterminator)  35000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 75％  
+always 1 <img src="./premedia_icons/heavy.png" width="16"/>  [Xeno Malfunctioning Robot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-malfunctioning-robot)  40000HP Miniboss Crits Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/heavy.png" width="16"/>  [Mecha Giant Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-giant-heavy)  25000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 114％  
+7 <img src="./premedia_icons/demoknight.png" width="16"/>  [Flying Armor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flying-armor)  1400HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+4 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-combatant)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 85％  
+5 <img src="./premedia_icons/scout.png" width="16"/>  [Mecha Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-scout)  1800HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+4 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-constructor)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Chaos Sea Creatures
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+5 <img src="repo_img/ds_spitter.png" width="16"/>  [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 140％  
+5 <img src="repo_img/ds_spitter.png" width="16"/>  [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 140％  
+5 <img src="repo_img/ds_reaper.png" width="16"/>  [Basin Sea Reaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-basin-sea-reaper)  15000HP Normal Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 140％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+5 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 140％  
+5 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 140％  
+3 <img src="repo_img/ds_founder.png" width="16"/>  [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+3 <img src="repo_img/ds_founder.png" width="16"/>  [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+3 <img src="repo_img/ds_brandguide.png" width="16"/>  [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+3 <img src="repo_img/ds_predator.png" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+3 <img src="repo_img/ds_predator.png" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+4 <img src="repo_img/ds_reefbreaker.png" width="16"/>  [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  7000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+1 <img src="./premedia_icons/tank.png" width="16"/>  [Anti Sea Robot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-sea-robot)  40000HP Miniboss Boss `☛` 100％ `➶` 100％ `↗` 75％ `☖` 100％  
+5 <img src="./premedia_icons/demo.png" width="16"/>  [Sea-Xploder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sea-xploder)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Chaos Sea Creatures!
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+5 <img src="repo_img/ds_spitter.png" width="16"/>  [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 140％  
+5 <img src="repo_img/ds_spitter.png" width="16"/>  [Ridge Sea Spitter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ridge-sea-spitter)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 140％  
+5 <img src="repo_img/ds_reaper.png" width="16"/>  [Basin Sea Reaper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-basin-sea-reaper)  15000HP Normal Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 140％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+5 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 140％  
+5 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 140％  
+3 <img src="repo_img/ds_founder.png" width="16"/>  [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+3 <img src="repo_img/ds_founder.png" width="16"/>  [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+3 <img src="repo_img/ds_brandguide.png" width="16"/>  [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+3 <img src="repo_img/ds_predator.png" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+3 <img src="repo_img/ds_predator.png" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+4 <img src="repo_img/ds_reefbreaker.png" width="16"/>  [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  7000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+1 <img src="./premedia_icons/tank.png" width="16"/>  [Anti Sea Robot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-sea-robot)  40000HP Miniboss Boss `☛` 100％ `➶` 100％ `↗` 75％ `☖` 100％  
+5 <img src="./premedia_icons/demo.png" width="16"/>  [Sea-Xploder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sea-xploder)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Pillaging Mercs
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+7 <img src="repo_img/victoria_zapper.png" width="16"/>  [Zapper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zapper)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="repo_img/victoria_shotgunner.png" width="16"/>  [Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shotgunner)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+7 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-raider)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+2 <img src="repo_img/victoria_humbee.png" width="16"/>  [Humbee](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-humbee)  10000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  5000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2 <img src="repo_img/victoria_igniter.png" width="16"/>  [Aperture Fueler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-fueler)  10000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="repo_img/victoria_hardener.png" width="16"/>  [Hardender](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hardender)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  9000HP Support Outline `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="./premedia_icons/heavy.png" width="16"/>  [Aperture Minigunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-minigunner)  3500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+10 <img src="./premedia_icons/scout.png" width="16"/>  [Aperture Combatant V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant-v2)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/victoria_aviator.png" width="16"/>  [Victoria Aviator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-aviator)  25000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Aperture Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-supporter)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Pillaging Mercs!
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+7 <img src="repo_img/victoria_zapper.png" width="16"/>  [Zapper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-zapper)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="repo_img/victoria_shotgunner.png" width="16"/>  [Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-shotgunner)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+7 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-raider)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+2 <img src="repo_img/victoria_humbee.png" width="16"/>  [Humbee](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-humbee)  10000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  5000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2 <img src="repo_img/victoria_igniter.png" width="16"/>  [Aperture Fueler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-fueler)  10000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="repo_img/victoria_hardener.png" width="16"/>  [Hardender](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hardender)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  9000HP Support Outline `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="./premedia_icons/heavy.png" width="16"/>  [Aperture Minigunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-minigunner)  3500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+10 <img src="./premedia_icons/scout.png" width="16"/>  [Aperture Combatant V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-combatant-v2)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/victoria_aviator.png" width="16"/>  [Victoria Aviator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-aviator)  25000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Aperture Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-supporter)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Cold Inhabitans
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+3 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Arctic Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-arctic-mage)  15000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="repo_img/sniper_camper_1.png" width="16"/>  [Skin Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-skin-hunter)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+9 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Snowey Gunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-snowey-gunner)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 175％  
+5 <img src="./premedia_icons/sniper.png" width="16"/>  [Winter Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-winter-sniper)  3000HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+10 <img src="./premedia_icons/engineer.png" width="16"/>  [Ziberian Miner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ziberian-miner)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+1 <img src="repo_img/soldier_jug_market_1.png" width="16"/>  [Airborn Explorer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-airborn-explorer)  17500HP Boss `☛` 100％ `➶` 100％ `↗` 110％ `☖` 300％  
+3 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Helia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-helia)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/demo.png" width="16"/>  [Laz](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-laz)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/eisenhard.png" width="16"/>  [Theocracy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-theocracy)  25000HP Miniboss Crits Boss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 120％  
+### Cold Inhabitans!
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+3 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Arctic Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-arctic-mage)  15000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="repo_img/sniper_camper_1.png" width="16"/>  [Skin Hunter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-skin-hunter)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+9 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Snowey Gunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-snowey-gunner)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 175％  
+5 <img src="./premedia_icons/sniper.png" width="16"/>  [Winter Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-winter-sniper)  3000HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+10 <img src="./premedia_icons/engineer.png" width="16"/>  [Ziberian Miner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ziberian-miner)  2500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+1 <img src="repo_img/soldier_jug_market_1.png" width="16"/>  [Airborn Explorer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-airborn-explorer)  17500HP Boss `☛` 100％ `➶` 100％ `↗` 110％ `☖` 300％  
+3 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Helia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-helia)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/demo.png" width="16"/>  [Laz](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-laz)  2000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/eisenhard.png" width="16"/>  [Theocracy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-theocracy)  25000HP Miniboss Crits Boss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 120％  
+### Strange Visitor
+_Encounter_  
+### Broken Crest
+_Encounter_  
+### Emergency Dispatch
+### Wish Fulfilled
+_Encounter_  
+### Shop
+Only without key: Despair  
+#### 1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 200％ `☖` 750％  
+1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 200％ `☖` 750％  
+### Safe House
+Only without key: Mazeat Falls  
+_Encounter_  
+### Prophecy
+_Encounter_  
+### Strange Gateway
+Only with key: This is a stage set from gateways after battles, keep it named this way for all 5 floors  
+#### 1  
+Wave cash: $2000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Evoke by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_2_loop.mp3)  
+8 <img src="repo_img/combine_pistol.png" width="16"/>  [Voided Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-cop)  2000HP `☛` 100％ `➶` 100％ `↗` 150％ `☖` 200％  
+8 <img src="repo_img/combine_rifle.png" width="16"/>  [Voided W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-rifler)  2500HP `☛` 100％ `➶` 100％ `↗` 125％ `☖` 100％  
+1 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  35000HP Boss `☛` 100％ `➶` 100％ `↗` 114％ `☖` 100％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  40000HP  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  3000HP `☛` 100％ `➶` 100％ `↗` 130％ `☖` 300％  
+4 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-giant-swordsman)  20000HP Miniboss `☛` 100％ `➶` 100％ `↗` 130％ `☖` 300％  
+4 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  1200HP `☛` 100％ `➶` 100％ `↗` 114％ `☖` 500％  
+3 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  2000HP Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 30％  
+3 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  2000HP Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 30％  
+8 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  2000HP `☛` 100％ `➶` 100％ `↗` 150％ `☖` 200％  
+8 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  2500HP `☛` 100％ `➶` 100％ `↗` 125％ `☖` 100％  
+1 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 65％  
+## Behind The Curtains
+6 rooms  
+Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Great Beyond by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme_alter.mp3)  
+Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Great Beyond by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme_alter.mp3)  
+### Gate Persuers
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+3 <img src="./premedia_icons/heavy_chief.png" width="16"/>  [Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-behemoth)  55000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="./premedia_icons/engineer.png" width="16"/>  [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  5500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Absolute Incinirator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-absolute-incinirator)  4500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+8 <img src="./premedia_icons/engineer.png" width="16"/>  [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  4500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 110％  
+7 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+12 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+1 <img src="./premedia_icons/medic.png" width="16"/>  [Mad Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mad-doctor)  100000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 165％  
+8 <img src="repo_img/victoria_mechafist.png" width="16"/>  [Mechafist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mechafist)  6000HP `☛` 100％ `➶` 100％ `↗` 85％ `☖` 110％  
+10 <img src="repo_img/victoria_antiarmor_infantry.png" width="16"/>  [Anti-Armor Infantry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-armor-infantry)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 110％  
+5 <img src="./premedia_icons/pyro.png" width="16"/>  [Scorcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scorcher)  9000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 100％  
+### Gate Persuers!
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+3 <img src="./premedia_icons/heavy_chief.png" width="16"/>  [Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-behemoth)  55000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="./premedia_icons/engineer.png" width="16"/>  [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  5500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="./premedia_icons/heavy_shotgun.png" width="16"/>  [Absolute Incinirator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-absolute-incinirator)  4500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+8 <img src="./premedia_icons/engineer.png" width="16"/>  [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  4500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 110％  
+7 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+12 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+1 <img src="./premedia_icons/medic.png" width="16"/>  [Mad Doctor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mad-doctor)  100000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 165％  
+8 <img src="repo_img/victoria_mechafist.png" width="16"/>  [Mechafist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mechafist)  6000HP `☛` 100％ `➶` 100％ `↗` 85％ `☖` 110％  
+10 <img src="repo_img/victoria_antiarmor_infantry.png" width="16"/>  [Anti-Armor Infantry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-armor-infantry)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 110％  
+5 <img src="./premedia_icons/pyro.png" width="16"/>  [Scorcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scorcher)  9000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 100％  
+### Bladedance Animated
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+5 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  7000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+5 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  7000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+8 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+6 <img src="repo_img/combine_pistol.png" width="16"/>  [W.F. Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-mage)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  150000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+6 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Extreme Knight Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-extreme-knight-giant)  25000HP Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 50％  
+6 <img src="repo_img/combine_pistol.png" width="16"/>  [W.F. Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-mage)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  5000HP `☛` 100％ `➶` 100％ `↗` 110％ `☖` 150％  
+10 <img src="repo_img/combine_smg.png" width="16"/>  [Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-raider)  5000HP `☛` 100％ `➶` 100％ `↗` 150％ `☖` 200％  
+1 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  50000HP Boss `☛` 100％ `➶` 100％ `↗` 110％ `☖` 50％  
+### Bladedance Animated!
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+5 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  7000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+5 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  7000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+8 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+6 <img src="repo_img/combine_pistol.png" width="16"/>  [W.F. Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-mage)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+1 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  150000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+6 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Extreme Knight Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-extreme-knight-giant)  25000HP Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 50％  
+6 <img src="repo_img/combine_pistol.png" width="16"/>  [W.F. Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-mage)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  5000HP `☛` 100％ `➶` 100％ `↗` 110％ `☖` 150％  
+10 <img src="repo_img/combine_smg.png" width="16"/>  [Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-raider)  5000HP `☛` 100％ `➶` 100％ `↗` 150％ `☖` 200％  
+1 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  50000HP Boss `☛` 100％ `➶` 100％ `↗` 110％ `☖` 50％  
+### Corrupted Ruinan's
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+5 <img src="repo_img/magia.png" width="16"/>  [Magianas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magianas)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+5 <img src="repo_img/magia.png" width="16"/>  [Magianas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magianas)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+8 <img src="repo_img/swordsman.png" width="16"/>  [Loonaris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-loonaris)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+6 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Rulius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulius)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+6 <img src="repo_img/laz.png" width="16"/>  [Lazines](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lazines)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+4 <img src="./premedia_icons/scout_stun.png" width="16"/>  [Eurainis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eurainis)  12000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 110％  
+15 <img src="./premedia_icons/soldier_buff.png" width="16"/>  [Draeonis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-draeonis)  4000HP `☛` 100％ `➶` 100％ `↗` 125％ `☖` 125％  
+3 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Heliaris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliaris)  10000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="./premedia_icons/sniper_bow_multi.png" width="16"/>  [Aetherium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aetherium)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="./premedia_icons/scout_jumping.png" width="16"/>  [Astrianis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astrianis)  30000HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+5 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Rulius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulius)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+4 <img src="./premedia_icons/engineer.png" width="16"/>  [Malianium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-malianium)  10000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+### Corrupted Ruinan's!
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+5 <img src="repo_img/magia.png" width="16"/>  [Magianas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magianas)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+5 <img src="repo_img/magia.png" width="16"/>  [Magianas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magianas)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+8 <img src="repo_img/swordsman.png" width="16"/>  [Loonaris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-loonaris)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+6 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Rulius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulius)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+6 <img src="repo_img/laz.png" width="16"/>  [Lazines](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lazines)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+4 <img src="./premedia_icons/scout_stun.png" width="16"/>  [Eurainis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eurainis)  12000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 110％  
+15 <img src="./premedia_icons/soldier_buff.png" width="16"/>  [Draeonis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-draeonis)  4000HP `☛` 100％ `➶` 100％ `↗` 125％ `☖` 125％  
+3 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Heliaris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliaris)  10000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="./premedia_icons/sniper_bow_multi.png" width="16"/>  [Aetherium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aetherium)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="./premedia_icons/scout_jumping.png" width="16"/>  [Astrianis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astrianis)  30000HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+5 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Rulius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulius)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+4 <img src="./premedia_icons/engineer.png" width="16"/>  [Malianium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-malianium)  10000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+### Adamant Expidonsans
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+5 <img src="./premedia_icons/pyro.png" width="16"/>  [Ignitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ignitus)  40000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+5 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Vaus Techicus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-techicus)  8000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+11 <img src="./premedia_icons/scout.png" width="16"/>  [Dual Rea](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dual-rea)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+4 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 175％  
+4 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Enega Kapus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enega-kapus)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 175％  
+11 <img src="repo_img/rifler.png" width="16"/>  [Rifal Manu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rifal-manu)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+8 <img src="./premedia_icons/heavy.png" width="16"/>  [Minigun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-minigun-assisa)  10000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+1 <img src="./premedia_icons/heavy.png" width="16"/>  [Biggun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-biggun-assisa)  50000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+10 <img src="./premedia_icons/medic.png" width="16"/>  [Protecta](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-protecta)  12000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+4 <img src="repo_img/seargent_ideal.png" width="16"/>  [Ranka S](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ranka-s)  20000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 0％  
+### Adamant Expidonsans!
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+5 <img src="./premedia_icons/pyro.png" width="16"/>  [Ignitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ignitus)  40000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+5 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Vaus Techicus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-techicus)  8000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+11 <img src="./premedia_icons/scout.png" width="16"/>  [Dual Rea](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-dual-rea)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+4 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 175％  
+4 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Enega Kapus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enega-kapus)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 175％  
+11 <img src="repo_img/rifler.png" width="16"/>  [Rifal Manu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rifal-manu)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+8 <img src="./premedia_icons/heavy.png" width="16"/>  [Minigun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-minigun-assisa)  10000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+1 <img src="./premedia_icons/heavy.png" width="16"/>  [Biggun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-biggun-assisa)  50000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+10 <img src="./premedia_icons/medic.png" width="16"/>  [Protecta](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-protecta)  12000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+4 <img src="repo_img/seargent_ideal.png" width="16"/>  [Ranka S](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ranka-s)  20000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 0％  
+### True Survival Zombies
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+8 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-headcrab-zombie)  10000HP `☛` 100％ `➶` 100％ `↗` 200％ `☖` 300％  
+8 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-headcrab-zombie)  10000HP `☛` 100％ `➶` 100％ `↗` 200％ `☖` 300％  
+8 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-poison-zombie)  20000HP `☛` 100％ `➶` 100％ `↗` 200％ `☖` 300％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+8 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-poison-zombie)  20000HP `☛` 100％ `➶` 100％ `↗` 200％ `☖` 300％  
+8 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-fast-zombie)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+8 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-torsoless-headcrab-zombie)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+3 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  50000HP Miniboss `☛` 100％ `➶` 100％ `↗` 200％ `☖` 300％  
+6 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  8000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2   [Refragmented Parasihtta](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-parasihtta)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="./premedia_icons/sniper.png" width="16"/>  [Refragmented Hostis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-hostis)  10000HP Boss `☛` 100％ `➶` 100％ `↗` 80％ `☖` 200％  
+### True Survival Zombies!
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+8 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-headcrab-zombie)  10000HP `☛` 100％ `➶` 100％ `↗` 200％ `☖` 300％  
+8 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-headcrab-zombie)  10000HP `☛` 100％ `➶` 100％ `↗` 200％ `☖` 300％  
+8 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-poison-zombie)  20000HP `☛` 100％ `➶` 100％ `↗` 200％ `☖` 300％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+8 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-poison-zombie)  20000HP `☛` 100％ `➶` 100％ `↗` 200％ `☖` 300％  
+8 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-fast-zombie)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+8 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-torsoless-headcrab-zombie)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+3 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  50000HP Miniboss `☛` 100％ `➶` 100％ `↗` 200％ `☖` 300％  
+6 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supporter)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Z-Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-z-main)  8000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2   [Refragmented Parasihtta](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-parasihtta)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="./premedia_icons/sniper.png" width="16"/>  [Refragmented Hostis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-hostis)  10000HP Boss `☛` 100％ `➶` 100％ `↗` 80％ `☖` 200％  
+### Medieval Traitors
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+8 <img src="./premedia_icons/scout.png" width="16"/>  [Eagle Warrior](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eagle-warrior)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+8 <img src="./premedia_icons/scout_giant_fast.png" width="16"/>  [Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-knight)  7000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="./premedia_icons/scout_fan.png" width="16"/>  [Hand Cannoneer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hand-cannoneer)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2 <img src="./premedia_icons/soldier_spammer.png" width="16"/>  [Trebuchet](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-trebuchet)  12000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+1 <img src="repo_img/monk.png" width="16"/>  [Monk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-monk)  35000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+10 <img src="repo_img/swordsman.png" width="16"/>  [Twohanded Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twohanded-swordsman)  9000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 114％  
+10 <img src="repo_img/obuch.png" width="16"/>  [Obuch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-obuch)  9000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  15000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+7 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Medieval Longbowmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-longbowmen)  7000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="repo_img/crossbow_big.png" width="16"/>  [Crossbow Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-giant)  30000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/achilles.png" width="16"/>  [Achilles](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-achilles)  100000HP Boss `☛` 100％ `➶` 100％ `↗` 100％  
+### Medieval Traitors!
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+8 <img src="./premedia_icons/scout.png" width="16"/>  [Eagle Warrior](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eagle-warrior)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+8 <img src="./premedia_icons/scout_giant_fast.png" width="16"/>  [Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-knight)  7000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="./premedia_icons/scout_fan.png" width="16"/>  [Hand Cannoneer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hand-cannoneer)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+2 <img src="./premedia_icons/soldier_spammer.png" width="16"/>  [Trebuchet](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-trebuchet)  12000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+1 <img src="repo_img/monk.png" width="16"/>  [Monk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-monk)  35000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+10 <img src="repo_img/swordsman.png" width="16"/>  [Twohanded Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-twohanded-swordsman)  9000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 114％  
+10 <img src="repo_img/obuch.png" width="16"/>  [Obuch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-obuch)  9000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Hussar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hussar)  15000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+7 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Medieval Longbowmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medieval-longbowmen)  7000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="repo_img/crossbow_big.png" width="16"/>  [Crossbow Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-giant)  30000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/achilles.png" width="16"/>  [Achilles](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-achilles)  100000HP Boss `☛` 100％ `➶` 100％ `↗` 100％  
+### Slaves Controlled
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+8 <img src="./premedia_icons/engineer.png" width="16"/>  [Ziberian Miner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ziberian-miner)  9000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+8 <img src="./premedia_icons/engineer.png" width="16"/>  [Ziberian Miner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ziberian-miner)  9000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+5 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Ransacker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ransacker)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+5 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Ransacker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ransacker)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+10 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  8000HP `☛` 100％ `➶` 100％ `↗` 135％ `☖` 400％  
+10 <img src="repo_img/spearmen.png" width="16"/>  [Spearman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spearman)  8000HP `☛` 100％ `➶` 100％ `↗` 110％ `☖` 400％  
+8 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Archer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-archer)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+8 <img src="repo_img/combine_pistol.png" width="16"/>  [W.F. Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-mage)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+7 <img src="repo_img/victoria_suppliers.png" width="16"/>  [Supplier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-supplier)  7000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  10000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+2 <img src="repo_img/ds_specialist.png" width="16"/>  [Seaborn Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-specialist)  15000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+### Slaves Controlled!
+#### 1  
+Wave cash: $6000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+8 <img src="./premedia_icons/engineer.png" width="16"/>  [Ziberian Miner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ziberian-miner)  9000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+8 <img src="./premedia_icons/engineer.png" width="16"/>  [Ziberian Miner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ziberian-miner)  9000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+5 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Ransacker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ransacker)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+5 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Ransacker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ransacker)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+10 <img src="repo_img/militia.png" width="16"/>  [Militia](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-militia)  8000HP `☛` 100％ `➶` 100％ `↗` 135％ `☖` 400％  
+10 <img src="repo_img/spearmen.png" width="16"/>  [Spearman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spearman)  8000HP `☛` 100％ `➶` 100％ `↗` 110％ `☖` 400％  
+8 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Archer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-archer)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+8 <img src="repo_img/combine_pistol.png" width="16"/>  [W.F. Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-mage)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+7 <img src="repo_img/victoria_suppliers.png" width="16"/>  [Supplier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-supplier)  7000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  10000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+2 <img src="repo_img/ds_specialist.png" width="16"/>  [Seaborn Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-specialist)  15000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+### Shop
+Only without key: Despair  
+_Encounter_  
+#### 1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+30 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-fast-zombie)  15000HP `☛` 100％ `➶` 100％ `↗` 120％ `☖` 800％  
+30 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-fast-zombie)  15000HP `☛` 100％ `➶` 100％ `↗` 120％ `☖` 800％  
+1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  900000HP Boss `☛` 100％ `➶` 100％ `↗` 50％ `☖` 1250％  
+### Free Treasure!!!
+_Encounter_  
+#### 1  
+Wave cash: $7500  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+3 <img src="./premedia_icons/heavy_chief.png" width="16"/>  [Behemoth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-behemoth)  70000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="./premedia_icons/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  5500HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+1 <img src="repo_img/victoria_tank.png" width="16"/>  [Victoria Tank](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-victoria-tank)  200000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 85％  
+8 <img src="repo_img/victoria_mowdown.png" width="16"/>  [Mowdown](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mowdown)  100000HP Miniboss `☛` 100％ `➶` 100％ `↗` 80％ `☖` 90％  
+12 <img src="repo_img/victoria_antiarmor_infantry.png" width="16"/>  [Anti-Armor Infantry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-armor-infantry)  8000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 110％  
+12 <img src="repo_img/victoria_antiarmor_infantry.png" width="16"/>  [Anti-Armor Infantry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-armor-infantry)  8000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 110％  
+5 <img src="repo_img/victoria_pulverizer.png" width="16"/>  [Pulverizer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pulverizer)  8000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+5 <img src="./premedia_icons/demo.png" width="16"/>  [Caprinae](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-caprinae)  50000HP Miniboss `☛` 100％ `➶` 100％ `↗` 60％ `☖` 85％  
+5 <img src="./premedia_icons/demo.png" width="16"/>  [Caprinae](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-caprinae)  50000HP Miniboss `☛` 100％ `➶` 100％ `↗` 60％ `☖` 85％  
+5 <img src="./premedia_icons/scout_jumping.png" width="16"/>  [Cautus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cautus)  9000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+### Pool of Clarity
+_Encounter_  
+### Incorruptable Tree
+_Encounter_  
+### Emergency Dispatch
+### Wish Fulfilled
+_Encounter_  
+### Safe House
+Only without key: Mazeat Falls  
+_Encounter_  
+### Strange Gateway
+Only with key: This is a stage set from gateways after battles, keep it named this way for all 5 floors  
+#### 1  
+Wave cash: $3000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+5 <img src="repo_img/magia.png" width="16"/>  [Magianas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magianas)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+5 <img src="repo_img/magia.png" width="16"/>  [Magianas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-magianas)  4000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+8 <img src="repo_img/swordsman.png" width="16"/>  [Loonaris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-loonaris)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  200000HP `☖` 200％  
+6 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Rulius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulius)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+6 <img src="repo_img/laz.png" width="16"/>  [Lazines](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-lazines)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+4 <img src="./premedia_icons/scout_stun.png" width="16"/>  [Eurainis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eurainis)  12000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 110％  
+15 <img src="./premedia_icons/soldier_buff.png" width="16"/>  [Draeonis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-draeonis)  4000HP `☛` 100％ `➶` 100％ `↗` 125％ `☖` 125％  
+3 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Heliaris](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heliaris)  10000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="./premedia_icons/sniper_bow_multi.png" width="16"/>  [Aetherium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aetherium)  5000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="./premedia_icons/scout_jumping.png" width="16"/>  [Astrianis](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-astrianis)  30000HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+5 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Rulius](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-rulius)  6000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+4 <img src="./premedia_icons/engineer.png" width="16"/>  [Malianium](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-malianium)  10000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+### Gateway
+#### 1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Taiga - Destruction by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_3_loop.mp3)  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  100000HP `☖` 200％  
+12 <img src="./premedia_icons/engineer.png" width="16"/>  [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  8000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+12 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  10000HP `☛` 100％ `➶` 100％ `↗` 110％ `☖` 150％  
+## More Research
+5 rooms  
+Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Great Beyond by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme_alter.mp3)  
+Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Great Beyond by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme_alter.mp3)  
+### Almagest Security?
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+11 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Traveller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-traveller)  35000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+4 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Repulsor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-repulsor)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+6 <img src="./premedia_icons/soldier.png" width="16"/>  [Perfected Aperture Demolisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-demolisher)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 110％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+6 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Perfected Aperture Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-huntsman)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+10 <img src="./premedia_icons/heavy.png" width="16"/>  [Perfected Aperture Minigunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-minigunner)  50000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+10 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Aperture Supporter V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-supporter-v2)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+1 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  25000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="repo_img/victoria_mowdown.png" width="16"/>  [Mowdown](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mowdown)  150000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+3 <img src="repo_img/victoria_bombcart.png" width="16"/>  [Bomb Cart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bomb-cart)  50000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+10 <img src="./premedia_icons/pyro.png" width="16"/>  [Aperture Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-container)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+10 <img src="./premedia_icons/soldier.png" width="16"/>  [Perfected Aperture Jumper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-jumper)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+always 1 <img src="./premedia_icons/medic.png" width="16"/>  [Aperture Researcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-researcher)  650000HP Boss `↗` 200％  
+### Almagest Security?!
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+11 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Traveller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-traveller)  35000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+4 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Repulsor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-repulsor)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+6 <img src="./premedia_icons/soldier.png" width="16"/>  [Perfected Aperture Demolisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-demolisher)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 110％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+6 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Perfected Aperture Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-huntsman)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+10 <img src="./premedia_icons/heavy.png" width="16"/>  [Perfected Aperture Minigunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-minigunner)  50000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+10 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Aperture Supporter V2](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-supporter-v2)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+1 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  25000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="repo_img/victoria_mowdown.png" width="16"/>  [Mowdown](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mowdown)  150000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+3 <img src="repo_img/victoria_bombcart.png" width="16"/>  [Bomb Cart](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bomb-cart)  50000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+10 <img src="./premedia_icons/pyro.png" width="16"/>  [Aperture Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-container)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+10 <img src="./premedia_icons/soldier.png" width="16"/>  [Perfected Aperture Jumper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-jumper)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+always 1 <img src="./premedia_icons/medic.png" width="16"/>  [Aperture Researcher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-researcher)  650000HP Boss `↗` 200％  
+### Automatic Defenses
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+11 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-combatant)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+11 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-combatant)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+11 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-constructor)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+4 <img src="repo_img/victoria_igniter.png" width="16"/>  [Aperture Fueler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-fueler)  100000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+10 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+10 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  35000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+1 <img src="repo_img/heavy_punel.png" width="16"/>  [Medic Supperior Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supperior-mage)  350000HP Miniboss Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+6 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  15000HP `☛` 100％ `➶` 100％ `↗` 120％ `☖` 450％  
+10 <img src="./premedia_icons/scout.png" width="16"/>  [Mecha Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-scout)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+4 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Giant Tankus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-tankus)  150000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+3 <img src="repo_img/victoria_ironshield.png" width="16"/>  [IronShield](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironshield)  250000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+### Automatic Defenses!
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+11 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-combatant)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+11 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-combatant)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+11 <img src="./premedia_icons/medic.png" width="16"/>  [Medic Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-constructor)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+4 <img src="repo_img/victoria_igniter.png" width="16"/>  [Aperture Fueler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-fueler)  100000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+10 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+10 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  35000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+1 <img src="repo_img/heavy_punel.png" width="16"/>  [Medic Supperior Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-supperior-mage)  350000HP Miniboss Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+6 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  15000HP `☛` 100％ `➶` 100％ `↗` 120％ `☖` 450％  
+10 <img src="./premedia_icons/scout.png" width="16"/>  [Mecha Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mecha-scout)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+4 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Giant Tankus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-tankus)  150000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+3 <img src="repo_img/victoria_ironshield.png" width="16"/>  [IronShield](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ironshield)  250000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+### Experimental Creatures
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+always 1 <img src="./premedia_icons/scout.png" width="16"/>  [Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-erasus)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 800％  
+always 1 <img src="repo_img/crossbow.png" width="16"/>  [Crossbow Man](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-man)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 600％  
+always 1 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 800％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+always 1 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 800％  
+always 1 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Khazaan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-khazaan)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 800％  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Cambino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cambino)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 800％  
+### Experimental Creatures!
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+always 1 <img src="./premedia_icons/scout.png" width="16"/>  [Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-erasus)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 800％  
+always 1 <img src="repo_img/crossbow.png" width="16"/>  [Crossbow Man](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-crossbow-man)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 600％  
+always 1 <img src="repo_img/ds_slider.png" width="16"/>  [Deep Sea Slider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-deep-sea-slider)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 800％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+always 1 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 800％  
+always 1 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Khazaan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-khazaan)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 800％  
+always 1 <img src="./premedia_icons/spy.png" width="16"/>  [Cambino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cambino)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 800％  
+### Lost Warriors
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+11 <img src="repo_img/medic_main.png" width="16"/>  [Medic Berserker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-berserker)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+3 <img src="repo_img/ds_berserker.png" width="16"/>  [Bloodboil Knightclub Trainee](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloodboil-knightclub-trainee)  150000HP Normal Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+5 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  100000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+10 <img src="repo_img/teutons.png" width="16"/>  [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  100000HP `☛` 100％ `➶` 50％ `↗` 70％ `☖` 200％  
+10 <img src="repo_img/teutons.png" width="16"/>  [Holy Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-holy-knight)  50000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+4 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  20000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+11 <img src="repo_img/medic_main.png" width="16"/>  [Medic Berserker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-berserker)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+6 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Aperture Collector](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-collector)  150000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  350000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+### Lost Warriors!
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+11 <img src="repo_img/medic_main.png" width="16"/>  [Medic Berserker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-berserker)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+3 <img src="repo_img/ds_berserker.png" width="16"/>  [Bloodboil Knightclub Trainee](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bloodboil-knightclub-trainee)  150000HP Normal Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+5 <img src="repo_img/victoria_payback_v2.png" width="16"/>  [Payback](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-payback)  100000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+10 <img src="repo_img/teutons.png" width="16"/>  [W.F. Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-deutsch-ritter)  100000HP `☛` 100％ `➶` 50％ `↗` 70％ `☖` 200％  
+10 <img src="repo_img/teutons.png" width="16"/>  [Holy Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-holy-knight)  50000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+4 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  20000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+11 <img src="repo_img/medic_main.png" width="16"/>  [Medic Berserker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-medic-berserker)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+6 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Aperture Collector](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-collector)  150000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+1 <img src="./premedia_icons/spy.png" width="16"/>  [Ancient Demon](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ancient-demon)  350000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+### Failed Mercs
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+11 <img src="./premedia_icons/demoknight.png" width="16"/>  [Champion](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-champion)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+11 <img src="repo_img/ds_guard.png" width="16"/>  [Seaborn Guard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-guard)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+11 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+3 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  50000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+11 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+15 <img src="repo_img/ds_specialist.png" width="16"/>  [Seaborn Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-specialist)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+7 <img src="repo_img/ds_supporter.png" width="16"/>  [Seaborn Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-supporter)  35000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+3 <img src="repo_img/ds_saint.png" width="16"/>  [Saint Carmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-saint-carmen)  100000HP Normal Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 75％  
+always 1 <img src="./premedia_icons/scout.png" width="16"/>  [Eirasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eirasus)  600000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 114％  
+### Failed Mercs!
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+11 <img src="./premedia_icons/demoknight.png" width="16"/>  [Champion](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-champion)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+11 <img src="repo_img/ds_guard.png" width="16"/>  [Seaborn Guard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-guard)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+11 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+3 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  50000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+11 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+15 <img src="repo_img/ds_specialist.png" width="16"/>  [Seaborn Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-specialist)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+7 <img src="repo_img/ds_supporter.png" width="16"/>  [Seaborn Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-supporter)  35000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+3 <img src="repo_img/ds_saint.png" width="16"/>  [Saint Carmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-saint-carmen)  100000HP Normal Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 75％  
+always 1 <img src="./premedia_icons/scout.png" width="16"/>  [Eirasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eirasus)  600000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 114％  
+### Void Entangled
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+6 <img src="./premedia_icons/engineer.png" width="16"/>  [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+11 <img src="./premedia_icons/scout.png" width="16"/>  [Voided Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-erasus)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+6 <img src="./premedia_icons/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  20000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+6 <img src="./premedia_icons/soldier.png" width="16"/>  [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voids-offspring)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+6 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+6 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  30000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 110％ `☖` 300％  
+6 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  50000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+3 <img src="./premedia_icons/soldier_conch.png" width="16"/>  [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  200000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+3 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+15 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  60000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+### Void Entangled!
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+6 <img src="./premedia_icons/engineer.png" width="16"/>  [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+11 <img src="./premedia_icons/scout.png" width="16"/>  [Voided Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-erasus)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+6 <img src="./premedia_icons/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  20000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+6 <img src="./premedia_icons/soldier.png" width="16"/>  [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voids-offspring)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+6 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+6 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  30000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 110％ `☖` 300％  
+6 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  50000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+3 <img src="./premedia_icons/soldier_conch.png" width="16"/>  [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  200000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+3 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+15 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  60000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+### Washed Expidonsans
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+10 <img src="./premedia_icons/scout.png" width="16"/>  [Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-erasus)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+5 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Adivus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-adivus)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+5 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+4 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Guardus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-guardus)  150000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 175％  
+4 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 220％  
+4 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Giant Tankus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-tankus)  150000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 105％  
+5 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  35000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  35000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+15 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Selfam Ire](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-ire)  20000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+4 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 220％  
+7 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  20000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 350％  
+1 <img src="repo_img/captino_agentus.png" width="16"/>  [Captino Agentus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-captino-agentus)  600000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+### Washed Expidonsans!
+#### 1  
+Wave cash: $8000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+10 <img src="./premedia_icons/scout.png" width="16"/>  [Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-erasus)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+5 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Adivus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-adivus)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+5 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 125％  
+4 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Guardus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-guardus)  150000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 175％  
+4 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 220％  
+4 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Giant Tankus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-tankus)  150000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 105％  
+5 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  35000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  35000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+15 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Selfam Ire](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-ire)  20000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+4 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 220％  
+7 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  20000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 350％  
+1 <img src="repo_img/captino_agentus.png" width="16"/>  [Captino Agentus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-captino-agentus)  600000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+### Shop
+Only without key: Despair  
+_Encounter_  
+#### 1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+15 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-headcrab-zombie)  100000HP `☛` 100％ `➶` 100％ `↗` 300％ `☖` 450％  
+7 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-poison-zombie)  200000HP `☛` 100％ `➶` 100％ `↗` 200％ `☖` 450％  
+15 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-fast-zombie)  60000HP `☛` 100％ `➶` 100％ `↗` 300％ `☖` 100％  
+10 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-torsoless-headcrab-zombie)  50000HP `☛` 100％ `➶` 100％ `↗` 300％ `☖` 400％  
+4 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  600000HP Miniboss `☛` 100％ `➶` 100％ `↗` 200％ `☖` 400％  
+1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  1000000HP Boss `☛` 100％ `➶` 100％ `↗` 250％ `☖` 1000％  
+### Familiar Faces
+_Encounter_  
+#### 1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Breach and Escape by Spencer Baggett [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/vhxis_battle.mp3)  
+8 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  100000HP `☛` 100％ `➶` 100％ `↗` 200％ `☖` 200％  
+5 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-giant-swordsman)  150000HP Miniboss `☛` 100％ `➶` 100％ `↗` 200％ `☖` 200％  
+8 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  120000HP `☛` 100％ `➶` 100％ `↗` 175％ `☖` 200％  
+8 <img src="repo_img/combine_shotgun.png" width="16"/>  [W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-shotgunner)  100000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  110000HP `☛` 100％ `➶` 100％ `↗` 175％ `☖` 200％  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+5 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  150000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+#### 2  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Breach and Escape by Spencer Baggett [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/vhxis_battle.mp3)  
+2 <img src="repo_img/combine_pistol.png" width="16"/>  [Refragmented Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-metro-cop)  30000HP `↗` 200％ `☖` 200％  
+2 <img src="repo_img/combine_elite.png" width="16"/>  [Refragmented W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-w.f.-elite)  30000HP `↗` 100％ `☖` 200％  
+6 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  100000HP `☛` 100％ `➶` 100％ `↗` 130％ `☖` 180％  
+6 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  100000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+6 <img src="repo_img/combine_smg.png" width="16"/>  [Seaborn Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-metro-raider)  100000HP `☛` 100％ `➶` 100％ `↗` 175％ `☖` 200％  
+6 <img src="repo_img/combine_rifle.png" width="16"/>  [Seaborn W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-rifler)  100000HP `☛` 100％ `➶` 100％ `↗` 175％ `☖` 165％  
+6 <img src="repo_img/combine_pistol.png" width="16"/>  [W.F. Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-mage)  100000HP `☛` 100％ `➶` 100％ `↗` 175％ `☖` 200％  
+#### 3  
+Wave cash: $10000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Breach and Escape by Spencer Baggett [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/vhxis_battle.mp3)  
+6 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-acclaimed-swordsman)  100000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+always 1 <img src="./premedia_icons/tank.png" width="16"/>  [Merlton](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-merlton)  500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+6 <img src="repo_img/combine_pistol.png" width="16"/>  [W.F. Ekas Piloteer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ekas-piloteer)  100000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+6 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Extreme Knight Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-extreme-knight-giant)  200000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+6 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  60000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 70％  
+6 <img src="repo_img/chaos_insane.png" width="16"/>  [Chaos Insane](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-insane)  40000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  40000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  40000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+### Crystalized Warped Subjects
+_Encounter_  
+### Almagest Alien Tech
+_Encounter_  
+### Broken Gambing Machine
+_Encounter_  
+### Emergency Dispatch
+### Wish Fulfilled
+_Encounter_  
+### Safe House
+Only without key: Mazeat Falls  
+_Encounter_  
+### Strange Gateway
+Only with key: This is a stage set from gateways after battles, keep it named this way for all 5 floors  
+#### 1  
+Wave cash: $4000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tested by Life by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_4_loop.mp3)  
+11 <img src="./premedia_icons/demoknight.png" width="16"/>  [Champion](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-champion)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+11 <img src="repo_img/ds_guard.png" width="16"/>  [Seaborn Guard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-guard)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+11 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  700000HP `☖` 250％  
+3 <img src="repo_img/ds_vanguard.png" width="16"/>  [Seaborn Vanguard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-vanguard)  50000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+11 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Samurai](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-samurai)  30000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+15 <img src="repo_img/ds_specialist.png" width="16"/>  [Seaborn Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-specialist)  25000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+7 <img src="repo_img/ds_supporter.png" width="16"/>  [Seaborn Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-supporter)  35000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+3 <img src="repo_img/ds_saint.png" width="16"/>  [Saint Carmen](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-saint-carmen)  100000HP Normal Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 75％  
+always 1 <img src="./premedia_icons/scout.png" width="16"/>  [Eirasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eirasus)  600000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 114％  
+### Boons
+_Encounter_  
+## Palace of the Void
+6 rooms  
+Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Return to Wilderness by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme_distort_loop.mp3)  
+Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Return to Wilderness by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme_distort_loop.mp3)  
+### Bladedance survivors
+#### 1  
+Wave cash: $10000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+2 <img src="repo_img/spy_x10_main.png" width="16"/>  [X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-x10-spy-main)  350000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+1 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  1000000HP Boss `☛` 100％ `➶` 100％ `↗` 125％ `☖` 600％  
+4 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  350000HP Miniboss `☛` 100％ `➶` 100％ `↗` 105％ `☖` 250％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1000000HP `☖` 400％  
+6 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Ursus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ursus)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/scout.png" width="16"/>  [Voided Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-erasus)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+5 <img src="./premedia_icons/pyro.png" width="16"/>  [Aegir](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aegir)  70000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  35000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  60000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+8 <img src="repo_img/combine_pistol.png" width="16"/>  [W.F. Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-mage)  60000HP `☛` 100％ `➶` 100％ `↗` 114％ `☖` 500％  
+3 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-giant-swordsman)  350000HP Miniboss `☛` 100％ `➶` 100％ `↗` 150％ `☖` 350％  
+### Bladedance survivors!
+#### 1  
+Wave cash: $10000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+2 <img src="repo_img/spy_x10_main.png" width="16"/>  [X10 Spy Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-x10-spy-main)  350000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+1 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  1000000HP Boss `☛` 100％ `➶` 100％ `↗` 125％ `☖` 600％  
+4 <img src="repo_img/combine_gold.png" width="16"/>  [W.F. Golden Collos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-golden-collos)  350000HP Miniboss `☛` 100％ `➶` 100％ `↗` 105％ `☖` 250％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1000000HP `☖` 400％  
+6 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Ursus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ursus)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+6 <img src="./premedia_icons/scout.png" width="16"/>  [Voided Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-erasus)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 135％  
+5 <img src="./premedia_icons/pyro.png" width="16"/>  [Aegir](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aegir)  70000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+5 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  35000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  60000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+8 <img src="repo_img/combine_pistol.png" width="16"/>  [W.F. Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-mage)  60000HP `☛` 100％ `➶` 100％ `↗` 114％ `☖` 500％  
+3 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-giant-swordsman)  350000HP Miniboss `☛` 100％ `➶` 100％ `↗` 150％ `☖` 350％  
+### Rescued W.F. Soldiers
+#### 1  
+Wave cash: $10000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+always 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  4000000HP  
+4 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  60000HP Miniboss `☛` 100％ `➶` 100％ `↗` 68％ `☖` 70％  
+4 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  60000HP Miniboss `☛` 100％ `➶` 100％ `↗` 68％ `☖` 70％  
+3 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Extreme Knight Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-extreme-knight-giant)  350000HP Miniboss `☛` 100％ `➶` 100％ `↗` 68％ `☖` 75％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1000000HP `☖` 400％  
+6 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-acclaimed-swordsman)  80000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 75％  
+2 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  450000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 75％  
+6 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  60000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 200％  
+3 <img src="repo_img/combine_pistol.png" width="16"/>  [Voided Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-cop)  80000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 250％  
+3 <img src="repo_img/combine_pistol.png" width="16"/>  [Voided Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-cop)  80000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 250％  
+7 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  80000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 175％  
+6 <img src="repo_img/combine_rifle.png" width="16"/>  [Voided W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-rifler)  80000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 175％  
+3 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  50000HP `☛` 100％ `➶` 100％ `↗` 120％ `☖` 140％  
+### Rescued W.F. Soldiers!
+#### 1  
+Wave cash: $10000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+always 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  4000000HP  
+4 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  60000HP Miniboss `☛` 100％ `➶` 100％ `↗` 68％ `☖` 70％  
+4 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  60000HP Miniboss `☛` 100％ `➶` 100％ `↗` 68％ `☖` 70％  
+3 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Extreme Knight Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-extreme-knight-giant)  350000HP Miniboss `☛` 100％ `➶` 100％ `↗` 68％ `☖` 75％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1000000HP `☖` 400％  
+6 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Acclaimed Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-acclaimed-swordsman)  80000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 75％  
+2 <img src="./premedia_icons/medic.png" width="16"/>  [Ouroboros Ekas](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ouroboros-ekas)  450000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 75％  
+6 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  60000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 200％  
+3 <img src="repo_img/combine_pistol.png" width="16"/>  [Voided Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-cop)  80000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 250％  
+3 <img src="repo_img/combine_pistol.png" width="16"/>  [Voided Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-metro-cop)  80000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 250％  
+7 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  80000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 175％  
+6 <img src="repo_img/combine_rifle.png" width="16"/>  [Voided W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-rifler)  80000HP `☛` 100％ `➶` 100％ `↗` 68％ `☖` 175％  
+3 <img src="repo_img/chaos_mage.png" width="16"/>  [Chaos Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-mage)  50000HP `☛` 100％ `➶` 100％ `↗` 120％ `☖` 140％  
+### Unknown Taskforce
+#### 1  
+Wave cash: $10000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+always 1 <img src="repo_img/big_pipe.png" width="16"/>  [Bigpipe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bigpipe)  400000HP Miniboss Boss HealthScaling NukeImmunity `☖` 400％  
+5 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  40000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+5 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  20000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+3 <img src="./premedia_icons/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  50000HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1000000HP `☖` 400％  
+5 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  90000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+6 <img src="repo_img/victoria_antiarmor_infantry.png" width="16"/>  [Anti-Armor Infantry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-armor-infantry)  70000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+7 <img src="./premedia_icons/soldier.png" width="16"/>  [Braindead](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-braindead)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+7 <img src="repo_img/victoria_assaulter.png" width="16"/>  [Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-assaulter)  60000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+always 1 <img src="repo_img/knight.png" width="16"/>  [Harbringer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-harbringer)  400000HP Miniboss Boss HealthScaling NukeImmunity `☖` 400％  
+### Unknown Taskforce!
+#### 1  
+Wave cash: $10000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+always 1 <img src="repo_img/big_pipe.png" width="16"/>  [Bigpipe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bigpipe)  400000HP Miniboss Boss HealthScaling NukeImmunity `☖` 400％  
+5 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  40000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+5 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  20000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+3 <img src="./premedia_icons/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  50000HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1000000HP `☖` 400％  
+5 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  90000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+6 <img src="repo_img/victoria_antiarmor_infantry.png" width="16"/>  [Anti-Armor Infantry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-armor-infantry)  70000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+7 <img src="./premedia_icons/soldier.png" width="16"/>  [Braindead](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-braindead)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+7 <img src="repo_img/victoria_assaulter.png" width="16"/>  [Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-assaulter)  60000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+always 1 <img src="repo_img/knight.png" width="16"/>  [Harbringer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-harbringer)  400000HP Miniboss Boss HealthScaling NukeImmunity `☖` 400％  
+### Beyond Recognition
+#### 1  
+Wave cash: $10000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+always 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  20000000HP  
+7 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Ursus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ursus)  80000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 120％  
+7 <img src="./premedia_icons/soldier.png" width="16"/>  [Perro](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perro)  110000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 120％  
+2 <img src="./premedia_icons/sniper_sydneysleeper.png" width="16"/>  [Archosauria](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-archosauria)  60000HP Support `☛` 100％ `➶` 100％ `↗` 90％ `☖` 120％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1000000HP `☖` 400％  
+7 <img src="./premedia_icons/scout.png" width="16"/>  [Voided Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-erasus)  80000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 114％  
+7 <img src="./premedia_icons/engineer.png" width="16"/>  [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  80000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 125％  
+3 <img src="./premedia_icons/demoknight.png" width="16"/>  [Heavy Perisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-perisher)  300000HP Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 125％  
+1 <img src="./premedia_icons/engineer.png" width="16"/>  [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  1000000HP Miniboss Boss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 125％  
+9 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  70000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 200％  
+3 <img src="repo_img/swordsman.png" width="16"/>  [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  100000HP Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 220％  
+8 <img src="./premedia_icons/demo.png" width="16"/>  [Void Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-sprayer)  70000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 300％  
+### Beyond Recognition!
+#### 1  
+Wave cash: $10000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+always 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  20000000HP  
+7 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Ursus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ursus)  80000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 120％  
+7 <img src="./premedia_icons/soldier.png" width="16"/>  [Perro](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perro)  110000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 120％  
+2 <img src="./premedia_icons/sniper_sydneysleeper.png" width="16"/>  [Archosauria](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-archosauria)  60000HP Support `☛` 100％ `➶` 100％ `↗` 90％ `☖` 120％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1000000HP `☖` 400％  
+7 <img src="./premedia_icons/scout.png" width="16"/>  [Voided Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-erasus)  80000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 114％  
+7 <img src="./premedia_icons/engineer.png" width="16"/>  [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  80000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 125％  
+3 <img src="./premedia_icons/demoknight.png" width="16"/>  [Heavy Perisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-perisher)  300000HP Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 125％  
+1 <img src="./premedia_icons/engineer.png" width="16"/>  [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  1000000HP Miniboss Boss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 125％  
+9 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  70000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 200％  
+3 <img src="repo_img/swordsman.png" width="16"/>  [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  100000HP Miniboss `☛` 100％ `➶` 100％ `↗` 90％ `☖` 220％  
+8 <img src="./premedia_icons/demo.png" width="16"/>  [Void Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-sprayer)  70000HP `☛` 100％ `➶` 100％ `↗` 90％ `☖` 300％  
+### Mind Equals Controlled
+#### 1  
+Wave cash: $10000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+always 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  20000000HP  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1000000HP `☖` 400％  
+3 <img src="./premedia_icons/heavy.png" width="16"/>  [Biggun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-biggun-assisa)  100000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+7 <img src="./premedia_icons/scout.png" width="16"/>  [Cuttus Siccino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cuttus-siccino)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+3 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  70000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+10 <img src="./premedia_icons/scout.png" width="16"/>  [Eirasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eirasus)  70000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+4 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  90000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+7 <img src="repo_img/rifler.png" width="16"/>  [Armsa Manu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armsa-manu)  90000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+7 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Vaus Shaldus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-shaldus)  120000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+4 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Haltera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-haltera)  250000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+7 <img src="./premedia_icons/scout.png" width="16"/>  [Flaigus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flaigus)  60000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+5 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Absolutos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-absolutos)  50000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+10 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Selfam Scythus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-scythus)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+### Mind Equals Controlled!
+#### 1  
+Wave cash: $10000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+always 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  20000000HP  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1000000HP `☖` 400％  
+3 <img src="./premedia_icons/heavy.png" width="16"/>  [Biggun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-biggun-assisa)  100000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+7 <img src="./premedia_icons/scout.png" width="16"/>  [Cuttus Siccino](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-cuttus-siccino)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+3 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  70000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+10 <img src="./premedia_icons/scout.png" width="16"/>  [Eirasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eirasus)  70000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+4 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  90000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+7 <img src="repo_img/rifler.png" width="16"/>  [Armsa Manu](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armsa-manu)  90000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+7 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Vaus Shaldus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vaus-shaldus)  120000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+4 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Haltera](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-haltera)  250000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+7 <img src="./premedia_icons/scout.png" width="16"/>  [Flaigus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-flaigus)  60000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+5 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Absolutos](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-absolutos)  50000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+10 <img src="./premedia_icons/demoknight_samurai.png" width="16"/>  [Selfam Scythus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-selfam-scythus)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 90％  
+### Top Voided Elites
+#### 1  
+Wave cash: $10000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+always 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  4000000HP  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  ?  
+always 1 <img src="./premedia_icons/soldier_major_crits.png" width="16"/>  [Major Voided](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-voided)  800000HP Boss `☖` 90％  
+always 1 <img src="./premedia_icons/soldier_major_crits.png" width="16"/>  [Major Steam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-steam)  1200000HP Boss `☖` 130％  
+4 <img src="./premedia_icons/scout_stun.png" width="16"/>  [Aslan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aslan)  80000HP `☛` 100％ `➶` 100％ `↗` 110％ `☖` 10％ `⤡` 75％  
+4 <img src="./premedia_icons/scout_stun.png" width="16"/>  [Aslan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aslan)  80000HP `☛` 100％ `➶` 100％ `↗` 110％ `☖` 10％ `⤡` 75％  
+8 <img src="./premedia_icons/scout.png" width="16"/>  [Voided Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-erasus)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+8 <img src="./premedia_icons/engineer.png" width="16"/>  [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+5 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  70000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+10 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  25HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+7 <img src="./premedia_icons/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  60000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+7 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  60000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+2 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  310000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+2 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  310000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+### Top Voided Elites!
+#### 1  
+Wave cash: $10000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+always 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  4000000HP  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  ?  
+always 1 <img src="./premedia_icons/soldier_major_crits.png" width="16"/>  [Major Voided](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-voided)  800000HP Boss `☖` 90％  
+always 1 <img src="./premedia_icons/soldier_major_crits.png" width="16"/>  [Major Steam](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-major-steam)  1200000HP Boss `☖` 130％  
+4 <img src="./premedia_icons/scout_stun.png" width="16"/>  [Aslan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aslan)  80000HP `☛` 100％ `➶` 100％ `↗` 110％ `☖` 10％ `⤡` 75％  
+4 <img src="./premedia_icons/scout_stun.png" width="16"/>  [Aslan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aslan)  80000HP `☛` 100％ `➶` 100％ `↗` 110％ `☖` 10％ `⤡` 75％  
+8 <img src="./premedia_icons/scout.png" width="16"/>  [Voided Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-erasus)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+8 <img src="./premedia_icons/engineer.png" width="16"/>  [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+5 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  70000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+10 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  25HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+7 <img src="./premedia_icons/sniper.png" width="16"/>  [Void Particle](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-particle)  60000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+7 <img src="./premedia_icons/soldier_backup.png" width="16"/>  [Sacraficer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sacraficer)  60000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+2 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  310000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+2 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Blobbing Monster](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blobbing-monster)  310000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+### Shop
+Only without key: Despair  
+_Encounter_  
+#### 1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+15 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-fast-zombie)  300000HP `☛` 100％ `➶` 100％ `↗` 120％ `☖` 1600％  
+15 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Refragmented Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-fast-zombie)  50000HP `☛` 100％ `➶` 100％ `↗` 120％ `☖` 800％  
+1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  3000000HP Boss `☛` 100％ `➶` 100％ `↗` 200％ `☖` 1250％  
+1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  3000000HP Boss `☛` 100％ `➶` 100％ `↗` 200％ `☖` 1250％  
+1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  3000000HP Boss `☛` 100％ `➶` 100％ `↗` 50％ `☖` 1250％  
+### Library of Lixandria
+_Encounter_  
+### Unknown Computer
+_Encounter_  
+### Wish Fulfilled
+_Encounter_  
+### Safe House
+Only without key: Mazeat Falls  
+_Encounter_  
+### Strange Gateway
+Only with key: This is a stage set from gateways after battles, keep it named this way for all 5 floors  
+#### 1  
+Wave cash: $5000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+always 1 <img src="repo_img/big_pipe.png" width="16"/>  [Bigpipe](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-bigpipe)  400000HP Miniboss Boss HealthScaling NukeImmunity `☖` 400％  
+5 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  40000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+5 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  20000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+3 <img src="./premedia_icons/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  50000HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1000000HP `☖` 400％  
+5 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  90000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+6 <img src="repo_img/victoria_antiarmor_infantry.png" width="16"/>  [Anti-Armor Infantry](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-armor-infantry)  70000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+7 <img src="./premedia_icons/soldier.png" width="16"/>  [Braindead](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-braindead)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+7 <img src="repo_img/victoria_assaulter.png" width="16"/>  [Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-assaulter)  60000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 130％  
+always 1 <img src="repo_img/knight.png" width="16"/>  [Harbringer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-harbringer)  400000HP Miniboss Boss HealthScaling NukeImmunity `☖` 400％  
+### We Are Fractured
+Only with key: Rift of Fractured  
+#### 1  
+Wave cash: $15000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> EXCELSIOR OST: Malicemaker - Mother Fight by RENREN [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/rogue3_middle_battle.mp3)  
+always 1 <img src="repo_img/flowering_darkness.png" width="16"/>  [W.F. Flowering Darkness](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-flowering-darkness)  2000000HP Miniboss Boss `☖` 60％  
+5 <img src="repo_img/swordsman.png" width="16"/>  [W.F. Raging Blader](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-raging-blader)  60000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 65％  
+9 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  80000HP `☛` 100％ `➶` 100％ `↗` 150％ `☖` 600％  
+9 <img src="repo_img/combine_smg.png" width="16"/>  [Metro Raider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-raider)  80000HP `☛` 100％ `➶` 100％ `↗` 150％ `☖` 600％  
+5 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Giant Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-giant-swordsman)  300000HP Miniboss `☛` 100％ `➶` 100％ `↗` 150％ `☖` 400％  
+7 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-swordsman)  100000HP `☛` 100％ `➶` 100％ `↗` 150％ `☖` 400％  
+2 <img src="repo_img/combine_overlord.png" width="16"/>  [W.F. Overlord](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-overlord)  200000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+9 <img src="repo_img/combine_pistol.png" width="16"/>  [W.F. Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-mage)  100000HP `☛` 100％ `➶` 100％ `↗` 120％ `☖` 800％  
+5 <img src="repo_img/combine_pistol.png" width="16"/>  [W.F. Ekas Piloteer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ekas-piloteer)  100000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 75％  
+5 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. Extreme Knight Giant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-extreme-knight-giant)  300000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 95％  
+8 <img src="repo_img/combine_rifle.png" width="16"/>  [Seaborn W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-rifler)  90000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="repo_img/combine_shotgun.png" width="16"/>  [W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-shotgunner)  60000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 500％  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+8 <img src="./premedia_icons/demoknight.png" width="16"/>  [W.F. DDT](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-ddt)  70000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+9 <img src="repo_img/combine_elite.png" width="16"/>  [Seaborn W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-w.f.-elite)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 175％  
+9 <img src="repo_img/combine_elite.png" width="16"/>  [W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-elite)  80000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+### Gateway
+#### 1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  750000HP  
+15 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  90000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+15 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  150000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+## The Throne
+5 rooms  
+Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/medieval\_raid/special\_mutation/incomming\_boss\_wait\_scary.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/special_mutation/incomming_boss_wait_scary.mp3)  
+Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/medieval\_raid/special\_mutation/incomming\_boss\_wait\_scary.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/special_mutation/incomming_boss_wait_scary.mp3)  
+### Shop
+Only without key: Despair  
+_Encounter_  
+#### 1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+15 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-fast-zombie)  300000HP `☛` 100％ `➶` 100％ `↗` 120％ `☖` 1600％  
+15 <img src="repo_img/norm_fast_zombie.png" width="16"/>  [Refragmented Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-fast-zombie)  50000HP `☛` 100％ `➶` 100％ `↗` 120％ `☖` 800％  
+1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  3000000HP Boss `☛` 100％ `➶` 100％ `↗` 200％ `☖` 1250％  
+1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  3000000HP Boss `☛` 100％ `➶` 100％ `↗` 200％ `☖` 1250％  
+1 <img src="repo_img/grigori.png" width="16"/>  [Xeno Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-father-grigori)  3000000HP Boss `☛` 100％ `➶` 100％ `↗` 50％ `☖` 1250％  
+### Wish Fulfilled
+_Encounter_  
+### Encounter
+_Encounter_  
+### Seaborn Enslaved!
+#### 1  
+Wave cash: $12000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> God Less by НебоScrub [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/floor_6_battle.mp3)  
+always 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  6000000HP  
+8 <img src="repo_img/ds_soldier.png" width="16"/>  [Seaborn Soldier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-soldier)  350000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+8 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  400000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+1 <img src="repo_img/ds_pyro.png" width="16"/>  [Seaborn Pyro](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-pyro)  1500000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 1000％ `⤡` 125％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1800000HP `☖` 500％  
+8 <img src="repo_img/ds_scout.png" width="16"/>  [Seaborn Scout](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-scout)  300000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+5 <img src="repo_img/ds_reefbreaker.png" width="16"/>  [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  450000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+2 <img src="repo_img/ds_brandguide.png" width="16"/>  [Nethersea Brandguider](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-brandguider)  1000000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+4 <img src="repo_img/ds_reefbreaker.png" width="16"/>  [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  450000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+8 <img src="repo_img/ds_predator.png" width="16"/>  [Nethersea Predator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-predator)  300000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+8 <img src="repo_img/ds_sniper.png" width="16"/>  [Seaborn Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-sniper)  300000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+8 <img src="repo_img/ds_spy.png" width="16"/>  [Seaborn Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-spy)  300000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+8 <img src="repo_img/ds_knight.png" width="16"/>  [Armorless Union Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-armorless-union-knight)  300000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+### Voided Superior's!
+#### 1  
+Wave cash: $12000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> God Less by НебоScrub [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/floor_6_battle.mp3)  
+always 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  6000000HP  
+8 <img src="./premedia_icons/soldier.png" width="16"/>  [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voids-offspring)  150000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+8 <img src="./premedia_icons/scout.png" width="16"/>  [Voided Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-erasus)  250000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 250％  
+4 <img src="./premedia_icons/soldier_conch.png" width="16"/>  [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  800000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1800000HP `☖` 500％  
+8 <img src="./premedia_icons/heavy_gru.png" width="16"/>  [Void Carrier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-carrier)  300000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 800％  
+8 <img src="repo_img/heavy_psychic.png" width="16"/>  [Void Ixufan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-ixufan)  300000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+always 1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  150000HP Miniboss Boss  
+3 <img src="./premedia_icons/engineer.png" width="16"/>  [Brooding Petra](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brooding-petra)  1000000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 50％  
+4 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  200000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 500％  
+6 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Voided Expidonsan Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-cleaner)  250000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 400％  
+4 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  150000HP <mark>Support</mark> `☛` 100％ `➶` 100％ `↗` 100％ `☖` 800％  
+1 <img src="repo_img/swordsman.png" width="16"/>  [Void Encasualtor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-encasualtor)  2000000HP Miniboss Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+### Expert Warpers!
+#### 1  
+Wave cash: $12000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> God Less by НебоScrub [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/floor_6_battle.mp3)  
+always 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  6000000HP  
+8 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Ursus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ursus)  200000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+8 <img src="./premedia_icons/scout.png" width="16"/>  [Voided Erasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-erasus)  200000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="repo_img/heavy_heal_intertius_1.png" width="16"/>  [Arctic Mage](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-arctic-mage)  700000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1800000HP `☖` 500％  
+8 <img src="./premedia_icons/soldier_conch.png" width="16"/>  [Total Growth](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-total-growth)  700000HP Miniboss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+12 <img src="./premedia_icons/soldier.png" width="16"/>  [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voids-offspring)  150000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="./premedia_icons/demo.png" width="16"/>  [Void Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-sprayer)  200000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Freezing Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-freezing-cleaner)  200000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="./premedia_icons/demo.png" width="16"/>  [Void Sprayer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-void-sprayer)  200000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="./premedia_icons/sniper.png" width="16"/>  [Winter Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-winter-sniper)  200000HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+6 <img src="./premedia_icons/engineer.png" width="16"/>  [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  250000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+12 <img src="./premedia_icons/engineer.png" width="16"/>  [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  200000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 175％  
+12 <img src="./premedia_icons/soldier.png" width="16"/>  [Void's Offspring](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voids-offspring)  150000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+1 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Liberi](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-liberi)  200000HP Boss  
+### Hitman III!
+#### 1  
+Wave cash: $12000  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> God Less by НебоScrub [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/floor_6_battle.mp3)  
+always 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  6000000HP  
+4 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  100000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+4 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  100000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+3 <img src="./premedia_icons/sniper_sydneysleeper.png" width="16"/>  [Archosauria](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-archosauria)  150000HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  1800000HP `☖` 500％  
+8 <img src="repo_img/ds_spy.png" width="16"/>  [Seaborn Spy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-spy)  300000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+8 <img src="repo_img/ds_specialist.png" width="16"/>  [Seaborn Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-specialist)  300000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+always 1 <img src="repo_img/combine_elite.png" width="16"/>  [3650](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-3650)  800000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
+3 <img src="./premedia_icons/sniper_sydneysleeper.png" width="16"/>  [Archosauria](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-archosauria)  150000HP Support `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="repo_img/victoria_ambusher.png" width="16"/>  [Brassbunker Ambusher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brassbunker-ambusher)  200000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+8 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Repulsor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-repulsor)  250000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+6 <img src="./premedia_icons/engineer.png" width="16"/>  [Voided Expidonsan Container](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-container)  250000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 200％  
+always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-signaller)  150000HP Support Outline `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
+8 <img src="repo_img/ds_specialist.png" width="16"/>  [Seaborn Specialist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-specialist)  300000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+always 1 <img src="repo_img/mb_phantom.png" width="16"/>  [Phantom Knight](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-phantom-knight)  1000000HP Boss `☛` 100％ `➶` 100％ `↗` 185％ `☖` 150％  
+### Gateway
+#### 1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Robert Wolf - Tried by Souls by Hypergraph [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/bat_rouge3_5_loop.mp3)  
+1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  750000HP  
+15 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  90000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+15 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  150000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
+## Bizarre History
+4 rooms  
+Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup23.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
+Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup23.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
+### Versus Saxton Hale
+#### 1  
+Wave cash: $1  
+always 1 <img src="repo_img/void_gate.png" width="16"/>  Random Boss  9000000HP Miniboss Boss `☖` 200％  
+### Gun Game
+#### 1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}Metal Gear Rising [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}The Only Thing I Know For Real [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness_2.mp3)  
+10 <img src="./premedia_icons/soldier.png" width="16"/>  [Perfected Aperture Demolisher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-demolisher)  200000HP `☖` 300％  
+10 <img src="./premedia_icons/sniper_bow.png" width="16"/>  [Perfected Aperture Huntsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-huntsman)  200000HP `☖` 100％  
+10 <img src="./premedia_icons/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  200000HP Support `☖` 120％  
+10 <img src="./premedia_icons/soldier.png" width="16"/>  [Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-rocketeer)  200000HP `☖` 500％  
+10 <img src="./premedia_icons/demo.png" width="16"/>  [Sea-Xploder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sea-xploder)  200000HP `☖` 200％  
+#### 2  
+Wave cash: $1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}Metal Gear Rising [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}The Only Thing I Know For Real [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness_2.mp3)  
+10 <img src="repo_img/victoria_pulverizer.png" width="16"/>  [Pulverizer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pulverizer)  200000HP `☖` 200％  
+10 <img src="./premedia_icons/demo.png" width="16"/>  [Perfected Aperture Devastator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-devastator)  200000HP `☖` 200％  
+10 <img src="repo_img/victoria_ambusher.png" width="16"/>  [Brassbunker Ambusher](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-brassbunker-ambusher)  200000HP `☖` 200％  
+10 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-elitus)  200000HP `☖` 300％  
+10 <img src="./premedia_icons/heavy.png" width="16"/>  [Biggun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-biggun-assisa)  100000HP `↗` 120％ `☖` 165％  
+### Super Zombie Fortress
+#### 1  
+Wave cash: $1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/rogue3/gamemode\_zombies.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_zombies.mp3)  
+6 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scout-assaulter)  350000HP `☖` 600％  
+6 <img src="./premedia_icons/soldier.png" width="16"/>  [Soldier Minion](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-minion)  350000HP `☖` 600％  
+6 <img src="./premedia_icons/pyro.png" width="16"/>  [Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-pyro-main)  350000HP Miniboss `☖` 300％ `⤡` 80％  
+6 <img src="./premedia_icons/demoknight.png" width="16"/>  [Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-demoknight-main)  350000HP `☖` 600％  
+6 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-brawler)  350000HP `☖` 600％  
+6 <img src="./premedia_icons/engineer.png" width="16"/>  [Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-engineer-deconstructor)  350000HP `☖` 600％  
+6 <img src="repo_img/medic_main.png" width="16"/>  [Battle Medic Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-battle-medic-main)  350000HP `☖` 300％  
+6 <img src="./premedia_icons/sniper.png" width="16"/>  [Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniper-main)  350000HP `☖` 600％  
+6 <img src="./premedia_icons/spy.png" width="16"/>  [Spy Trickstabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spy-trickstabber)  350000HP `☖` 600％  
+6 <img src="./premedia_icons/scout_bat.png" width="16"/>  [Scout Assaulter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-scout-assaulter)  350000HP `☖` 600％  
+6 <img src="./premedia_icons/soldier.png" width="16"/>  [Soldier Minion](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-minion)  350000HP `☖` 600％  
+6 <img src="./premedia_icons/pyro.png" width="16"/>  [Giant Pyro Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-giant-pyro-main)  350000HP Miniboss `☖` 600％ `⤡` 80％  
+6 <img src="./premedia_icons/demoknight.png" width="16"/>  [Demoknight Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-demoknight-main)  350000HP `☖` 600％  
+6 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Heavy Brawler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-heavy-brawler)  350000HP `☖` 600％  
+6 <img src="./premedia_icons/engineer.png" width="16"/>  [Engineer Deconstructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-engineer-deconstructor)  350000HP `☖` 600％  
+6 <img src="repo_img/medic_main.png" width="16"/>  [Battle Medic Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-battle-medic-main)  350000HP `☖` 300％  
+6 <img src="./premedia_icons/sniper.png" width="16"/>  [Sniper Main](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniper-main)  350000HP `☖` 600％  
+6 <img src="./premedia_icons/spy.png" width="16"/>  [Spy Trickstabber](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-spy-trickstabber)  350000HP `☖` 600％  
+always 1 <img src="repo_img/mb_l4dtank.png" width="16"/>  [L4D2 Tank](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-l4d2-tank)  2000000HP Boss `☖` 600％  
+### Class Warfare
+#### 1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}Metal Gear Rising [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}The Only Thing I Know For Real [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness_2.mp3)  
+5 <img src="repo_img/speedy_adivus.png" width="16"/>  [Speedus Adivus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-speedus-adivus)  150000HP `☖` 300％  
+5 <img src="repo_img/sniponeers.png" width="16"/>  [Sniponeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sniponeer)  150000HP `☖` 300％  
+5 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Repulsor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-repulsor)  150000HP `☖` 400％  
+5 <img src="./premedia_icons/scout.png" width="16"/>  [Perfected Aperture Combatant](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-combatant)  150000HP `☖` 300％  
+#### 2  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}Metal Gear Rising [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}The Only Thing I Know For Real [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness_2.mp3)  
+5 <img src="./premedia_icons/soldier.png" width="16"/>  [Braindead](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-braindead)  150000HP `☖` 500％  
+5 <img src="./premedia_icons/soldier.png" width="16"/>  [Perro](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perro)  200000HP `☖` 200％  
+5 <img src="./premedia_icons/soldier.png" width="16"/>  [Soldier Rocketeer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-soldier-rocketeer)  150000HP `☖` 600％  
+5 <img src="repo_img/ds_soldier.png" width="16"/>  [Seaborn Soldier](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-soldier)  150000HP `☖` 300％  
+#### 3  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}Metal Gear Rising [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}The Only Thing I Know For Real [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness_2.mp3)  
+5 <img src="repo_img/victoria_pulverizer.png" width="16"/>  [Pulverizer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-pulverizer)  150000HP `☖` 200％  
+5 <img src="./premedia_icons/pyro.png" width="16"/>  [Aegir](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aegir)  150000HP `☖` 200％  
+5 <img src="repo_img/ds_pyro.png" width="16"/>  [Seaborn Pyro](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-pyro)  150000HP `☖` 300％  
+5 <img src="repo_img/pyro_freeze_1.png" width="16"/>  [Freezing Cleaner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-freezing-cleaner)  150000HP `☖` 200％  
+#### 4  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}Metal Gear Rising [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}The Only Thing I Know For Real [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness_2.mp3)  
+5 <img src="./premedia_icons/demo.png" width="16"/>  [Perfected Aperture Devastator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-devastator)  150000HP `☖` 200％  
+5 <img src="./premedia_icons/demoknight.png" width="16"/>  [Ega Bunar](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-ega-bunar)  100000HP `☖` 300％  
+5 <img src="./premedia_icons/demoknight.png" width="16"/>  [Runover](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-runover)  150000HP `☖` 400％  
+5 <img src="repo_img/ds_demo.png" width="16"/>  [Seaborn Demoman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-demoman)  100000HP `☖` 1200％  
+#### 5  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}Metal Gear Rising [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}The Only Thing I Know For Real [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness_2.mp3)  
+5 <img src="repo_img/ds_heavy.png" width="16"/>  [Seaborn Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-heavy)  200000HP `☖` 250％  
+5 <img src="./premedia_icons/heavy_champ.png" width="16"/>  [Khazaan](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-khazaan)  150000HP `☖` 300％  
+5 <img src="repo_img/victoria_mowdown.png" width="16"/>  [Mowdown](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mowdown)  200000HP Miniboss `↗` 150％ `☖` 300％  
+5 <img src="./premedia_icons/heavy.png" width="16"/>  [Biggun Assisa](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-biggun-assisa)  100000HP `↗` 150％ `☖` 300％  
+#### 6  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}Metal Gear Rising [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}The Only Thing I Know For Real [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness_2.mp3)  
+3 <img src="./premedia_icons/engineer.png" width="16"/>  [Aperture Builder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-builder)  100000HP <mark>Support</mark> `☖` 150％  
+5 <img src="./premedia_icons/engineer.png" width="16"/>  [Vulpo](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-vulpo)  150000HP `☖` 200％  
+5 <img src="repo_img/victoria_mechafist.png" width="16"/>  [Mechafist](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-mechafist)  150000HP `☖` 300％  
+5 <img src="./premedia_icons/scout_stun_armored.png" width="16"/>  [Enega Kapus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-enega-kapus)  150000HP `☖` 700％  
+#### 7  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}Metal Gear Rising [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}The Only Thing I Know For Real [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness_2.mp3)  
+5 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Morato](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-morato)  150000HP `☖` 300％  
+5 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Hia Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hia-expidonsan-rejuvinator)  150000HP Miniboss `☖` 150％  
+5 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Voided Expidonsan Rejuvinator](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-expidonsan-rejuvinator)  150000HP Miniboss `↗` 50％ `☖` 200％  
+5 <img src="./premedia_icons/medic_uber.png" width="16"/>  [Aperture Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-aperture-supporter)  150000HP `☖` 200％  
+6 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Morato](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-morato)  150000HP `☖` 200％  
+#### 8  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}Metal Gear Rising [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}The Only Thing I Know For Real [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness_2.mp3)  
+6 <img src="./premedia_icons/sniper.png" width="16"/>  [Winter Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-winter-sniper)  100000HP Support `☖` 200％  
+6 <img src="./premedia_icons/sniper.png" width="16"/>  [Anarchist Enforcer](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anarchist-enforcer)  100000HP Support `☖` 200％  
+6 <img src="./premedia_icons/sniper_sydneysleeper.png" width="16"/>  [Archosauria](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-archosauria)  100000HP Support `☖` 200％  
+6 <img src="./premedia_icons/sniper.png" width="16"/>  [Perfected Aperture Sniper](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-aperture-sniper)  100000HP Support `☖` 200％  
+#### 9  
+Wave cash: $1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}Metal Gear Rising [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}The Only Thing I Know For Real [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness_2.mp3)  
+6 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico)  100000HP <mark>Support</mark> `☖` 600％  
+6 <img src="./premedia_icons/spy.png" width="16"/>  [Voided Diversionistico](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-diversionistico)  100000HP <mark>Support</mark> `☖` 600％  
+6 <img src="./premedia_icons/spy.png" width="16"/>  [Diversionistico Elitus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-diversionistico-elitus)  100000HP <mark>Support</mark> `☖` 250％  
+6 <img src="./premedia_icons/spy.png" width="16"/>  [Hitman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-hitman)  100000HP `☖` 250％  
+### Randomizer
+#### 1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}Metal Gear Rising [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}The Only Thing I Know For Real [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness_2.mp3)  
+40 <img src="repo_img/unknown.png" width="16"/>  [Randomizer!](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-randomizer!)  175000HP `☖` 300％  
+#### 2  
+Wave cash: $1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}Metal Gear Rising [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness.mp3)  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> {redsunsecond}Red Sun |  by {redsunsecond}The Only Thing I Know For Real [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_madness_2.mp3)  
+45 <img src="repo_img/unknown.png" width="16"/>  [Randomizer!](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-randomizer!)  175000HP `☖` 300％  
+### Slender Fortress
+#### 1  
+Wave cash: $1  
+<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/rogue3/gamemode\_slender.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/gamemode_slender.mp3)  
+always 1 <img src="./premedia_icons/heavy.png" width="16"/>  [Refragmented Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-heavy)  100HP `☛` 0％ `➶` 0％ `↗` 0％ `☖` 0％  
+always 1 <img src="./premedia_icons/heavy.png" width="16"/>  [Refragmented Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-heavy)  100HP `☛` 0％ `➶` 0％ `↗` 0％ `☖` 0％  
+always 1 <img src="./premedia_icons/heavy.png" width="16"/>  [Refragmented Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-heavy)  100HP `☛` 0％ `➶` 0％ `↗` 0％ `☖` 0％  
+always 1 <img src="./premedia_icons/heavy.png" width="16"/>  [Refragmented Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-heavy)  100HP `☛` 0％ `➶` 0％ `↗` 0％ `☖` 0％  
+always 1 <img src="./premedia_icons/heavy.png" width="16"/>  [Refragmented Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-heavy)  100HP `☛` 0％ `➶` 0％ `↗` 0％ `☖` 0％  
+always 1 <img src="./premedia_icons/heavy.png" width="16"/>  [Refragmented Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-heavy)  100HP `☛` 0％ `➶` 0％ `↗` 0％ `☖` 0％  
+always 1 <img src="./premedia_icons/heavy.png" width="16"/>  [Refragmented Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-heavy)  100HP `☛` 0％ `➶` 0％ `↗` 0％ `☖` 0％  
+always 1 <img src="./premedia_icons/heavy.png" width="16"/>  [Refragmented Heavy](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-heavy)  100HP `☛` 0％ `➶` 0％ `↗` 0％ `☖` 0％  
+1   [W.F. Subject](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-subject)  666666666666HP `↗` 80％ `☖` 10000％  
+1   [W.F. Subject](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-subject)  666666666666HP `↗` 80％ `☖` 10000％  
+always 1   [Machina Waldch](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-machina-waldch)  666666666666HP `☛` 0％ `➶` 0％ `↗` 100％ `☖` 10000％  
+1   [Corrupted Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-corrupted-father-grigori)  6666666HP `☛` 0％ `➶` 0％ `↗` 102％ `☖` 10000％  
+1   [Corrupted Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-corrupted-father-grigori)  6666666HP `☛` 0％ `➶` 0％ `↗` 100％ `☖` 10000％  
+### Zombie Riot
+#### 1  
+always 1 <img src="repo_img/blitzkrieg.png" width="16"/>  [Blitzkrieg](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-blitzkrieg)  21500000HP  
+#### 2  
+always 1 <img src="repo_img/sensal_raid.png" width="16"/>  [Sensal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-sensal)  25000000HP Miniboss Crits  
+#### 3  
+Wave cash: $1  
+always 1 <img src="repo_img/nemal_1.png" width="16"/>  [Nemal](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nemal)  30000000HP Miniboss Crits  
