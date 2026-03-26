@@ -3,6 +3,7 @@
 - [Curses](#Curses)  
 - [Artifacts](#Artifacts)  
 - [Floors](#Floors)  
+    0. Darkwood  
     - [Bad Water](#bad-water)  
     - [Town Center](#town-center)  
     - [Demon Box](#demon-box)  
@@ -10,6 +11,7 @@
     - [False Information](#false-information)  
     - [Lost Villager](#lost-villager)  
     - [Emergency Dispatch](#emergency-dispatch)  
+    1. Anura  
     - [Jumping Jacks](#jumping-jacks)  
     - [Jumping Jacks!](#jumping-jacks!)  
     - [Not so Missunderstood](#not-so-missunderstood)  
@@ -30,6 +32,7 @@
     - [Emergency Dispatch](#emergency-dispatch)  
     - [Wish Fulfilled](#wish-fulfilled)  
     - [Shop](#shop)  
+    2. Underground  
     - [Barricade](#barricade)  
     - [Barricade!](#barricade!)  
     - [Into The Shed](#into-the-shed)  
@@ -50,6 +53,7 @@
     - [Emergency Dispatch](#emergency-dispatch)  
     - [Wish Fulfilled](#wish-fulfilled)  
     - [Shop](#shop)  
+    3. Anchordeep  
     - [Pre-Heated Oven](#pre-heated-oven)  
     - [Pre-Heated Oven!](#pre-heated-oven!)  
     - [Pre-Heated Oven?](#pre-heated-oven?)  
@@ -80,6 +84,7 @@
     - [Emergency Dispatch](#emergency-dispatch)  
     - [Wish Fulfilled](#wish-fulfilled)  
     - [Shop](#shop)  
+    4. Silk Cradle  
     - [Das Concrete](#das-concrete)  
     - [Das Concrete!](#das-concrete!)  
     - [Machine Works](#machine-works)  
@@ -105,14 +110,17 @@
     - [Emergency Dispatch](#emergency-dispatch)  
     - [Wish Fulfilled](#wish-fulfilled)  
     - [Shop](#shop)  
+    5. The Void  
     - [Clashing Colors](#clashing-colors)  
     - [Age Cheats](#age-cheats)  
     - [The Old The New](#the-old-the-new)  
     - [Shop](#shop)  
     - [Wish Fulfilled](#wish-fulfilled)  
+    6. Ruina  
     - [Chaos Ruinian](#chaos-ruinian)  
     - [The Irritated Soldiers](#the-irritated-soldiers)  
     - [Hiding Ruinian](#hiding-ruinian)  
+
 Starting cash: $700  
 
 $$ \textbf{ Compass and Map } $$
@@ -767,7 +775,7 @@ $$
 \color{red}Enemies \space receive \space +30％ \space health \space and \space +20％ \space damage
 $$  
 # Floors
-## Darkwood
+## 0. Darkwood
 3 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pilgrim's Passage by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/pilgrimspassage.mp3)  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> The Night by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/thenight.mp3)  
@@ -856,7 +864,7 @@ always 1 <img src="repo_img/victoria_signaller.png" width="16"/>  [Signaller](ht
 _Encounter_  
 ### Emergency Dispatch
 _Encounter_  
-## Anura
+## 1. Anura
 4 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Pilgrim's Passage by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/pilgrimspassage.mp3)  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> The Night by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/thenight.mp3)  
@@ -1173,7 +1181,7 @@ _Encounter_
 10 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-torsoless-headcrab-zombie)  2500HP `☛` 100％ `➶` 100％ `↗` 160％ `☖` 200％  
 4 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  37500HP Miniboss `☛` 100％ `➶` 100％ `↗` 160％ `☖` 200％  
 1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  75000HP Boss `☛` 100％ `➶` 70％ `↗` 229％ `☖` 250％  
-## Underground
+## 2. Underground
 4 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Temple by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/temple.mp3)  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> The Night by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/thenight.mp3)  
@@ -1458,7 +1466,7 @@ _Encounter_
 #### 1  
 <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Heket by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/heket.mp3)  
 1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  1000000HP Boss `☛` 100％ `➶` 100％ `↗` 50％ `☖` 750％  
-## Anchordeep
+## 3. Anchordeep
 4 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Sacrifice by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/sacrifice.mp3)  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> The Night by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/thenight.mp3)  
@@ -1877,7 +1885,7 @@ _Encounter_
 10 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-torsoless-headcrab-zombie)  50000HP `☛` 100％ `➶` 100％ `↗` 300％ `☖` 400％  
 4 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  600000HP Miniboss `☛` 100％ `➶` 100％ `↗` 200％ `☖` 400％  
 1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  1000000HP Boss `☛` 100％ `➶` 100％ `↗` 300％ `☖` 1000％  
-## Silk Cradle
+## 4. Silk Cradle
 5 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Sacrifice by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/sacrifice.mp3)  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> The Night by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/thenight.mp3)  
@@ -2251,7 +2259,7 @@ _Encounter_
 10 <img src="repo_img/norm_headcrab_zombie.png" width="16"/>  [Torsoless Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-torsoless-headcrab-zombie)  50000HP `☛` 100％ `➶` 100％ `↗` 300％ `☖` 400％  
 4 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Fortified Giant Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-fortified-giant-poison-zombie)  600000HP Miniboss `☛` 100％ `➶` 100％ `↗` 200％ `☖` 400％  
 1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  1000000HP Boss `☛` 100％ `➶` 100％ `↗` 300％ `☖` 1000％  
-## The Void
+## 5. The Void
 4 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Midas by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/midas.mp3)  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Midas by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/midas.mp3)  
@@ -2354,7 +2362,7 @@ _Encounter_
 1 <img src="repo_img/grigori.png" width="16"/>  [Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-father-grigori)  1000000HP Boss `☛` 100％ `➶` 100％ `↗` 300％ `☖` 1000％  
 ### Wish Fulfilled
 _Encounter_  
-## Ruina
+## 6. Ruina
 4 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Enlightenment by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/enlightenment.mp3)  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Enlightenment by River Boy [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/forest_rogue/enlightenment.mp3)  

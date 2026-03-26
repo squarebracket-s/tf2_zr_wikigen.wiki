@@ -3,6 +3,7 @@
 - [Curses](#Curses)  
 - [Artifacts](#Artifacts)  
 - [Floors](#Floors)  
+    0. Ruin  
     - [Cloned Subjects](#cloned-subjects)  
     - [Cloned Subjects!](#cloned-subjects!)  
     - [Shipment Deliviered](#shipment-deliviered)  
@@ -21,6 +22,7 @@
     - [Poisoned Water](#poisoned-water)  
     - [Lone Health](#lone-health)  
     - [Strange Gateway](#strange-gateway)  
+    1. Whatever is Left  
     - [Looters Keepers](#looters-keepers)  
     - [Looters Keepers!](#looters-keepers!)  
     - [Unknown Army](#unknown-army)  
@@ -43,6 +45,7 @@
     - [Safe House](#safe-house)  
     - [Prophecy](#prophecy)  
     - [Strange Gateway](#strange-gateway)  
+    2. Behind The Curtains  
     - [Gate Persuers](#gate-persuers)  
     - [Gate Persuers!](#gate-persuers!)  
     - [Bladedance Animated](#bladedance-animated)  
@@ -66,6 +69,7 @@
     - [Safe House](#safe-house)  
     - [Strange Gateway](#strange-gateway)  
     - [Gateway](#gateway)  
+    3. More Research  
     - [Almagest Security?](#almagest-security?)  
     - [Almagest Security?!](#almagest-security?!)  
     - [Automatic Defenses](#automatic-defenses)  
@@ -90,6 +94,7 @@
     - [Safe House](#safe-house)  
     - [Strange Gateway](#strange-gateway)  
     - [Boons](#boons)  
+    4. Palace of the Void  
     - [Bladedance survivors](#bladedance-survivors)  
     - [Bladedance survivors!](#bladedance-survivors!)  
     - [Rescued W.F. Soldiers](#rescued-w.f.-soldiers)  
@@ -110,6 +115,7 @@
     - [Strange Gateway](#strange-gateway)  
     - [We Are Fractured](#we-are-fractured)  
     - [Gateway](#gateway)  
+    5. The Throne  
     - [Shop](#shop)  
     - [Wish Fulfilled](#wish-fulfilled)  
     - [Encounter](#encounter)  
@@ -118,6 +124,7 @@
     - [Expert Warpers!](#expert-warpers!)  
     - [Hitman III!](#hitman-iii!)  
     - [Gateway](#gateway)  
+    6. Bizarre History  
     - [Versus Saxton Hale](#versus-saxton-hale)  
     - [Gun Game](#gun-game)  
     - [Super Zombie Fortress](#super-zombie-fortress)  
@@ -125,6 +132,7 @@
     - [Randomizer](#randomizer)  
     - [Slender Fortress](#slender-fortress)  
     - [Zombie Riot](#zombie-riot)  
+
 Starting cash: $700  
 
 $$ \textbf{ Rift Level 1 } $$
@@ -1323,7 +1331,7 @@ $$
 \color{red}Enemies \space receive \space +30％ \space health \space and \space +20％ \space damage
 $$  
 # Floors
-## Ruin
+## 0. Ruin
 4 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Silverfrost Frontier by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme1.mp3)  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Silverfrost Frontier by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme1.mp3)  
@@ -1509,7 +1517,7 @@ Wave cash: $1000
 2 <img src="repo_img/combine_pistol.png" width="16"/>  [Refragmented Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-refragmented-metro-cop)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
 3 <img src="./premedia_icons/engineer.png" width="16"/>  [Beacon Constructor](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-beacon-constructor)  1500HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 120％  
 1 <img src="repo_img/grigori.png" width="16"/>  [Perfected Father Grigori](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-perfected-father-grigori)  10000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
-## Whatever is Left
+## 1. Whatever is Left
 5 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Silverfrost Frontier by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme1.mp3)  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Silverfrost Frontier by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme1.mp3)  
@@ -1772,7 +1780,7 @@ Wave cash: $2000
 8 <img src="repo_img/combine_pistol.png" width="16"/>  [Metro Cop](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-metro-cop)  2000HP `☛` 100％ `➶` 100％ `↗` 150％ `☖` 200％  
 8 <img src="repo_img/combine_rifle.png" width="16"/>  [W.F. Rifler](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-w.f.-rifler)  2500HP `☛` 100％ `➶` 100％ `↗` 125％ `☖` 100％  
 1 <img src="repo_img/chaos_supporter_1.png" width="16"/>  [Chaos Supporter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-chaos-supporter)  1000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 65％  
-## Behind The Curtains
+## 2. Behind The Curtains
 6 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Great Beyond by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme_alter.mp3)  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Great Beyond by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme_alter.mp3)  
@@ -2056,7 +2064,7 @@ Wave cash: $3000
 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  100000HP `☖` 200％  
 12 <img src="./premedia_icons/engineer.png" width="16"/>  [Kunul](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-kunul)  8000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 150％  
 12 <img src="./premedia_icons/heavy_steelfist.png" width="16"/>  [Voiding Bedrock](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voiding-bedrock)  10000HP `☛` 100％ `➶` 100％ `↗` 110％ `☖` 150％  
-## More Research
+## 3. More Research
 5 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Great Beyond by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme_alter.mp3)  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Great Beyond by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme_alter.mp3)  
@@ -2339,7 +2347,7 @@ Wave cash: $4000
 always 1 <img src="./premedia_icons/scout.png" width="16"/>  [Eirasus](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-eirasus)  600000HP Boss `☛` 100％ `➶` 100％ `↗` 100％ `☖` 114％  
 ### Boons
 _Encounter_  
-## Palace of the Void
+## 4. Palace of the Void
 6 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Return to Wilderness by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme_distort_loop.mp3)  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> Return to Wilderness by Adam Gubman [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/rogue3/sys_rouge3_theme_distort_loop.mp3)  
@@ -2598,7 +2606,7 @@ always 1 <img src="repo_img/flowering_darkness.png" width="16"/>  [W.F. Flowerin
 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  750000HP  
 15 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  90000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
 15 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  150000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
-## The Throne
+## 5. The Throne
 5 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/medieval\_raid/special\_mutation/incomming\_boss\_wait\_scary.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/special_mutation/incomming_boss_wait_scary.mp3)  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> zombiesurvival/medieval\_raid/special\_mutation/incomming\_boss\_wait\_scary.mp3  [<img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/download.svg" width="16"/>](https://raw.githubusercontent.com/artvin01/TF2-Zombie-Riot/refs/heads/master/sound/zombiesurvival/medieval_raid/special_mutation/incomming_boss_wait_scary.mp3)  
@@ -2694,7 +2702,7 @@ always 1 <img src="repo_img/mb_phantom.png" width="16"/>  [Phantom Knight](https
 1 <img src="repo_img/rogue_chaos_1.png" width="16"/>  nothing  750000HP  
 15 <img src="repo_img/combine_shotgun.png" width="16"/>  [Voided W.F. Shotgunner](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-shotgunner)  90000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
 15 <img src="repo_img/combine_elite.png" width="16"/>  [Voided W.F. Elite](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-voided-w.f.-elite)  150000HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 300％  
-## Bizarre History
+## 6. Bizarre History
 4 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup23.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> ui/gamestartup23.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
