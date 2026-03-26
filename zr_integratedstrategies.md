@@ -3,7 +3,7 @@
 - [Curses](#Curses)  
 - [Artifacts](#Artifacts)  
 - [Floors](#Floors)  
-    0. Allies Amongst Chaos  
+    1. Allies Amongst Chaos  
     - [Uncertain Goals 1](#uncertain-goals-1)  
     - [Crimson Troupe Stage](#crimson-troupe-stage)  
     - [Electric Tower](#electric-tower)  
@@ -18,7 +18,7 @@
     - [Pure Desert](#pure-desert)  
     - [Home Sick](#home-sick)  
     - [Home Sick!](#home-sick!)  
-    1. A Deeper Discovery  
+    2. A Deeper Discovery  
     - [Shop](#shop)  
     - [Boons](#boons)  
     - [Uncertain Goals 1](#uncertain-goals-1)  
@@ -44,7 +44,7 @@
     - [Fueled By Gold!](#fueled-by-gold!)  
     - [A Lost War](#a-lost-war)  
     - [A Lost War!](#a-lost-war!)  
-    2. All Parties Involved  
+    3. All Parties Involved  
     - [Shop](#shop)  
     - [Boons](#boons)  
     - [Coffin of Evil](#coffin-of-evil)  
@@ -74,7 +74,7 @@
     - [Castle Age!](#castle-age!)  
     - [Falling Hazard](#falling-hazard)  
     - [Falling Hazard!](#falling-hazard!)  
-    3. Nightmares Evolve  
+    4. Nightmares Evolve  
     - [Shop](#shop)  
     - [Boons](#boons)  
     - [Uncertain Goals 3](#uncertain-goals-3)  
@@ -103,7 +103,7 @@
     - [Heroic Age!](#heroic-age!)  
     - [City Hall](#city-hall)  
     - [City Hall!](#city-hall!)  
-    4. Time Stands Still  
+    5. Time Stands Still  
     - [Shop](#shop)  
     - [Boons](#boons)  
     - [The Sword in the Stone](#the-sword-in-the-stone)  
@@ -130,12 +130,12 @@
     - [Infighting!](#infighting!)  
     - [Simple Yet Deadly](#simple-yet-deadly)  
     - [Simple Yet Deadly!](#simple-yet-deadly!)  
-    5. The Curtain  
+    6. The Curtain  
     - [Shop](#shop)  
     - [Boons](#boons)  
     - [Familiar Yet Not!](#familiar-yet-not!)  
     - [Future Or Not!](#future-or-not!)  
-    6. For the Fallen  
+    7. For the Fallen  
     - [Shop](#shop)  
     - [Boons](#boons)  
     - [Prompting Engineer](#prompting-engineer)  
@@ -676,7 +676,7 @@ $$
 \color{red}Enemies \space receive \space +30％ \space health \space and \space +20％ \space damage
 $$  
 # Floors
-## 0. Allies Amongst Chaos
+## 1. Allies Amongst Chaos
 4 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_song31.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_song33.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
@@ -764,7 +764,7 @@ Wave cash: $1500
 15 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Xeno Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-headcrab-zombie)  650HP `☛` 100％ `➶` 100％ `↗` 100％ `☖` 100％  
 10 <img src="repo_img/norm_fast_zombie_forti.png" width="16"/>  [Xeno Fortified Fast Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-fast-zombie)  400HP `☛` 100％ `➶` 50％ `↗` 85％ `☖` 100％  
 5 <img src="repo_img/norm_poison_zombie_forti.png" width="16"/>  [Xeno Fortified Poison Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-poison-zombie)  1500HP  
-## 1. A Deeper Discovery
+## 2. A Deeper Discovery
 5 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_song31.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_song33.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
@@ -913,7 +913,7 @@ Wave cash: $1800
 5 <img src="repo_img/ds_reefbreaker.png" width="16"/>  [Nethersea Reefbreaker](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-reefbreaker)  6000HP `↗` 80％  
 1 <img src="./premedia_icons/tank.png" width="16"/>  [Anti Sea Robot](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anti-sea-robot)  3500HP Miniboss `↗` 80％  
 1 <img src="repo_img/ds_firsttotalk.png" width="16"/>  [The First To Talk](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-the-first-to-talk)  5000HP `↗` 80％  
-## 2. All Parties Involved
+## 3. All Parties Involved
 5 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_song31.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_song33.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
@@ -1110,7 +1110,7 @@ Wave cash: $2000
 Wave cash: $3200  
 10 <img src="./premedia_icons/demoknight.png" width="16"/>  [Long Swordsman](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-long-swordsman)  2000HP `☛` 10％ `➶` 10％ `↗` 40％ `☖` 300％  
 8 <img src="./premedia_icons/soldier_crit.png" width="16"/>  [Murdarato](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-murdarato)  7500HP `☛` 10％ `➶` 10％ `↗` 40％ `☖` 300％  
-## 3. Nightmares Evolve
+## 4. Nightmares Evolve
 5 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_song31.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_song33.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
@@ -1282,7 +1282,7 @@ always 1 <img src="repo_img/ds_reefbreaker.png" width="16"/>  [Nethersea Reefbre
 always 1 <img src="repo_img/ds_founder.png" width="16"/>  [Nethersea Founder](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-nethersea-founder)  10000HP  
 always 1 <img src="repo_img/ds_endspeaker.png" width="16"/>  The Endspeaker, Will of We Many  ? Normal Miniboss Outline NukeImmunity `☖` 185％  
 5 <img src="repo_img/ds_guard.png" width="16"/>  [Seaborn Guard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-seaborn-guard)  40000HP Outline `↗` 50％  
-## 4. Time Stands Still
+## 5. Time Stands Still
 6 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl1\_song17.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_song33.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
@@ -1440,7 +1440,7 @@ always 1 <img src="repo_img/eisenhard.png" width="16"/>  [Anfuhrer Eisenhard](ht
 #### 1  
 Wave cash: $7600  
 1 <img src="repo_img/eisenhard.png" width="16"/>  [Anfuhrer Eisenhard](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-anfuhrer-eisenhard)  375000HP Boss `☖` 150％  
-## 5. The Curtain
+## 6. The Curtain
 4 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_intro.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_intro.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
@@ -1458,7 +1458,7 @@ Wave cash: $9000
 100 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Xeno Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-headcrab-zombie)  125000HP  
 90 <img src="repo_img/norm_headcrab_zombie_forti.png" width="16"/>  [Xeno Fortified Headcrab Zombie](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-fortified-headcrab-zombie)  75000HP  
 20 <img src="repo_img/teutons.png" width="16"/>  [Xeno Deutsch Ritter](https://github.com/squarebracket-s/tf2_zr_wikigen/wiki/NPCs#-xeno-deutsch-ritter)  100000HP  
-## 6. For the Fallen
+## 7. For the Fallen
 4 rooms  
 Normal: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_song0.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
 Curse: <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/music.svg" width="16"/> music/hl2\_song0.mp3  <img src="https://raw.githubusercontent.com/squarebracket-s/tf2_zr_wikigen/refs/heads/main/builtin_img/x-square.svg" width="16"/>  
