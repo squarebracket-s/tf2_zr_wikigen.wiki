@@ -23,12 +23,14 @@
 **Map-specific wavesets**  
 - [zr_novaprospekt](zr_novaprospekt)  
 - [zr_summercamp](zr_summercamp)  
+- [zr_april_namek](zr_april_namek)  
 - [zr_frigidplace](zr_frigidplace)  
 - [zr_defense](zr_defense)  
 - [zr_integratedstrategies - Rogue 1](zr_integratedstrategies)  
 - [zr_hisworld](zr_hisworld)  
 - [zr_respawn](zr_respawn)  
 - [zr_bossrush](zr_bossrush)  
+- [zr_minecraft_tower_challenge](zr_minecraft_tower_challenge)  
 - [vsh_](vsh_)  
 - [zr_towncenter](zr_towncenter)  
 - [zr_rift_between_fates - Rogue 3](zr_rift_between_fates)  
@@ -42,5 +44,5 @@
 - [zr_abandoned_lab_surv](zr_abandoned_lab_surv)  
 - [zr_bettingwars](zr_bettingwars)  
 
-<sub>Code parsed at 08:42:25 29.03.2026 H:M:S D.M.Y UTC</sub>  
-<sub>Source repository commit [artvin01/TF2-Zombie-Riot@`e0ea15fba`](https://github.com/artvin01/TF2-Zombie-Riot/commit/e0ea15fbacc83847827d314565c1aae3c547656f)</sub>
+<sub>Code parsed at 11:37:12 01.04.2026 H:M:S D.M.Y UTC</sub>  
+<sub>Source repository commit [artvin01/TF2-Zombie-Riot@`81ab2eadd`](https://github.com/artvin01/TF2-Zombie-Riot/commit/81ab2eadd348f50b8d2d266fe04888105f75f0d1)</sub>
